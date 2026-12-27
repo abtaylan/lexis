@@ -1,0 +1,241 @@
+{
+ "groups": [
+  {
+   "key": "s1",
+   "title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "qs": [
+    {
+     "q": "Il est important que tu ___ à l'heure.",
+     "o": [
+      "sois",
+      "es",
+      "seras",
+      "serais"
+     ],
+     "c": "a",
+     "e": "« Il est important que » exige le subjonctif : sois.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Elle se ___ les mains avant de manger.",
+     "o": [
+      "lave",
+      "lavent",
+      "laver",
+      "lavant"
+     ],
+     "c": "a",
+     "e": "Le verbe pronominal « se laver » au présent, troisième personne du singulier.",
+     "t": "complete_words"
+    },
+    {
+     "q": "C'est le restaurant ___ nous avons dîné hier.",
+     "o": [
+      "où",
+      "que",
+      "dont",
+      "qui"
+     ],
+     "c": "a",
+     "e": "Le pronom « où » reprend le lieu.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Nous ___ nos amis la semaine prochaine.",
+     "o": [
+      "verrons",
+      "voyons",
+      "avons vu",
+      "voyions"
+     ],
+     "c": "a",
+     "e": "« La semaine prochaine » indique le futur simple.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Il a oublié ___ clés dans la voiture.",
+     "o": [
+      "ses",
+      "ces",
+      "mes",
+      "leurs"
+     ],
+     "c": "a",
+     "e": "« Ses » exprime la possession de la troisième personne du singulier.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Je ne connais personne ___ puisse m'aider.",
+     "o": [
+      "qui",
+      "que",
+      "dont",
+      "où"
+     ],
+     "c": "a",
+     "e": "Après « personne » dans une phrase négative, on utilise le subjonctif.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "qs": [
+    {
+     "q": "Si nous avions plus d'argent, nous ___ une maison.",
+     "o": [
+      "achèterions",
+      "achetons",
+      "achèterons",
+      "achetions"
+     ],
+     "c": "a",
+     "e": "Après « si + imparfait », on emploie le conditionnel présent.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Elle a dit qu'elle ___ en retard.",
+     "o": [
+      "serait",
+      "sera",
+      "est",
+      "était"
+     ],
+     "c": "a",
+     "e": "Au discours indirect au passé, le futur devient conditionnel.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Ils sont partis ___ nous les ayons prévenus.",
+     "o": [
+      "sans que",
+      "parce que",
+      "pendant que",
+      "puisque"
+     ],
+     "c": "a",
+     "e": "« Sans que » est suivi du subjonctif.",
+     "t": "complete_words"
+    },
+    {
+     "q": "L'exposition ___ nous avons vue était passionnante.",
+     "o": [
+      "que",
+      "dont",
+      "où",
+      "qui"
+     ],
+     "c": "a",
+     "e": "« Que » est COD de « avons vue ».",
+     "t": "complete_words"
+    },
+    {
+     "q": "Je viendrai ___ je pourrai.",
+     "o": [
+      "dès que",
+      "bien que",
+      "avant que",
+      "jusqu'à ce que"
+     ],
+     "c": "a",
+     "e": "« Dès que » suivi du futur exprime la condition de temps.",
+     "t": "complete_words"
+    },
+    {
+     "q": "C'est ___ meilleur restaurant de la ville.",
+     "o": [
+      "le",
+      "la",
+      "les",
+      "un des"
+     ],
+     "c": "a",
+     "e": "« Le meilleur restaurant » est un superlatif masculin singulier.",
+     "t": "complete_words"
+    }
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "qs": [
+    {
+     "q": "Malgré ___ fatigue, elle a terminé le marathon.",
+     "o": [
+      "sa",
+      "son",
+      "ses",
+      "leur"
+     ],
+     "c": "a",
+     "e": "« Fatigue » est féminin, donc « sa fatigue ».",
+     "t": "complete_words"
+    },
+    {
+     "q": "Bien qu'elle ___ peur, elle a parlé en public.",
+     "o": [
+      "ait",
+      "a",
+      "avait",
+      "aura"
+     ],
+     "c": "a",
+     "e": "« Bien que » est suivi du subjonctif : ait.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Les enfants ___ je m'occupe sont adorables.",
+     "o": [
+      "dont",
+      "que",
+      "qui",
+      "où"
+     ],
+     "c": "a",
+     "e": "On dit « s'occuper de », donc « dont ».",
+     "t": "complete_words"
+    },
+    {
+     "q": "Si j'étais toi, je ___ cette offre.",
+     "o": [
+      "refuserais",
+      "refuse",
+      "refuserai",
+      "refusais"
+     ],
+     "c": "a",
+     "e": "La phrase exprime un conseil au conditionnel présent.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Il a travaillé dur ___ réussir son examen.",
+     "o": [
+      "pour",
+      "afin que",
+      "à moins de",
+      "sans"
+     ],
+     "c": "a",
+     "e": "« Pour + infinitif » exprime le but.",
+     "t": "complete_words"
+    },
+    {
+     "q": "Nous nous sommes ___ à la gare.",
+     "o": [
+      "retrouvés",
+      "retrouvé",
+      "retrouver",
+      "retrouvant"
+     ],
+     "c": "a",
+     "e": "Avec le verbe pronominal, l'accord est avec le sujet pluriel : retrouvés.",
+     "t": "complete_words"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je voudrais un kilo de pommes et deux bananes. »\nPhrase 2 : « Il est huit heures et demie, nous sommes en retard. »\nPhrase 3 : « Mon père travaille dans une usine de voitures. »\nPhrase 4 : « Elle habite au troisième étage, porte de gauche. »\nPhrase 5 : « Demain, il fera soleil dans tout le pays. »",
+   "qs": [
+    {
+     "q": "Phrase 1 : Que veut acheter la personne ?",
+     "o": [
+      "Un kilo de pommes et deux bananes",
+      "Des oranges",
+      "Des légumes",
+      "Du pain"
+     ],
+     "c": "a",
+     "e": "Elle est probablement dans un magasin.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 2 : Quelle heure est-il ?",
+     "o": [
+      "Huit heures et demie",
+      "Huit heures",
+      "Neuf heures",
+      "Sept heures et demie"
+     ],
+     "c": "a",
+     "e": "Les personnes sont en retard.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 3 : Où travaille le père ?",
+     "o": [
+      "Dans une usine de voitures",
+      "Dans une école",
+      "Dans un bureau",
+      "Dans un hôpital"
+     ],
+     "c": "a",
+     "e": "C'est son métier : le père travaille dans la fabrication automobile.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 4 : À quel étage habite la femme ?",
+     "o": [
+      "Au troisième",
+      "Au deuxième",
+      "Au premier",
+      "Au quatrième"
+     ],
+     "c": "a",
+     "e": "Sa porte est à gauche, au troisième étage de l'immeuble.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 5 : Quel temps fera-t-il demain ?",
+     "o": [
+      "Il fera soleil",
+      "Il pleuvra",
+      "Il neigera",
+      "Il y aura du vent"
+     ],
+     "c": "a",
+     "e": "C'est une prévision météo.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : J'ai très soif. Lui : Il y a une fontaine juste là, ou tu peux prendre mon eau.\nDialogue 7 — Lui : Tu as vu mon téléphone ? Elle : Il est sur la table de la cuisine, à côté des clés.\nDialogue 8 — Elle : Ton train part à quelle heure ? Lui : À dix-sept heures quinze, quai numéro trois.\nDialogue 9 — Lui : Tu as aimé ton séjour à Londres ? Elle : Beaucoup, mais il a plu tous les jours.\nDialogue 10 — Elle : Vous désirez un dessert ? Lui : Oui, une tarte aux pommes, s'il vous plaît.",
+   "qs": [
+    {
+     "q": "Dialogue 6 : Que propose l'homme ?",
+     "o": [
+      "Une fontaine ou son eau",
+      "Un café",
+      "Un jus",
+      "Un thé"
+     ],
+     "c": "a",
+     "e": "La femme a très soif et l'homme lui propose une fontaine ou son eau.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 7 : Où est le téléphone ?",
+     "o": [
+      "Sur la table de la cuisine",
+      "Dans la chambre",
+      "Dans le sac",
+      "Dans la voiture"
+     ],
+     "c": "a",
+     "e": "Le téléphone est à côté des clés sur la table de la cuisine.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 8 : De quel quai part le train ?",
+     "o": [
+      "Du quai numéro trois",
+      "Du quai numéro cinq",
+      "Du quai numéro un",
+      "Du quai numéro deux"
+     ],
+     "c": "a",
+     "e": "Le train part à dix-sept heures quinze.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 9 : Quel est le seul problème du séjour ?",
+     "o": [
+      "Il a plu tous les jours",
+      "Le prix",
+      "La nourriture",
+      "Le logement"
+     ],
+     "c": "a",
+     "e": "La femme a beaucoup aimé son séjour.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 10 : Que commande l'homme ?",
+     "o": [
+      "Une tarte aux pommes",
+      "Un gâteau au chocolat",
+      "Une glace",
+      "Une salade"
+     ],
+     "c": "a",
+     "e": "Il est probablement au restaurant.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un magasin : « Nous vous informons que le magasin fermera ses portes dans quinze minutes. Merci de vous diriger vers les caisses. »\nÉchange 12 — Message : « Bonjour, c'est Mathilde. J'ai pensé à toi pour le poste de responsable. Peux-tu m'envoyer ton CV avant lundi ? »\nÉchange 13 — Elle : Tu as aimé le livre que je t'ai prêté ? Lui : J'ai adoré le début, mais la fin m'a un peu déçu.\nÉchange 14 — Client : J'ai commandé une chemise bleue, mais j'ai reçu une verte. Vendeuse : Je suis désolée. Nous allons vous envoyer la bonne gratuitement.\nÉchange 15 — Guide : Cette rue est célèbre pour ses galeries d'art. Beaucoup d'artistes y ont vécu au dix-neuvième siècle.",
+   "qs": [
+    {
+     "q": "Échange 11 : Dans combien de temps le magasin ferme-t-il ?",
+     "o": [
+      "Dans quinze minutes",
+      "Dans une heure",
+      "Dans cinq minutes",
+      "Dans trente minutes"
+     ],
+     "c": "a",
+     "e": "Les clients doivent se diriger vers les caisses.",
+     "t": "announcement"
+    },
+    {
+     "q": "Échange 12 : Que demande Mathilde ?",
+     "o": [
+      "Un CV avant lundi",
+      "Une lettre",
+      "Un rendez-vous",
+      "Un cadeau"
+     ],
+     "c": "a",
+     "e": "Elle pense à lui pour le poste de responsable.",
+     "t": "detail"
+    },
+    {
+     "q": "Échange 13 : Quel est l'avis de l'homme sur le livre ?",
+     "o": [
+      "Il a adoré le début mais la fin l'a déçu",
+      "Il l'a détesté",
+      "Il l'a adoré",
+      "Il ne l'a pas lu"
+     ],
+     "c": "a",
+     "e": "Son avis est partagé : le début plaît mais la fin le déçoit.",
+     "t": "opinion"
+    },
+    {
+     "q": "Échange 14 : Quelle solution la vendeuse propose-t-elle ?",
+     "o": [
+      "Envoyer gratuitement la bonne chemise",
+      "Rembourser",
+      "Réduire le prix",
+      "Annuler la commande"
+     ],
+     "c": "a",
+     "e": "Le client a reçu la mauvaise couleur.",
+     "t": "detail"
+    },
+    {
+     "q": "Échange 15 : Pourquoi la rue est-elle célèbre ?",
+     "o": [
+      "Pour ses galeries d'art",
+      "Pour ses restaurants",
+      "Pour ses boutiques",
+      "Pour son marché"
+     ],
+     "c": "a",
+     "e": "Beaucoup d'artistes y ont vécu.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Les étudiants qui souhaitent obtenir une bourse pour l'année prochaine doivent déposer leur dossier avant le quinze avril au secrétariat. Les pièces à fournir sont une lettre de motivation et le dernier relevé de notes. »\nInterview : Journaliste : Vous êtes kinésithérapeute. Quel conseil donnez-vous aux gens qui travaillent assis toute la journée ? Kinésithérapeute : De se lever toutes les heures et de faire quelques étirements. Il faut aussi régler la hauteur de son écran pour éviter les douleurs au cou. Journaliste : Et le sport ? Kinésithérapeute : Il est essentiel : la marche ou la natation sont idéales pour le dos.",
+   "qs": [
+    {
+     "q": "Avant quelle date faut-il déposer le dossier de bourse ?",
+     "o": [
+      "Avant le quinze avril",
+      "Avant le premier mai",
+      "Avant le dix mars",
+      "Avant le trente avril"
+     ],
+     "c": "a",
+     "e": "Le dossier se dépose au secrétariat.",
+     "t": "announcement"
+    },
+    {
+     "q": "Quelles pièces faut-il fournir ?",
+     "o": [
+      "Une lettre de motivation et le dernier relevé de notes",
+      "Une photo",
+      "Un diplôme",
+      "Un certificat médical"
+     ],
+     "c": "a",
+     "e": "L'annonce détaille deux pièces.",
+     "t": "announcement"
+    },
+    {
+     "q": "Quel conseil le kinésithérapeute donne-t-il ?",
+     "o": [
+      "Se lever toutes les heures et faire des étirements",
+      "Rester assis",
+      "Dormir plus",
+      "Boire du café"
+     ],
+     "c": "a",
+     "e": "Il recommande aussi de régler son écran.",
+     "t": "detail"
+    },
+    {
+     "q": "Pourquoi régler la hauteur de l'écran ?",
+     "o": [
+      "Pour éviter les douleurs au cou",
+      "Pour mieux voir",
+      "Pour économiser l'énergie",
+      "Pour gagner de la place"
+     ],
+     "c": "a",
+     "e": "C'est un conseil d'ergonomie.",
+     "t": "detail"
+    },
+    {
+     "q": "Quels sports sont conseillés pour le dos ?",
+     "o": [
+      "La marche et la natation",
+      "Le football",
+      "Le tennis",
+      "La boxe"
+     ],
+     "c": "a",
+     "e": "Le kinésithérapeute les juge idéaux.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Interview d'une historienne sur les musées (B2)",
+   "passage": "Journaliste : Quel est le rôle d'un musée aujourd'hui ?\nHistorienne : Autrefois, c'était surtout un lieu de conservation. Aujourd'hui, il doit aussi éduquer, divertir et dialoguer avec des publics très divers. Beaucoup de musées proposent des ateliers, des visites guidées adaptées aux enfants ou aux personnes handicapées, et des expositions en ligne.\nJournaliste : Le numérique change-t-il la visite ?\nHistorienne : Oui. Les visites virtuelles permettent d'accéder aux collections depuis chez soi. Mais je constate qu'elles ne remplacent pas l'émotion de la rencontre avec l'œuvre originale.\nJournaliste : Quels défis les musées doivent-ils relever ?\nHistorienne : Le financement, d'abord, car les budgets publics sont limités. Ensuite, la restitution d'œuvres acquises pendant la période coloniale, qui pose des questions éthiques et diplomatiques.\nJournaliste : Et la fréquentation ?\nHistorienne : Elle progresse chez les jeunes, notamment grâce aux soirées gratuites et aux événements nocturnes.\nJournaliste : Un souhait pour l'avenir ?\nHistorienne : Que le musée devienne un lieu vraiment ouvert à tous, sans barrière sociale ou financière.",
+   "qs": [
+    {
+     "q": "Comment le rôle du musée a-t-il évolué ?",
+     "o": [
+      "Il doit éduquer, divertir et dialoguer avec des publics divers en plus de conserver",
+      "Il ne conserve plus",
+      "Il ne fait que vendre",
+      "Il ne s'adresse qu'aux experts"
+     ],
+     "c": "a",
+     "e": "L'historienne oppose passé et présent.",
+     "t": "rhetorical_purpose"
+    },
+    {
+     "q": "Que pense l'historienne des visites virtuelles ?",
+     "o": [
+      "Elles ne remplacent pas l'émotion de l'œuvre originale",
+      "Elles sont meilleures",
+      "Elles sont inutiles",
+      "Elles sont dangereuses"
+     ],
+     "c": "a",
+     "e": "Elles permettent d'accéder aux collections de chez soi.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel défi financier est cité ?",
+     "o": [
+      "Des budgets publics limités",
+      "Des prix trop bas",
+      "Des dons trop élevés",
+      "Des taxes"
+     ],
+     "c": "a",
+     "e": "Le financement est le premier défi.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel autre défi est mentionné ?",
+     "o": [
+      "La restitution d'œuvres acquises à l'époque coloniale",
+      "La construction de bâtiments",
+      "L'accueil des touristes",
+      "Les horaires"
+     ],
+     "c": "a",
+     "e": "La question est éthique et diplomatique.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel est le souhait de l'historienne ?",
+     "o": [
+      "Un musée ouvert à tous sans barrière sociale ou financière",
+      "Plus de visiteurs étrangers",
+      "Plus d'expositions payantes",
+      "Moins de collections"
+     ],
+     "c": "a",
+     "e": "Elle conclut par un souhait d'ouverture.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Conférence sur l'économie du partage (C1)",
+   "passage": "Conférencier : L'économie du partage désigne l'ensemble des pratiques par lesquelles des particuliers mettent en commun des biens ou des services, souvent grâce à des plateformes numériques : covoiturage, location de logements entre particuliers, outils partagés. À l'origine, elle promettait de réduire le gaspillage, de renforcer les liens sociaux et de faire baisser les prix. Or, avec le temps, plusieurs de ces plateformes sont devenues de grandes entreprises, dont le modèle repose sur la mise en concurrence de travailleurs indépendants peu protégés. De plus, certaines plateformes ont contribué à faire monter les loyers dans les centres-villes touristiques en transformant des logements en locations de courte durée. Face à ces effets, de nombreuses villes ont instauré des règles de plafonnement du nombre de nuitées. Le conférencier estime que le véritable partage, fondé sur la réciprocité et la proximité, subsiste à l'échelle locale, dans des coopératives ou des associations, davantage que dans les géants du numérique.",
+   "qs": [
+    {
+     "q": "Quelle est la thèse du conférencier ?",
+     "o": [
+      "Le véritable partage subsiste surtout à l'échelle locale",
+      "Les plateformes sont parfaites",
+      "L'économie du partage est inutile",
+      "Il faut interdire le numérique"
+     ],
+     "c": "a",
+     "e": "Il oppose coopératives et géants numériques.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Qu'est-ce que l'économie du partage promettait à l'origine ?",
+     "o": [
+      "Réduire le gaspillage, renforcer les liens et faire baisser les prix",
+      "Créer des emplois fixes",
+      "Augmenter les salaires",
+      "Remplacer les magasins"
+     ],
+     "c": "a",
+     "e": "Ces promesses ont été vite nuancées.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel reproche est fait aux grandes plateformes ?",
+     "o": [
+      "Elles mettent en concurrence des travailleurs indépendants peu protégés",
+      "Elles sont trop lentes",
+      "Elles sont trop petites",
+      "Elles sont gratuites"
+     ],
+     "c": "a",
+     "e": "Leur modèle économique est critiqué.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle mesure certaines villes ont-elles adoptée ?",
+     "o": [
+      "Un plafonnement du nombre de nuitées",
+      "Une interdiction totale",
+      "Une taxe sur les voitures",
+      "Une aide aux plateformes"
+     ],
+     "c": "a",
+     "e": "Cela vise les locations de courte durée.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

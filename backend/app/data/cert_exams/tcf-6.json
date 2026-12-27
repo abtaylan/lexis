@@ -1,0 +1,2276 @@
+{
+ "exam_type": "tcf",
+ "lang": "fr",
+ "field": null,
+ "mock_no": 6,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Marché aux puces dimanche 14 avril, de 8 h à 17 h, place de la République. Entrée libre. »\nDocument 2 — Message : « Marie, je suis chez le coiffeur. Je rentre vers 17 h. Il y a du poulet au frigo pour le dîner. Alex »\nDocument 3 — Panneau : « Piscine fermée pour nettoyage. Réouverture le lundi 3 juin. »\nDocument 4 — Annonce : « Donne canapé gris en bon état. À venir chercher chez moi, 12 rue Pasteur. »\nDocument 5 — Courriel : « Votre rendez-vous est reporté au jeudi 9 à 10 h. Merci de confirmer votre présence par retour de courriel. »",
+   "question_text": "Document 1 : À quelle heure le marché aux puces ferme-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À dix-sept heures"
+    },
+    {
+     "id": "b",
+     "text": "À huit heures"
+    },
+    {
+     "id": "c",
+     "text": "À midi"
+    },
+    {
+     "id": "d",
+     "text": "À dix-neuf heures"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'affiche précise l'horaire de huit à dix-sept heures.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Marché aux puces dimanche 14 avril, de 8 h à 17 h, place de la République. Entrée libre. »\nDocument 2 — Message : « Marie, je suis chez le coiffeur. Je rentre vers 17 h. Il y a du poulet au frigo pour le dîner. Alex »\nDocument 3 — Panneau : « Piscine fermée pour nettoyage. Réouverture le lundi 3 juin. »\nDocument 4 — Annonce : « Donne canapé gris en bon état. À venir chercher chez moi, 12 rue Pasteur. »\nDocument 5 — Courriel : « Votre rendez-vous est reporté au jeudi 9 à 10 h. Merci de confirmer votre présence par retour de courriel. »",
+   "question_text": "Document 2 : Où est Alex ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À la maison"
+    },
+    {
+     "id": "b",
+     "text": "Chez le coiffeur"
+    },
+    {
+     "id": "c",
+     "text": "Au travail"
+    },
+    {
+     "id": "d",
+     "text": "Au supermarché"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il rentrera vers dix-sept heures.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Marché aux puces dimanche 14 avril, de 8 h à 17 h, place de la République. Entrée libre. »\nDocument 2 — Message : « Marie, je suis chez le coiffeur. Je rentre vers 17 h. Il y a du poulet au frigo pour le dîner. Alex »\nDocument 3 — Panneau : « Piscine fermée pour nettoyage. Réouverture le lundi 3 juin. »\nDocument 4 — Annonce : « Donne canapé gris en bon état. À venir chercher chez moi, 12 rue Pasteur. »\nDocument 5 — Courriel : « Votre rendez-vous est reporté au jeudi 9 à 10 h. Merci de confirmer votre présence par retour de courriel. »",
+   "question_text": "Document 3 : Pourquoi la piscine est-elle fermée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pour un concours"
+    },
+    {
+     "id": "b",
+     "text": "Pour des travaux de toiture"
+    },
+    {
+     "id": "c",
+     "text": "Pour un nettoyage"
+    },
+    {
+     "id": "d",
+     "text": "Pour des vacances"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Elle rouvrira le lundi trois juin.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Marché aux puces dimanche 14 avril, de 8 h à 17 h, place de la République. Entrée libre. »\nDocument 2 — Message : « Marie, je suis chez le coiffeur. Je rentre vers 17 h. Il y a du poulet au frigo pour le dîner. Alex »\nDocument 3 — Panneau : « Piscine fermée pour nettoyage. Réouverture le lundi 3 juin. »\nDocument 4 — Annonce : « Donne canapé gris en bon état. À venir chercher chez moi, 12 rue Pasteur. »\nDocument 5 — Courriel : « Votre rendez-vous est reporté au jeudi 9 à 10 h. Merci de confirmer votre présence par retour de courriel. »",
+   "question_text": "Document 4 : Que doit faire la personne intéressée par le canapé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le faire livrer"
+    },
+    {
+     "id": "b",
+     "text": "Payer en ligne"
+    },
+    {
+     "id": "c",
+     "text": "Téléphoner"
+    },
+    {
+     "id": "d",
+     "text": "Venir le chercher au douze rue Pasteur"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'annonce propose un don et non une vente.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Marché aux puces dimanche 14 avril, de 8 h à 17 h, place de la République. Entrée libre. »\nDocument 2 — Message : « Marie, je suis chez le coiffeur. Je rentre vers 17 h. Il y a du poulet au frigo pour le dîner. Alex »\nDocument 3 — Panneau : « Piscine fermée pour nettoyage. Réouverture le lundi 3 juin. »\nDocument 4 — Annonce : « Donne canapé gris en bon état. À venir chercher chez moi, 12 rue Pasteur. »\nDocument 5 — Courriel : « Votre rendez-vous est reporté au jeudi 9 à 10 h. Merci de confirmer votre présence par retour de courriel. »",
+   "question_text": "Document 5 : Que faut-il faire après le courriel ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Confirmer sa présence par retour de courriel"
+    },
+    {
+     "id": "b",
+     "text": "Appeler le médecin"
+    },
+    {
+     "id": "c",
+     "text": "Se présenter sans prévenir"
+    },
+    {
+     "id": "d",
+     "text": "Annuler le rendez-vous"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le rendez-vous est reporté au jeudi neuf.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je suis désolé, j'ai raté mon train. J'arriverai à 21 h au lieu de 19 h. Garde-moi un peu de dîner ! »\nDocument 7 — Annonce de l'université : « La bibliothèque sera ouverte jusqu'à minuit pendant la période des examens, du 10 au 25 juin. »\nDocument 8 — Courriel d'une banque : « Pour des raisons de sécurité, ne communiquez jamais votre code secret par téléphone ou par courriel. »\nDocument 9 — Règlement d'un camping : « Le silence est obligatoire entre vingt-deux heures et sept heures. Les chiens doivent être tenus en laisse. »\nDocument 10 — Offre d'emploi : « Magasin de vêtements cherche vendeuse à temps partiel. Disponibilité le samedi indispensable. Envoyer CV à la boutique. »",
+   "question_text": "Document 6 : À quelle heure la personne arrivera-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À dix-neuf heures"
+    },
+    {
+     "id": "b",
+     "text": "À vingt et une heures"
+    },
+    {
+     "id": "c",
+     "text": "À vingt heures"
+    },
+    {
+     "id": "d",
+     "text": "À vingt-deux heures"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elle devait arriver à dix-neuf heures.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je suis désolé, j'ai raté mon train. J'arriverai à 21 h au lieu de 19 h. Garde-moi un peu de dîner ! »\nDocument 7 — Annonce de l'université : « La bibliothèque sera ouverte jusqu'à minuit pendant la période des examens, du 10 au 25 juin. »\nDocument 8 — Courriel d'une banque : « Pour des raisons de sécurité, ne communiquez jamais votre code secret par téléphone ou par courriel. »\nDocument 9 — Règlement d'un camping : « Le silence est obligatoire entre vingt-deux heures et sept heures. Les chiens doivent être tenus en laisse. »\nDocument 10 — Offre d'emploi : « Magasin de vêtements cherche vendeuse à temps partiel. Disponibilité le samedi indispensable. Envoyer CV à la boutique. »",
+   "question_text": "Document 7 : Quand la bibliothèque ferme-t-elle pendant les examens ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À dix-huit heures"
+    },
+    {
+     "id": "b",
+     "text": "À vingt heures"
+    },
+    {
+     "id": "c",
+     "text": "À minuit"
+    },
+    {
+     "id": "d",
+     "text": "À vingt-deux heures"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Cette ouverture prolongée dure du dix au vingt-cinq juin.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je suis désolé, j'ai raté mon train. J'arriverai à 21 h au lieu de 19 h. Garde-moi un peu de dîner ! »\nDocument 7 — Annonce de l'université : « La bibliothèque sera ouverte jusqu'à minuit pendant la période des examens, du 10 au 25 juin. »\nDocument 8 — Courriel d'une banque : « Pour des raisons de sécurité, ne communiquez jamais votre code secret par téléphone ou par courriel. »\nDocument 9 — Règlement d'un camping : « Le silence est obligatoire entre vingt-deux heures et sept heures. Les chiens doivent être tenus en laisse. »\nDocument 10 — Offre d'emploi : « Magasin de vêtements cherche vendeuse à temps partiel. Disponibilité le samedi indispensable. Envoyer CV à la boutique. »",
+   "question_text": "Document 8 : Que dit la banque au client ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Envoyer son code par courriel"
+    },
+    {
+     "id": "b",
+     "text": "Changer de code chaque jour"
+    },
+    {
+     "id": "c",
+     "text": "Écrire son code"
+    },
+    {
+     "id": "d",
+     "text": "Ne jamais communiquer son code secret"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le message est un avertissement de sécurité.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je suis désolé, j'ai raté mon train. J'arriverai à 21 h au lieu de 19 h. Garde-moi un peu de dîner ! »\nDocument 7 — Annonce de l'université : « La bibliothèque sera ouverte jusqu'à minuit pendant la période des examens, du 10 au 25 juin. »\nDocument 8 — Courriel d'une banque : « Pour des raisons de sécurité, ne communiquez jamais votre code secret par téléphone ou par courriel. »\nDocument 9 — Règlement d'un camping : « Le silence est obligatoire entre vingt-deux heures et sept heures. Les chiens doivent être tenus en laisse. »\nDocument 10 — Offre d'emploi : « Magasin de vêtements cherche vendeuse à temps partiel. Disponibilité le samedi indispensable. Envoyer CV à la boutique. »",
+   "question_text": "Document 9 : Que doivent faire les campeurs la nuit ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Respecter le silence entre vingt-deux heures et sept heures"
+    },
+    {
+     "id": "b",
+     "text": "Éteindre les lumières à vingt heures"
+    },
+    {
+     "id": "c",
+     "text": "Quitter le camping"
+    },
+    {
+     "id": "d",
+     "text": "Garder leur chien dehors"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le règlement impose aussi des chiens en laisse.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je suis désolé, j'ai raté mon train. J'arriverai à 21 h au lieu de 19 h. Garde-moi un peu de dîner ! »\nDocument 7 — Annonce de l'université : « La bibliothèque sera ouverte jusqu'à minuit pendant la période des examens, du 10 au 25 juin. »\nDocument 8 — Courriel d'une banque : « Pour des raisons de sécurité, ne communiquez jamais votre code secret par téléphone ou par courriel. »\nDocument 9 — Règlement d'un camping : « Le silence est obligatoire entre vingt-deux heures et sept heures. Les chiens doivent être tenus en laisse. »\nDocument 10 — Offre d'emploi : « Magasin de vêtements cherche vendeuse à temps partiel. Disponibilité le samedi indispensable. Envoyer CV à la boutique. »",
+   "question_text": "Document 10 : Quelle disponibilité est indispensable ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le dimanche"
+    },
+    {
+     "id": "b",
+     "text": "Le samedi"
+    },
+    {
+     "id": "c",
+     "text": "Le lundi"
+    },
+    {
+     "id": "d",
+     "text": "Le soir"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'offre concerne un temps partiel.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le compost en ville (B1)",
+   "passage": "De plus en plus de citadins font leur propre compost. Dans les immeubles, des composteurs collectifs sont installés dans les cours ou sur les toits. Les habitants y déposent leurs épluchures de légumes, leur marc de café et les restes de repas, qui se transforment en quelques mois en un terreau très riche pour les plantes.\nLe compostage présente plusieurs avantages. Il réduit le volume des poubelles d'environ un tiers, ce qui diminue le coût de traitement des déchets pour la commune. Il permet aussi de produire un engrais naturel pour les jardins partagés. Pour que le compost fonctionne bien, il faut l'aérer régulièrement et éviter d'y mettre de la viande ou des produits laitiers.",
+   "question_text": "De quoi parle le texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Du jardinage à la campagne"
+    },
+    {
+     "id": "b",
+     "text": "De la cuisine"
+    },
+    {
+     "id": "c",
+     "text": "Du compostage en ville"
+    },
+    {
+     "id": "d",
+     "text": "Des poubelles de la rue"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte décrit pratiques et avantages.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le compost en ville (B1)",
+   "passage": "De plus en plus de citadins font leur propre compost. Dans les immeubles, des composteurs collectifs sont installés dans les cours ou sur les toits. Les habitants y déposent leurs épluchures de légumes, leur marc de café et les restes de repas, qui se transforment en quelques mois en un terreau très riche pour les plantes.\nLe compostage présente plusieurs avantages. Il réduit le volume des poubelles d'environ un tiers, ce qui diminue le coût de traitement des déchets pour la commune. Il permet aussi de produire un engrais naturel pour les jardins partagés. Pour que le compost fonctionne bien, il faut l'aérer régulièrement et éviter d'y mettre de la viande ou des produits laitiers.",
+   "question_text": "Que met-on dans un composteur ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Du papier d'aluminium"
+    },
+    {
+     "id": "b",
+     "text": "Du verre"
+    },
+    {
+     "id": "c",
+     "text": "Du plastique"
+    },
+    {
+     "id": "d",
+     "text": "Épluchures de légumes, marc de café et restes de repas"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ces déchets organiques deviennent un terreau.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le compost en ville (B1)",
+   "passage": "De plus en plus de citadins font leur propre compost. Dans les immeubles, des composteurs collectifs sont installés dans les cours ou sur les toits. Les habitants y déposent leurs épluchures de légumes, leur marc de café et les restes de repas, qui se transforment en quelques mois en un terreau très riche pour les plantes.\nLe compostage présente plusieurs avantages. Il réduit le volume des poubelles d'environ un tiers, ce qui diminue le coût de traitement des déchets pour la commune. Il permet aussi de produire un engrais naturel pour les jardins partagés. Pour que le compost fonctionne bien, il faut l'aérer régulièrement et éviter d'y mettre de la viande ou des produits laitiers.",
+   "question_text": "De combien le compostage réduit-il le volume des poubelles ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "D'environ un tiers"
+    },
+    {
+     "id": "b",
+     "text": "De moitié"
+    },
+    {
+     "id": "c",
+     "text": "De dix pour cent"
+    },
+    {
+     "id": "d",
+     "text": "De deux tiers"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Cela diminue le coût de traitement.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le compost en ville (B1)",
+   "passage": "De plus en plus de citadins font leur propre compost. Dans les immeubles, des composteurs collectifs sont installés dans les cours ou sur les toits. Les habitants y déposent leurs épluchures de légumes, leur marc de café et les restes de repas, qui se transforment en quelques mois en un terreau très riche pour les plantes.\nLe compostage présente plusieurs avantages. Il réduit le volume des poubelles d'environ un tiers, ce qui diminue le coût de traitement des déchets pour la commune. Il permet aussi de produire un engrais naturel pour les jardins partagés. Pour que le compost fonctionne bien, il faut l'aérer régulièrement et éviter d'y mettre de la viande ou des produits laitiers.",
+   "question_text": "À quoi sert le compost produit ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À chauffer"
+    },
+    {
+     "id": "b",
+     "text": "À produire un engrais naturel pour les jardins partagés"
+    },
+    {
+     "id": "c",
+     "text": "À construire"
+    },
+    {
+     "id": "d",
+     "text": "À nourrir les animaux"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le compost devient un terreau riche qui enrichit les plantes des jardins.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le compost en ville (B1)",
+   "passage": "De plus en plus de citadins font leur propre compost. Dans les immeubles, des composteurs collectifs sont installés dans les cours ou sur les toits. Les habitants y déposent leurs épluchures de légumes, leur marc de café et les restes de repas, qui se transforment en quelques mois en un terreau très riche pour les plantes.\nLe compostage présente plusieurs avantages. Il réduit le volume des poubelles d'environ un tiers, ce qui diminue le coût de traitement des déchets pour la commune. Il permet aussi de produire un engrais naturel pour les jardins partagés. Pour que le compost fonctionne bien, il faut l'aérer régulièrement et éviter d'y mettre de la viande ou des produits laitiers.",
+   "question_text": "Que faut-il éviter dans un composteur ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des épluchures"
+    },
+    {
+     "id": "b",
+     "text": "Des feuilles"
+    },
+    {
+     "id": "c",
+     "text": "De la viande et des produits laitiers"
+    },
+    {
+     "id": "d",
+     "text": "Du marc de café"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il faut aussi l'aérer régulièrement.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le prix des médicaments (B2)",
+   "passage": "En France, le prix des médicaments remboursés est fixé par l'État, après une négociation avec les laboratoires pharmaceutiques. Ce système vise à garantir un accès équitable aux traitements tout en maîtrisant les dépenses de santé. Il permet à la France d'avoir des prix souvent plus bas que dans d'autres pays.\nMais ce modèle est de plus en plus contesté. Les laboratoires affirment que les prix imposés ne couvrent pas les coûts de recherche et de production, et certains préfèrent renoncer à commercialiser un nouveau médicament en France. On observe ainsi des pénuries de médicaments anciens, produits en faible quantité et peu rentables.\nFace à cette situation, les autorités envisagent de relocaliser certaines productions, notamment celle des médicaments jugés essentiels, ce qui réduirait la dépendance vis-à-vis de pays étrangers. Cette politique serait toutefois coûteuse et ne porterait ses fruits qu'à long terme.",
+   "question_text": "Quel est le sujet du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les assurances"
+    },
+    {
+     "id": "b",
+     "text": "Les hôpitaux"
+    },
+    {
+     "id": "c",
+     "text": "La recherche"
+    },
+    {
+     "id": "d",
+     "text": "Les prix des médicaments et les tensions qui en résultent"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte décrit un système et ses limites.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le prix des médicaments (B2)",
+   "passage": "En France, le prix des médicaments remboursés est fixé par l'État, après une négociation avec les laboratoires pharmaceutiques. Ce système vise à garantir un accès équitable aux traitements tout en maîtrisant les dépenses de santé. Il permet à la France d'avoir des prix souvent plus bas que dans d'autres pays.\nMais ce modèle est de plus en plus contesté. Les laboratoires affirment que les prix imposés ne couvrent pas les coûts de recherche et de production, et certains préfèrent renoncer à commercialiser un nouveau médicament en France. On observe ainsi des pénuries de médicaments anciens, produits en faible quantité et peu rentables.\nFace à cette situation, les autorités envisagent de relocaliser certaines productions, notamment celle des médicaments jugés essentiels, ce qui réduirait la dépendance vis-à-vis de pays étrangers. Cette politique serait toutefois coûteuse et ne porterait ses fruits qu'à long terme.",
+   "question_text": "Qui fixe le prix des médicaments remboursés en France ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'État, après négociation avec les laboratoires"
+    },
+    {
+     "id": "b",
+     "text": "Les pharmaciens"
+    },
+    {
+     "id": "c",
+     "text": "Les médecins"
+    },
+    {
+     "id": "d",
+     "text": "Les patients"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le but est de maîtriser les dépenses de santé.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le prix des médicaments (B2)",
+   "passage": "En France, le prix des médicaments remboursés est fixé par l'État, après une négociation avec les laboratoires pharmaceutiques. Ce système vise à garantir un accès équitable aux traitements tout en maîtrisant les dépenses de santé. Il permet à la France d'avoir des prix souvent plus bas que dans d'autres pays.\nMais ce modèle est de plus en plus contesté. Les laboratoires affirment que les prix imposés ne couvrent pas les coûts de recherche et de production, et certains préfèrent renoncer à commercialiser un nouveau médicament en France. On observe ainsi des pénuries de médicaments anciens, produits en faible quantité et peu rentables.\nFace à cette situation, les autorités envisagent de relocaliser certaines productions, notamment celle des médicaments jugés essentiels, ce qui réduirait la dépendance vis-à-vis de pays étrangers. Cette politique serait toutefois coûteuse et ne porterait ses fruits qu'à long terme.",
+   "question_text": "Quelle critique les laboratoires formulent-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les prix sont trop élevés"
+    },
+    {
+     "id": "b",
+     "text": "Les prix imposés ne couvrent pas les coûts de recherche et de production"
+    },
+    {
+     "id": "c",
+     "text": "Les prix sont trop variables"
+    },
+    {
+     "id": "d",
+     "text": "Les médicaments sont trop nombreux"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Certains renoncent à commercialiser un médicament.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le prix des médicaments (B2)",
+   "passage": "En France, le prix des médicaments remboursés est fixé par l'État, après une négociation avec les laboratoires pharmaceutiques. Ce système vise à garantir un accès équitable aux traitements tout en maîtrisant les dépenses de santé. Il permet à la France d'avoir des prix souvent plus bas que dans d'autres pays.\nMais ce modèle est de plus en plus contesté. Les laboratoires affirment que les prix imposés ne couvrent pas les coûts de recherche et de production, et certains préfèrent renoncer à commercialiser un nouveau médicament en France. On observe ainsi des pénuries de médicaments anciens, produits en faible quantité et peu rentables.\nFace à cette situation, les autorités envisagent de relocaliser certaines productions, notamment celle des médicaments jugés essentiels, ce qui réduirait la dépendance vis-à-vis de pays étrangers. Cette politique serait toutefois coûteuse et ne porterait ses fruits qu'à long terme.",
+   "question_text": "Pourquoi observe-t-on des pénuries ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les pharmacies ferment"
+    },
+    {
+     "id": "b",
+     "text": "Les patients en achètent trop"
+    },
+    {
+     "id": "c",
+     "text": "Des médicaments anciens sont peu rentables et produits en faible quantité"
+    },
+    {
+     "id": "d",
+     "text": "Les laboratoires manquent de chimistes"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte l'explique clairement.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le prix des médicaments (B2)",
+   "passage": "En France, le prix des médicaments remboursés est fixé par l'État, après une négociation avec les laboratoires pharmaceutiques. Ce système vise à garantir un accès équitable aux traitements tout en maîtrisant les dépenses de santé. Il permet à la France d'avoir des prix souvent plus bas que dans d'autres pays.\nMais ce modèle est de plus en plus contesté. Les laboratoires affirment que les prix imposés ne couvrent pas les coûts de recherche et de production, et certains préfèrent renoncer à commercialiser un nouveau médicament en France. On observe ainsi des pénuries de médicaments anciens, produits en faible quantité et peu rentables.\nFace à cette situation, les autorités envisagent de relocaliser certaines productions, notamment celle des médicaments jugés essentiels, ce qui réduirait la dépendance vis-à-vis de pays étrangers. Cette politique serait toutefois coûteuse et ne porterait ses fruits qu'à long terme.",
+   "question_text": "Quelle limite a la relocalisation des productions ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle est trop rapide"
+    },
+    {
+     "id": "b",
+     "text": "Elle est interdite"
+    },
+    {
+     "id": "c",
+     "text": "Elle est impossible"
+    },
+    {
+     "id": "d",
+     "text": "Elle est coûteuse et ne porterait ses fruits qu'à long terme"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte en souligne l'effet différé.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'enseignement à distance (B2–C1)",
+   "passage": "L'enseignement à distance, longtemps réservé à des publics spécifiques, s'est généralisé avec les cours en ligne ouverts à tous. Il permet à des étudiants éloignés des universités, aux salariés ou aux personnes en situation de handicap de suivre des formations de qualité, à leur rythme et pour un coût souvent inférieur.\nPourtant, les taux d'abandon sont élevés : dans certains cours en ligne, moins d'un étudiant sur dix va jusqu'au bout. Les chercheurs expliquent cet échec par l'isolement, le manque d'accompagnement et la difficulté à s'organiser seul. Les formules mixtes, qui combinent cours en ligne et rencontres en présentiel, donnent de meilleurs résultats.\nCette expérience conduit à relativiser le mythe d'une éducation entièrement numérique. La technologie est un outil précieux pour élargir l'accès au savoir, mais elle ne remplace pas la relation avec les enseignants ni la dynamique d'un groupe.",
+   "question_text": "Quelle est la conclusion du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La technologie élargit l'accès au savoir mais ne remplace pas la relation humaine"
+    },
+    {
+     "id": "b",
+     "text": "L'enseignement à distance est inutile"
+    },
+    {
+     "id": "c",
+     "text": "Il faut supprimer les universités"
+    },
+    {
+     "id": "d",
+     "text": "Tout doit être en ligne"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Les formules mixtes sont présentées comme efficaces.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'enseignement à distance (B2–C1)",
+   "passage": "L'enseignement à distance, longtemps réservé à des publics spécifiques, s'est généralisé avec les cours en ligne ouverts à tous. Il permet à des étudiants éloignés des universités, aux salariés ou aux personnes en situation de handicap de suivre des formations de qualité, à leur rythme et pour un coût souvent inférieur.\nPourtant, les taux d'abandon sont élevés : dans certains cours en ligne, moins d'un étudiant sur dix va jusqu'au bout. Les chercheurs expliquent cet échec par l'isolement, le manque d'accompagnement et la difficulté à s'organiser seul. Les formules mixtes, qui combinent cours en ligne et rencontres en présentiel, donnent de meilleurs résultats.\nCette expérience conduit à relativiser le mythe d'une éducation entièrement numérique. La technologie est un outil précieux pour élargir l'accès au savoir, mais elle ne remplace pas la relation avec les enseignants ni la dynamique d'un groupe.",
+   "question_text": "Quels publics profitent de l'enseignement à distance ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seulement les enfants"
+    },
+    {
+     "id": "b",
+     "text": "Étudiants éloignés, salariés et personnes handicapées"
+    },
+    {
+     "id": "c",
+     "text": "Seulement les retraités"
+    },
+    {
+     "id": "d",
+     "text": "Seulement les professeurs"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ils suivent des formations à leur rythme.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'enseignement à distance (B2–C1)",
+   "passage": "L'enseignement à distance, longtemps réservé à des publics spécifiques, s'est généralisé avec les cours en ligne ouverts à tous. Il permet à des étudiants éloignés des universités, aux salariés ou aux personnes en situation de handicap de suivre des formations de qualité, à leur rythme et pour un coût souvent inférieur.\nPourtant, les taux d'abandon sont élevés : dans certains cours en ligne, moins d'un étudiant sur dix va jusqu'au bout. Les chercheurs expliquent cet échec par l'isolement, le manque d'accompagnement et la difficulté à s'organiser seul. Les formules mixtes, qui combinent cours en ligne et rencontres en présentiel, donnent de meilleurs résultats.\nCette expérience conduit à relativiser le mythe d'une éducation entièrement numérique. La technologie est un outil précieux pour élargir l'accès au savoir, mais elle ne remplace pas la relation avec les enseignants ni la dynamique d'un groupe.",
+   "question_text": "Quel est le principal problème des cours en ligne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un manque de contenus"
+    },
+    {
+     "id": "b",
+     "text": "Un coût trop élevé"
+    },
+    {
+     "id": "c",
+     "text": "Un taux d'abandon élevé"
+    },
+    {
+     "id": "d",
+     "text": "Un excès d'enseignants"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Moins d'un étudiant sur dix va jusqu'au bout.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'enseignement à distance (B2–C1)",
+   "passage": "L'enseignement à distance, longtemps réservé à des publics spécifiques, s'est généralisé avec les cours en ligne ouverts à tous. Il permet à des étudiants éloignés des universités, aux salariés ou aux personnes en situation de handicap de suivre des formations de qualité, à leur rythme et pour un coût souvent inférieur.\nPourtant, les taux d'abandon sont élevés : dans certains cours en ligne, moins d'un étudiant sur dix va jusqu'au bout. Les chercheurs expliquent cet échec par l'isolement, le manque d'accompagnement et la difficulté à s'organiser seul. Les formules mixtes, qui combinent cours en ligne et rencontres en présentiel, donnent de meilleurs résultats.\nCette expérience conduit à relativiser le mythe d'une éducation entièrement numérique. La technologie est un outil précieux pour élargir l'accès au savoir, mais elle ne remplace pas la relation avec les enseignants ni la dynamique d'un groupe.",
+   "question_text": "Comment expliquer cet échec ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Par la langue"
+    },
+    {
+     "id": "b",
+     "text": "Par la difficulté des cours"
+    },
+    {
+     "id": "c",
+     "text": "Par le prix"
+    },
+    {
+     "id": "d",
+     "text": "Par l'isolement, le manque d'accompagnement et la difficulté à s'organiser"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Les chercheurs avancent ces causes.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'enseignement à distance (B2–C1)",
+   "passage": "L'enseignement à distance, longtemps réservé à des publics spécifiques, s'est généralisé avec les cours en ligne ouverts à tous. Il permet à des étudiants éloignés des universités, aux salariés ou aux personnes en situation de handicap de suivre des formations de qualité, à leur rythme et pour un coût souvent inférieur.\nPourtant, les taux d'abandon sont élevés : dans certains cours en ligne, moins d'un étudiant sur dix va jusqu'au bout. Les chercheurs expliquent cet échec par l'isolement, le manque d'accompagnement et la difficulté à s'organiser seul. Les formules mixtes, qui combinent cours en ligne et rencontres en présentiel, donnent de meilleurs résultats.\nCette expérience conduit à relativiser le mythe d'une éducation entièrement numérique. La technologie est un outil précieux pour élargir l'accès au savoir, mais elle ne remplace pas la relation avec les enseignants ni la dynamique d'un groupe.",
+   "question_text": "Quelle formule donne de meilleurs résultats ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les formules mixtes mêlant ligne et présentiel"
+    },
+    {
+     "id": "b",
+     "text": "Les cours 100 % en ligne"
+    },
+    {
+     "id": "c",
+     "text": "Les cours 100 % en classe"
+    },
+    {
+     "id": "d",
+     "text": "Les cours du soir"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elles offrent un accompagnement humain.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Sommes-nous libres de nos choix ? (C1–C2)",
+   "passage": "Les sciences comportementales ont montré que nos décisions sont beaucoup moins rationnelles que nous le croyons. Nous sommes influencés par la façon dont les options sont présentées, par les choix de notre entourage, et par des biais cognitifs dont nous n'avons pas conscience. Certains gouvernements et entreprises exploitent ces mécanismes pour orienter les comportements, par exemple en plaçant les produits sains à hauteur des yeux dans une cantine, ou en faisant de l'épargne retraite l'option par défaut.\nLes défenseurs de cette approche, appelée « nudge », soutiennent qu'elle permet d'améliorer le bien-être sans contraindre : chacun reste libre de choisir autrement. Leurs détracteurs répliquent qu'orienter discrètement les décisions relève de la manipulation, et qu'il est dangereux de laisser à quelques décideurs le pouvoir de définir ce qui est bon pour tous.\nLe débat renvoie à une question plus ancienne : la liberté consiste-t-elle à décider sans influence, ce qui est probablement impossible, ou à avoir conscience des influences que l'on subit afin de pouvoir y résister ?",
+   "question_text": "Quelle est la question finale posée par l'auteur ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Faut-il interdire les cantines ?"
+    },
+    {
+     "id": "b",
+     "text": "La liberté consiste-t-elle à décider sans influence ou à connaître les influences ?"
+    },
+    {
+     "id": "c",
+     "text": "Faut-il supprimer l'épargne ?"
+    },
+    {
+     "id": "d",
+     "text": "Faut-il éduquer plus ?"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le texte relie le débat à une question philosophique.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Sommes-nous libres de nos choix ? (C1–C2)",
+   "passage": "Les sciences comportementales ont montré que nos décisions sont beaucoup moins rationnelles que nous le croyons. Nous sommes influencés par la façon dont les options sont présentées, par les choix de notre entourage, et par des biais cognitifs dont nous n'avons pas conscience. Certains gouvernements et entreprises exploitent ces mécanismes pour orienter les comportements, par exemple en plaçant les produits sains à hauteur des yeux dans une cantine, ou en faisant de l'épargne retraite l'option par défaut.\nLes défenseurs de cette approche, appelée « nudge », soutiennent qu'elle permet d'améliorer le bien-être sans contraindre : chacun reste libre de choisir autrement. Leurs détracteurs répliquent qu'orienter discrètement les décisions relève de la manipulation, et qu'il est dangereux de laisser à quelques décideurs le pouvoir de définir ce qui est bon pour tous.\nLe débat renvoie à une question plus ancienne : la liberté consiste-t-elle à décider sans influence, ce qui est probablement impossible, ou à avoir conscience des influences que l'on subit afin de pouvoir y résister ?",
+   "question_text": "Que montrent les sciences comportementales ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nous choisissons seuls"
+    },
+    {
+     "id": "b",
+     "text": "Nos décisions sont toujours logiques"
+    },
+    {
+     "id": "c",
+     "text": "Nos décisions sont moins rationnelles que nous le croyons"
+    },
+    {
+     "id": "d",
+     "text": "Les biais n'existent pas"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte cite les biais cognitifs.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Sommes-nous libres de nos choix ? (C1–C2)",
+   "passage": "Les sciences comportementales ont montré que nos décisions sont beaucoup moins rationnelles que nous le croyons. Nous sommes influencés par la façon dont les options sont présentées, par les choix de notre entourage, et par des biais cognitifs dont nous n'avons pas conscience. Certains gouvernements et entreprises exploitent ces mécanismes pour orienter les comportements, par exemple en plaçant les produits sains à hauteur des yeux dans une cantine, ou en faisant de l'épargne retraite l'option par défaut.\nLes défenseurs de cette approche, appelée « nudge », soutiennent qu'elle permet d'améliorer le bien-être sans contraindre : chacun reste libre de choisir autrement. Leurs détracteurs répliquent qu'orienter discrètement les décisions relève de la manipulation, et qu'il est dangereux de laisser à quelques décideurs le pouvoir de définir ce qui est bon pour tous.\nLe débat renvoie à une question plus ancienne : la liberté consiste-t-elle à décider sans influence, ce qui est probablement impossible, ou à avoir conscience des influences que l'on subit afin de pouvoir y résister ?",
+   "question_text": "Qu'est-ce que le « nudge » ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une récompense"
+    },
+    {
+     "id": "b",
+     "text": "Une interdiction"
+    },
+    {
+     "id": "c",
+     "text": "Une taxe"
+    },
+    {
+     "id": "d",
+     "text": "Une manière d'orienter discrètement les choix sans contraindre"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Les défenseurs soulignent que chacun reste libre.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Sommes-nous libres de nos choix ? (C1–C2)",
+   "passage": "Les sciences comportementales ont montré que nos décisions sont beaucoup moins rationnelles que nous le croyons. Nous sommes influencés par la façon dont les options sont présentées, par les choix de notre entourage, et par des biais cognitifs dont nous n'avons pas conscience. Certains gouvernements et entreprises exploitent ces mécanismes pour orienter les comportements, par exemple en plaçant les produits sains à hauteur des yeux dans une cantine, ou en faisant de l'épargne retraite l'option par défaut.\nLes défenseurs de cette approche, appelée « nudge », soutiennent qu'elle permet d'améliorer le bien-être sans contraindre : chacun reste libre de choisir autrement. Leurs détracteurs répliquent qu'orienter discrètement les décisions relève de la manipulation, et qu'il est dangereux de laisser à quelques décideurs le pouvoir de définir ce qui est bon pour tous.\nLe débat renvoie à une question plus ancienne : la liberté consiste-t-elle à décider sans influence, ce qui est probablement impossible, ou à avoir conscience des influences que l'on subit afin de pouvoir y résister ?",
+   "question_text": "Quelle critique les détracteurs formulent-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Orienter discrètement les décisions relève de la manipulation"
+    },
+    {
+     "id": "b",
+     "text": "Le nudge est trop coûteux"
+    },
+    {
+     "id": "c",
+     "text": "Le nudge est trop visible"
+    },
+    {
+     "id": "d",
+     "text": "Le nudge est inefficace"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ils craignent le pouvoir donné à quelques décideurs.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 30,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je voudrais une chambre pour deux personnes pour trois nuits. »\nPhrase 2 : « Le dimanche, nous allons toujours chez mes grands-parents. »\nPhrase 3 : « Il y a une pharmacie en face de la banque. »\nPhrase 4 : « Elle porte une robe rouge et un grand chapeau. »\nPhrase 5 : « Le film commence à vingt heures trente. »",
+   "question_text": "Phrase 1 : Où la personne se trouve-t-elle probablement ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À l'hôtel"
+    },
+    {
+     "id": "b",
+     "text": "Au restaurant"
+    },
+    {
+     "id": "c",
+     "text": "À la gare"
+    },
+    {
+     "id": "d",
+     "text": "Au cinéma"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elle demande une chambre pour trois nuits.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je voudrais une chambre pour deux personnes pour trois nuits. »\nPhrase 2 : « Le dimanche, nous allons toujours chez mes grands-parents. »\nPhrase 3 : « Il y a une pharmacie en face de la banque. »\nPhrase 4 : « Elle porte une robe rouge et un grand chapeau. »\nPhrase 5 : « Le film commence à vingt heures trente. »",
+   "question_text": "Phrase 2 : Que fait la famille le dimanche ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle va au parc"
+    },
+    {
+     "id": "b",
+     "text": "Elle va chez les grands-parents"
+    },
+    {
+     "id": "c",
+     "text": "Elle reste à la maison"
+    },
+    {
+     "id": "d",
+     "text": "Elle va au cinéma"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La phrase décrit une habitude dominicale.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je voudrais une chambre pour deux personnes pour trois nuits. »\nPhrase 2 : « Le dimanche, nous allons toujours chez mes grands-parents. »\nPhrase 3 : « Il y a une pharmacie en face de la banque. »\nPhrase 4 : « Elle porte une robe rouge et un grand chapeau. »\nPhrase 5 : « Le film commence à vingt heures trente. »",
+   "question_text": "Phrase 3 : Où est la pharmacie ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Derrière la gare"
+    },
+    {
+     "id": "b",
+     "text": "À côté de la poste"
+    },
+    {
+     "id": "c",
+     "text": "En face de la banque"
+    },
+    {
+     "id": "d",
+     "text": "Près du parc"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La phrase donne une indication de lieu.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je voudrais une chambre pour deux personnes pour trois nuits. »\nPhrase 2 : « Le dimanche, nous allons toujours chez mes grands-parents. »\nPhrase 3 : « Il y a une pharmacie en face de la banque. »\nPhrase 4 : « Elle porte une robe rouge et un grand chapeau. »\nPhrase 5 : « Le film commence à vingt heures trente. »",
+   "question_text": "Phrase 4 : Que porte la femme ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une jupe verte"
+    },
+    {
+     "id": "b",
+     "text": "Un pantalon bleu"
+    },
+    {
+     "id": "c",
+     "text": "Un manteau noir"
+    },
+    {
+     "id": "d",
+     "text": "Une robe rouge et un grand chapeau"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La description porte sur ses vêtements.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je voudrais une chambre pour deux personnes pour trois nuits. »\nPhrase 2 : « Le dimanche, nous allons toujours chez mes grands-parents. »\nPhrase 3 : « Il y a une pharmacie en face de la banque. »\nPhrase 4 : « Elle porte une robe rouge et un grand chapeau. »\nPhrase 5 : « Le film commence à vingt heures trente. »",
+   "question_text": "Phrase 5 : À quelle heure commence le film ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À vingt heures trente"
+    },
+    {
+     "id": "b",
+     "text": "À vingt et une heures"
+    },
+    {
+     "id": "c",
+     "text": "À dix-neuf heures trente"
+    },
+    {
+     "id": "d",
+     "text": "À vingt heures"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'heure du début de la séance est donnée dans la phrase entendue.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as passé de bonnes vacances ? Lui : Oui, magnifiques. On est allés en Italie et il a fait très beau.\nDialogue 7 — Lui : Je cherche un cadeau pour mon père. Elle : Pourquoi pas un livre sur le football ? Il aime ce sport, non ?\nDialogue 8 — Elle : Tu as pensé à acheter les billets ? Lui : Non, j'ai oublié. Je le ferai ce soir en rentrant.\nDialogue 9 — Lui : Il y a un bon restaurant près d'ici ? Elle : Oui, juste au bout de la rue, mais il faut réserver.\nDialogue 10 — Elle : Tu travailles ce week-end ? Lui : Non, je suis libre, on pourra se voir samedi.",
+   "question_text": "Dialogue 6 : Où l'homme a-t-il passé ses vacances ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Espagne"
+    },
+    {
+     "id": "b",
+     "text": "En Italie"
+    },
+    {
+     "id": "c",
+     "text": "En France"
+    },
+    {
+     "id": "d",
+     "text": "En Grèce"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il dit qu'il a fait très beau.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as passé de bonnes vacances ? Lui : Oui, magnifiques. On est allés en Italie et il a fait très beau.\nDialogue 7 — Lui : Je cherche un cadeau pour mon père. Elle : Pourquoi pas un livre sur le football ? Il aime ce sport, non ?\nDialogue 8 — Elle : Tu as pensé à acheter les billets ? Lui : Non, j'ai oublié. Je le ferai ce soir en rentrant.\nDialogue 9 — Lui : Il y a un bon restaurant près d'ici ? Elle : Oui, juste au bout de la rue, mais il faut réserver.\nDialogue 10 — Elle : Tu travailles ce week-end ? Lui : Non, je suis libre, on pourra se voir samedi.",
+   "question_text": "Dialogue 7 : Que propose la femme ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un ballon"
+    },
+    {
+     "id": "b",
+     "text": "Un jeu vidéo"
+    },
+    {
+     "id": "c",
+     "text": "Un livre sur le football"
+    },
+    {
+     "id": "d",
+     "text": "Un maillot"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Elle pense au sport que le père aime.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as passé de bonnes vacances ? Lui : Oui, magnifiques. On est allés en Italie et il a fait très beau.\nDialogue 7 — Lui : Je cherche un cadeau pour mon père. Elle : Pourquoi pas un livre sur le football ? Il aime ce sport, non ?\nDialogue 8 — Elle : Tu as pensé à acheter les billets ? Lui : Non, j'ai oublié. Je le ferai ce soir en rentrant.\nDialogue 9 — Lui : Il y a un bon restaurant près d'ici ? Elle : Oui, juste au bout de la rue, mais il faut réserver.\nDialogue 10 — Elle : Tu travailles ce week-end ? Lui : Non, je suis libre, on pourra se voir samedi.",
+   "question_text": "Dialogue 8 : Quand l'homme achètera-t-il les billets ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La semaine prochaine"
+    },
+    {
+     "id": "b",
+     "text": "Demain"
+    },
+    {
+     "id": "c",
+     "text": "Tout de suite"
+    },
+    {
+     "id": "d",
+     "text": "Ce soir en rentrant"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il a oublié de le faire plus tôt.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as passé de bonnes vacances ? Lui : Oui, magnifiques. On est allés en Italie et il a fait très beau.\nDialogue 7 — Lui : Je cherche un cadeau pour mon père. Elle : Pourquoi pas un livre sur le football ? Il aime ce sport, non ?\nDialogue 8 — Elle : Tu as pensé à acheter les billets ? Lui : Non, j'ai oublié. Je le ferai ce soir en rentrant.\nDialogue 9 — Lui : Il y a un bon restaurant près d'ici ? Elle : Oui, juste au bout de la rue, mais il faut réserver.\nDialogue 10 — Elle : Tu travailles ce week-end ? Lui : Non, je suis libre, on pourra se voir samedi.",
+   "question_text": "Dialogue 9 : Que faut-il faire pour manger dans ce restaurant ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Réserver"
+    },
+    {
+     "id": "b",
+     "text": "Venir tôt"
+    },
+    {
+     "id": "c",
+     "text": "Payer à l'avance"
+    },
+    {
+     "id": "d",
+     "text": "Apporter son vin"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le restaurant est au bout de la rue.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as passé de bonnes vacances ? Lui : Oui, magnifiques. On est allés en Italie et il a fait très beau.\nDialogue 7 — Lui : Je cherche un cadeau pour mon père. Elle : Pourquoi pas un livre sur le football ? Il aime ce sport, non ?\nDialogue 8 — Elle : Tu as pensé à acheter les billets ? Lui : Non, j'ai oublié. Je le ferai ce soir en rentrant.\nDialogue 9 — Lui : Il y a un bon restaurant près d'ici ? Elle : Oui, juste au bout de la rue, mais il faut réserver.\nDialogue 10 — Elle : Tu travailles ce week-end ? Lui : Non, je suis libre, on pourra se voir samedi.",
+   "question_text": "Dialogue 10 : Quand l'homme est-il libre ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dimanche seulement"
+    },
+    {
+     "id": "b",
+     "text": "Ce week-end, samedi"
+    },
+    {
+     "id": "c",
+     "text": "Lundi"
+    },
+    {
+     "id": "d",
+     "text": "Vendredi soir"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il propose de se voir samedi.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce à la gare : « Le train à destination de Marseille partira avec vingt minutes de retard. Nous vous prions de nous excuser pour ce désagrément. »\nÉchange 12 — Message : « Bonjour, c'est Julie du cabinet dentaire. Votre rendez-vous de demain est avancé à neuf heures. Pouvez-vous confirmer ? »\nÉchange 13 — Elle : J'ai trouvé un petit travail pour l'été dans un camping. Lui : Génial ! Tu seras payée combien ? Elle : Un peu plus que le minimum, plus le logement.\nÉchange 14 — Client : Ce téléphone est encore sous garantie ? Vendeur : Oui, pendant deux ans. Mais la garantie ne couvre pas les chutes.\nÉchange 15 — Guide : Le village est connu pour sa fête de la lavande en juillet. Des milliers de touristes viennent chaque année.",
+   "question_text": "Échange 11 : Quel retard le train aura-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une heure"
+    },
+    {
+     "id": "b",
+     "text": "Dix minutes"
+    },
+    {
+     "id": "c",
+     "text": "Vingt minutes"
+    },
+    {
+     "id": "d",
+     "text": "Deux heures"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La destination est Marseille.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce à la gare : « Le train à destination de Marseille partira avec vingt minutes de retard. Nous vous prions de nous excuser pour ce désagrément. »\nÉchange 12 — Message : « Bonjour, c'est Julie du cabinet dentaire. Votre rendez-vous de demain est avancé à neuf heures. Pouvez-vous confirmer ? »\nÉchange 13 — Elle : J'ai trouvé un petit travail pour l'été dans un camping. Lui : Génial ! Tu seras payée combien ? Elle : Un peu plus que le minimum, plus le logement.\nÉchange 14 — Client : Ce téléphone est encore sous garantie ? Vendeur : Oui, pendant deux ans. Mais la garantie ne couvre pas les chutes.\nÉchange 15 — Guide : Le village est connu pour sa fête de la lavande en juillet. Des milliers de touristes viennent chaque année.",
+   "question_text": "Échange 12 : Que doit faire le patient ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Appeler un autre dentiste"
+    },
+    {
+     "id": "b",
+     "text": "Annuler le rendez-vous"
+    },
+    {
+     "id": "c",
+     "text": "Venir plus tard"
+    },
+    {
+     "id": "d",
+     "text": "Confirmer le rendez-vous avancé à neuf heures"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Julie demande une confirmation.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce à la gare : « Le train à destination de Marseille partira avec vingt minutes de retard. Nous vous prions de nous excuser pour ce désagrément. »\nÉchange 12 — Message : « Bonjour, c'est Julie du cabinet dentaire. Votre rendez-vous de demain est avancé à neuf heures. Pouvez-vous confirmer ? »\nÉchange 13 — Elle : J'ai trouvé un petit travail pour l'été dans un camping. Lui : Génial ! Tu seras payée combien ? Elle : Un peu plus que le minimum, plus le logement.\nÉchange 14 — Client : Ce téléphone est encore sous garantie ? Vendeur : Oui, pendant deux ans. Mais la garantie ne couvre pas les chutes.\nÉchange 15 — Guide : Le village est connu pour sa fête de la lavande en juillet. Des milliers de touristes viennent chaque année.",
+   "question_text": "Échange 13 : Quel avantage la jeune femme obtient-elle en plus du salaire ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le logement"
+    },
+    {
+     "id": "b",
+     "text": "Un repas"
+    },
+    {
+     "id": "c",
+     "text": "Un transport"
+    },
+    {
+     "id": "d",
+     "text": "Une prime"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le salaire est un peu plus élevé que le minimum.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce à la gare : « Le train à destination de Marseille partira avec vingt minutes de retard. Nous vous prions de nous excuser pour ce désagrément. »\nÉchange 12 — Message : « Bonjour, c'est Julie du cabinet dentaire. Votre rendez-vous de demain est avancé à neuf heures. Pouvez-vous confirmer ? »\nÉchange 13 — Elle : J'ai trouvé un petit travail pour l'été dans un camping. Lui : Génial ! Tu seras payée combien ? Elle : Un peu plus que le minimum, plus le logement.\nÉchange 14 — Client : Ce téléphone est encore sous garantie ? Vendeur : Oui, pendant deux ans. Mais la garantie ne couvre pas les chutes.\nÉchange 15 — Guide : Le village est connu pour sa fête de la lavande en juillet. Des milliers de touristes viennent chaque année.",
+   "question_text": "Échange 14 : Que ne couvre pas la garantie ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les pannes"
+    },
+    {
+     "id": "b",
+     "text": "Les chutes"
+    },
+    {
+     "id": "c",
+     "text": "Les erreurs d'usine"
+    },
+    {
+     "id": "d",
+     "text": "Les problèmes de batterie"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La garantie dure deux ans mais exclut explicitement les chutes.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce à la gare : « Le train à destination de Marseille partira avec vingt minutes de retard. Nous vous prions de nous excuser pour ce désagrément. »\nÉchange 12 — Message : « Bonjour, c'est Julie du cabinet dentaire. Votre rendez-vous de demain est avancé à neuf heures. Pouvez-vous confirmer ? »\nÉchange 13 — Elle : J'ai trouvé un petit travail pour l'été dans un camping. Lui : Génial ! Tu seras payée combien ? Elle : Un peu plus que le minimum, plus le logement.\nÉchange 14 — Client : Ce téléphone est encore sous garantie ? Vendeur : Oui, pendant deux ans. Mais la garantie ne couvre pas les chutes.\nÉchange 15 — Guide : Le village est connu pour sa fête de la lavande en juillet. Des milliers de touristes viennent chaque année.",
+   "question_text": "Échange 15 : Pourquoi le village est-il connu ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pour son château"
+    },
+    {
+     "id": "b",
+     "text": "Pour son marché"
+    },
+    {
+     "id": "c",
+     "text": "Pour sa fête de la lavande en juillet"
+    },
+    {
+     "id": "d",
+     "text": "Pour son lac"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Des milliers de touristes viennent chaque année.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Mesdames et messieurs, nous vous rappelons que l'accès au deuxième étage est réservé aux clients ayant un rendez-vous. Merci de présenter votre convocation à l'accueil. »\nInterview : Journaliste : Vous êtes institutrice depuis trente ans. Qu'est-ce qui a le plus changé ? Institutrice : Les enfants sont plus connectés et ont plus de difficulté à se concentrer longtemps. Mais ils sont aussi plus curieux et plus à l'aise avec les outils numériques. Journaliste : Comment adaptez-vous votre enseignement ? Institutrice : Je propose des activités courtes et variées, et je consacre un temps chaque jour à la lecture en silence.",
+   "question_text": "Qui peut accéder au deuxième étage ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les enfants"
+    },
+    {
+     "id": "b",
+     "text": "Tout le monde"
+    },
+    {
+     "id": "c",
+     "text": "Les employés seulement"
+    },
+    {
+     "id": "d",
+     "text": "Les clients ayant un rendez-vous"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'accès à cet étage est réservé aux personnes ayant rendez-vous.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Mesdames et messieurs, nous vous rappelons que l'accès au deuxième étage est réservé aux clients ayant un rendez-vous. Merci de présenter votre convocation à l'accueil. »\nInterview : Journaliste : Vous êtes institutrice depuis trente ans. Qu'est-ce qui a le plus changé ? Institutrice : Les enfants sont plus connectés et ont plus de difficulté à se concentrer longtemps. Mais ils sont aussi plus curieux et plus à l'aise avec les outils numériques. Journaliste : Comment adaptez-vous votre enseignement ? Institutrice : Je propose des activités courtes et variées, et je consacre un temps chaque jour à la lecture en silence.",
+   "question_text": "Que faut-il présenter à l'accueil ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sa convocation"
+    },
+    {
+     "id": "b",
+     "text": "Une carte d'identité"
+    },
+    {
+     "id": "c",
+     "text": "Un badge"
+    },
+    {
+     "id": "d",
+     "text": "Un chèque"
+    }
+   ],
+   "correct": "a",
+   "explanation": "C'est la consigne donnée dans l'annonce.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Mesdames et messieurs, nous vous rappelons que l'accès au deuxième étage est réservé aux clients ayant un rendez-vous. Merci de présenter votre convocation à l'accueil. »\nInterview : Journaliste : Vous êtes institutrice depuis trente ans. Qu'est-ce qui a le plus changé ? Institutrice : Les enfants sont plus connectés et ont plus de difficulté à se concentrer longtemps. Mais ils sont aussi plus curieux et plus à l'aise avec les outils numériques. Journaliste : Comment adaptez-vous votre enseignement ? Institutrice : Je propose des activités courtes et variées, et je consacre un temps chaque jour à la lecture en silence.",
+   "question_text": "Qu'est-ce qui a changé chez les enfants selon l'institutrice ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils sont moins curieux"
+    },
+    {
+     "id": "b",
+     "text": "Ils se concentrent plus difficilement longtemps"
+    },
+    {
+     "id": "c",
+     "text": "Ils lisent plus"
+    },
+    {
+     "id": "d",
+     "text": "Ils sont plus calmes"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ils sont aussi plus à l'aise avec le numérique.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Mesdames et messieurs, nous vous rappelons que l'accès au deuxième étage est réservé aux clients ayant un rendez-vous. Merci de présenter votre convocation à l'accueil. »\nInterview : Journaliste : Vous êtes institutrice depuis trente ans. Qu'est-ce qui a le plus changé ? Institutrice : Les enfants sont plus connectés et ont plus de difficulté à se concentrer longtemps. Mais ils sont aussi plus curieux et plus à l'aise avec les outils numériques. Journaliste : Comment adaptez-vous votre enseignement ? Institutrice : Je propose des activités courtes et variées, et je consacre un temps chaque jour à la lecture en silence.",
+   "question_text": "Quel avantage des enfants d'aujourd'hui est mentionné ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils sont plus silencieux"
+    },
+    {
+     "id": "b",
+     "text": "Ils sont plus patients"
+    },
+    {
+     "id": "c",
+     "text": "Ils sont plus curieux"
+    },
+    {
+     "id": "d",
+     "text": "Ils sont plus sages"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Elle cite aussi leur aisance avec le numérique.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Mesdames et messieurs, nous vous rappelons que l'accès au deuxième étage est réservé aux clients ayant un rendez-vous. Merci de présenter votre convocation à l'accueil. »\nInterview : Journaliste : Vous êtes institutrice depuis trente ans. Qu'est-ce qui a le plus changé ? Institutrice : Les enfants sont plus connectés et ont plus de difficulté à se concentrer longtemps. Mais ils sont aussi plus curieux et plus à l'aise avec les outils numériques. Journaliste : Comment adaptez-vous votre enseignement ? Institutrice : Je propose des activités courtes et variées, et je consacre un temps chaque jour à la lecture en silence.",
+   "question_text": "Comment adapte-t-elle son enseignement ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Avec moins de lecture"
+    },
+    {
+     "id": "b",
+     "text": "Avec des devoirs longs"
+    },
+    {
+     "id": "c",
+     "text": "Avec plus d'écrans"
+    },
+    {
+     "id": "d",
+     "text": "Avec des activités courtes et variées et un temps de lecture en silence"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Elle l'a adapté pour garder l'attention.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un économiste sur le prix de l'énergie (B2)",
+   "passage": "Journaliste : Pourquoi les prix de l'énergie ont-ils augmenté si fortement ?\nÉconomiste : Plusieurs causes se cumulent : une reprise économique rapide après la crise, des tensions géopolitiques qui ont perturbé les approvisionnements en gaz, et la hausse du prix du carbone sur les marchés européens.\nJournaliste : Quel est l'impact sur les ménages ?\nÉconomiste : Il est fort, surtout pour les foyers modestes, qui consacrent une plus grande part de leurs revenus au chauffage et aux transports. Les aides ponctuelles, comme le chèque énergie, atténuent le choc mais ne règlent pas le problème de fond.\nJournaliste : Et pour les entreprises ?\nÉconomiste : Les industries très consommatrices d'énergie sont les plus touchées. Certaines réduisent leur production ou la délocalisent, ce qui menace l'emploi.\nJournaliste : Que recommandez-vous ?\nÉconomiste : Investir massivement dans l'isolation des bâtiments et dans les énergies renouvelables pour réduire la dépendance, tout en protégeant les plus fragiles par des aides ciblées.\nJournaliste : Les prix vont-ils baisser ?\nÉconomiste : Difficile à prédire. À court terme, ils resteront volatils. À long terme, l'enjeu est de rendre l'économie moins sensible aux chocs.",
+   "question_text": "Quelles causes la hausse des prix cumule-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reprise économique, tensions géopolitiques et prix du carbone"
+    },
+    {
+     "id": "b",
+     "text": "Un manque de consommation"
+    },
+    {
+     "id": "c",
+     "text": "Une baisse des taxes"
+    },
+    {
+     "id": "d",
+     "text": "Une surproduction"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'économiste en énumère trois.",
+   "topic_tag": "rhetorical_purpose"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un économiste sur le prix de l'énergie (B2)",
+   "passage": "Journaliste : Pourquoi les prix de l'énergie ont-ils augmenté si fortement ?\nÉconomiste : Plusieurs causes se cumulent : une reprise économique rapide après la crise, des tensions géopolitiques qui ont perturbé les approvisionnements en gaz, et la hausse du prix du carbone sur les marchés européens.\nJournaliste : Quel est l'impact sur les ménages ?\nÉconomiste : Il est fort, surtout pour les foyers modestes, qui consacrent une plus grande part de leurs revenus au chauffage et aux transports. Les aides ponctuelles, comme le chèque énergie, atténuent le choc mais ne règlent pas le problème de fond.\nJournaliste : Et pour les entreprises ?\nÉconomiste : Les industries très consommatrices d'énergie sont les plus touchées. Certaines réduisent leur production ou la délocalisent, ce qui menace l'emploi.\nJournaliste : Que recommandez-vous ?\nÉconomiste : Investir massivement dans l'isolation des bâtiments et dans les énergies renouvelables pour réduire la dépendance, tout en protégeant les plus fragiles par des aides ciblées.\nJournaliste : Les prix vont-ils baisser ?\nÉconomiste : Difficile à prédire. À court terme, ils resteront volatils. À long terme, l'enjeu est de rendre l'économie moins sensible aux chocs.",
+   "question_text": "Quels foyers sont les plus touchés ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les foyers aisés"
+    },
+    {
+     "id": "b",
+     "text": "Les foyers modestes"
+    },
+    {
+     "id": "c",
+     "text": "Les retraités"
+    },
+    {
+     "id": "d",
+     "text": "Les étudiants"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ils consacrent une plus grande part de leurs revenus à l'énergie.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un économiste sur le prix de l'énergie (B2)",
+   "passage": "Journaliste : Pourquoi les prix de l'énergie ont-ils augmenté si fortement ?\nÉconomiste : Plusieurs causes se cumulent : une reprise économique rapide après la crise, des tensions géopolitiques qui ont perturbé les approvisionnements en gaz, et la hausse du prix du carbone sur les marchés européens.\nJournaliste : Quel est l'impact sur les ménages ?\nÉconomiste : Il est fort, surtout pour les foyers modestes, qui consacrent une plus grande part de leurs revenus au chauffage et aux transports. Les aides ponctuelles, comme le chèque énergie, atténuent le choc mais ne règlent pas le problème de fond.\nJournaliste : Et pour les entreprises ?\nÉconomiste : Les industries très consommatrices d'énergie sont les plus touchées. Certaines réduisent leur production ou la délocalisent, ce qui menace l'emploi.\nJournaliste : Que recommandez-vous ?\nÉconomiste : Investir massivement dans l'isolation des bâtiments et dans les énergies renouvelables pour réduire la dépendance, tout en protégeant les plus fragiles par des aides ciblées.\nJournaliste : Les prix vont-ils baisser ?\nÉconomiste : Difficile à prédire. À court terme, ils resteront volatils. À long terme, l'enjeu est de rendre l'économie moins sensible aux chocs.",
+   "question_text": "Que font certaines industries très consommatrices d'énergie ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elles ferment toutes"
+    },
+    {
+     "id": "b",
+     "text": "Elles augmentent la production"
+    },
+    {
+     "id": "c",
+     "text": "Elles réduisent ou délocalisent leur production"
+    },
+    {
+     "id": "d",
+     "text": "Elles embauchent"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Cela menace l'emploi dans ces industries très consommatrices.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un économiste sur le prix de l'énergie (B2)",
+   "passage": "Journaliste : Pourquoi les prix de l'énergie ont-ils augmenté si fortement ?\nÉconomiste : Plusieurs causes se cumulent : une reprise économique rapide après la crise, des tensions géopolitiques qui ont perturbé les approvisionnements en gaz, et la hausse du prix du carbone sur les marchés européens.\nJournaliste : Quel est l'impact sur les ménages ?\nÉconomiste : Il est fort, surtout pour les foyers modestes, qui consacrent une plus grande part de leurs revenus au chauffage et aux transports. Les aides ponctuelles, comme le chèque énergie, atténuent le choc mais ne règlent pas le problème de fond.\nJournaliste : Et pour les entreprises ?\nÉconomiste : Les industries très consommatrices d'énergie sont les plus touchées. Certaines réduisent leur production ou la délocalisent, ce qui menace l'emploi.\nJournaliste : Que recommandez-vous ?\nÉconomiste : Investir massivement dans l'isolation des bâtiments et dans les énergies renouvelables pour réduire la dépendance, tout en protégeant les plus fragiles par des aides ciblées.\nJournaliste : Les prix vont-ils baisser ?\nÉconomiste : Difficile à prédire. À court terme, ils resteront volatils. À long terme, l'enjeu est de rendre l'économie moins sensible aux chocs.",
+   "question_text": "Que recommande l'économiste ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Importer plus"
+    },
+    {
+     "id": "b",
+     "text": "Augmenter les prix"
+    },
+    {
+     "id": "c",
+     "text": "Réduire les aides"
+    },
+    {
+     "id": "d",
+     "text": "Investir dans l'isolation et les énergies renouvelables et aider les plus fragiles"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il vise à réduire la dépendance.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un économiste sur le prix de l'énergie (B2)",
+   "passage": "Journaliste : Pourquoi les prix de l'énergie ont-ils augmenté si fortement ?\nÉconomiste : Plusieurs causes se cumulent : une reprise économique rapide après la crise, des tensions géopolitiques qui ont perturbé les approvisionnements en gaz, et la hausse du prix du carbone sur les marchés européens.\nJournaliste : Quel est l'impact sur les ménages ?\nÉconomiste : Il est fort, surtout pour les foyers modestes, qui consacrent une plus grande part de leurs revenus au chauffage et aux transports. Les aides ponctuelles, comme le chèque énergie, atténuent le choc mais ne règlent pas le problème de fond.\nJournaliste : Et pour les entreprises ?\nÉconomiste : Les industries très consommatrices d'énergie sont les plus touchées. Certaines réduisent leur production ou la délocalisent, ce qui menace l'emploi.\nJournaliste : Que recommandez-vous ?\nÉconomiste : Investir massivement dans l'isolation des bâtiments et dans les énergies renouvelables pour réduire la dépendance, tout en protégeant les plus fragiles par des aides ciblées.\nJournaliste : Les prix vont-ils baisser ?\nÉconomiste : Difficile à prédire. À court terme, ils resteront volatils. À long terme, l'enjeu est de rendre l'économie moins sensible aux chocs.",
+   "question_text": "Que dit-il sur l'évolution des prix ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils resteront volatils à court terme"
+    },
+    {
+     "id": "b",
+     "text": "Ils vont baisser rapidement"
+    },
+    {
+     "id": "c",
+     "text": "Ils vont doubler"
+    },
+    {
+     "id": "d",
+     "text": "Ils sont fixés"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il juge la prédiction difficile.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur le tourisme durable (C1)",
+   "passage": "Conférencier : Le tourisme représente environ dix pour cent de l'économie mondiale, mais il pèse aussi lourd dans les émissions de gaz à effet de serre, notamment à cause des transports aériens. Face à ce constat, la notion de tourisme durable s'est imposée. Elle vise à réduire l'empreinte environnementale des voyages, à respecter les populations locales et à garantir que les revenus profitent aux communautés d'accueil. Mais sa mise en œuvre se heurte à des contradictions : les destinations les plus fragiles sont souvent celles qui dépendent le plus des visiteurs, et limiter leur nombre peut priver les habitants de ressources vitales. Certains sites, comme des îles ou des parcs naturels, ont instauré des quotas et des taxes de séjour, avec des résultats variables. Pour le conférencier, la voie la plus prometteuse consiste à encourager des séjours plus longs et plus lents, qui répartissent mieux les bénéfices et réduisent le nombre de déplacements.",
+   "question_text": "Quelle solution le conférencier trouve-t-il prometteuse ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Interdire le tourisme"
+    },
+    {
+     "id": "b",
+     "text": "Encourager des séjours plus longs et plus lents"
+    },
+    {
+     "id": "c",
+     "text": "Augmenter les vols"
+    },
+    {
+     "id": "d",
+     "text": "Réduire les prix"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elle répartit mieux les bénéfices.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur le tourisme durable (C1)",
+   "passage": "Conférencier : Le tourisme représente environ dix pour cent de l'économie mondiale, mais il pèse aussi lourd dans les émissions de gaz à effet de serre, notamment à cause des transports aériens. Face à ce constat, la notion de tourisme durable s'est imposée. Elle vise à réduire l'empreinte environnementale des voyages, à respecter les populations locales et à garantir que les revenus profitent aux communautés d'accueil. Mais sa mise en œuvre se heurte à des contradictions : les destinations les plus fragiles sont souvent celles qui dépendent le plus des visiteurs, et limiter leur nombre peut priver les habitants de ressources vitales. Certains sites, comme des îles ou des parcs naturels, ont instauré des quotas et des taxes de séjour, avec des résultats variables. Pour le conférencier, la voie la plus prometteuse consiste à encourager des séjours plus longs et plus lents, qui répartissent mieux les bénéfices et réduisent le nombre de déplacements.",
+   "question_text": "Quelle part de l'économie mondiale le tourisme représente-t-il environ ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vingt-cinq pour cent"
+    },
+    {
+     "id": "b",
+     "text": "Un pour cent"
+    },
+    {
+     "id": "c",
+     "text": "Dix pour cent"
+    },
+    {
+     "id": "d",
+     "text": "Cinquante pour cent"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il pèse aussi dans les émissions.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur le tourisme durable (C1)",
+   "passage": "Conférencier : Le tourisme représente environ dix pour cent de l'économie mondiale, mais il pèse aussi lourd dans les émissions de gaz à effet de serre, notamment à cause des transports aériens. Face à ce constat, la notion de tourisme durable s'est imposée. Elle vise à réduire l'empreinte environnementale des voyages, à respecter les populations locales et à garantir que les revenus profitent aux communautés d'accueil. Mais sa mise en œuvre se heurte à des contradictions : les destinations les plus fragiles sont souvent celles qui dépendent le plus des visiteurs, et limiter leur nombre peut priver les habitants de ressources vitales. Certains sites, comme des îles ou des parcs naturels, ont instauré des quotas et des taxes de séjour, avec des résultats variables. Pour le conférencier, la voie la plus prometteuse consiste à encourager des séjours plus longs et plus lents, qui répartissent mieux les bénéfices et réduisent le nombre de déplacements.",
+   "question_text": "Quelle contradiction est évoquée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les voyages sont trop courts"
+    },
+    {
+     "id": "b",
+     "text": "Les touristes sont rares"
+    },
+    {
+     "id": "c",
+     "text": "Les hôtels sont vides"
+    },
+    {
+     "id": "d",
+     "text": "Les destinations fragiles dépendent des visiteurs que l'on voudrait limiter"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Limiter les visiteurs peut priver les habitants de ressources.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur le tourisme durable (C1)",
+   "passage": "Conférencier : Le tourisme représente environ dix pour cent de l'économie mondiale, mais il pèse aussi lourd dans les émissions de gaz à effet de serre, notamment à cause des transports aériens. Face à ce constat, la notion de tourisme durable s'est imposée. Elle vise à réduire l'empreinte environnementale des voyages, à respecter les populations locales et à garantir que les revenus profitent aux communautés d'accueil. Mais sa mise en œuvre se heurte à des contradictions : les destinations les plus fragiles sont souvent celles qui dépendent le plus des visiteurs, et limiter leur nombre peut priver les habitants de ressources vitales. Certains sites, comme des îles ou des parcs naturels, ont instauré des quotas et des taxes de séjour, avec des résultats variables. Pour le conférencier, la voie la plus prometteuse consiste à encourager des séjours plus longs et plus lents, qui répartissent mieux les bénéfices et réduisent le nombre de déplacements.",
+   "question_text": "Quelles mesures certains sites ont-ils instaurées ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des quotas et des taxes de séjour"
+    },
+    {
+     "id": "b",
+     "text": "Des subventions"
+    },
+    {
+     "id": "c",
+     "text": "Des interdictions totales"
+    },
+    {
+     "id": "d",
+     "text": "Des festivals"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Les résultats sont variables.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Nous avons ___ le film hier soir.",
+   "options": [
+    {
+     "id": "a",
+     "text": "vu"
+    },
+    {
+     "id": "b",
+     "text": "voir"
+    },
+    {
+     "id": "c",
+     "text": "voyant"
+    },
+    {
+     "id": "d",
+     "text": "verrons"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Après l'auxiliaire avoir, on utilise le participe passé « vu ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 60,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il faut que vous ___ votre place.",
+   "options": [
+    {
+     "id": "a",
+     "text": "prenez"
+    },
+    {
+     "id": "b",
+     "text": "preniez"
+    },
+    {
+     "id": "c",
+     "text": "prendrez"
+    },
+    {
+     "id": "d",
+     "text": "prendriez"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Après « il faut que », on emploie le subjonctif présent.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 61,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "La ville ___ je suis née est très belle.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dont"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "où"
+    },
+    {
+     "id": "d",
+     "text": "qui"
+    }
+   ],
+   "correct": "c",
+   "explanation": "« Où » reprend le lieu de naissance.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 62,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Si tu ___ ton travail, tu auras ton diplôme.",
+   "options": [
+    {
+     "id": "a",
+     "text": "finiras"
+    },
+    {
+     "id": "b",
+     "text": "finissais"
+    },
+    {
+     "id": "c",
+     "text": "finirais"
+    },
+    {
+     "id": "d",
+     "text": "finis"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Après « si + présent », la principale est au futur.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 63,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle est allée au marché ___ acheter des légumes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "pour"
+    },
+    {
+     "id": "b",
+     "text": "sans"
+    },
+    {
+     "id": "c",
+     "text": "avant"
+    },
+    {
+     "id": "d",
+     "text": "après"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Pour + infinitif » exprime le but.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 64,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Mes amis, ___ je te parlais, viendront dimanche.",
+   "options": [
+    {
+     "id": "a",
+     "text": "que"
+    },
+    {
+     "id": "b",
+     "text": "dont"
+    },
+    {
+     "id": "c",
+     "text": "qui"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "b",
+   "explanation": "On dit « parler de quelqu'un ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 65,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il pleuvait ___ nous sommes partis.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dont"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "quand"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "c",
+   "explanation": "« Quand » introduit une circonstance de temps.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 66,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle a dit qu'elle ___ plus tard.",
+   "options": [
+    {
+     "id": "a",
+     "text": "venait"
+    },
+    {
+     "id": "b",
+     "text": "viendra"
+    },
+    {
+     "id": "c",
+     "text": "vient"
+    },
+    {
+     "id": "d",
+     "text": "viendrait"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Au discours indirect au passé, le futur devient conditionnel.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 67,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je regrette que tu ___ partir si tôt.",
+   "options": [
+    {
+     "id": "a",
+     "text": "doives"
+    },
+    {
+     "id": "b",
+     "text": "dois"
+    },
+    {
+     "id": "c",
+     "text": "devras"
+    },
+    {
+     "id": "d",
+     "text": "devais"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Regretter que » est suivi du subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 68,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Ils ont acheté une maison ___ jardin est immense.",
+   "options": [
+    {
+     "id": "a",
+     "text": "que le"
+    },
+    {
+     "id": "b",
+     "text": "dont le"
+    },
+    {
+     "id": "c",
+     "text": "où le"
+    },
+    {
+     "id": "d",
+     "text": "qui le"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Dont le » exprime la possession : le jardin de la maison.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 69,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il parle ___ bien que tout le monde l'écoute.",
+   "options": [
+    {
+     "id": "a",
+     "text": "autant"
+    },
+    {
+     "id": "b",
+     "text": "tant"
+    },
+    {
+     "id": "c",
+     "text": "si"
+    },
+    {
+     "id": "d",
+     "text": "plus"
+    }
+   ],
+   "correct": "c",
+   "explanation": "« Si ... que » exprime la conséquence avec un adverbe.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 70,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle a mangé ___ de gâteau.",
+   "options": [
+    {
+     "id": "a",
+     "text": "très"
+    },
+    {
+     "id": "b",
+     "text": "beaucoup des"
+    },
+    {
+     "id": "c",
+     "text": "bien"
+    },
+    {
+     "id": "d",
+     "text": "beaucoup"
+    }
+   ],
+   "correct": "d",
+   "explanation": "On dit « beaucoup de gâteau ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 71,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Après qu'il ___ parti, nous avons rangé.",
+   "options": [
+    {
+     "id": "a",
+     "text": "fut"
+    },
+    {
+     "id": "b",
+     "text": "soit"
+    },
+    {
+     "id": "c",
+     "text": "sera"
+    },
+    {
+     "id": "d",
+     "text": "serait"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Après « après que », l'indicatif est correct : « fut ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 72,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il est venu bien qu'il ___ malade.",
+   "options": [
+    {
+     "id": "a",
+     "text": "est"
+    },
+    {
+     "id": "b",
+     "text": "soit"
+    },
+    {
+     "id": "c",
+     "text": "serait"
+    },
+    {
+     "id": "d",
+     "text": "sera"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Bien que » exige le subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 73,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle se demande ___ elle doit faire.",
+   "options": [
+    {
+     "id": "a",
+     "text": "qu'"
+    },
+    {
+     "id": "b",
+     "text": "ce qui"
+    },
+    {
+     "id": "c",
+     "text": "ce qu'"
+    },
+    {
+     "id": "d",
+     "text": "quoi"
+    }
+   ],
+   "correct": "c",
+   "explanation": "« Ce que » est pronom interrogatif indirect COD.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 74,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Les élèves ___ réussi recevront un diplôme.",
+   "options": [
+    {
+     "id": "a",
+     "text": "où ont"
+    },
+    {
+     "id": "b",
+     "text": "que ont"
+    },
+    {
+     "id": "c",
+     "text": "dont ont"
+    },
+    {
+     "id": "d",
+     "text": "qui ont"
+    }
+   ],
+   "correct": "d",
+   "explanation": "« Qui » est sujet du verbe « ont réussi ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 75,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Ils se sont rencontrés ___ dix ans.",
+   "options": [
+    {
+     "id": "a",
+     "text": "il y a"
+    },
+    {
+     "id": "b",
+     "text": "depuis"
+    },
+    {
+     "id": "c",
+     "text": "dans"
+    },
+    {
+     "id": "d",
+     "text": "pendant"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Il y a » situe un événement dans le passé.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 76,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "On ne peut pas ___ sans efforts.",
+   "options": [
+    {
+     "id": "a",
+     "text": "réussi"
+    },
+    {
+     "id": "b",
+     "text": "réussir"
+    },
+    {
+     "id": "c",
+     "text": "réussissant"
+    },
+    {
+     "id": "d",
+     "text": "réussirons"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Après « pouvoir », on utilise l'infinitif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 1. Votre ami vous a prêté un livre. Vous lui écrivez un message pour le remercier, lui dire ce que vous en avez pensé et lui proposer de se voir pour le rendre. (60 mots minimum)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Respecter la consigne et le registre amical",
+     "Remercier et donner son avis sur le livre",
+     "Proposer un rendez-vous précis",
+     "Écrire des phrases simples et correctes"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Salut Camille,\n\nMerci beaucoup de m'avoir prêté ton livre ! Je l'ai terminé hier soir et je l'ai trouvé passionnant : l'histoire est bien construite et les personnages sont très attachants. Je comprends pourquoi tu me l'avais recommandé.\n\nOn pourrait se voir samedi après-midi pour que je te le rende ? On pourrait aussi prendre un café et en discuter. Dis-moi si tu es libre !\n\nÀ bientôt,\nNora",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 2. Vous écrivez un article pour le journal de votre entreprise pour présenter un collègue qui vient d'arriver dans l'équipe. Vous décrivez son parcours et ce qu'il apporte à l'équipe. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 20,
+    "rubric": [
+     "Respecter la consigne (article de présentation)",
+     "Présenter le parcours du collègue avec des détails",
+     "Expliquer ce qu'il apporte à l'équipe",
+     "Utiliser des connecteurs et un vocabulaire varié"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Bienvenue à Karim !\n\nDepuis lundi, notre équipe compte un nouveau membre : Karim Benali, ingénieur informatique. Il a fait ses études à Lyon, puis a travaillé pendant cinq ans dans une entreprise de logiciels à Montréal, où il a dirigé plusieurs projets.\n\nKarim apporte à l'équipe une grande expérience en gestion de projets et une vraie curiosité pour les nouvelles technologies. Dès sa première semaine, il a proposé une méthode pour mieux organiser les réunions, ce qui nous a fait gagner du temps.\n\nLes collègues apprécient aussi sa bonne humeur et sa disponibilité. En dehors du travail, il aime la photographie et la randonnée. N'hésitez pas à venir le saluer au deuxième étage ! Nous sommes ravis de l'accueillir.",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 79,
+   "category": "writing",
+   "group": "w79",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 3. Document 1 : « Il faut limiter le nombre de touristes dans les sites naturels fragiles. » Document 2 : « Le tourisme est une ressource vitale pour les habitants des régions touristiques. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Présenter correctement les deux points de vue",
+     "Donner une opinion personnelle argumentée",
+     "Structurer le texte avec une introduction, un développement et une conclusion",
+     "Utiliser des connecteurs logiques et un lexique varié"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Tourisme et protection de la nature\n\nLes deux documents abordent le tourisme sous des angles opposés. Le premier insiste sur la nécessité de limiter le nombre de visiteurs dans les sites naturels fragiles, afin d'éviter leur dégradation. Le second rappelle que, pour de nombreux habitants, le tourisme est une source de revenus essentielle.\n\nJe pense que les deux préoccupations sont légitimes et qu'il faut chercher un équilibre. On peut par exemple instaurer des quotas journaliers et un système de réservation, ce qui protège la nature tout en permettant aux habitants de continuer à vivre du tourisme.\n\nDe plus, il serait utile d'encourager les visites en dehors de la haute saison, de façon à répartir les touristes sur toute l'année. Ainsi, on préserverait les sites sans priver les régions de leurs ressources.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

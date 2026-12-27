@@ -1,0 +1,2276 @@
+{
+ "exam_type": "tcf",
+ "lang": "fr",
+ "field": null,
+ "mock_no": 7,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Cours de cuisine pour débutants tous les mardis à 19 h. Inscription à l'accueil de la mairie. »\nDocument 2 — Message : « Papa, j'ai rendez-vous chez le dentiste à 15 h. Je rentrerai vers 17 h. Bisous, Lina »\nDocument 3 — Panneau : « Entrée interdite aux véhicules. Réservé aux piétons et aux cyclistes. »\nDocument 4 — Annonce : « Vends vélo d'enfant, très bon état, 40 euros. Téléphoner après 18 h. »\nDocument 5 — Courriel : « Votre colis a été expédié aujourd'hui. Vous le recevrez dans deux à trois jours ouvrés. »",
+   "question_text": "Document 1 : Où faut-il s'inscrire aux cours de cuisine ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À l'accueil de la mairie"
+    },
+    {
+     "id": "b",
+     "text": "Au supermarché"
+    },
+    {
+     "id": "c",
+     "text": "Sur internet"
+    },
+    {
+     "id": "d",
+     "text": "Chez le boulanger"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Les cours ont lieu le mardi à dix-neuf heures.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Cours de cuisine pour débutants tous les mardis à 19 h. Inscription à l'accueil de la mairie. »\nDocument 2 — Message : « Papa, j'ai rendez-vous chez le dentiste à 15 h. Je rentrerai vers 17 h. Bisous, Lina »\nDocument 3 — Panneau : « Entrée interdite aux véhicules. Réservé aux piétons et aux cyclistes. »\nDocument 4 — Annonce : « Vends vélo d'enfant, très bon état, 40 euros. Téléphoner après 18 h. »\nDocument 5 — Courriel : « Votre colis a été expédié aujourd'hui. Vous le recevrez dans deux à trois jours ouvrés. »",
+   "question_text": "Document 2 : À quelle heure Lina rentrera-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À quinze heures"
+    },
+    {
+     "id": "b",
+     "text": "Vers dix-sept heures"
+    },
+    {
+     "id": "c",
+     "text": "À dix-neuf heures"
+    },
+    {
+     "id": "d",
+     "text": "À midi"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elle a rendez-vous chez le dentiste à quinze heures.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Cours de cuisine pour débutants tous les mardis à 19 h. Inscription à l'accueil de la mairie. »\nDocument 2 — Message : « Papa, j'ai rendez-vous chez le dentiste à 15 h. Je rentrerai vers 17 h. Bisous, Lina »\nDocument 3 — Panneau : « Entrée interdite aux véhicules. Réservé aux piétons et aux cyclistes. »\nDocument 4 — Annonce : « Vends vélo d'enfant, très bon état, 40 euros. Téléphoner après 18 h. »\nDocument 5 — Courriel : « Votre colis a été expédié aujourd'hui. Vous le recevrez dans deux à trois jours ouvrés. »",
+   "question_text": "Document 3 : Qui peut entrer dans cette zone ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les motos"
+    },
+    {
+     "id": "b",
+     "text": "Les voitures"
+    },
+    {
+     "id": "c",
+     "text": "Les piétons et les cyclistes"
+    },
+    {
+     "id": "d",
+     "text": "Les camions"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le panneau interdit l'entrée aux véhicules motorisés.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Cours de cuisine pour débutants tous les mardis à 19 h. Inscription à l'accueil de la mairie. »\nDocument 2 — Message : « Papa, j'ai rendez-vous chez le dentiste à 15 h. Je rentrerai vers 17 h. Bisous, Lina »\nDocument 3 — Panneau : « Entrée interdite aux véhicules. Réservé aux piétons et aux cyclistes. »\nDocument 4 — Annonce : « Vends vélo d'enfant, très bon état, 40 euros. Téléphoner après 18 h. »\nDocument 5 — Courriel : « Votre colis a été expédié aujourd'hui. Vous le recevrez dans deux à trois jours ouvrés. »",
+   "question_text": "Document 4 : Combien coûte le vélo ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quatre cents euros"
+    },
+    {
+     "id": "b",
+     "text": "Quatorze euros"
+    },
+    {
+     "id": "c",
+     "text": "Quatre-vingts euros"
+    },
+    {
+     "id": "d",
+     "text": "Quarante euros"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il faut téléphoner après dix-huit heures.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Cours de cuisine pour débutants tous les mardis à 19 h. Inscription à l'accueil de la mairie. »\nDocument 2 — Message : « Papa, j'ai rendez-vous chez le dentiste à 15 h. Je rentrerai vers 17 h. Bisous, Lina »\nDocument 3 — Panneau : « Entrée interdite aux véhicules. Réservé aux piétons et aux cyclistes. »\nDocument 4 — Annonce : « Vends vélo d'enfant, très bon état, 40 euros. Téléphoner après 18 h. »\nDocument 5 — Courriel : « Votre colis a été expédié aujourd'hui. Vous le recevrez dans deux à trois jours ouvrés. »",
+   "question_text": "Document 5 : Quand le colis arrivera-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dans deux à trois jours ouvrés"
+    },
+    {
+     "id": "b",
+     "text": "Demain matin"
+    },
+    {
+     "id": "c",
+     "text": "Dans une semaine"
+    },
+    {
+     "id": "d",
+     "text": "Aujourd'hui"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le colis a été expédié le jour même.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je ne peux pas venir à la réunion de jeudi car mon fils est malade. Pouvez-vous m'envoyer le compte rendu ? Merci. Sophie »\nDocument 7 — Annonce de la bibliothèque : « Les livres doivent être rendus dans un délai de trois semaines. Au-delà, une amende de cinquante centimes par jour sera appliquée. »\nDocument 8 — Courriel : « Suite à votre demande, nous vous informons que votre abonnement sera résilié à la fin du mois. »\nDocument 9 — Notice : « Ne pas exposer ce médicament à la chaleur. Conserver dans un endroit sec, à l'abri de la lumière. »\nDocument 10 — Offre : « Séjour à la montagne : trois nuits en demi-pension à partir de 190 euros par personne. Réservation avant le 30 mai. »",
+   "question_text": "Document 6 : Pourquoi Sophie ne vient-elle pas à la réunion ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle travaille"
+    },
+    {
+     "id": "b",
+     "text": "Son fils est malade"
+    },
+    {
+     "id": "c",
+     "text": "Elle part en voyage"
+    },
+    {
+     "id": "d",
+     "text": "Elle a oublié"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elle demande le compte rendu.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je ne peux pas venir à la réunion de jeudi car mon fils est malade. Pouvez-vous m'envoyer le compte rendu ? Merci. Sophie »\nDocument 7 — Annonce de la bibliothèque : « Les livres doivent être rendus dans un délai de trois semaines. Au-delà, une amende de cinquante centimes par jour sera appliquée. »\nDocument 8 — Courriel : « Suite à votre demande, nous vous informons que votre abonnement sera résilié à la fin du mois. »\nDocument 9 — Notice : « Ne pas exposer ce médicament à la chaleur. Conserver dans un endroit sec, à l'abri de la lumière. »\nDocument 10 — Offre : « Séjour à la montagne : trois nuits en demi-pension à partir de 190 euros par personne. Réservation avant le 30 mai. »",
+   "question_text": "Document 7 : Que se passe-t-il si on rend un livre en retard ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "On reçoit un avertissement"
+    },
+    {
+     "id": "b",
+     "text": "On ne peut plus emprunter"
+    },
+    {
+     "id": "c",
+     "text": "On paie une amende"
+    },
+    {
+     "id": "d",
+     "text": "On perd son abonnement"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le délai normal est de trois semaines.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je ne peux pas venir à la réunion de jeudi car mon fils est malade. Pouvez-vous m'envoyer le compte rendu ? Merci. Sophie »\nDocument 7 — Annonce de la bibliothèque : « Les livres doivent être rendus dans un délai de trois semaines. Au-delà, une amende de cinquante centimes par jour sera appliquée. »\nDocument 8 — Courriel : « Suite à votre demande, nous vous informons que votre abonnement sera résilié à la fin du mois. »\nDocument 9 — Notice : « Ne pas exposer ce médicament à la chaleur. Conserver dans un endroit sec, à l'abri de la lumière. »\nDocument 10 — Offre : « Séjour à la montagne : trois nuits en demi-pension à partir de 190 euros par personne. Réservation avant le 30 mai. »",
+   "question_text": "Document 8 : Que va-t-il se passer à la fin du mois ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le contrat sera modifié"
+    },
+    {
+     "id": "b",
+     "text": "L'abonnement sera renouvelé"
+    },
+    {
+     "id": "c",
+     "text": "Le prix augmentera"
+    },
+    {
+     "id": "d",
+     "text": "L'abonnement sera résilié"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La résiliation fait suite à la demande du client.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je ne peux pas venir à la réunion de jeudi car mon fils est malade. Pouvez-vous m'envoyer le compte rendu ? Merci. Sophie »\nDocument 7 — Annonce de la bibliothèque : « Les livres doivent être rendus dans un délai de trois semaines. Au-delà, une amende de cinquante centimes par jour sera appliquée. »\nDocument 8 — Courriel : « Suite à votre demande, nous vous informons que votre abonnement sera résilié à la fin du mois. »\nDocument 9 — Notice : « Ne pas exposer ce médicament à la chaleur. Conserver dans un endroit sec, à l'abri de la lumière. »\nDocument 10 — Offre : « Séjour à la montagne : trois nuits en demi-pension à partir de 190 euros par personne. Réservation avant le 30 mai. »",
+   "question_text": "Document 9 : Comment faut-il conserver le médicament ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À l'abri de la chaleur et de la lumière, dans un endroit sec"
+    },
+    {
+     "id": "b",
+     "text": "Au réfrigérateur"
+    },
+    {
+     "id": "c",
+     "text": "Au soleil"
+    },
+    {
+     "id": "d",
+     "text": "Dans la salle de bains"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La notice donne des conseils de conservation.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je ne peux pas venir à la réunion de jeudi car mon fils est malade. Pouvez-vous m'envoyer le compte rendu ? Merci. Sophie »\nDocument 7 — Annonce de la bibliothèque : « Les livres doivent être rendus dans un délai de trois semaines. Au-delà, une amende de cinquante centimes par jour sera appliquée. »\nDocument 8 — Courriel : « Suite à votre demande, nous vous informons que votre abonnement sera résilié à la fin du mois. »\nDocument 9 — Notice : « Ne pas exposer ce médicament à la chaleur. Conserver dans un endroit sec, à l'abri de la lumière. »\nDocument 10 — Offre : « Séjour à la montagne : trois nuits en demi-pension à partir de 190 euros par personne. Réservation avant le 30 mai. »",
+   "question_text": "Document 10 : Avant quelle date faut-il réserver ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le dix mai"
+    },
+    {
+     "id": "b",
+     "text": "Le trente mai"
+    },
+    {
+     "id": "c",
+     "text": "Le premier juin"
+    },
+    {
+     "id": "d",
+     "text": "Le vingt mai"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le prix est de cent quatre-vingt-dix euros par personne.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le télétravail à la campagne (B1)",
+   "passage": "Depuis quelques années, de plus en plus de salariés quittent la ville pour s'installer à la campagne tout en continuant à travailler pour leur entreprise à distance. Ils recherchent un cadre de vie plus agréable, des logements moins chers et plus de contact avec la nature.\nCependant, ce choix n'est pas toujours facile. Certains villages n'ont pas une connexion internet assez rapide pour permettre de travailler dans de bonnes conditions. De plus, les télétravailleurs peuvent se sentir isolés, loin de leurs collègues. Pour répondre à ce besoin, des espaces de travail partagés, appelés « tiers-lieux », ouvrent dans les petites villes. Ils offrent une connexion fiable, des salles de réunion et surtout un endroit où rencontrer d'autres personnes.",
+   "question_text": "De quoi parle le texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des voyages"
+    },
+    {
+     "id": "b",
+     "text": "Des loyers en ville"
+    },
+    {
+     "id": "c",
+     "text": "Du télétravail à la campagne"
+    },
+    {
+     "id": "d",
+     "text": "Des transports"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte parle d'un changement de mode de vie.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le télétravail à la campagne (B1)",
+   "passage": "Depuis quelques années, de plus en plus de salariés quittent la ville pour s'installer à la campagne tout en continuant à travailler pour leur entreprise à distance. Ils recherchent un cadre de vie plus agréable, des logements moins chers et plus de contact avec la nature.\nCependant, ce choix n'est pas toujours facile. Certains villages n'ont pas une connexion internet assez rapide pour permettre de travailler dans de bonnes conditions. De plus, les télétravailleurs peuvent se sentir isolés, loin de leurs collègues. Pour répondre à ce besoin, des espaces de travail partagés, appelés « tiers-lieux », ouvrent dans les petites villes. Ils offrent une connexion fiable, des salles de réunion et surtout un endroit où rencontrer d'autres personnes.",
+   "question_text": "Pourquoi les salariés quittent-ils la ville ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pour voyager"
+    },
+    {
+     "id": "b",
+     "text": "Pour trouver un autre emploi"
+    },
+    {
+     "id": "c",
+     "text": "Pour étudier"
+    },
+    {
+     "id": "d",
+     "text": "Pour un cadre de vie agréable, des logements moins chers et la nature"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ces motivations sont citées au début du texte.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le télétravail à la campagne (B1)",
+   "passage": "Depuis quelques années, de plus en plus de salariés quittent la ville pour s'installer à la campagne tout en continuant à travailler pour leur entreprise à distance. Ils recherchent un cadre de vie plus agréable, des logements moins chers et plus de contact avec la nature.\nCependant, ce choix n'est pas toujours facile. Certains villages n'ont pas une connexion internet assez rapide pour permettre de travailler dans de bonnes conditions. De plus, les télétravailleurs peuvent se sentir isolés, loin de leurs collègues. Pour répondre à ce besoin, des espaces de travail partagés, appelés « tiers-lieux », ouvrent dans les petites villes. Ils offrent une connexion fiable, des salles de réunion et surtout un endroit où rencontrer d'autres personnes.",
+   "question_text": "Quel problème certains villages rencontrent-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une connexion internet trop lente"
+    },
+    {
+     "id": "b",
+     "text": "Un manque d'eau"
+    },
+    {
+     "id": "c",
+     "text": "Un manque de médecins"
+    },
+    {
+     "id": "d",
+     "text": "Un manque de commerces"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Cela gêne le travail à distance.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le télétravail à la campagne (B1)",
+   "passage": "Depuis quelques années, de plus en plus de salariés quittent la ville pour s'installer à la campagne tout en continuant à travailler pour leur entreprise à distance. Ils recherchent un cadre de vie plus agréable, des logements moins chers et plus de contact avec la nature.\nCependant, ce choix n'est pas toujours facile. Certains villages n'ont pas une connexion internet assez rapide pour permettre de travailler dans de bonnes conditions. De plus, les télétravailleurs peuvent se sentir isolés, loin de leurs collègues. Pour répondre à ce besoin, des espaces de travail partagés, appelés « tiers-lieux », ouvrent dans les petites villes. Ils offrent une connexion fiable, des salles de réunion et surtout un endroit où rencontrer d'autres personnes.",
+   "question_text": "Que ressentent parfois les télétravailleurs ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De la fatigue"
+    },
+    {
+     "id": "b",
+     "text": "De l'isolement"
+    },
+    {
+     "id": "c",
+     "text": "De la joie"
+    },
+    {
+     "id": "d",
+     "text": "De la colère"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ils sont loin de leurs collègues.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le télétravail à la campagne (B1)",
+   "passage": "Depuis quelques années, de plus en plus de salariés quittent la ville pour s'installer à la campagne tout en continuant à travailler pour leur entreprise à distance. Ils recherchent un cadre de vie plus agréable, des logements moins chers et plus de contact avec la nature.\nCependant, ce choix n'est pas toujours facile. Certains villages n'ont pas une connexion internet assez rapide pour permettre de travailler dans de bonnes conditions. De plus, les télétravailleurs peuvent se sentir isolés, loin de leurs collègues. Pour répondre à ce besoin, des espaces de travail partagés, appelés « tiers-lieux », ouvrent dans les petites villes. Ils offrent une connexion fiable, des salles de réunion et surtout un endroit où rencontrer d'autres personnes.",
+   "question_text": "Qu'offrent les tiers-lieux ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des restaurants"
+    },
+    {
+     "id": "b",
+     "text": "Des logements"
+    },
+    {
+     "id": "c",
+     "text": "Une connexion fiable, des salles de réunion et des rencontres"
+    },
+    {
+     "id": "d",
+     "text": "Des cours"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ce sont des espaces de travail partagés.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le gaspillage alimentaire (B2)",
+   "passage": "Chaque année, un tiers de la nourriture produite dans le monde est gaspillé. En France, chaque habitant jette en moyenne une trentaine de kilos de nourriture par an, dont une partie encore consommable. Ce gaspillage a des conséquences environnementales importantes, car la production alimentaire consomme beaucoup d'eau, d'énergie et de terres agricoles.\nFace à ce constat, la loi impose depuis 2016 aux grandes surfaces de donner leurs invendus à des associations d'aide alimentaire plutôt que de les détruire. Des applications mobiles proposent aussi aux consommateurs de récupérer à bas prix les produits invendus des restaurants et des commerces.\nMais ces mesures ne suffisent pas, selon les associations de défense de l'environnement. La plus grande part du gaspillage a lieu dans les foyers, où l'on achète trop et on jette des produits dont la date de péremption est dépassée, même s'ils restent bons. Elles recommandent donc de mieux informer les consommateurs, par exemple sur la différence entre la date limite de consommation et la date de durabilité minimale.",
+   "question_text": "Quel est le sujet du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les restaurants"
+    },
+    {
+     "id": "b",
+     "text": "La production agricole"
+    },
+    {
+     "id": "c",
+     "text": "Le prix de la nourriture"
+    },
+    {
+     "id": "d",
+     "text": "Le gaspillage alimentaire et les moyens de le réduire"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte présente un problème et des solutions.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le gaspillage alimentaire (B2)",
+   "passage": "Chaque année, un tiers de la nourriture produite dans le monde est gaspillé. En France, chaque habitant jette en moyenne une trentaine de kilos de nourriture par an, dont une partie encore consommable. Ce gaspillage a des conséquences environnementales importantes, car la production alimentaire consomme beaucoup d'eau, d'énergie et de terres agricoles.\nFace à ce constat, la loi impose depuis 2016 aux grandes surfaces de donner leurs invendus à des associations d'aide alimentaire plutôt que de les détruire. Des applications mobiles proposent aussi aux consommateurs de récupérer à bas prix les produits invendus des restaurants et des commerces.\nMais ces mesures ne suffisent pas, selon les associations de défense de l'environnement. La plus grande part du gaspillage a lieu dans les foyers, où l'on achète trop et on jette des produits dont la date de péremption est dépassée, même s'ils restent bons. Elles recommandent donc de mieux informer les consommateurs, par exemple sur la différence entre la date limite de consommation et la date de durabilité minimale.",
+   "question_text": "Quelle conséquence environnementale est citée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La production alimentaire consomme eau, énergie et terres agricoles"
+    },
+    {
+     "id": "b",
+     "text": "La pollution de l'air"
+    },
+    {
+     "id": "c",
+     "text": "Le bruit"
+    },
+    {
+     "id": "d",
+     "text": "La déforestation uniquement"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le gaspillage amplifie ces pressions.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le gaspillage alimentaire (B2)",
+   "passage": "Chaque année, un tiers de la nourriture produite dans le monde est gaspillé. En France, chaque habitant jette en moyenne une trentaine de kilos de nourriture par an, dont une partie encore consommable. Ce gaspillage a des conséquences environnementales importantes, car la production alimentaire consomme beaucoup d'eau, d'énergie et de terres agricoles.\nFace à ce constat, la loi impose depuis 2016 aux grandes surfaces de donner leurs invendus à des associations d'aide alimentaire plutôt que de les détruire. Des applications mobiles proposent aussi aux consommateurs de récupérer à bas prix les produits invendus des restaurants et des commerces.\nMais ces mesures ne suffisent pas, selon les associations de défense de l'environnement. La plus grande part du gaspillage a lieu dans les foyers, où l'on achète trop et on jette des produits dont la date de péremption est dépassée, même s'ils restent bons. Elles recommandent donc de mieux informer les consommateurs, par exemple sur la différence entre la date limite de consommation et la date de durabilité minimale.",
+   "question_text": "Que impose la loi depuis 2016 aux grandes surfaces ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Baisser les prix"
+    },
+    {
+     "id": "b",
+     "text": "Donner leurs invendus à des associations"
+    },
+    {
+     "id": "c",
+     "text": "Fermer plus tôt"
+    },
+    {
+     "id": "d",
+     "text": "Vendre moins"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La destruction des invendus est interdite.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le gaspillage alimentaire (B2)",
+   "passage": "Chaque année, un tiers de la nourriture produite dans le monde est gaspillé. En France, chaque habitant jette en moyenne une trentaine de kilos de nourriture par an, dont une partie encore consommable. Ce gaspillage a des conséquences environnementales importantes, car la production alimentaire consomme beaucoup d'eau, d'énergie et de terres agricoles.\nFace à ce constat, la loi impose depuis 2016 aux grandes surfaces de donner leurs invendus à des associations d'aide alimentaire plutôt que de les détruire. Des applications mobiles proposent aussi aux consommateurs de récupérer à bas prix les produits invendus des restaurants et des commerces.\nMais ces mesures ne suffisent pas, selon les associations de défense de l'environnement. La plus grande part du gaspillage a lieu dans les foyers, où l'on achète trop et on jette des produits dont la date de péremption est dépassée, même s'ils restent bons. Elles recommandent donc de mieux informer les consommateurs, par exemple sur la différence entre la date limite de consommation et la date de durabilité minimale.",
+   "question_text": "Où a lieu la plus grande part du gaspillage ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dans les restaurants"
+    },
+    {
+     "id": "b",
+     "text": "Dans les supermarchés"
+    },
+    {
+     "id": "c",
+     "text": "Dans les foyers"
+    },
+    {
+     "id": "d",
+     "text": "Dans les écoles"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Les consommateurs achètent trop et jettent trop vite.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le gaspillage alimentaire (B2)",
+   "passage": "Chaque année, un tiers de la nourriture produite dans le monde est gaspillé. En France, chaque habitant jette en moyenne une trentaine de kilos de nourriture par an, dont une partie encore consommable. Ce gaspillage a des conséquences environnementales importantes, car la production alimentaire consomme beaucoup d'eau, d'énergie et de terres agricoles.\nFace à ce constat, la loi impose depuis 2016 aux grandes surfaces de donner leurs invendus à des associations d'aide alimentaire plutôt que de les détruire. Des applications mobiles proposent aussi aux consommateurs de récupérer à bas prix les produits invendus des restaurants et des commerces.\nMais ces mesures ne suffisent pas, selon les associations de défense de l'environnement. La plus grande part du gaspillage a lieu dans les foyers, où l'on achète trop et on jette des produits dont la date de péremption est dépassée, même s'ils restent bons. Elles recommandent donc de mieux informer les consommateurs, par exemple sur la différence entre la date limite de consommation et la date de durabilité minimale.",
+   "question_text": "Que recommandent les associations ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Supprimer les dates"
+    },
+    {
+     "id": "b",
+     "text": "Interdire les supermarchés"
+    },
+    {
+     "id": "c",
+     "text": "Réduire les prix"
+    },
+    {
+     "id": "d",
+     "text": "Mieux informer les consommateurs sur les dates de péremption"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Elles insistent sur la différence entre deux types de dates.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : La mémoire collective (B2–C1)",
+   "passage": "La mémoire collective désigne l'ensemble des souvenirs partagés par un groupe, une communauté ou une nation. Elle se transmet par les récits familiaux, les commémorations, les monuments ou les manuels scolaires. Loin d'être un simple reflet du passé, elle en propose une version sélectionnée, qui met en avant certains événements et en oublie d'autres, selon les besoins du présent.\nCette sélection n'est pas innocente. Les groupes dominants ont souvent imposé leur lecture de l'histoire, reléguant au silence la mémoire des minorités ou des vaincus. Depuis quelques décennies, des mouvements réclament la reconnaissance de ces mémoires oubliées, qu'il s'agisse de l'esclavage, de la colonisation ou des guerres.\nLes historiens, eux, rappellent que mémoire et histoire ne se confondent pas : la première est vivante, affective et parfois partiale, la seconde cherche à établir les faits avec méthode et recul. Le défi est de faire dialoguer les deux, pour que la reconnaissance des souffrances passées n'entraîne pas la concurrence des mémoires.",
+   "question_text": "Quelle est l'idée centrale du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La mémoire collective est une version sélectionnée du passé qui doit dialoguer avec l'histoire"
+    },
+    {
+     "id": "b",
+     "text": "La mémoire est un reflet exact du passé"
+    },
+    {
+     "id": "c",
+     "text": "L'histoire est inutile"
+    },
+    {
+     "id": "d",
+     "text": "Les monuments disparaissent"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le texte distingue mémoire et histoire.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : La mémoire collective (B2–C1)",
+   "passage": "La mémoire collective désigne l'ensemble des souvenirs partagés par un groupe, une communauté ou une nation. Elle se transmet par les récits familiaux, les commémorations, les monuments ou les manuels scolaires. Loin d'être un simple reflet du passé, elle en propose une version sélectionnée, qui met en avant certains événements et en oublie d'autres, selon les besoins du présent.\nCette sélection n'est pas innocente. Les groupes dominants ont souvent imposé leur lecture de l'histoire, reléguant au silence la mémoire des minorités ou des vaincus. Depuis quelques décennies, des mouvements réclament la reconnaissance de ces mémoires oubliées, qu'il s'agisse de l'esclavage, de la colonisation ou des guerres.\nLes historiens, eux, rappellent que mémoire et histoire ne se confondent pas : la première est vivante, affective et parfois partiale, la seconde cherche à établir les faits avec méthode et recul. Le défi est de faire dialoguer les deux, pour que la reconnaissance des souffrances passées n'entraîne pas la concurrence des mémoires.",
+   "question_text": "Par quels moyens la mémoire collective se transmet-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seulement par les livres"
+    },
+    {
+     "id": "b",
+     "text": "Récits familiaux, commémorations, monuments et manuels"
+    },
+    {
+     "id": "c",
+     "text": "Seulement par internet"
+    },
+    {
+     "id": "d",
+     "text": "Seulement par l'école"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le texte cite plusieurs vecteurs.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : La mémoire collective (B2–C1)",
+   "passage": "La mémoire collective désigne l'ensemble des souvenirs partagés par un groupe, une communauté ou une nation. Elle se transmet par les récits familiaux, les commémorations, les monuments ou les manuels scolaires. Loin d'être un simple reflet du passé, elle en propose une version sélectionnée, qui met en avant certains événements et en oublie d'autres, selon les besoins du présent.\nCette sélection n'est pas innocente. Les groupes dominants ont souvent imposé leur lecture de l'histoire, reléguant au silence la mémoire des minorités ou des vaincus. Depuis quelques décennies, des mouvements réclament la reconnaissance de ces mémoires oubliées, qu'il s'agisse de l'esclavage, de la colonisation ou des guerres.\nLes historiens, eux, rappellent que mémoire et histoire ne se confondent pas : la première est vivante, affective et parfois partiale, la seconde cherche à établir les faits avec méthode et recul. Le défi est de faire dialoguer les deux, pour que la reconnaissance des souffrances passées n'entraîne pas la concurrence des mémoires.",
+   "question_text": "Pourquoi la sélection de la mémoire n'est-elle « pas innocente » ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle est neutre"
+    },
+    {
+     "id": "b",
+     "text": "Elle est toujours exacte"
+    },
+    {
+     "id": "c",
+     "text": "Les groupes dominants ont imposé leur lecture et réduit au silence les autres"
+    },
+    {
+     "id": "d",
+     "text": "Elle est ancienne"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Cela concerne les minorités et les vaincus.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : La mémoire collective (B2–C1)",
+   "passage": "La mémoire collective désigne l'ensemble des souvenirs partagés par un groupe, une communauté ou une nation. Elle se transmet par les récits familiaux, les commémorations, les monuments ou les manuels scolaires. Loin d'être un simple reflet du passé, elle en propose une version sélectionnée, qui met en avant certains événements et en oublie d'autres, selon les besoins du présent.\nCette sélection n'est pas innocente. Les groupes dominants ont souvent imposé leur lecture de l'histoire, reléguant au silence la mémoire des minorités ou des vaincus. Depuis quelques décennies, des mouvements réclament la reconnaissance de ces mémoires oubliées, qu'il s'agisse de l'esclavage, de la colonisation ou des guerres.\nLes historiens, eux, rappellent que mémoire et histoire ne se confondent pas : la première est vivante, affective et parfois partiale, la seconde cherche à établir les faits avec méthode et recul. Le défi est de faire dialoguer les deux, pour que la reconnaissance des souffrances passées n'entraîne pas la concurrence des mémoires.",
+   "question_text": "Comment les historiens distinguent-ils histoire et mémoire ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La mémoire est scientifique"
+    },
+    {
+     "id": "b",
+     "text": "Il n'y a aucune différence"
+    },
+    {
+     "id": "c",
+     "text": "L'histoire est affective"
+    },
+    {
+     "id": "d",
+     "text": "L'histoire établit les faits avec méthode, la mémoire est affective et parfois partiale"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Cette distinction est affirmée dans le dernier paragraphe.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : La mémoire collective (B2–C1)",
+   "passage": "La mémoire collective désigne l'ensemble des souvenirs partagés par un groupe, une communauté ou une nation. Elle se transmet par les récits familiaux, les commémorations, les monuments ou les manuels scolaires. Loin d'être un simple reflet du passé, elle en propose une version sélectionnée, qui met en avant certains événements et en oublie d'autres, selon les besoins du présent.\nCette sélection n'est pas innocente. Les groupes dominants ont souvent imposé leur lecture de l'histoire, reléguant au silence la mémoire des minorités ou des vaincus. Depuis quelques décennies, des mouvements réclament la reconnaissance de ces mémoires oubliées, qu'il s'agisse de l'esclavage, de la colonisation ou des guerres.\nLes historiens, eux, rappellent que mémoire et histoire ne se confondent pas : la première est vivante, affective et parfois partiale, la seconde cherche à établir les faits avec méthode et recul. Le défi est de faire dialoguer les deux, pour que la reconnaissance des souffrances passées n'entraîne pas la concurrence des mémoires.",
+   "question_text": "Quel est le défi selon le texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Faire dialoguer mémoire et histoire sans concurrence des mémoires"
+    },
+    {
+     "id": "b",
+     "text": "Effacer le passé"
+    },
+    {
+     "id": "c",
+     "text": "Choisir une seule mémoire"
+    },
+    {
+     "id": "d",
+     "text": "Interdire les commémorations"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La reconnaissance des souffrances ne doit pas diviser.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Le luxe de l'ennui (C1–C2)",
+   "passage": "À l'heure où chaque instant d'attente est comblé par un écran, l'ennui est devenu une denrée rare. On le fuit comme un mal, alors que de nombreux psychologues y voient un état fécond. Libéré des sollicitations extérieures, l'esprit vagabonde, associe des idées lointaines et fait émerger des projets. Plusieurs études suggèrent que les personnes qui s'ennuient font preuve, ensuite, de plus de créativité.\nCette réhabilitation de l'ennui ne va pas sans ambiguïté. Elle peut devenir le privilège de ceux qui disposent de temps et de calme, alors que beaucoup subissent au contraire l'excès de contraintes. Par ailleurs, il ne faut pas confondre l'ennui passager, source d'inspiration, avec l'ennui chronique, lié à un manque de sens, qui peut être le symptôme d'une souffrance.\nPeut-être la leçon est-elle ailleurs : non pas dans l'éloge de l'inaction, mais dans la capacité à ménager des temps de pause, sans les remplir à tout prix.",
+   "question_text": "Quelle est la conclusion de l'auteur ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il faut s'ennuyer en permanence"
+    },
+    {
+     "id": "b",
+     "text": "Il faut savoir ménager des temps de pause sans les remplir à tout prix"
+    },
+    {
+     "id": "c",
+     "text": "Il faut fuir l'ennui"
+    },
+    {
+     "id": "d",
+     "text": "Il faut utiliser plus d'écrans"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La conclusion écarte l'éloge pur de l'inaction.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Le luxe de l'ennui (C1–C2)",
+   "passage": "À l'heure où chaque instant d'attente est comblé par un écran, l'ennui est devenu une denrée rare. On le fuit comme un mal, alors que de nombreux psychologues y voient un état fécond. Libéré des sollicitations extérieures, l'esprit vagabonde, associe des idées lointaines et fait émerger des projets. Plusieurs études suggèrent que les personnes qui s'ennuient font preuve, ensuite, de plus de créativité.\nCette réhabilitation de l'ennui ne va pas sans ambiguïté. Elle peut devenir le privilège de ceux qui disposent de temps et de calme, alors que beaucoup subissent au contraire l'excès de contraintes. Par ailleurs, il ne faut pas confondre l'ennui passager, source d'inspiration, avec l'ennui chronique, lié à un manque de sens, qui peut être le symptôme d'une souffrance.\nPeut-être la leçon est-elle ailleurs : non pas dans l'éloge de l'inaction, mais dans la capacité à ménager des temps de pause, sans les remplir à tout prix.",
+   "question_text": "Que font les psychologues de l'ennui ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils l'ignorent"
+    },
+    {
+     "id": "b",
+     "text": "Ils le condamnent"
+    },
+    {
+     "id": "c",
+     "text": "Ils y voient un état fécond"
+    },
+    {
+     "id": "d",
+     "text": "Ils le soignent"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Selon eux, l'esprit vagabonde et crée.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Le luxe de l'ennui (C1–C2)",
+   "passage": "À l'heure où chaque instant d'attente est comblé par un écran, l'ennui est devenu une denrée rare. On le fuit comme un mal, alors que de nombreux psychologues y voient un état fécond. Libéré des sollicitations extérieures, l'esprit vagabonde, associe des idées lointaines et fait émerger des projets. Plusieurs études suggèrent que les personnes qui s'ennuient font preuve, ensuite, de plus de créativité.\nCette réhabilitation de l'ennui ne va pas sans ambiguïté. Elle peut devenir le privilège de ceux qui disposent de temps et de calme, alors que beaucoup subissent au contraire l'excès de contraintes. Par ailleurs, il ne faut pas confondre l'ennui passager, source d'inspiration, avec l'ennui chronique, lié à un manque de sens, qui peut être le symptôme d'une souffrance.\nPeut-être la leçon est-elle ailleurs : non pas dans l'éloge de l'inaction, mais dans la capacité à ménager des temps de pause, sans les remplir à tout prix.",
+   "question_text": "Quelle réserve l'auteur formule-t-il sur cette réhabilitation ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle est ancienne"
+    },
+    {
+     "id": "b",
+     "text": "Elle est trop coûteuse"
+    },
+    {
+     "id": "c",
+     "text": "Elle est dangereuse"
+    },
+    {
+     "id": "d",
+     "text": "Elle peut être un privilège de ceux qui ont du temps et du calme"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Beaucoup de personnes subissent trop de contraintes.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Le luxe de l'ennui (C1–C2)",
+   "passage": "À l'heure où chaque instant d'attente est comblé par un écran, l'ennui est devenu une denrée rare. On le fuit comme un mal, alors que de nombreux psychologues y voient un état fécond. Libéré des sollicitations extérieures, l'esprit vagabonde, associe des idées lointaines et fait émerger des projets. Plusieurs études suggèrent que les personnes qui s'ennuient font preuve, ensuite, de plus de créativité.\nCette réhabilitation de l'ennui ne va pas sans ambiguïté. Elle peut devenir le privilège de ceux qui disposent de temps et de calme, alors que beaucoup subissent au contraire l'excès de contraintes. Par ailleurs, il ne faut pas confondre l'ennui passager, source d'inspiration, avec l'ennui chronique, lié à un manque de sens, qui peut être le symptôme d'une souffrance.\nPeut-être la leçon est-elle ailleurs : non pas dans l'éloge de l'inaction, mais dans la capacité à ménager des temps de pause, sans les remplir à tout prix.",
+   "question_text": "Quelle distinction l'auteur propose-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entre l'ennui passager et l'ennui chronique lié à un manque de sens"
+    },
+    {
+     "id": "b",
+     "text": "Entre travail et loisir"
+    },
+    {
+     "id": "c",
+     "text": "Entre jeunes et adultes"
+    },
+    {
+     "id": "d",
+     "text": "Entre écran et livre"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'ennui chronique peut être un symptôme de souffrance.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 30,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je prends un thé avec du citron, s'il vous plaît. »\nPhrase 2 : « Mon frère habite à Toulouse depuis deux ans. »\nPhrase 3 : « Le magasin ferme à dix-neuf heures le samedi. »\nPhrase 4 : « Il pleut beaucoup, prends ton parapluie. »\nPhrase 5 : « Elle a quatre enfants : deux filles et deux garçons. »",
+   "question_text": "Phrase 1 : Que commande la personne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un thé avec du citron"
+    },
+    {
+     "id": "b",
+     "text": "Un café"
+    },
+    {
+     "id": "c",
+     "text": "Un jus d'orange"
+    },
+    {
+     "id": "d",
+     "text": "Un chocolat chaud"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La personne est probablement dans un café.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je prends un thé avec du citron, s'il vous plaît. »\nPhrase 2 : « Mon frère habite à Toulouse depuis deux ans. »\nPhrase 3 : « Le magasin ferme à dix-neuf heures le samedi. »\nPhrase 4 : « Il pleut beaucoup, prends ton parapluie. »\nPhrase 5 : « Elle a quatre enfants : deux filles et deux garçons. »",
+   "question_text": "Phrase 2 : Où habite le frère ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À Lyon"
+    },
+    {
+     "id": "b",
+     "text": "À Toulouse"
+    },
+    {
+     "id": "c",
+     "text": "À Paris"
+    },
+    {
+     "id": "d",
+     "text": "À Marseille"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il y habite depuis deux ans.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je prends un thé avec du citron, s'il vous plaît. »\nPhrase 2 : « Mon frère habite à Toulouse depuis deux ans. »\nPhrase 3 : « Le magasin ferme à dix-neuf heures le samedi. »\nPhrase 4 : « Il pleut beaucoup, prends ton parapluie. »\nPhrase 5 : « Elle a quatre enfants : deux filles et deux garçons. »",
+   "question_text": "Phrase 3 : À quelle heure le magasin ferme-t-il le samedi ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À vingt heures"
+    },
+    {
+     "id": "b",
+     "text": "À dix-huit heures"
+    },
+    {
+     "id": "c",
+     "text": "À dix-neuf heures"
+    },
+    {
+     "id": "d",
+     "text": "À midi"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'horaire concerne uniquement le samedi.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je prends un thé avec du citron, s'il vous plaît. »\nPhrase 2 : « Mon frère habite à Toulouse depuis deux ans. »\nPhrase 3 : « Le magasin ferme à dix-neuf heures le samedi. »\nPhrase 4 : « Il pleut beaucoup, prends ton parapluie. »\nPhrase 5 : « Elle a quatre enfants : deux filles et deux garçons. »",
+   "question_text": "Phrase 4 : Quel conseil est donné ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fermer les fenêtres"
+    },
+    {
+     "id": "b",
+     "text": "Rester à la maison"
+    },
+    {
+     "id": "c",
+     "text": "Mettre un manteau"
+    },
+    {
+     "id": "d",
+     "text": "Prendre un parapluie"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le temps est pluvieux, d'où le conseil de prendre un parapluie.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je prends un thé avec du citron, s'il vous plaît. »\nPhrase 2 : « Mon frère habite à Toulouse depuis deux ans. »\nPhrase 3 : « Le magasin ferme à dix-neuf heures le samedi. »\nPhrase 4 : « Il pleut beaucoup, prends ton parapluie. »\nPhrase 5 : « Elle a quatre enfants : deux filles et deux garçons. »",
+   "question_text": "Phrase 5 : Combien d'enfants a la femme ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quatre"
+    },
+    {
+     "id": "b",
+     "text": "Trois"
+    },
+    {
+     "id": "c",
+     "text": "Deux"
+    },
+    {
+     "id": "d",
+     "text": "Cinq"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elle a deux filles et deux garçons.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Lui : Tu as vu l'heure ? Il est déjà huit heures ! Elle : Oh non, je vais rater mon bus. Je pars tout de suite.\nDialogue 7 — Elle : Qu'est-ce que tu fais ce week-end ? Lui : Je vais à la campagne chez mes parents, j'aide mon père à jardiner.\nDialogue 8 — Cliente : Cette robe existe en bleu ? Vendeur : Oui, mais seulement en taille trente-huit, je vais vérifier.\nDialogue 9 — Lui : J'ai mal à la tête depuis ce matin. Elle : Tu devrais prendre un cachet et te reposer.\nDialogue 10 — Elle : On se retrouve à quelle heure devant le cinéma ? Lui : Vingt heures, comme ça on aura le temps d'acheter les billets.",
+   "question_text": "Dialogue 6 : Quel est le problème de la femme ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle est malade"
+    },
+    {
+     "id": "b",
+     "text": "Elle risque de rater son bus"
+    },
+    {
+     "id": "c",
+     "text": "Elle a perdu ses clés"
+    },
+    {
+     "id": "d",
+     "text": "Elle est en avance"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il est déjà huit heures, donc la femme risque de rater son bus.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Lui : Tu as vu l'heure ? Il est déjà huit heures ! Elle : Oh non, je vais rater mon bus. Je pars tout de suite.\nDialogue 7 — Elle : Qu'est-ce que tu fais ce week-end ? Lui : Je vais à la campagne chez mes parents, j'aide mon père à jardiner.\nDialogue 8 — Cliente : Cette robe existe en bleu ? Vendeur : Oui, mais seulement en taille trente-huit, je vais vérifier.\nDialogue 9 — Lui : J'ai mal à la tête depuis ce matin. Elle : Tu devrais prendre un cachet et te reposer.\nDialogue 10 — Elle : On se retrouve à quelle heure devant le cinéma ? Lui : Vingt heures, comme ça on aura le temps d'acheter les billets.",
+   "question_text": "Dialogue 7 : Que va faire l'homme ce week-end ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Travailler"
+    },
+    {
+     "id": "b",
+     "text": "Aller au cinéma"
+    },
+    {
+     "id": "c",
+     "text": "Aider son père à jardiner"
+    },
+    {
+     "id": "d",
+     "text": "Rester à la maison"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il va chez ses parents à la campagne.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Lui : Tu as vu l'heure ? Il est déjà huit heures ! Elle : Oh non, je vais rater mon bus. Je pars tout de suite.\nDialogue 7 — Elle : Qu'est-ce que tu fais ce week-end ? Lui : Je vais à la campagne chez mes parents, j'aide mon père à jardiner.\nDialogue 8 — Cliente : Cette robe existe en bleu ? Vendeur : Oui, mais seulement en taille trente-huit, je vais vérifier.\nDialogue 9 — Lui : J'ai mal à la tête depuis ce matin. Elle : Tu devrais prendre un cachet et te reposer.\nDialogue 10 — Elle : On se retrouve à quelle heure devant le cinéma ? Lui : Vingt heures, comme ça on aura le temps d'acheter les billets.",
+   "question_text": "Dialogue 8 : Que dit le vendeur sur la robe ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle est trop chère"
+    },
+    {
+     "id": "b",
+     "text": "Elle n'existe pas"
+    },
+    {
+     "id": "c",
+     "text": "Elle est en promotion"
+    },
+    {
+     "id": "d",
+     "text": "Elle existe en bleu seulement en taille trente-huit"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le vendeur va vérifier le stock pour confirmer la disponibilité.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Lui : Tu as vu l'heure ? Il est déjà huit heures ! Elle : Oh non, je vais rater mon bus. Je pars tout de suite.\nDialogue 7 — Elle : Qu'est-ce que tu fais ce week-end ? Lui : Je vais à la campagne chez mes parents, j'aide mon père à jardiner.\nDialogue 8 — Cliente : Cette robe existe en bleu ? Vendeur : Oui, mais seulement en taille trente-huit, je vais vérifier.\nDialogue 9 — Lui : J'ai mal à la tête depuis ce matin. Elle : Tu devrais prendre un cachet et te reposer.\nDialogue 10 — Elle : On se retrouve à quelle heure devant le cinéma ? Lui : Vingt heures, comme ça on aura le temps d'acheter les billets.",
+   "question_text": "Dialogue 9 : Quel conseil la femme donne-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Prendre un cachet et se reposer"
+    },
+    {
+     "id": "b",
+     "text": "Aller chez le médecin"
+    },
+    {
+     "id": "c",
+     "text": "Boire du café"
+    },
+    {
+     "id": "d",
+     "text": "Travailler plus"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'homme a mal à la tête depuis ce matin.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Lui : Tu as vu l'heure ? Il est déjà huit heures ! Elle : Oh non, je vais rater mon bus. Je pars tout de suite.\nDialogue 7 — Elle : Qu'est-ce que tu fais ce week-end ? Lui : Je vais à la campagne chez mes parents, j'aide mon père à jardiner.\nDialogue 8 — Cliente : Cette robe existe en bleu ? Vendeur : Oui, mais seulement en taille trente-huit, je vais vérifier.\nDialogue 9 — Lui : J'ai mal à la tête depuis ce matin. Elle : Tu devrais prendre un cachet et te reposer.\nDialogue 10 — Elle : On se retrouve à quelle heure devant le cinéma ? Lui : Vingt heures, comme ça on aura le temps d'acheter les billets.",
+   "question_text": "Dialogue 10 : À quelle heure se retrouvent-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À dix-neuf heures"
+    },
+    {
+     "id": "b",
+     "text": "À vingt heures"
+    },
+    {
+     "id": "c",
+     "text": "À vingt et une heures"
+    },
+    {
+     "id": "d",
+     "text": "À dix-huit heures"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ils veulent acheter les billets avant le film.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce de l'aéroport : « Les passagers du vol à destination de Rome sont priés de se présenter à la porte douze pour l'embarquement immédiat. »\nÉchange 12 — Message : « Bonjour, c'est Paul. Je voulais te dire que je ne pourrai pas venir dîner ce soir, j'ai un contretemps. On reporte à demain ? »\nÉchange 13 — Elle : Tu as aimé le spectacle ? Lui : Les acteurs étaient excellents, mais la mise en scène m'a paru un peu confuse.\nÉchange 14 — Client : Je voudrais changer ce pull, il est trop petit. Vendeuse : Pas de problème, avez-vous le ticket de caisse ?\nÉchange 15 — Guide : Ce musée est gratuit le premier dimanche de chaque mois, sauf pendant les vacances scolaires.",
+   "question_text": "Échange 11 : Où doivent se rendre les passagers ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À la sortie"
+    },
+    {
+     "id": "b",
+     "text": "À l'accueil"
+    },
+    {
+     "id": "c",
+     "text": "À la porte douze"
+    },
+    {
+     "id": "d",
+     "text": "Au guichet"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'embarquement est immédiat.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce de l'aéroport : « Les passagers du vol à destination de Rome sont priés de se présenter à la porte douze pour l'embarquement immédiat. »\nÉchange 12 — Message : « Bonjour, c'est Paul. Je voulais te dire que je ne pourrai pas venir dîner ce soir, j'ai un contretemps. On reporte à demain ? »\nÉchange 13 — Elle : Tu as aimé le spectacle ? Lui : Les acteurs étaient excellents, mais la mise en scène m'a paru un peu confuse.\nÉchange 14 — Client : Je voudrais changer ce pull, il est trop petit. Vendeuse : Pas de problème, avez-vous le ticket de caisse ?\nÉchange 15 — Guide : Ce musée est gratuit le premier dimanche de chaque mois, sauf pendant les vacances scolaires.",
+   "question_text": "Échange 12 : Que propose Paul ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "D'aller au restaurant"
+    },
+    {
+     "id": "b",
+     "text": "D'annuler définitivement"
+    },
+    {
+     "id": "c",
+     "text": "De venir plus tôt"
+    },
+    {
+     "id": "d",
+     "text": "De reporter le dîner à demain"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il a un contretemps ce soir.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce de l'aéroport : « Les passagers du vol à destination de Rome sont priés de se présenter à la porte douze pour l'embarquement immédiat. »\nÉchange 12 — Message : « Bonjour, c'est Paul. Je voulais te dire que je ne pourrai pas venir dîner ce soir, j'ai un contretemps. On reporte à demain ? »\nÉchange 13 — Elle : Tu as aimé le spectacle ? Lui : Les acteurs étaient excellents, mais la mise en scène m'a paru un peu confuse.\nÉchange 14 — Client : Je voudrais changer ce pull, il est trop petit. Vendeuse : Pas de problème, avez-vous le ticket de caisse ?\nÉchange 15 — Guide : Ce musée est gratuit le premier dimanche de chaque mois, sauf pendant les vacances scolaires.",
+   "question_text": "Échange 13 : Quel est l'avis de l'homme sur le spectacle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les acteurs étaient excellents mais la mise en scène confuse"
+    },
+    {
+     "id": "b",
+     "text": "Il a tout aimé"
+    },
+    {
+     "id": "c",
+     "text": "Il n'a rien aimé"
+    },
+    {
+     "id": "d",
+     "text": "Il a trouvé le spectacle trop court"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Son jugement est nuancé : il loue les acteurs mais critique la mise en scène.",
+   "topic_tag": "opinion"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce de l'aéroport : « Les passagers du vol à destination de Rome sont priés de se présenter à la porte douze pour l'embarquement immédiat. »\nÉchange 12 — Message : « Bonjour, c'est Paul. Je voulais te dire que je ne pourrai pas venir dîner ce soir, j'ai un contretemps. On reporte à demain ? »\nÉchange 13 — Elle : Tu as aimé le spectacle ? Lui : Les acteurs étaient excellents, mais la mise en scène m'a paru un peu confuse.\nÉchange 14 — Client : Je voudrais changer ce pull, il est trop petit. Vendeuse : Pas de problème, avez-vous le ticket de caisse ?\nÉchange 15 — Guide : Ce musée est gratuit le premier dimanche de chaque mois, sauf pendant les vacances scolaires.",
+   "question_text": "Échange 14 : Que demande la vendeuse ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La carte bancaire"
+    },
+    {
+     "id": "b",
+     "text": "Le ticket de caisse"
+    },
+    {
+     "id": "c",
+     "text": "Une pièce d'identité"
+    },
+    {
+     "id": "d",
+     "text": "Un justificatif"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le client veut changer un pull trop petit.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce de l'aéroport : « Les passagers du vol à destination de Rome sont priés de se présenter à la porte douze pour l'embarquement immédiat. »\nÉchange 12 — Message : « Bonjour, c'est Paul. Je voulais te dire que je ne pourrai pas venir dîner ce soir, j'ai un contretemps. On reporte à demain ? »\nÉchange 13 — Elle : Tu as aimé le spectacle ? Lui : Les acteurs étaient excellents, mais la mise en scène m'a paru un peu confuse.\nÉchange 14 — Client : Je voudrais changer ce pull, il est trop petit. Vendeuse : Pas de problème, avez-vous le ticket de caisse ?\nÉchange 15 — Guide : Ce musée est gratuit le premier dimanche de chaque mois, sauf pendant les vacances scolaires.",
+   "question_text": "Échange 15 : Quand le musée est-il gratuit ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le samedi"
+    },
+    {
+     "id": "b",
+     "text": "Tous les jours"
+    },
+    {
+     "id": "c",
+     "text": "Le premier dimanche du mois, hors vacances scolaires"
+    },
+    {
+     "id": "d",
+     "text": "Chaque soir"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il y a une exception pendant les vacances.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers clients, nous vous informons que le service de livraison à domicile sera suspendu demain en raison d'une grève des transports. Il reprendra normalement jeudi. »\nInterview : Journaliste : Vous êtes apicultrice depuis dix ans. Que s'est-il passé pour les abeilles ? Apicultrice : Leur nombre diminue partout à cause des pesticides, du changement climatique et de maladies. Journaliste : Que peut-on faire ? Apicultrice : Planter des fleurs mellifères sur son balcon ou dans son jardin, éviter les produits chimiques, et acheter du miel local.",
+   "question_text": "Pourquoi la livraison à domicile est-elle suspendue ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À cause d'un manque de livreurs"
+    },
+    {
+     "id": "b",
+     "text": "À cause d'un accident"
+    },
+    {
+     "id": "c",
+     "text": "À cause du mauvais temps"
+    },
+    {
+     "id": "d",
+     "text": "À cause d'une grève des transports"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La livraison reprendra normalement jeudi après la grève.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers clients, nous vous informons que le service de livraison à domicile sera suspendu demain en raison d'une grève des transports. Il reprendra normalement jeudi. »\nInterview : Journaliste : Vous êtes apicultrice depuis dix ans. Que s'est-il passé pour les abeilles ? Apicultrice : Leur nombre diminue partout à cause des pesticides, du changement climatique et de maladies. Journaliste : Que peut-on faire ? Apicultrice : Planter des fleurs mellifères sur son balcon ou dans son jardin, éviter les produits chimiques, et acheter du miel local.",
+   "question_text": "Quand la livraison reprendra-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jeudi"
+    },
+    {
+     "id": "b",
+     "text": "Demain"
+    },
+    {
+     "id": "c",
+     "text": "Vendredi"
+    },
+    {
+     "id": "d",
+     "text": "Lundi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'annonce précise le jour de reprise.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers clients, nous vous informons que le service de livraison à domicile sera suspendu demain en raison d'une grève des transports. Il reprendra normalement jeudi. »\nInterview : Journaliste : Vous êtes apicultrice depuis dix ans. Que s'est-il passé pour les abeilles ? Apicultrice : Leur nombre diminue partout à cause des pesticides, du changement climatique et de maladies. Journaliste : Que peut-on faire ? Apicultrice : Planter des fleurs mellifères sur son balcon ou dans son jardin, éviter les produits chimiques, et acheter du miel local.",
+   "question_text": "Quelles causes la diminution des abeilles a-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seulement les prédateurs"
+    },
+    {
+     "id": "b",
+     "text": "Pesticides, changement climatique et maladies"
+    },
+    {
+     "id": "c",
+     "text": "Le manque d'eau"
+    },
+    {
+     "id": "d",
+     "text": "La pollution sonore"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'apicultrice en cite trois.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers clients, nous vous informons que le service de livraison à domicile sera suspendu demain en raison d'une grève des transports. Il reprendra normalement jeudi. »\nInterview : Journaliste : Vous êtes apicultrice depuis dix ans. Que s'est-il passé pour les abeilles ? Apicultrice : Leur nombre diminue partout à cause des pesticides, du changement climatique et de maladies. Journaliste : Que peut-on faire ? Apicultrice : Planter des fleurs mellifères sur son balcon ou dans son jardin, éviter les produits chimiques, et acheter du miel local.",
+   "question_text": "Que peut-on planter pour aider les abeilles ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des arbres fruitiers"
+    },
+    {
+     "id": "b",
+     "text": "Des légumes"
+    },
+    {
+     "id": "c",
+     "text": "Des fleurs mellifères"
+    },
+    {
+     "id": "d",
+     "text": "Du gazon"
+    }
+   ],
+   "correct": "c",
+   "explanation": "On peut le faire sur un balcon.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers clients, nous vous informons que le service de livraison à domicile sera suspendu demain en raison d'une grève des transports. Il reprendra normalement jeudi. »\nInterview : Journaliste : Vous êtes apicultrice depuis dix ans. Que s'est-il passé pour les abeilles ? Apicultrice : Leur nombre diminue partout à cause des pesticides, du changement climatique et de maladies. Journaliste : Que peut-on faire ? Apicultrice : Planter des fleurs mellifères sur son balcon ou dans son jardin, éviter les produits chimiques, et acheter du miel local.",
+   "question_text": "Quel conseil concernant le miel est donné ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Acheter du miel importé"
+    },
+    {
+     "id": "b",
+     "text": "Éviter le miel"
+    },
+    {
+     "id": "c",
+     "text": "Fabriquer son miel"
+    },
+    {
+     "id": "d",
+     "text": "Acheter du miel local"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'apicultrice recommande aussi d'éviter les produits chimiques.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une psychologue sur le sommeil (B2)",
+   "passage": "Journaliste : Pourquoi le sommeil est-il si important ?\nPsychologue : Pendant le sommeil, le cerveau consolide les souvenirs, régule les émotions et élimine des déchets. Un manque de sommeil chronique affecte la concentration, l'humeur et la santé.\nJournaliste : Combien d'heures faut-il dormir ?\nPsychologue : Les adultes ont généralement besoin de sept à neuf heures, mais cela varie d'une personne à l'autre. Ce qui compte, c'est de se sentir reposé le matin.\nJournaliste : Quelles sont les erreurs les plus fréquentes ?\nPsychologue : Utiliser les écrans tard le soir, car la lumière bleue retarde l'endormissement, boire du café l'après-midi, et avoir des horaires irréguliers.\nJournaliste : Que conseillez-vous à quelqu'un qui dort mal ?\nPsychologue : D'abord, garder des horaires réguliers, même le week-end. Ensuite, créer un environnement calme, sombre et frais dans la chambre. Si les difficultés durent plus de trois semaines, il vaut mieux consulter.\nJournaliste : Les siestes sont-elles utiles ?\nPsychologue : Oui, une sieste courte de vingt minutes peut redonner de l'énergie, à condition de ne pas la faire trop tard.",
+   "question_text": "Quel rôle le sommeil joue-t-il pour le cerveau ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il consolide les souvenirs, régule les émotions et élimine des déchets"
+    },
+    {
+     "id": "b",
+     "text": "Il repose seulement les muscles"
+    },
+    {
+     "id": "c",
+     "text": "Il augmente la faim"
+    },
+    {
+     "id": "d",
+     "text": "Il détruit les souvenirs"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La psychologue détaille plusieurs fonctions.",
+   "topic_tag": "rhetorical_purpose"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une psychologue sur le sommeil (B2)",
+   "passage": "Journaliste : Pourquoi le sommeil est-il si important ?\nPsychologue : Pendant le sommeil, le cerveau consolide les souvenirs, régule les émotions et élimine des déchets. Un manque de sommeil chronique affecte la concentration, l'humeur et la santé.\nJournaliste : Combien d'heures faut-il dormir ?\nPsychologue : Les adultes ont généralement besoin de sept à neuf heures, mais cela varie d'une personne à l'autre. Ce qui compte, c'est de se sentir reposé le matin.\nJournaliste : Quelles sont les erreurs les plus fréquentes ?\nPsychologue : Utiliser les écrans tard le soir, car la lumière bleue retarde l'endormissement, boire du café l'après-midi, et avoir des horaires irréguliers.\nJournaliste : Que conseillez-vous à quelqu'un qui dort mal ?\nPsychologue : D'abord, garder des horaires réguliers, même le week-end. Ensuite, créer un environnement calme, sombre et frais dans la chambre. Si les difficultés durent plus de trois semaines, il vaut mieux consulter.\nJournaliste : Les siestes sont-elles utiles ?\nPsychologue : Oui, une sieste courte de vingt minutes peut redonner de l'énergie, à condition de ne pas la faire trop tard.",
+   "question_text": "Combien d'heures de sommeil faut-il aux adultes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De trois à cinq heures"
+    },
+    {
+     "id": "b",
+     "text": "De sept à neuf heures environ"
+    },
+    {
+     "id": "c",
+     "text": "De dix à douze heures"
+    },
+    {
+     "id": "d",
+     "text": "Deux heures"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Cela varie selon les personnes.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une psychologue sur le sommeil (B2)",
+   "passage": "Journaliste : Pourquoi le sommeil est-il si important ?\nPsychologue : Pendant le sommeil, le cerveau consolide les souvenirs, régule les émotions et élimine des déchets. Un manque de sommeil chronique affecte la concentration, l'humeur et la santé.\nJournaliste : Combien d'heures faut-il dormir ?\nPsychologue : Les adultes ont généralement besoin de sept à neuf heures, mais cela varie d'une personne à l'autre. Ce qui compte, c'est de se sentir reposé le matin.\nJournaliste : Quelles sont les erreurs les plus fréquentes ?\nPsychologue : Utiliser les écrans tard le soir, car la lumière bleue retarde l'endormissement, boire du café l'après-midi, et avoir des horaires irréguliers.\nJournaliste : Que conseillez-vous à quelqu'un qui dort mal ?\nPsychologue : D'abord, garder des horaires réguliers, même le week-end. Ensuite, créer un environnement calme, sombre et frais dans la chambre. Si les difficultés durent plus de trois semaines, il vaut mieux consulter.\nJournaliste : Les siestes sont-elles utiles ?\nPsychologue : Oui, une sieste courte de vingt minutes peut redonner de l'énergie, à condition de ne pas la faire trop tard.",
+   "question_text": "Quelle erreur fréquente est citée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Marcher le soir"
+    },
+    {
+     "id": "b",
+     "text": "Dormir trop tôt"
+    },
+    {
+     "id": "c",
+     "text": "Utiliser les écrans tard le soir"
+    },
+    {
+     "id": "d",
+     "text": "Lire le soir"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La lumière bleue retarde l'endormissement.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une psychologue sur le sommeil (B2)",
+   "passage": "Journaliste : Pourquoi le sommeil est-il si important ?\nPsychologue : Pendant le sommeil, le cerveau consolide les souvenirs, régule les émotions et élimine des déchets. Un manque de sommeil chronique affecte la concentration, l'humeur et la santé.\nJournaliste : Combien d'heures faut-il dormir ?\nPsychologue : Les adultes ont généralement besoin de sept à neuf heures, mais cela varie d'une personne à l'autre. Ce qui compte, c'est de se sentir reposé le matin.\nJournaliste : Quelles sont les erreurs les plus fréquentes ?\nPsychologue : Utiliser les écrans tard le soir, car la lumière bleue retarde l'endormissement, boire du café l'après-midi, et avoir des horaires irréguliers.\nJournaliste : Que conseillez-vous à quelqu'un qui dort mal ?\nPsychologue : D'abord, garder des horaires réguliers, même le week-end. Ensuite, créer un environnement calme, sombre et frais dans la chambre. Si les difficultés durent plus de trois semaines, il vaut mieux consulter.\nJournaliste : Les siestes sont-elles utiles ?\nPsychologue : Oui, une sieste courte de vingt minutes peut redonner de l'énergie, à condition de ne pas la faire trop tard.",
+   "question_text": "Que faut-il faire si les difficultés durent plus de trois semaines ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Faire du sport"
+    },
+    {
+     "id": "b",
+     "text": "Prendre des vacances"
+    },
+    {
+     "id": "c",
+     "text": "Changer de lit"
+    },
+    {
+     "id": "d",
+     "text": "Consulter un professionnel"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La psychologue le recommande.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une psychologue sur le sommeil (B2)",
+   "passage": "Journaliste : Pourquoi le sommeil est-il si important ?\nPsychologue : Pendant le sommeil, le cerveau consolide les souvenirs, régule les émotions et élimine des déchets. Un manque de sommeil chronique affecte la concentration, l'humeur et la santé.\nJournaliste : Combien d'heures faut-il dormir ?\nPsychologue : Les adultes ont généralement besoin de sept à neuf heures, mais cela varie d'une personne à l'autre. Ce qui compte, c'est de se sentir reposé le matin.\nJournaliste : Quelles sont les erreurs les plus fréquentes ?\nPsychologue : Utiliser les écrans tard le soir, car la lumière bleue retarde l'endormissement, boire du café l'après-midi, et avoir des horaires irréguliers.\nJournaliste : Que conseillez-vous à quelqu'un qui dort mal ?\nPsychologue : D'abord, garder des horaires réguliers, même le week-end. Ensuite, créer un environnement calme, sombre et frais dans la chambre. Si les difficultés durent plus de trois semaines, il vaut mieux consulter.\nJournaliste : Les siestes sont-elles utiles ?\nPsychologue : Oui, une sieste courte de vingt minutes peut redonner de l'énergie, à condition de ne pas la faire trop tard.",
+   "question_text": "Quelle est la durée conseillée d'une sieste ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vingt minutes"
+    },
+    {
+     "id": "b",
+     "text": "Deux heures"
+    },
+    {
+     "id": "c",
+     "text": "Une heure"
+    },
+    {
+     "id": "d",
+     "text": "Cinq minutes"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il ne faut pas la faire trop tard.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur les océans (C1)",
+   "passage": "Conférencier : Les océans couvrent plus de soixante-dix pour cent de la planète et jouent un rôle fondamental dans la régulation du climat. Ils absorbent près d'un tiers du dioxyde de carbone émis par les activités humaines et plus de quatre-vingt-dix pour cent de la chaleur excédentaire. Mais cette capacité a un coût : l'eau devient plus acide, ce qui fragilise les coraux et les coquillages, et la température monte, perturbant les courants et les écosystèmes. Parallèlement, la surpêche et la pollution plastique aggravent la situation. Pour inverser la tendance, des scientifiques plaident pour la création de vastes zones marines protégées, où toute activité de pêche serait interdite, afin de laisser les populations de poissons se reconstituer. Des expériences menées dans plusieurs régions du monde montrent qu'en quelques années, la biodiversité y augmente de façon spectaculaire et profite même aux zones voisines.",
+   "question_text": "Quelle solution est proposée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pêcher davantage"
+    },
+    {
+     "id": "b",
+     "text": "Créer de vastes zones marines protégées"
+    },
+    {
+     "id": "c",
+     "text": "Construire des digues"
+    },
+    {
+     "id": "d",
+     "text": "Interdire la navigation"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elles permettent aux populations de poissons de se reconstituer.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur les océans (C1)",
+   "passage": "Conférencier : Les océans couvrent plus de soixante-dix pour cent de la planète et jouent un rôle fondamental dans la régulation du climat. Ils absorbent près d'un tiers du dioxyde de carbone émis par les activités humaines et plus de quatre-vingt-dix pour cent de la chaleur excédentaire. Mais cette capacité a un coût : l'eau devient plus acide, ce qui fragilise les coraux et les coquillages, et la température monte, perturbant les courants et les écosystèmes. Parallèlement, la surpêche et la pollution plastique aggravent la situation. Pour inverser la tendance, des scientifiques plaident pour la création de vastes zones marines protégées, où toute activité de pêche serait interdite, afin de laisser les populations de poissons se reconstituer. Des expériences menées dans plusieurs régions du monde montrent qu'en quelques années, la biodiversité y augmente de façon spectaculaire et profite même aux zones voisines.",
+   "question_text": "Quelle part du dioxyde de carbone les océans absorbent-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un dixième"
+    },
+    {
+     "id": "b",
+     "text": "La moitié"
+    },
+    {
+     "id": "c",
+     "text": "Près d'un tiers"
+    },
+    {
+     "id": "d",
+     "text": "Les trois quarts"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ils absorbent aussi la chaleur excédentaire.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur les océans (C1)",
+   "passage": "Conférencier : Les océans couvrent plus de soixante-dix pour cent de la planète et jouent un rôle fondamental dans la régulation du climat. Ils absorbent près d'un tiers du dioxyde de carbone émis par les activités humaines et plus de quatre-vingt-dix pour cent de la chaleur excédentaire. Mais cette capacité a un coût : l'eau devient plus acide, ce qui fragilise les coraux et les coquillages, et la température monte, perturbant les courants et les écosystèmes. Parallèlement, la surpêche et la pollution plastique aggravent la situation. Pour inverser la tendance, des scientifiques plaident pour la création de vastes zones marines protégées, où toute activité de pêche serait interdite, afin de laisser les populations de poissons se reconstituer. Des expériences menées dans plusieurs régions du monde montrent qu'en quelques années, la biodiversité y augmente de façon spectaculaire et profite même aux zones voisines.",
+   "question_text": "Quelles conséquences l'acidification a-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle réduit les vagues"
+    },
+    {
+     "id": "b",
+     "text": "Elle augmente les poissons"
+    },
+    {
+     "id": "c",
+     "text": "Elle refroidit l'eau"
+    },
+    {
+     "id": "d",
+     "text": "Elle fragilise les coraux et les coquillages"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le conférencier cite aussi la hausse de température.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur les océans (C1)",
+   "passage": "Conférencier : Les océans couvrent plus de soixante-dix pour cent de la planète et jouent un rôle fondamental dans la régulation du climat. Ils absorbent près d'un tiers du dioxyde de carbone émis par les activités humaines et plus de quatre-vingt-dix pour cent de la chaleur excédentaire. Mais cette capacité a un coût : l'eau devient plus acide, ce qui fragilise les coraux et les coquillages, et la température monte, perturbant les courants et les écosystèmes. Parallèlement, la surpêche et la pollution plastique aggravent la situation. Pour inverser la tendance, des scientifiques plaident pour la création de vastes zones marines protégées, où toute activité de pêche serait interdite, afin de laisser les populations de poissons se reconstituer. Des expériences menées dans plusieurs régions du monde montrent qu'en quelques années, la biodiversité y augmente de façon spectaculaire et profite même aux zones voisines.",
+   "question_text": "Que montrent les expériences dans les zones protégées ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La biodiversité augmente et profite aux zones voisines"
+    },
+    {
+     "id": "b",
+     "text": "Rien ne change"
+    },
+    {
+     "id": "c",
+     "text": "La pêche diminue"
+    },
+    {
+     "id": "d",
+     "text": "Les coraux disparaissent"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Les résultats arrivent en quelques années.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Hier, nous ___ au restaurant avec des amis.",
+   "options": [
+    {
+     "id": "a",
+     "text": "avons dîné"
+    },
+    {
+     "id": "b",
+     "text": "dînons"
+    },
+    {
+     "id": "c",
+     "text": "dînerons"
+    },
+    {
+     "id": "d",
+     "text": "dînerions"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Hier » appelle un temps du passé, ici le passé composé.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 60,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il faut que tu ___ la vérité.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dis"
+    },
+    {
+     "id": "b",
+     "text": "dises"
+    },
+    {
+     "id": "c",
+     "text": "diras"
+    },
+    {
+     "id": "d",
+     "text": "dirais"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Il faut que » est suivi du subjonctif présent.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 61,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "La femme ___ je t'ai parlé est médecin.",
+   "options": [
+    {
+     "id": "a",
+     "text": "qui"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "c",
+   "explanation": "On dit « parler de quelqu'un ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 62,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "S'il ___ beau demain, nous irons à la plage.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ferions"
+    },
+    {
+     "id": "b",
+     "text": "fera"
+    },
+    {
+     "id": "c",
+     "text": "ferait"
+    },
+    {
+     "id": "d",
+     "text": "fait"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Après « si » on emploie le présent, pas le futur.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 63,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle préfère le thé ___ le café.",
+   "options": [
+    {
+     "id": "a",
+     "text": "au"
+    },
+    {
+     "id": "b",
+     "text": "du"
+    },
+    {
+     "id": "c",
+     "text": "le"
+    },
+    {
+     "id": "d",
+     "text": "au-dessus"
+    }
+   ],
+   "correct": "a",
+   "explanation": "On dit « préférer X à Y ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 64,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Nous sommes rentrés ___ minuit.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dans"
+    },
+    {
+     "id": "b",
+     "text": "vers"
+    },
+    {
+     "id": "c",
+     "text": "chez"
+    },
+    {
+     "id": "d",
+     "text": "sous"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Vers minuit » indique une heure approximative.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 65,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il m'a dit qu'il ___ la veille.",
+   "options": [
+    {
+     "id": "a",
+     "text": "viendra"
+    },
+    {
+     "id": "b",
+     "text": "est venu"
+    },
+    {
+     "id": "c",
+     "text": "était venu"
+    },
+    {
+     "id": "d",
+     "text": "vienne"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Au discours indirect, le passé composé devient plus-que-parfait.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 66,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Les enfants ___ je garde sont adorables.",
+   "options": [
+    {
+     "id": "a",
+     "text": "où"
+    },
+    {
+     "id": "b",
+     "text": "qui"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "que"
+    }
+   ],
+   "correct": "d",
+   "explanation": "« Que » reprend le complément d'objet direct « les enfants ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 67,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "J'ai peur qu'il ___ en retard.",
+   "options": [
+    {
+     "id": "a",
+     "text": "soit"
+    },
+    {
+     "id": "b",
+     "text": "est"
+    },
+    {
+     "id": "c",
+     "text": "sera"
+    },
+    {
+     "id": "d",
+     "text": "serait"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Avoir peur que » exige le subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 68,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle parle ___ vite que je ne comprends rien.",
+   "options": [
+    {
+     "id": "a",
+     "text": "autant"
+    },
+    {
+     "id": "b",
+     "text": "si"
+    },
+    {
+     "id": "c",
+     "text": "tant"
+    },
+    {
+     "id": "d",
+     "text": "aussi"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Si ... que » exprime la conséquence avec un adverbe.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 69,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je n'ai ___ vu cette personne.",
+   "options": [
+    {
+     "id": "a",
+     "text": "aucun"
+    },
+    {
+     "id": "b",
+     "text": "toujours"
+    },
+    {
+     "id": "c",
+     "text": "jamais"
+    },
+    {
+     "id": "d",
+     "text": "rien"
+    }
+   ],
+   "correct": "c",
+   "explanation": "« Ne ... jamais » est une négation.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 70,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "C'est l'homme ___ nous avons rencontré hier.",
+   "options": [
+    {
+     "id": "a",
+     "text": "où"
+    },
+    {
+     "id": "b",
+     "text": "qui"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "que"
+    }
+   ],
+   "correct": "d",
+   "explanation": "« Que » reprend le complément d'objet direct.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 71,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Quoiqu'il ___ fatigué, il a continué à travailler.",
+   "options": [
+    {
+     "id": "a",
+     "text": "soit"
+    },
+    {
+     "id": "b",
+     "text": "est"
+    },
+    {
+     "id": "c",
+     "text": "était"
+    },
+    {
+     "id": "d",
+     "text": "sera"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Quoique » exige le subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 72,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Dès qu'elle ___ arrivée, elle a téléphoné.",
+   "options": [
+    {
+     "id": "a",
+     "text": "soit"
+    },
+    {
+     "id": "b",
+     "text": "est"
+    },
+    {
+     "id": "c",
+     "text": "serait"
+    },
+    {
+     "id": "d",
+     "text": "sera"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Dès que » s'emploie avec l'indicatif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 73,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il se demande ___ il doit faire.",
+   "options": [
+    {
+     "id": "a",
+     "text": "que"
+    },
+    {
+     "id": "b",
+     "text": "ce qui"
+    },
+    {
+     "id": "c",
+     "text": "ce qu'"
+    },
+    {
+     "id": "d",
+     "text": "quoi"
+    }
+   ],
+   "correct": "c",
+   "explanation": "« Ce que » introduit une interrogation indirecte.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 74,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Les élèves, ___ sont en retard, doivent attendre.",
+   "options": [
+    {
+     "id": "a",
+     "text": "où"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "qui"
+    }
+   ],
+   "correct": "d",
+   "explanation": "« Qui » est sujet du verbe « sont ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 75,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle travaille ici ___ cinq ans.",
+   "options": [
+    {
+     "id": "a",
+     "text": "depuis"
+    },
+    {
+     "id": "b",
+     "text": "il y a"
+    },
+    {
+     "id": "c",
+     "text": "pendant que"
+    },
+    {
+     "id": "d",
+     "text": "dans"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Depuis » marque le point de départ d'une durée.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 76,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il est difficile de ___ sans effort.",
+   "options": [
+    {
+     "id": "a",
+     "text": "réussi"
+    },
+    {
+     "id": "b",
+     "text": "réussir"
+    },
+    {
+     "id": "c",
+     "text": "réussissant"
+    },
+    {
+     "id": "d",
+     "text": "réussirai"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Après « de », on emploie l'infinitif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 1. Vous avez perdu votre parapluie dans un restaurant. Vous écrivez un courriel au restaurant pour décrire l'objet, dire quand vous l'avez perdu et demander comment le récupérer. (60 mots minimum)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Respecter la consigne et le registre formel",
+     "Décrire l'objet perdu avec précision",
+     "Indiquer le moment de la perte",
+     "Demander une solution pour le récupérer"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Madame, Monsieur,\n\nJ'ai dîné dans votre restaurant samedi dernier vers vingt heures, à la table près de la fenêtre. En partant, j'ai oublié mon parapluie : il est noir, avec un manche en bois et une initiale gravée, un L.\n\nPourriez-vous vérifier si vous l'avez retrouvé ? Si c'est le cas, je peux passer le récupérer cette semaine, à l'heure qui vous convient.\n\nJe vous remercie par avance de votre aide.\n\nCordialement,\nLaurent Martin",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 2. Vous participez à un forum sur internet consacré aux voyages. Vous racontez votre meilleur souvenir de voyage et vous expliquez pourquoi il restera important pour vous. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 20,
+    "rubric": [
+     "Respecter la consigne (message de forum)",
+     "Raconter le souvenir avec des détails",
+     "Expliquer son importance personnelle",
+     "Utiliser les temps du passé et des connecteurs variés"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Mon plus beau voyage\n\nMon meilleur souvenir de voyage remonte à l'été dernier, quand j'ai passé une semaine en Corse avec ma sœur. Nous avions loué une petite voiture et nous avons pris les routes de montagne, sans programme précis. Un soir, nous avons découvert par hasard une plage presque déserte où nous avons dîné en regardant le coucher du soleil.\n\nCe moment restera gravé dans ma mémoire parce que nous n'avions pas passé autant de temps ensemble depuis des années. Entre le travail et les enfants, nous avions toujours trop peu d'occasions de nous parler tranquillement.\n\nCe voyage m'a appris qu'il n'est pas nécessaire d'aller très loin pour vivre une belle aventure : il suffit de prendre le temps. Et vous, quel est votre plus beau souvenir ?",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 79,
+   "category": "writing",
+   "group": "w79",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 3. Document 1 : « Il faut interdire les téléphones portables à l'école. » Document 2 : « Les téléphones portables sont un outil pédagogique utile pour les élèves. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Présenter correctement les deux points de vue",
+     "Donner une opinion personnelle argumentée",
+     "Structurer le texte avec une introduction, un développement et une conclusion",
+     "Utiliser des connecteurs logiques et un lexique varié"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Les téléphones portables à l'école\n\nLes deux documents s'opposent sur la place du téléphone portable à l'école. Le premier demande son interdiction pour limiter les distractions, les conflits et la dépendance aux écrans. Le second y voit au contraire un outil pédagogique, qui permet de faire des recherches, de se documenter et d'apprendre de façon plus interactive.\n\nPour ma part, je pense qu'une position intermédiaire est préférable. Pendant les cours, le téléphone devrait rester rangé, sauf lorsque l'enseignant l'utilise dans un but précis, par exemple pour une recherche en classe. En revanche, pendant les pauses, les élèves devraient pouvoir s'en servir librement.\n\nAinsi, on garderait les avantages de cet outil tout en protégeant la concentration des élèves. L'essentiel est d'apprendre aux jeunes à l'utiliser de manière responsable.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

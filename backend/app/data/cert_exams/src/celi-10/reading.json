@@ -1,0 +1,392 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Uscita di emergenza. Non ostruire il passaggio. »\nTesto 2 — Messaggio: « Ciao Sara, la cena di stasera è alle nove da Pino. Porto io il vino, tu porta il dolce. Ci vediamo lì! Luca »\nTesto 3 — Annuncio: « Cercasi cameriere per ristorante in centro. Orario serale, dalle 18 alle 24. Telefonare al numero 333 1234567. »\nTesto 4 — Avviso: « Gli uffici comunali restano chiusi giovedì per la festa del patrono. Riapriranno venerdì alle 8. »\nTesto 5 — E-mail: « Caro Marco, ti confermo che il corso di cucina comincia il 5 ottobre. Porta un grembiule e un coltello da cucina. »",
+   "qs": [
+    {
+     "q": "Testo 1: Che cosa non bisogna fare?",
+     "o": [
+      "Bloccare il passaggio",
+      "Usare l'uscita",
+      "Aprire la porta",
+      "Spegnere la luce"
+     ],
+     "c": "a",
+     "e": "Il cartello riguarda l'uscita di emergenza.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 2: Che cosa deve portare Sara?",
+     "o": [
+      "Il dolce",
+      "Il vino",
+      "Il pane",
+      "Un regalo"
+     ],
+     "c": "a",
+     "e": "Luca porta il vino alla cena delle nove.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 3: Quando si lavora nel ristorante?",
+     "o": [
+      "La sera dalle 18 alle 24",
+      "La mattina",
+      "Il pomeriggio",
+      "Tutto il giorno"
+     ],
+     "c": "a",
+     "e": "Il ristorante cerca un cameriere in centro.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 4: Quando riaprono gli uffici comunali?",
+     "o": [
+      "Venerdì alle 8",
+      "Giovedì mattina",
+      "Lunedì",
+      "Sabato"
+     ],
+     "c": "a",
+     "e": "Giovedì sono chiusi per la festa del patrono.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 5: Che cosa deve portare Marco?",
+     "o": [
+      "Un grembiule e un coltello da cucina",
+      "Un libro",
+      "Una pentola",
+      "Una ricetta"
+     ],
+     "c": "a",
+     "e": "Il corso di cucina comincia il cinque ottobre.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "A2 — Lettura: Il caffè italiano",
+   "passage": "Per gli italiani il caffè non è solo una bevanda, ma un vero rito quotidiano. Quasi tutti ne bevono almeno uno al giorno, di solito al bar, in piedi davanti al bancone. Un caffè costa poco e si beve in pochi minuti, ma il momento è importante: serve per incontrare gli amici, salutare il barista e cominciare bene la giornata.\nEsistono molti tipi di caffè. Il più comune è l'espresso, piccolo e forte. Chi lo preferisce più lungo ordina un caffè lungo; chi vuole un po' di latte sceglie il caffè macchiato; al mattino molti prendono il cappuccino, che però, secondo la tradizione, non si ordina dopo i pasti. A casa, invece, si usa spesso la moka, una piccola caffettiera che si mette sul fuoco e che è presente in quasi tutte le cucine.\nNegli ultimi anni sono nati anche molti nuovi locali dove il caffè si beve seduti, con calma, spesso con un computer. Alcuni esperti ricordano però che bere troppo caffè può dare problemi di sonno. Per questo consigliano di non superare le tre o quattro tazzine al giorno.",
+   "qs": [
+    {
+     "q": "Di che cosa parla il testo?",
+     "o": [
+      "Dell'importanza del caffè per gli italiani",
+      "Della storia del tè",
+      "Dei bar americani",
+      "Della cucina del Sud"
+     ],
+     "c": "a",
+     "e": "Il testo descrive abitudini e tipi di caffè.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Dove si beve di solito il caffè?",
+     "o": [
+      "Al bar, in piedi davanti al bancone",
+      "In ufficio",
+      "In treno",
+      "In auto"
+     ],
+     "c": "a",
+     "e": "Il testo lo dice nel primo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché è importante il momento del caffè?",
+     "o": [
+      "Serve a incontrare gli amici e cominciare bene la giornata",
+      "Costa molto",
+      "Dura un'ora",
+      "Si fa da soli"
+     ],
+     "c": "a",
+     "e": "Il caffè è un rito quotidiano.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cos'è l'espresso?",
+     "o": [
+      "Un caffè piccolo e forte",
+      "Un caffè con latte",
+      "Un caffè lungo",
+      "Un caffè freddo"
+     ],
+     "c": "a",
+     "e": "Il testo lo definisce come il più comune.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa aggiunge il caffè macchiato?",
+     "o": [
+      "Un po' di latte",
+      "Zucchero",
+      "Panna",
+      "Cioccolato"
+     ],
+     "c": "a",
+     "e": "Il testo cita il latte nel secondo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quando non si ordina il cappuccino, secondo la tradizione?",
+     "o": [
+      "Dopo i pasti",
+      "Al mattino",
+      "A colazione",
+      "Con i dolci"
+     ],
+     "c": "a",
+     "e": "Lo dice il secondo paragrafo.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cos'è la moka?",
+     "o": [
+      "Una caffettiera che si mette sul fuoco",
+      "Una macchina del bar",
+      "Una tazza",
+      "Un tipo di caffè"
+     ],
+     "c": "a",
+     "e": "Il testo dice che è presente in quasi ogni cucina.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa è cambiato negli ultimi anni?",
+     "o": [
+      "Sono nati locali dove si beve il caffè seduti",
+      "I bar sono chiusi",
+      "Il caffè è finito",
+      "Nessuno beve caffè"
+     ],
+     "c": "a",
+     "e": "Sono spesso locali dove si lavora con il computer.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché gli esperti consigliano di non bere troppo caffè?",
+     "o": [
+      "Può dare problemi di sonno",
+      "Fa ingrassare",
+      "Costa troppo",
+      "Fa male ai denti"
+     ],
+     "c": "a",
+     "e": "Consigliano tre o quattro tazzine al massimo.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è il tono del testo?",
+     "o": [
+      "Informativo e simpatico",
+      "Molto critico",
+      "Triste",
+      "Drammatico"
+     ],
+     "c": "a",
+     "e": "Il testo descrive una tradizione con leggerezza.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto un colloquio di lavoro in un'agenzia di viaggi. Mi sono (1) ___ molto presto perché volevo arrivare in anticipo. Appena sono entrato, la direttrice mi ha (2) ___ di sedermi e mi ha fatto molte domande. Mi ha chiesto dove (3) ___ lavorato prima e perché volevo cambiare lavoro. Io le ho (4) ___ che cerco un'esperienza più creativa. Lei mi ha detto che (5) ___ un candidato che parli bene inglese e spagnolo. Se (6) ___ il posto, comincerei già il mese prossimo. La direttrice mi ha (7) ___ che mi farà sapere entro lunedì. Mentre uscivo, ho (8) ___ un altro candidato che aspettava il suo turno. Spero tanto che mi (9) ___, perché questo lavoro è davvero quello che (10) ___!",
+   "qs": [
+    {
+     "q": "Spazio 1",
+     "o": [
+      "svegliato",
+      "svegliare",
+      "svegliando",
+      "svegli"
+     ],
+     "c": "a",
+     "e": "Il riflessivo usa essere e il participio passato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 2",
+     "o": [
+      "invitato",
+      "invitare",
+      "invitando",
+      "invita"
+     ],
+     "c": "a",
+     "e": "Con ha serve il participio passato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 3",
+     "o": [
+      "avevo",
+      "ho stato",
+      "avrò",
+      "avessi"
+     ],
+     "c": "a",
+     "e": "Nel discorso indiretto si usa l'imperfetto.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 4",
+     "o": [
+      "risposto",
+      "rispondere",
+      "rispondendo",
+      "rispondo"
+     ],
+     "c": "a",
+     "e": "Con ho serve il participio passato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 5",
+     "o": [
+      "cercava",
+      "cerca stato",
+      "cercherà",
+      "cercasse"
+     ],
+     "c": "a",
+     "e": "Si riferisce un'affermazione al passato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 6",
+     "o": [
+      "ottenessi",
+      "ottengo",
+      "otterrei",
+      "ottenessi stato"
+     ],
+     "c": "a",
+     "e": "Nel periodo ipotetico si usa il congiuntivo imperfetto.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 7",
+     "o": [
+      "assicurato",
+      "assicurare",
+      "assicurando",
+      "assicura"
+     ],
+     "c": "a",
+     "e": "Con ha serve il participio.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 8",
+     "o": [
+      "incontrato",
+      "incontrare",
+      "incontrando",
+      "incontra"
+     ],
+     "c": "a",
+     "e": "Si racconta un'azione appena accaduta.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 9",
+     "o": [
+      "richiamino",
+      "richiamano",
+      "richiameranno",
+      "richiamavano"
+     ],
+     "c": "a",
+     "e": "Dopo spero che si usa il congiuntivo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 10",
+     "o": [
+      "cercavo",
+      "cerco stato",
+      "cercherò",
+      "cercassi"
+     ],
+     "c": "a",
+     "e": "Si descrive un desiderio durato nel tempo.",
+     "t": "sentence_completion"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "A4 — Lettura: Una e-mail di lavoro",
+   "passage": "Oggetto: Cambio di sede\nGentili collaboratori,\nvi informo che dal primo ottobre il nostro ufficio si trasferirà nella nuova sede di via Dante, a dieci minuti a piedi dalla stazione. Il trasloco avverrà durante il fine settimana del 28 e 29 settembre, quindi lunedì 30 l'ufficio resterà chiuso. Ognuno dovrà preparare i propri oggetti personali in una scatola e scrivere il nome sopra. La nuova sede ha una mensa e un parcheggio per le biciclette. Per qualsiasi domanda potete contattare la signora Elena in segreteria.\nCordiali saluti,\nLa direzione",
+   "qs": [
+    {
+     "q": "Qual è lo scopo dell'e-mail?",
+     "o": [
+      "Comunicare il trasferimento dell'ufficio",
+      "Annunciare una festa",
+      "Chiedere un incontro",
+      "Cercare personale"
+     ],
+     "c": "a",
+     "e": "Il testo parla di una nuova sede in via Dante.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Da quando si trasferisce l'ufficio?",
+     "o": [
+      "Dal primo ottobre",
+      "Dal 28 settembre",
+      "Dal 30 settembre",
+      "Dal 15 ottobre"
+     ],
+     "c": "a",
+     "e": "Il trasloco è nel fine settimana precedente.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando resterà chiuso l'ufficio?",
+     "o": [
+      "Lunedì 30",
+      "Sabato 28",
+      "Venerdì 27",
+      "Martedì 1"
+     ],
+     "c": "a",
+     "e": "Il trasloco è nel fine settimana.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa deve fare ognuno?",
+     "o": [
+      "Mettere gli oggetti personali in una scatola con il nome",
+      "Portare i mobili",
+      "Pulire l'ufficio",
+      "Cercare un parcheggio"
+     ],
+     "c": "a",
+     "e": "Lo chiede la direzione ai collaboratori.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa c'è nella nuova sede?",
+     "o": [
+      "Una mensa e un parcheggio per le biciclette",
+      "Una palestra",
+      "Una piscina",
+      "Un asilo"
+     ],
+     "c": "a",
+     "e": "La sede è vicina alla stazione.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

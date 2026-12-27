@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Prova 1. Hai ricevuto un regalo da una zia che vive in Italia. Scrivile un'e-mail: ringraziala, di' che cosa pensi del regalo e raccontale che cosa fai di bello in questo periodo. (almeno 60 parole)",
+   "data": null,
+   "min_words": 60,
+   "minutes": 15,
+   "rubric": [
+    "Rispettare la consegna (ringraziamento, opinione, notizie)",
+    "Usare un registro adatto a un familiare",
+    "Scrivere frasi semplici e corrette",
+    "Concludere con saluti"
+   ],
+   "model": "Cara zia Maria,\n\ngrazie mille per il bellissimo regalo! La sciarpa è morbidissima e il colore mi piace tantissimo: la userò subito perché qui comincia a fare freddo.\n\nIn questo periodo sto bene. Lavoro molto, ma nel fine settimana vado spesso a camminare con i miei amici. Sto anche studiando italiano ogni giorno, così quando verrò a trovarti potremo parlare meglio.\n\nTi mando un grande abbraccio e spero di vederti presto!\n\nCon affetto,\nYusuf"
+  },
+  {
+   "prompt": "Prova 2. Scrivi un testo di circa 100 parole sul tema: «Un viaggio che vorrei fare». Racconta dove vorresti andare, con chi, che cosa vorresti vedere e perché. (almeno 100 parole)",
+   "data": null,
+   "min_words": 100,
+   "minutes": 30,
+   "rubric": [
+    "Descrivere la meta e i motivi della scelta",
+    "Usare il condizionale per esprimere desideri",
+    "Indicare attività e compagni di viaggio",
+    "Usare connettivi e un testo ben organizzato"
+   ],
+   "model": "Il viaggio dei miei sogni\n\nIl viaggio che mi piacerebbe fare è un giro dell'Italia in treno. Vorrei partire da Torino, attraversare la Toscana, arrivare a Roma e poi scendere fino alla Sicilia. Mi piacerebbe viaggiare con la mia migliore amica, perché ama l'arte e la buona cucina come me.\n\nDurante il viaggio vorremmo visitare i musei, assaggiare i piatti tipici di ogni regione e fare qualche passeggiata in campagna e sul mare. Resteremmo in ogni città due o tre giorni, per avere il tempo di conoscerla bene.\n\nDesidero fare questo viaggio perché studio l'italiano da molti anni e vorrei vedere con i miei occhi i luoghi di cui ho letto. Sono sicura che sarebbe un'esperienza indimenticabile."
+  }
+ ]
+}

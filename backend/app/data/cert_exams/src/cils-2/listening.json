@@ -1,0 +1,313 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Prova 1 — Intervista a una ricercatrice",
+   "passage": "Intervistatore: Dottoressa Bianchi, di che cosa si occupa il suo laboratorio? Ricercatrice: Studiamo come la plastica si degrada nel mare. Abbiamo scoperto che alcuni batteri riescono a decomporla molto più in fretta del previsto. Intervistatore: Quanto tempo ci mette di solito la plastica a degradarsi? Ricercatrice: Una bottiglia può impiegare anche quattrocento anni. Con i nuovi batteri, il processo potrebbe ridursi a pochi decenni. Intervistatore: È una soluzione definitiva? Ricercatrice: Assolutamente no. È una scoperta promettente, ma il vero problema resta la quantità di plastica che produciamo. Intervistatore: Che cosa possiamo fare noi cittadini? Ricercatrice: Ridurre gli imballaggi, evitare le bottigliette e fare bene la raccolta differenziata. Intervistatore: Quando saranno pronti i primi test su larga scala? Ricercatrice: Se i finanziamenti arrivano, tra circa tre anni.",
+   "qs": [
+    {
+     "q": "Di che cosa si occupa il laboratorio?",
+     "o": [
+      "Della degradazione della plastica in mare",
+      "Dell'energia solare",
+      "Dei rifiuti urbani",
+      "Dei pesci"
+     ],
+     "c": "a",
+     "e": "La ricercatrice lo dice nella prima risposta.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa hanno scoperto?",
+     "o": [
+      "Alcuni batteri decompongono la plastica più in fretta",
+      "Un nuovo materiale",
+      "Un nuovo mare",
+      "Un metodo di pesca"
+     ],
+     "c": "a",
+     "e": "La scoperta riguarda i batteri.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto può impiegare una bottiglia a degradarsi?",
+     "o": [
+      "Circa quattrocento anni",
+      "Dieci anni",
+      "Due secoli",
+      "Cinquanta anni"
+     ],
+     "c": "a",
+     "e": "Con i batteri si ridurrebbe a pochi decenni.",
+     "t": "detail"
+    },
+    {
+     "q": "La scoperta è una soluzione definitiva?",
+     "o": [
+      "No, il problema resta la produzione di plastica",
+      "Sì, risolve tutto",
+      "Sì, ma costa troppo",
+      "Non si sa"
+     ],
+     "c": "a",
+     "e": "La ricercatrice la definisce solo promettente.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa possono fare i cittadini?",
+     "o": [
+      "Ridurre gli imballaggi e fare la raccolta differenziata",
+      "Pagare di più",
+      "Pulire il mare",
+      "Costruire impianti"
+     ],
+     "c": "a",
+     "e": "Sono i consigli indicati dall'esperta.",
+     "t": "detail"
+    },
+    {
+     "q": "Tra quanto saranno pronti i test su larga scala?",
+     "o": [
+      "Circa tre anni",
+      "Un mese",
+      "Dieci anni",
+      "Sei mesi"
+     ],
+     "c": "a",
+     "e": "Dipende dall'arrivo dei finanziamenti.",
+     "t": "detail"
+    },
+    {
+     "q": "Da che cosa dipendono i test?",
+     "o": [
+      "Dai finanziamenti",
+      "Dal meteo",
+      "Dalle leggi",
+      "Dai batteri"
+     ],
+     "c": "a",
+     "e": "Lo dice la ricercatrice nell'ultima risposta.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è l'atteggiamento della ricercatrice?",
+     "o": [
+      "Cauto e realistico",
+      "Troppo ottimista",
+      "Pessimista",
+      "Indifferente"
+     ],
+     "c": "a",
+     "e": "Presenta i limiti della scoperta.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Prova 2 — Un messaggio di un'agenzia viaggi",
+   "passage": "Speaker: Buongiorno, siete in linea con l'agenzia Orizzonti. Gentile cliente, la informiamo che il viaggio in Giappone previsto per il 15 ottobre ha subito alcune modifiche. Il volo da Roma partirà alle 10.40 invece che alle 13.15, con scalo a Dubai di circa due ore. L'arrivo a Tokyo è confermato per le otto del mattino del giorno seguente. Per quanto riguarda l'albergo, a Kyoto sarà sostituito con una struttura della stessa categoria, a pochi minuti dalla stazione. L'escursione al monte Fuji non subirà variazioni, ma ricordiamo che in caso di maltempo potrà essere annullata e rimborsata. Per confermare le nuove condizioni, la preghiamo di richiamarci entro venerdì allo 06 987654, dal lunedì al venerdì dalle nove alle diciotto. Le ricordiamo di portare il passaporto con almeno sei mesi di validità.",
+   "qs": [
+    {
+     "q": "Di che viaggio si parla?",
+     "o": [
+      "Un viaggio in Giappone",
+      "Un viaggio in Cina",
+      "Un viaggio a Dubai",
+      "Un viaggio in Spagna"
+     ],
+     "c": "a",
+     "e": "La partenza è il quindici ottobre.",
+     "t": "detail"
+    },
+    {
+     "q": "A che ora parte il volo?",
+     "o": [
+      "Alle 10.40",
+      "Alle 13.15",
+      "Alle 8.00",
+      "Alle 18.00"
+     ],
+     "c": "a",
+     "e": "È un cambio rispetto all'orario previsto.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove c'è lo scalo?",
+     "o": [
+      "A Dubai",
+      "A Roma",
+      "A Tokyo",
+      "A Kyoto"
+     ],
+     "c": "a",
+     "e": "Lo scalo dura circa due ore.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando arriva il volo a Tokyo?",
+     "o": [
+      "Alle otto del giorno dopo",
+      "Alle dieci della stessa sera",
+      "A mezzanotte",
+      "Alle sei"
+     ],
+     "c": "a",
+     "e": "L'arrivo a Tokyo è confermato per le otto del mattino del giorno seguente.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa cambia a Kyoto?",
+     "o": [
+      "L'albergo",
+      "L'escursione",
+      "Il volo",
+      "Il passaporto"
+     ],
+     "c": "a",
+     "e": "Sarà sostituito con una struttura della stessa categoria.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa succede in caso di maltempo?",
+     "o": [
+      "L'escursione può essere annullata e rimborsata",
+      "Si cambia data",
+      "Si va in albergo",
+      "Si paga di più"
+     ],
+     "c": "a",
+     "e": "La condizione riguarda l'escursione al monte Fuji in caso di cattivo tempo.",
+     "t": "detail"
+    },
+    {
+     "q": "Entro quando bisogna richiamare?",
+     "o": [
+      "Entro venerdì",
+      "Entro lunedì",
+      "Entro mercoledì",
+      "Entro sabato"
+     ],
+     "c": "a",
+     "e": "È necessario per confermare le nuove condizioni.",
+     "t": "detail"
+    },
+    {
+     "q": "Che requisito ha il passaporto?",
+     "o": [
+      "Almeno sei mesi di validità",
+      "Un anno di validità",
+      "Nessun requisito",
+      "Tre mesi di validità"
+     ],
+     "c": "a",
+     "e": "Il messaggio lo ricorda alla fine.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Prova 3 — Una conversazione in ufficio",
+   "passage": "Giulia: Marco, hai visto la nuova organizzazione degli spazi? Marco: Sì, hanno abolito gli uffici singoli e adesso siamo tutti in un unico open space. Giulia: A me piace, si comunica più facilmente. Marco: A me no, c'è troppo rumore e non riesco a concentrarmi. Giulia: Hai provato a usare le cuffie? Marco: Sì, ma dopo qualche ora mi fanno male le orecchie. Giulia: Allora potresti proporre al direttore di creare una stanza silenziosa per chi ha bisogno di lavorare in pace. Marco: Buona idea, ma ho paura che mi dicano di no per ragioni di costi. Giulia: Non penso, perché la stanza di archivio al secondo piano è quasi vuota. Basterebbe spostare due armadi. Marco: Hai ragione, ne parlerò lunedì durante la riunione. Giulia: Se vuoi, ti accompagno e confermo che ne ha bisogno anche qualcun altro.",
+   "qs": [
+    {
+     "q": "Quale cambiamento è avvenuto in ufficio?",
+     "o": [
+      "Gli uffici singoli sono stati sostituiti da un open space",
+      "Si è cambiato edificio",
+      "Sono arrivati nuovi dipendenti",
+      "Si lavora da casa"
+     ],
+     "c": "a",
+     "e": "Marco e Giulia parlano della nuova organizzazione.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa pensa Giulia dell'open space?",
+     "o": [
+      "Le piace perché si comunica meglio",
+      "Lo odia",
+      "È indifferente",
+      "Lo trova costoso"
+     ],
+     "c": "a",
+     "e": "Lo dice subito dopo la domanda.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è il problema di Marco?",
+     "o": [
+      "C'è troppo rumore e non riesce a concentrarsi",
+      "Non ha spazio",
+      "Non ha un computer",
+      "È in ritardo"
+     ],
+     "c": "a",
+     "e": "Per questo non gli piace il nuovo spazio.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché non usa le cuffie?",
+     "o": [
+      "Dopo qualche ora gli fanno male le orecchie",
+      "Non le ha",
+      "Sono rotte",
+      "Costano troppo"
+     ],
+     "c": "a",
+     "e": "Marco ha già provato le cuffie ma gli fanno male le orecchie.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa propone Giulia?",
+     "o": [
+      "Una stanza silenziosa per lavorare in pace",
+      "Un nuovo ufficio",
+      "Un cambio di lavoro",
+      "Un aumento"
+     ],
+     "c": "a",
+     "e": "La proposta va fatta al direttore.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è la paura di Marco?",
+     "o": [
+      "Che la proposta sia respinta per i costi",
+      "Che il direttore sia assente",
+      "Di perdere il lavoro",
+      "Di essere in ritardo"
+     ],
+     "c": "a",
+     "e": "Teme una risposta negativa.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché Giulia pensa che la proposta sia fattibile?",
+     "o": [
+      "La stanza archivio è quasi vuota",
+      "Il direttore è gentile",
+      "Ci sono molti soldi",
+      "Gli armadi sono nuovi"
+     ],
+     "c": "a",
+     "e": "Basterebbe spostare due armadi.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa offre Giulia a Marco?",
+     "o": [
+      "Di accompagnarlo alla riunione",
+      "Di scrivere una lettera",
+      "Di prestargli delle cuffie",
+      "Di cambiare ufficio"
+     ],
+     "c": "a",
+     "e": "Confermerebbe che anche altri hanno lo stesso bisogno.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

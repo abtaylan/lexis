@@ -1,0 +1,392 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Attenzione: pavimento bagnato. Procedere con cautela. »\nTesto 2 — Messaggio: « Ciao Paola, ho lasciato le chiavi di casa alla portinaia. Le trovi da lei dopo le due. Fabio »\nTesto 3 — Annuncio: « Affittasi camera singola in appartamento condiviso, vicino alla metro. Spese comprese. Solo studenti. »\nTesto 4 — Avviso: « Il bus numero 12 non passa in via Garibaldi fino al 30 settembre per lavori. Usare la fermata di piazza Verdi. »\nTesto 5 — E-mail: « Gentile utente, la sua iscrizione alla biblioteca è scaduta. Per rinnovarla porti un documento e due euro. »",
+   "qs": [
+    {
+     "q": "Testo 1: Che cosa bisogna fare?",
+     "o": [
+      "Stare attenti perché il pavimento è bagnato",
+      "Pagare",
+      "Uscire",
+      "Spegnere la luce"
+     ],
+     "c": "a",
+     "e": "Il cartello avvisa di un pericolo.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 2: Dove sono le chiavi?",
+     "o": [
+      "Dalla portinaia",
+      "In ufficio",
+      "Nella cassetta",
+      "Sul tavolo"
+     ],
+     "c": "a",
+     "e": "Paola le può ritirare dopo le due.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 3: A chi si affitta la camera?",
+     "o": [
+      "A studenti",
+      "A famiglie",
+      "A turisti",
+      "A coppie"
+     ],
+     "c": "a",
+     "e": "La camera è singola in un appartamento condiviso.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 4: Dove bisogna prendere il bus 12?",
+     "o": [
+      "In piazza Verdi",
+      "In via Garibaldi",
+      "In stazione",
+      "In via Roma"
+     ],
+     "c": "a",
+     "e": "Via Garibaldi è interrotta per lavori.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 5: Che cosa serve per rinnovare l'iscrizione?",
+     "o": [
+      "Un documento e due euro",
+      "Una foto",
+      "Una lettera",
+      "Un certificato"
+     ],
+     "c": "a",
+     "e": "L'iscrizione alla biblioteca è scaduta.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "A2 — Lettura: Il lavoro del futuro",
+   "passage": "Il mondo del lavoro sta cambiando rapidamente. Fino a pochi anni fa la maggior parte delle persone lavorava in ufficio dal lunedì al venerdì, con orari fissi. Oggi, grazie alla tecnologia, molte attività si possono svolgere da casa o da un altro luogo, e le aziende cercano sempre più spesso lavoratori flessibili, capaci di imparare cose nuove.\nAlcune professioni stanno scomparendo, perché i computer e i robot fanno già molti lavori ripetitivi. Ma ne nascono altre: esperti di dati, programmatori, tecnici delle energie rinnovabili. Secondo gli esperti, le competenze più richieste nei prossimi anni saranno la capacità di comunicare, lavorare in squadra e risolvere problemi, perché queste sono cose che le macchine non sanno fare bene.\nPer prepararsi al futuro, i giovani dovrebbero continuare a studiare anche dopo la scuola e la laurea, seguendo corsi di aggiornamento e imparando lingue straniere. Molti lavoratori, inoltre, cambieranno professione più volte nella vita. Per questo è importante non avere paura del cambiamento e considerare ogni nuova esperienza come un'occasione per crescere.",
+   "qs": [
+    {
+     "q": "Di che cosa parla il testo?",
+     "o": [
+      "Dei cambiamenti nel mondo del lavoro",
+      "Della storia delle fabbriche",
+      "Dei computer",
+      "Dei problemi della scuola"
+     ],
+     "c": "a",
+     "e": "Il testo descrive nuove professioni e competenze.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Com'era il lavoro fino a pochi anni fa?",
+     "o": [
+      "In ufficio dal lunedì al venerdì con orari fissi",
+      "Soltanto a casa",
+      "Soltanto di notte",
+      "Senza orari"
+     ],
+     "c": "a",
+     "e": "Oggi invece molte attività si fanno da casa.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che tipo di lavoratori cercano le aziende?",
+     "o": [
+      "Flessibili e capaci di imparare cose nuove",
+      "Solo laureati",
+      "Solo giovani",
+      "Solo tecnici"
+     ],
+     "c": "a",
+     "e": "Lo dice il primo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché alcune professioni scompaiono?",
+     "o": [
+      "Computer e robot fanno lavori ripetitivi",
+      "Mancano i lavoratori",
+      "Mancano i soldi",
+      "Le aziende chiudono"
+     ],
+     "c": "a",
+     "e": "Il secondo paragrafo lo spiega.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quale professione è citata tra le nuove?",
+     "o": [
+      "Esperto di dati",
+      "Contadino",
+      "Autista",
+      "Impiegato di banca"
+     ],
+     "c": "a",
+     "e": "Il testo cita anche i programmatori.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché le competenze sociali saranno importanti?",
+     "o": [
+      "Le macchine non le sanno fare bene",
+      "Costano meno",
+      "Sono facili",
+      "Sono antiche"
+     ],
+     "c": "a",
+     "e": "Comunicare e collaborare sono capacità umane.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa dovrebbero fare i giovani?",
+     "o": [
+      "Continuare a studiare anche dopo la laurea",
+      "Smettere di studiare",
+      "Cercare un lavoro subito",
+      "Emigrare"
+     ],
+     "c": "a",
+     "e": "Devono seguire corsi di aggiornamento.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa faranno molti lavoratori nella vita?",
+     "o": [
+      "Cambieranno professione più volte",
+      "Resteranno nella stessa azienda",
+      "Non lavoreranno",
+      "Andranno all'estero"
+     ],
+     "c": "a",
+     "e": "Il testo parla di cambiamento.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Come dovrebbero considerare il cambiamento?",
+     "o": [
+      "Come un'occasione per crescere",
+      "Come un pericolo",
+      "Come una punizione",
+      "Come un problema"
+     ],
+     "c": "a",
+     "e": "La conclusione del testo invita a considerare il cambiamento come occasione di crescita.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è il tono del testo?",
+     "o": [
+      "Informativo e fiducioso",
+      "Pessimista",
+      "Ironico",
+      "Aggressivo"
+     ],
+     "c": "a",
+     "e": "L'autore invita a non avere paura.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "A3 — Completamento: Una gita al lago",
+   "passage": "Domenica scorsa io e i miei amici (1) ___ una gita al lago. Ci siamo (2) ___ alle otto davanti alla stazione, e siamo partiti con due macchine. Il viaggio è durato un'ora e (3) ___ stato molto piacevole. Quando siamo arrivati, il lago era così bello che non (4) ___ lasciarlo più. Abbiamo fatto un picnic sull'erba e poi alcuni di noi (5) ___ nell'acqua. Io, invece, ho preferito fare una passeggiata lungo la riva, perché l'acqua era troppo (6) ___. Nel pomeriggio è (7) ___ un po' di vento, ma non ha piovuto. Se avessimo avuto più tempo, (8) ___ rimasti anche la sera. Ho (9) ___ molte foto e domani le (10) ___ a tutti.",
+   "qs": [
+    {
+     "q": "Spazio 1",
+     "o": [
+      "abbiamo fatto",
+      "siamo fatti",
+      "facevamo",
+      "faremmo"
+     ],
+     "c": "a",
+     "e": "Fare usa avere nel passato prossimo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 2",
+     "o": [
+      "incontrati",
+      "incontrato",
+      "incontrando",
+      "incontrare"
+     ],
+     "c": "a",
+     "e": "Il verbo riflessivo usa essere e il participio plurale.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 3",
+     "o": [
+      "è",
+      "ha",
+      "sono",
+      "avrebbe"
+     ],
+     "c": "a",
+     "e": "Il soggetto è il viaggio, singolare con essere.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 4",
+     "o": [
+      "volevamo",
+      "vorremo",
+      "vorremmo stati",
+      "vogliamo"
+     ],
+     "c": "a",
+     "e": "Si descrive una situazione passata con l'imperfetto.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 5",
+     "o": [
+      "si sono tuffati",
+      "hanno tuffati",
+      "si tuffano",
+      "si tufferanno"
+     ],
+     "c": "a",
+     "e": "I verbi riflessivi usano essere nel passato prossimo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 6",
+     "o": [
+      "fredda",
+      "freddo",
+      "freddi",
+      "più freddo"
+     ],
+     "c": "a",
+     "e": "Acqua è femminile singolare.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 7",
+     "o": [
+      "arrivato",
+      "arrivata",
+      "arrivando",
+      "arrivare"
+     ],
+     "c": "a",
+     "e": "Il soggetto un po' di vento richiede il maschile.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 8",
+     "o": [
+      "saremmo",
+      "siamo",
+      "eravamo",
+      "saremo"
+     ],
+     "c": "a",
+     "e": "Nel periodo ipotetico irreale si usa il condizionale.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 9",
+     "o": [
+      "scattato",
+      "scattare",
+      "scattando",
+      "scattati"
+     ],
+     "c": "a",
+     "e": "Con ho serve il participio passato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 10",
+     "o": [
+      "manderò",
+      "mandavo",
+      "mandassi",
+      "mandato"
+     ],
+     "c": "a",
+     "e": "Si annuncia un'azione del futuro.",
+     "t": "sentence_completion"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "A4 — Lettura: Un invito",
+   "passage": "Cari colleghi,\nvi invito alla piccola festa che organizziamo per salutare Giulia, che dopo dieci anni di lavoro con noi va in pensione. La festa si terrà venerdì 20 giugno alle 17.30 nella sala riunioni al secondo piano. Ci saranno bevande, panini e un piccolo dolce preparato da Anna. Per il regalo abbiamo pensato di comprare un buono per un viaggio: chi vuole partecipare può dare un contributo di cinque euro alla segreteria entro mercoledì. Vi aspetto numerosi, perché Giulia ha sempre aiutato tutti e merita un saluto speciale.\nRoberto",
+   "qs": [
+    {
+     "q": "Qual è lo scopo del messaggio?",
+     "o": [
+      "Invitare a una festa di saluto",
+      "Annunciare una riunione",
+      "Chiedere un aumento",
+      "Vendere un prodotto"
+     ],
+     "c": "a",
+     "e": "La festa è per una collega che va in pensione.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quando si terrà la festa?",
+     "o": [
+      "Venerdì 20 giugno alle 17.30",
+      "Mercoledì mattina",
+      "Lunedì",
+      "Domenica"
+     ],
+     "c": "a",
+     "e": "La sala è al secondo piano.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa ci sarà alla festa?",
+     "o": [
+      "Bevande, panini e un dolce",
+      "Un pranzo completo",
+      "Una cena",
+      "Solo musica"
+     ],
+     "c": "a",
+     "e": "Il dolce è preparato da Anna.",
+     "t": "detail"
+    },
+    {
+     "q": "Che regalo hanno pensato?",
+     "o": [
+      "Un buono per un viaggio",
+      "Dei fiori",
+      "Un libro",
+      "Un orologio"
+     ],
+     "c": "a",
+     "e": "Chi vuole può dare cinque euro.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa pensa Roberto di Giulia?",
+     "o": [
+      "Che ha sempre aiutato tutti",
+      "Che è severa",
+      "Che lavora poco",
+      "Che è nuova"
+     ],
+     "c": "a",
+     "e": "Per questo merita un saluto speciale.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

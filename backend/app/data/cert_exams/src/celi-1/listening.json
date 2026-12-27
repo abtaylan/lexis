@@ -1,0 +1,265 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Anna dell'agenzia di viaggi. Il suo biglietto per Napoli è pronto. Può passare a ritirarlo entro venerdì. »\nMessaggio 2 : « Ciao Paolo, la cena di stasera è spostata alle otto e mezza. Il ristorante è lo stesso, quello vicino al teatro. »\nMessaggio 3 : « Attenzione, il treno regionale per Bologna viene soppresso. I viaggiatori possono prendere il treno delle diciotto e dieci. »\nMessaggio 4 : « Signora Rossi, la sua auto è pronta. Il meccanico ha cambiato le gomme e l'olio. Il totale è di centoventi euro. »\nMessaggio 5 : « Ciao, sono Sara. Domani non vengo in ufficio perché ho la febbre. Ti mando i documenti via mail. »",
+   "qs": [
+    {
+     "q": "Messaggio 1: Entro quando bisogna ritirare il biglietto?",
+     "o": [
+      "Entro venerdì",
+      "Entro lunedì",
+      "Entro domani sera",
+      "Entro la fine del mese"
+     ],
+     "c": "a",
+     "e": "Anna chiede di passare in agenzia entro un giorno preciso.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 2: Che cosa cambia nel programma di Paolo?",
+     "o": [
+      "L'orario della cena",
+      "Il ristorante",
+      "Il giorno della cena",
+      "Il numero degli invitati"
+     ],
+     "c": "a",
+     "e": "La cena è spostata alle otto e mezza.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 3: Che cosa devono fare i viaggiatori per Bologna?",
+     "o": [
+      "Prendere il treno delle diciotto e dieci",
+      "Aspettare il regionale",
+      "Prendere un autobus",
+      "Chiedere il rimborso"
+     ],
+     "c": "a",
+     "e": "Il treno regionale è soppresso e c'è un'alternativa.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 4: Quanto deve pagare la signora Rossi?",
+     "o": [
+      "Centoventi euro",
+      "Duecento euro",
+      "Dodici euro",
+      "Ottanta euro"
+     ],
+     "c": "a",
+     "e": "Il meccanico indica il totale dopo il cambio di gomme e olio.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 5: Perché Sara non va in ufficio?",
+     "o": [
+      "Perché ha la febbre",
+      "Perché è in ferie",
+      "Perché ha un esame",
+      "Perché c'è sciopero"
+     ],
+     "c": "a",
+     "e": "Sara manderà i documenti via mail.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Luca: Allora Marta, hai deciso dove andare in vacanza? Marta: Sì, finalmente! Vado in Sicilia con mia sorella, dal dieci al ventiquattro agosto. Luca: Che bello! Fate un tour o state in un posto solo? Marta: Staremo una settimana a Siracusa e poi andremo a Palermo. Abbiamo già prenotato un piccolo albergo vicino al mare. Luca: E come viaggiate? Marta: In aereo fino a Catania, poi affittiamo una macchina. Luca: Bravissime. Io invece resto a casa, devo lavorare tutto agosto. Marta: Che peccato! Magari ti mando qualche foto.\nDialogo 2 — Cliente: Buongiorno, vorrei cambiare questo telefono. Si è rotto lo schermo dopo una settimana. Commesso: Mi dispiace. Ha lo scontrino? Cliente: Sì, eccolo. Commesso: Allora vediamo. La garanzia copre i difetti di fabbricazione, ma non le cadute. Cliente: Ma io non l'ho fatto cadere! Lo schermo ha cominciato a rigarsi da solo. Commesso: In questo caso posso sostituirlo. Deve compilare questo modulo e aspettare tre giorni. Cliente: Va bene, grazie. Posso avere un telefono di cortesia nel frattempo? Commesso: Purtroppo no, ma posso farle uno sconto sugli accessori.",
+   "qs": [
+    {
+     "q": "Dialogo 1: Dove va Marta in vacanza?",
+     "o": [
+      "In Sicilia",
+      "In Sardegna",
+      "In Toscana",
+      "In Calabria"
+     ],
+     "c": "a",
+     "e": "Marta lo dice rispondendo alla prima domanda di Luca.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Con chi va in vacanza?",
+     "o": [
+      "Con sua sorella",
+      "Con Luca",
+      "Con un'amica",
+      "Da sola"
+     ],
+     "c": "a",
+     "e": "Marta lo dice subito dopo il luogo.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Quanto resteranno a Siracusa?",
+     "o": [
+      "Una settimana",
+      "Due settimane",
+      "Tre giorni",
+      "Un giorno"
+     ],
+     "c": "a",
+     "e": "Dopo la settimana a Siracusa andranno a Palermo, ma il soggiorno a Siracusa dura sette giorni.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Come arriveranno in Sicilia?",
+     "o": [
+      "In aereo",
+      "In nave",
+      "In treno",
+      "In macchina"
+     ],
+     "c": "a",
+     "e": "Poi affitteranno una macchina a Catania.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Perché Luca non va in vacanza?",
+     "o": [
+      "Deve lavorare tutto agosto",
+      "Non ha soldi",
+      "È malato",
+      "Non vuole partire"
+     ],
+     "c": "a",
+     "e": "Luca lo dice alla fine del dialogo.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Qual è il problema del cliente?",
+     "o": [
+      "Lo schermo del telefono si è rovinato",
+      "Il telefono non si accende",
+      "Ha perso il telefono",
+      "La batteria è scarica"
+     ],
+     "c": "a",
+     "e": "Il cliente dice che lo schermo si è rigato.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che cosa copre la garanzia?",
+     "o": [
+      "I difetti di fabbricazione",
+      "Le cadute",
+      "Il furto",
+      "I graffi per distrazione"
+     ],
+     "c": "a",
+     "e": "Il commesso spiega i limiti della garanzia.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che cosa deve fare il cliente?",
+     "o": [
+      "Compilare un modulo e aspettare tre giorni",
+      "Pagare subito",
+      "Tornare domani",
+      "Chiamare il produttore"
+     ],
+     "c": "a",
+     "e": "Il telefono verrà sostituito.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che cosa chiede il cliente alla fine?",
+     "o": [
+      "Un telefono di cortesia",
+      "Un rimborso",
+      "Un altro negozio",
+      "Un nuovo scontrino"
+     ],
+     "c": "a",
+     "e": "Chiede uno strumento da usare mentre aspetta.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che cosa offre il commesso?",
+     "o": [
+      "Uno sconto sugli accessori",
+      "Un telefono nuovo gratis",
+      "Un buono regalo",
+      "Una riparazione immediata"
+     ],
+     "c": "a",
+     "e": "Non può dare un telefono di cortesia.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "C3 — Monologo: Un'intervista a una guida turistica",
+   "passage": "Presentatore: Oggi parliamo con Elena, guida turistica a Firenze da quindici anni. Elena, come è cambiato il suo lavoro? Elena: Molto. Quando ho cominciato, i turisti venivano soprattutto d'estate e visitavano i musei più famosi. Oggi arrivano durante tutto l'anno e cercano esperienze diverse: corsi di cucina, visite nelle botteghe degli artigiani, passeggiate nelle colline intorno alla città. Presentatore: Qual è il problema principale? Elena: Il turismo di massa. Nelle strade del centro ci sono troppe persone, soprattutto in primavera, e molti residenti hanno lasciato le loro case perché gli affitti sono troppo alti. Presentatore: Che cosa si può fare? Elena: Consiglio ai turisti di visitare Firenze fuori stagione e di scoprire anche i quartieri meno conosciuti. Poi è importante rispettare la città: non sedersi sui monumenti, non lasciare rifiuti. Presentatore: Qual è la cosa che le piace di più del suo lavoro? Elena: Vedere negli occhi dei visitatori la sorpresa quando entrano per la prima volta in un luogo che io conosco bene.",
+   "qs": [
+    {
+     "q": "Da quanti anni Elena fa la guida?",
+     "o": [
+      "Da quindici anni",
+      "Da cinque anni",
+      "Da venti anni",
+      "Da un anno"
+     ],
+     "c": "a",
+     "e": "Il presentatore lo dice nell'introduzione.",
+     "t": "detail"
+    },
+    {
+     "q": "Come è cambiato il lavoro di Elena?",
+     "o": [
+      "I turisti arrivano tutto l'anno e cercano esperienze diverse",
+      "I turisti sono meno numerosi",
+      "Non ci sono più musei",
+      "Si visita solo d'inverno"
+     ],
+     "c": "a",
+     "e": "Elena cita corsi di cucina e botteghe artigiane.",
+     "t": "detail"
+    },
+    {
+     "q": "Quale problema principale indica Elena?",
+     "o": [
+      "Il turismo di massa",
+      "La mancanza di musei",
+      "Il clima",
+      "I trasporti"
+     ],
+     "c": "a",
+     "e": "Parla di troppe persone nel centro storico.",
+     "t": "detail"
+    },
+    {
+     "q": "Che consiglio dà ai turisti?",
+     "o": [
+      "Visitare Firenze fuori stagione e scoprire quartieri meno noti",
+      "Venire solo d'estate",
+      "Evitare i musei",
+      "Comprare più souvenir"
+     ],
+     "c": "a",
+     "e": "Aggiunge anche di rispettare la città.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa piace di più a Elena del suo lavoro?",
+     "o": [
+      "La sorpresa dei visitatori nel vedere un luogo nuovo",
+      "Il guadagno",
+      "Gli orari",
+      "Le vacanze"
+     ],
+     "c": "a",
+     "e": "La risposta finale riguarda il momento dell'ingresso in un luogo.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

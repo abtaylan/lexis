@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Prova 1. Scrivi un'e-mail al direttore di una scuola di lingue per lamentarti di un corso che hai frequentato: spiega i problemi, descrivi le conseguenze e chiedi una soluzione. (almeno 100 parole)",
+   "data": null,
+   "min_words": 100,
+   "minutes": 30,
+   "rubric": [
+    "Presentare chiaramente i problemi",
+    "Usare un registro formale",
+    "Chiedere una soluzione concreta",
+    "Usare formule di apertura e chiusura corrette"
+   ],
+   "model": "Gentile direttore,\n\nLe scrivo per segnalarLe alcuni problemi riscontrati durante il corso di italiano di livello intermedio che ho frequentato da settembre a dicembre presso la Sua scuola.\n\nIn primo luogo, l'insegnante è cambiata tre volte nell'arco di due mesi, e ogni volta il programma è ripartito da capo. Inoltre, il materiale didattico è arrivato solo dopo quattro settimane dall'inizio del corso e molte lezioni sono state dedicate alla ripetizione di argomenti già studiati. Di conseguenza, non ho potuto raggiungere gli obiettivi che mi aspettavo.\n\nLe chiedo pertanto di valutare un rimborso parziale della quota oppure la possibilità di frequentare gratuitamente un altro corso nel prossimo trimestre.\n\nIn attesa di una Sua risposta, Le porgo distinti saluti.\n\nMaria Rossi"
+  },
+  {
+   "prompt": "Prova 2. Scrivi un testo argomentativo di almeno 150 parole sul tema: «I social network: opportunità o pericolo per i giovani?». Esprimi la tua opinione e concludi con un consiglio. (almeno 150 parole)",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Presentare vantaggi e rischi con esempi",
+    "Esprimere una posizione personale motivata",
+    "Usare connettivi argomentativi",
+    "Concludere con un consiglio coerente"
+   ],
+   "model": "I social network: opportunità o pericolo?\n\nI social network sono ormai parte della vita quotidiana dei giovani. Da un lato offrono molte opportunità: permettono di restare in contatto con amici lontani, di informarsi rapidamente, di condividere passioni e perfino di trovare lavoro. Per molti ragazzi sono anche uno strumento per esprimersi in modo creativo.\n\nDall'altro lato, però, non mancano i rischi. L'uso eccessivo può causare dipendenza, riduce il tempo dedicato allo studio e al sonno, e spinge a confrontarsi continuamente con immagini irreali di successo e di bellezza. Inoltre, ci sono i pericoli legati alla privacy e al cyberbullismo, che possono avere conseguenze molto gravi.\n\nA mio parere, i social network non sono né buoni né cattivi in sé: dipende da come si usano. Il problema nasce quando si passa troppo tempo online e si perde il contatto con la realtà.\n\nIn conclusione, consiglio ai giovani di darsi dei limiti di tempo, di non condividere informazioni personali e di parlare con un adulto di fiducia in caso di problemi. Così potranno sfruttare le opportunità della rete senza correre rischi inutili."
+  }
+ ]
+}

@@ -1,0 +1,392 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Uscita di emergenza. Non lasciare oggetti davanti alla porta. »\nTesto 2 — Messaggio: « Papà, il mio treno è in ritardo. Arrivo alle 21.15. Puoi venirmi a prendere in stazione? Giorgia »\nTesto 3 — Annuncio: « Cercasi coinquilino per camera doppia in centro. 250 euro al mese. Non si accettano animali. »\nTesto 4 — Avviso: « Il museo sarà chiuso il 25 dicembre e il 1° gennaio. Negli altri giorni è aperto dalle 9 alle 18. »\nTesto 5 — E-mail: « Gentile utente, la sua password è stata cambiata. Se non è stato lei, ci contatti subito. »",
+   "qs": [
+    {
+     "q": "Testo 1: Che cosa non bisogna fare?",
+     "o": [
+      "Lasciare oggetti davanti alla porta",
+      "Entrare",
+      "Usare l'ascensore",
+      "Parlare ad alta voce"
+     ],
+     "c": "a",
+     "e": "Il cartello indica una porta di emergenza.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 2: Che cosa chiede Giorgia al padre?",
+     "o": [
+      "Di andarla a prendere in stazione",
+      "Di comprarle un biglietto",
+      "Di telefonare al capotreno",
+      "Di aspettarla a casa"
+     ],
+     "c": "a",
+     "e": "Il treno arriva in ritardo, alle nove e un quarto.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 3: Che cosa non è permesso?",
+     "o": [
+      "Avere animali",
+      "Fumare in camera",
+      "Invitare amici",
+      "Cucinare"
+     ],
+     "c": "a",
+     "e": "L'annuncio specifica una condizione per il coinquilino.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 4: Quando il museo è chiuso?",
+     "o": [
+      "Il 25 dicembre e il 1° gennaio",
+      "Tutti i lunedì",
+      "Ogni domenica",
+      "Ad agosto"
+     ],
+     "c": "a",
+     "e": "Negli altri giorni apre alle nove.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 5: Che cosa deve fare l'utente se non ha cambiato la password?",
+     "o": [
+      "Contattare subito il servizio",
+      "Cambiarla di nuovo",
+      "Ignorare il messaggio",
+      "Cancellare l'account"
+     ],
+     "c": "a",
+     "e": "L'e-mail segnala un possibile problema di sicurezza.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "A2 — Lettura: Mangiare meno carne",
+   "passage": "Negli ultimi anni sempre più italiani riducono il consumo di carne. Alcuni lo fanno per motivi di salute, perché i medici consigliano di mangiare più verdure, legumi e cereali. Altri sono preoccupati per l'ambiente, perché gli allevamenti producono una grande quantità di gas dannosi per il clima. Altri ancora scelgono di non mangiare carne per rispetto degli animali.\nNon tutti però devono diventare vegetariani. Gli esperti suggeriscono di cominciare con piccoli cambiamenti, per esempio dedicando uno o due giorni alla settimana a pasti senza carne. In questo modo è più facile abituarsi e non si ha l'impressione di rinunciare a qualcosa. Molti ristoranti hanno già inserito nel menù piatti vegetariani e vegani: oggi è possibile trovarli anche nelle trattorie più tradizionali.\nResta però un aspetto importante: l'alimentazione deve restare equilibrata. Chi elimina la carne deve fare attenzione a ottenere proteine e vitamine da altre fonti, come legumi, uova, formaggi o frutta secca. Prima di cambiare completamente la propria dieta, è meglio parlarne con un medico o con un nutrizionista.",
+   "qs": [
+    {
+     "q": "Qual è l'argomento del testo?",
+     "o": [
+      "La diminuzione del consumo di carne in Italia",
+      "La storia della cucina italiana",
+      "I ristoranti di lusso",
+      "Le ricette vegetariane"
+     ],
+     "c": "a",
+     "e": "Il testo spiega ragioni e consigli.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Perché alcuni mangiano meno carne per motivi di salute?",
+     "o": [
+      "I medici consigliano più verdure, legumi e cereali",
+      "Costa troppo",
+      "Non piace il gusto",
+      "Fa venire sonno"
+     ],
+     "c": "a",
+     "e": "Il testo lo dice nel primo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché alcune persone sono preoccupate per l'ambiente?",
+     "o": [
+      "Gli allevamenti producono gas dannosi per il clima",
+      "Gli animali sono pochi",
+      "La carne è troppo cara",
+      "I campi sono pochi"
+     ],
+     "c": "a",
+     "e": "Il testo collega consumo di carne e clima.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa suggeriscono gli esperti?",
+     "o": [
+      "Cominciare con uno o due giorni senza carne",
+      "Eliminare subito la carne",
+      "Mangiare solo verdura",
+      "Non cambiare niente"
+     ],
+     "c": "a",
+     "e": "Il testo parla di piccoli cambiamenti.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché i piccoli cambiamenti sono utili?",
+     "o": [
+      "È più facile abituarsi",
+      "Costano meno",
+      "Sono obbligatori",
+      "Sono più veloci"
+     ],
+     "c": "a",
+     "e": "Il testo dice che non si ha l'impressione di rinunciare.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa offrono oggi molti ristoranti?",
+     "o": [
+      "Piatti vegetariani e vegani",
+      "Solo carne",
+      "Solo pesce",
+      "Solo pizza"
+     ],
+     "c": "a",
+     "e": "Il testo lo dice anche delle trattorie tradizionali.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa deve fare chi elimina la carne?",
+     "o": [
+      "Ottenere proteine e vitamine da altre fonti",
+      "Mangiare più dolci",
+      "Saltare i pasti",
+      "Bere più acqua"
+     ],
+     "c": "a",
+     "e": "Il testo cita legumi, uova, formaggi e frutta secca.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che consiglio dà il testo prima di cambiare dieta?",
+     "o": [
+      "Parlare con un medico o un nutrizionista",
+      "Leggere un libro",
+      "Chiedere agli amici",
+      "Provare per un mese"
+     ],
+     "c": "a",
+     "e": "Lo dice l'ultima frase del testo, che rimanda a un medico o a un nutrizionista.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è lo scopo del testo?",
+     "o": [
+      "Informare e dare consigli",
+      "Vendere prodotti",
+      "Criticare i vegetariani",
+      "Raccontare una storia"
+     ],
+     "c": "a",
+     "e": "Il tono è informativo e prudente.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa significa «rinunciare» nel testo?",
+     "o": [
+      "Smettere di avere qualcosa",
+      "Comprare di più",
+      "Ricordare",
+      "Preparare"
+     ],
+     "c": "a",
+     "e": "Nel contesto indica il timore di perdere un'abitudine.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "A3 — Completamento: Un trasloco",
+   "passage": "Il mese scorso (1) ___ da un piccolo appartamento in periferia a una casa più grande vicino al mare. Per il trasloco ho chiesto aiuto ai miei amici, che (2) ___ molto disponibili. Abbiamo cominciato di mattina presto e (3) ___ tutte le scatole in tre ore. La parte più difficile è stata portare il divano, che (4) ___ troppo grande per la porta. Alla fine abbiamo dovuto smontarlo. Quando abbiamo finito, eravamo tutti stanchi e (5) ___ fame, così ho ordinato delle pizze. Nel pomeriggio ho cominciato a sistemare la cucina. Ho (6) ___ i piatti negli armadietti e ho appeso le tende alle finestre. Se (7) ___ più tempo, avrei dipinto anche le pareti, ma lo farò il prossimo mese. Mi piace molto il nuovo quartiere perché c'è un mercato (8) ___ vendono prodotti freschi. Spero che i miei amici (9) ___ presto a trovarmi. Quando avrò finito di sistemare tutto, (10) ___ una grande festa.",
+   "qs": [
+    {
+     "q": "Spazio 1",
+     "o": [
+      "mi sono trasferito",
+      "ho trasferito",
+      "trasferivo",
+      "mi trasferirei"
+     ],
+     "c": "a",
+     "e": "Il verbo riflessivo usa essere nel passato prossimo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 2",
+     "o": [
+      "sono stati",
+      "hanno stato",
+      "erano stati",
+      "siano"
+     ],
+     "c": "a",
+     "e": "Il passato prossimo di essere concorda con amici.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 3",
+     "o": [
+      "abbiamo portato",
+      "siamo portati",
+      "portiamo stato",
+      "portavamo"
+     ],
+     "c": "a",
+     "e": "Portare usa avere nel passato prossimo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 4",
+     "o": [
+      "era",
+      "è stato",
+      "sarebbe",
+      "sia"
+     ],
+     "c": "a",
+     "e": "Si descrive una caratteristica nel passato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 5",
+     "o": [
+      "avevamo",
+      "eravamo",
+      "facevamo",
+      "stavamo"
+     ],
+     "c": "a",
+     "e": "Si dice avere fame, quindi serve l'imperfetto di avere alla prima persona plurale.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 6",
+     "o": [
+      "messo",
+      "mettere",
+      "mettendo",
+      "metto"
+     ],
+     "c": "a",
+     "e": "Con ho serve il participio passato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 7",
+     "o": [
+      "avessi avuto",
+      "ho avuto",
+      "avrei",
+      "avevo stato"
+     ],
+     "c": "a",
+     "e": "Nel periodo ipotetico dell'irrealtà serve il congiuntivo trapassato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 8",
+     "o": [
+      "dove",
+      "che",
+      "cui",
+      "chi"
+     ],
+     "c": "a",
+     "e": "Il luogo in cui si vende si indica con dove.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 9",
+     "o": [
+      "vengano",
+      "vengono",
+      "verranno stato",
+      "venivano"
+     ],
+     "c": "a",
+     "e": "Dopo spero che si usa il congiuntivo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 10",
+     "o": [
+      "farò",
+      "faccio stato",
+      "facevo",
+      "farei stato"
+     ],
+     "c": "a",
+     "e": "Dopo quando avrò finito si usa il futuro semplice.",
+     "t": "sentence_completion"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "A4 — Lettura: Una lettera formale",
+   "passage": "Egregio Direttore,\nsono una studentessa straniera iscritta al secondo anno di Lettere e Le scrivo per chiedere informazioni sulla biblioteca universitaria. Ho notato che durante il periodo degli esami la biblioteca chiude alle sei di sera e per questo molti studenti non riescono a studiare dopo le lezioni. Le chiedo se sia possibile prolungare l'orario fino alle dieci almeno nelle due settimane che precedono la sessione d'esame. Capisco che questo comporterebbe dei costi, ma credo che molti studenti sarebbero disposti a collaborare, ad esempio organizzando un servizio di volontariato. Rimango a disposizione per qualsiasi chiarimento e La ringrazio fin d'ora per l'attenzione.\nDistinti saluti,\nAmira Haddad",
+   "qs": [
+    {
+     "q": "Perché scrive Amira?",
+     "o": [
+      "Per chiedere di prolungare l'orario della biblioteca",
+      "Per iscriversi a un corso",
+      "Per cercare un libro",
+      "Per lamentarsi di un esame"
+     ],
+     "c": "a",
+     "e": "La lettera contiene una richiesta precisa.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Che cosa studia Amira?",
+     "o": [
+      "Lettere",
+      "Medicina",
+      "Ingegneria",
+      "Economia"
+     ],
+     "c": "a",
+     "e": "Amira dice di essere iscritta al secondo anno di Lettere.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando chiude oggi la biblioteca durante gli esami?",
+     "o": [
+      "Alle sei di sera",
+      "Alle dieci",
+      "A mezzogiorno",
+      "A mezzanotte"
+     ],
+     "c": "a",
+     "e": "Per questo molti studenti non riescono a studiare dopo le lezioni.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa propone Amira per ridurre i costi?",
+     "o": [
+      "Un servizio di volontariato",
+      "Un aumento delle tasse",
+      "Una raccolta di soldi",
+      "Un nuovo edificio"
+     ],
+     "c": "a",
+     "e": "Pensa che molti studenti collaborerebbero.",
+     "t": "detail"
+    },
+    {
+     "q": "Che tono ha la lettera?",
+     "o": [
+      "Formale e cortese",
+      "Informale",
+      "Arrabbiato",
+      "Ironico"
+     ],
+     "c": "a",
+     "e": "Amira usa formule di cortesia e un linguaggio rispettoso.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

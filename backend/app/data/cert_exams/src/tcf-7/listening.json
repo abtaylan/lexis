@@ -1,0 +1,394 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je prends un thé avec du citron, s'il vous plaît. »\nPhrase 2 : « Mon frère habite à Toulouse depuis deux ans. »\nPhrase 3 : « Le magasin ferme à dix-neuf heures le samedi. »\nPhrase 4 : « Il pleut beaucoup, prends ton parapluie. »\nPhrase 5 : « Elle a quatre enfants : deux filles et deux garçons. »",
+   "qs": [
+    {
+     "q": "Phrase 1 : Que commande la personne ?",
+     "o": [
+      "Un thé avec du citron",
+      "Un café",
+      "Un jus d'orange",
+      "Un chocolat chaud"
+     ],
+     "c": "a",
+     "e": "La personne est probablement dans un café.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 2 : Où habite le frère ?",
+     "o": [
+      "À Toulouse",
+      "À Lyon",
+      "À Paris",
+      "À Marseille"
+     ],
+     "c": "a",
+     "e": "Il y habite depuis deux ans.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 3 : À quelle heure le magasin ferme-t-il le samedi ?",
+     "o": [
+      "À dix-neuf heures",
+      "À dix-huit heures",
+      "À vingt heures",
+      "À midi"
+     ],
+     "c": "a",
+     "e": "L'horaire concerne uniquement le samedi.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 4 : Quel conseil est donné ?",
+     "o": [
+      "Prendre un parapluie",
+      "Rester à la maison",
+      "Mettre un manteau",
+      "Fermer les fenêtres"
+     ],
+     "c": "a",
+     "e": "Le temps est pluvieux, d'où le conseil de prendre un parapluie.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 5 : Combien d'enfants a la femme ?",
+     "o": [
+      "Quatre",
+      "Trois",
+      "Deux",
+      "Cinq"
+     ],
+     "c": "a",
+     "e": "Elle a deux filles et deux garçons.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Lui : Tu as vu l'heure ? Il est déjà huit heures ! Elle : Oh non, je vais rater mon bus. Je pars tout de suite.\nDialogue 7 — Elle : Qu'est-ce que tu fais ce week-end ? Lui : Je vais à la campagne chez mes parents, j'aide mon père à jardiner.\nDialogue 8 — Cliente : Cette robe existe en bleu ? Vendeur : Oui, mais seulement en taille trente-huit, je vais vérifier.\nDialogue 9 — Lui : J'ai mal à la tête depuis ce matin. Elle : Tu devrais prendre un cachet et te reposer.\nDialogue 10 — Elle : On se retrouve à quelle heure devant le cinéma ? Lui : Vingt heures, comme ça on aura le temps d'acheter les billets.",
+   "qs": [
+    {
+     "q": "Dialogue 6 : Quel est le problème de la femme ?",
+     "o": [
+      "Elle risque de rater son bus",
+      "Elle est malade",
+      "Elle a perdu ses clés",
+      "Elle est en avance"
+     ],
+     "c": "a",
+     "e": "Il est déjà huit heures, donc la femme risque de rater son bus.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 7 : Que va faire l'homme ce week-end ?",
+     "o": [
+      "Aider son père à jardiner",
+      "Aller au cinéma",
+      "Travailler",
+      "Rester à la maison"
+     ],
+     "c": "a",
+     "e": "Il va chez ses parents à la campagne.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 8 : Que dit le vendeur sur la robe ?",
+     "o": [
+      "Elle existe en bleu seulement en taille trente-huit",
+      "Elle n'existe pas",
+      "Elle est en promotion",
+      "Elle est trop chère"
+     ],
+     "c": "a",
+     "e": "Le vendeur va vérifier le stock pour confirmer la disponibilité.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 9 : Quel conseil la femme donne-t-elle ?",
+     "o": [
+      "Prendre un cachet et se reposer",
+      "Aller chez le médecin",
+      "Boire du café",
+      "Travailler plus"
+     ],
+     "c": "a",
+     "e": "L'homme a mal à la tête depuis ce matin.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 10 : À quelle heure se retrouvent-ils ?",
+     "o": [
+      "À vingt heures",
+      "À dix-neuf heures",
+      "À vingt et une heures",
+      "À dix-huit heures"
+     ],
+     "c": "a",
+     "e": "Ils veulent acheter les billets avant le film.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce de l'aéroport : « Les passagers du vol à destination de Rome sont priés de se présenter à la porte douze pour l'embarquement immédiat. »\nÉchange 12 — Message : « Bonjour, c'est Paul. Je voulais te dire que je ne pourrai pas venir dîner ce soir, j'ai un contretemps. On reporte à demain ? »\nÉchange 13 — Elle : Tu as aimé le spectacle ? Lui : Les acteurs étaient excellents, mais la mise en scène m'a paru un peu confuse.\nÉchange 14 — Client : Je voudrais changer ce pull, il est trop petit. Vendeuse : Pas de problème, avez-vous le ticket de caisse ?\nÉchange 15 — Guide : Ce musée est gratuit le premier dimanche de chaque mois, sauf pendant les vacances scolaires.",
+   "qs": [
+    {
+     "q": "Échange 11 : Où doivent se rendre les passagers ?",
+     "o": [
+      "À la porte douze",
+      "À l'accueil",
+      "À la sortie",
+      "Au guichet"
+     ],
+     "c": "a",
+     "e": "L'embarquement est immédiat.",
+     "t": "announcement"
+    },
+    {
+     "q": "Échange 12 : Que propose Paul ?",
+     "o": [
+      "De reporter le dîner à demain",
+      "D'annuler définitivement",
+      "De venir plus tôt",
+      "D'aller au restaurant"
+     ],
+     "c": "a",
+     "e": "Il a un contretemps ce soir.",
+     "t": "detail"
+    },
+    {
+     "q": "Échange 13 : Quel est l'avis de l'homme sur le spectacle ?",
+     "o": [
+      "Les acteurs étaient excellents mais la mise en scène confuse",
+      "Il a tout aimé",
+      "Il n'a rien aimé",
+      "Il a trouvé le spectacle trop court"
+     ],
+     "c": "a",
+     "e": "Son jugement est nuancé : il loue les acteurs mais critique la mise en scène.",
+     "t": "opinion"
+    },
+    {
+     "q": "Échange 14 : Que demande la vendeuse ?",
+     "o": [
+      "Le ticket de caisse",
+      "La carte bancaire",
+      "Une pièce d'identité",
+      "Un justificatif"
+     ],
+     "c": "a",
+     "e": "Le client veut changer un pull trop petit.",
+     "t": "detail"
+    },
+    {
+     "q": "Échange 15 : Quand le musée est-il gratuit ?",
+     "o": [
+      "Le premier dimanche du mois, hors vacances scolaires",
+      "Tous les jours",
+      "Le samedi",
+      "Chaque soir"
+     ],
+     "c": "a",
+     "e": "Il y a une exception pendant les vacances.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers clients, nous vous informons que le service de livraison à domicile sera suspendu demain en raison d'une grève des transports. Il reprendra normalement jeudi. »\nInterview : Journaliste : Vous êtes apicultrice depuis dix ans. Que s'est-il passé pour les abeilles ? Apicultrice : Leur nombre diminue partout à cause des pesticides, du changement climatique et de maladies. Journaliste : Que peut-on faire ? Apicultrice : Planter des fleurs mellifères sur son balcon ou dans son jardin, éviter les produits chimiques, et acheter du miel local.",
+   "qs": [
+    {
+     "q": "Pourquoi la livraison à domicile est-elle suspendue ?",
+     "o": [
+      "À cause d'une grève des transports",
+      "À cause d'un accident",
+      "À cause du mauvais temps",
+      "À cause d'un manque de livreurs"
+     ],
+     "c": "a",
+     "e": "La livraison reprendra normalement jeudi après la grève.",
+     "t": "announcement"
+    },
+    {
+     "q": "Quand la livraison reprendra-t-elle ?",
+     "o": [
+      "Jeudi",
+      "Demain",
+      "Vendredi",
+      "Lundi"
+     ],
+     "c": "a",
+     "e": "L'annonce précise le jour de reprise.",
+     "t": "announcement"
+    },
+    {
+     "q": "Quelles causes la diminution des abeilles a-t-elle ?",
+     "o": [
+      "Pesticides, changement climatique et maladies",
+      "Seulement les prédateurs",
+      "Le manque d'eau",
+      "La pollution sonore"
+     ],
+     "c": "a",
+     "e": "L'apicultrice en cite trois.",
+     "t": "detail"
+    },
+    {
+     "q": "Que peut-on planter pour aider les abeilles ?",
+     "o": [
+      "Des fleurs mellifères",
+      "Des légumes",
+      "Des arbres fruitiers",
+      "Du gazon"
+     ],
+     "c": "a",
+     "e": "On peut le faire sur un balcon.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel conseil concernant le miel est donné ?",
+     "o": [
+      "Acheter du miel local",
+      "Éviter le miel",
+      "Fabriquer son miel",
+      "Acheter du miel importé"
+     ],
+     "c": "a",
+     "e": "L'apicultrice recommande aussi d'éviter les produits chimiques.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Interview d'une psychologue sur le sommeil (B2)",
+   "passage": "Journaliste : Pourquoi le sommeil est-il si important ?\nPsychologue : Pendant le sommeil, le cerveau consolide les souvenirs, régule les émotions et élimine des déchets. Un manque de sommeil chronique affecte la concentration, l'humeur et la santé.\nJournaliste : Combien d'heures faut-il dormir ?\nPsychologue : Les adultes ont généralement besoin de sept à neuf heures, mais cela varie d'une personne à l'autre. Ce qui compte, c'est de se sentir reposé le matin.\nJournaliste : Quelles sont les erreurs les plus fréquentes ?\nPsychologue : Utiliser les écrans tard le soir, car la lumière bleue retarde l'endormissement, boire du café l'après-midi, et avoir des horaires irréguliers.\nJournaliste : Que conseillez-vous à quelqu'un qui dort mal ?\nPsychologue : D'abord, garder des horaires réguliers, même le week-end. Ensuite, créer un environnement calme, sombre et frais dans la chambre. Si les difficultés durent plus de trois semaines, il vaut mieux consulter.\nJournaliste : Les siestes sont-elles utiles ?\nPsychologue : Oui, une sieste courte de vingt minutes peut redonner de l'énergie, à condition de ne pas la faire trop tard.",
+   "qs": [
+    {
+     "q": "Quel rôle le sommeil joue-t-il pour le cerveau ?",
+     "o": [
+      "Il consolide les souvenirs, régule les émotions et élimine des déchets",
+      "Il repose seulement les muscles",
+      "Il augmente la faim",
+      "Il détruit les souvenirs"
+     ],
+     "c": "a",
+     "e": "La psychologue détaille plusieurs fonctions.",
+     "t": "rhetorical_purpose"
+    },
+    {
+     "q": "Combien d'heures de sommeil faut-il aux adultes ?",
+     "o": [
+      "De sept à neuf heures environ",
+      "De trois à cinq heures",
+      "De dix à douze heures",
+      "Deux heures"
+     ],
+     "c": "a",
+     "e": "Cela varie selon les personnes.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle erreur fréquente est citée ?",
+     "o": [
+      "Utiliser les écrans tard le soir",
+      "Dormir trop tôt",
+      "Marcher le soir",
+      "Lire le soir"
+     ],
+     "c": "a",
+     "e": "La lumière bleue retarde l'endormissement.",
+     "t": "detail"
+    },
+    {
+     "q": "Que faut-il faire si les difficultés durent plus de trois semaines ?",
+     "o": [
+      "Consulter un professionnel",
+      "Prendre des vacances",
+      "Changer de lit",
+      "Faire du sport"
+     ],
+     "c": "a",
+     "e": "La psychologue le recommande.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle est la durée conseillée d'une sieste ?",
+     "o": [
+      "Vingt minutes",
+      "Deux heures",
+      "Une heure",
+      "Cinq minutes"
+     ],
+     "c": "a",
+     "e": "Il ne faut pas la faire trop tard.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Conférence sur les océans (C1)",
+   "passage": "Conférencier : Les océans couvrent plus de soixante-dix pour cent de la planète et jouent un rôle fondamental dans la régulation du climat. Ils absorbent près d'un tiers du dioxyde de carbone émis par les activités humaines et plus de quatre-vingt-dix pour cent de la chaleur excédentaire. Mais cette capacité a un coût : l'eau devient plus acide, ce qui fragilise les coraux et les coquillages, et la température monte, perturbant les courants et les écosystèmes. Parallèlement, la surpêche et la pollution plastique aggravent la situation. Pour inverser la tendance, des scientifiques plaident pour la création de vastes zones marines protégées, où toute activité de pêche serait interdite, afin de laisser les populations de poissons se reconstituer. Des expériences menées dans plusieurs régions du monde montrent qu'en quelques années, la biodiversité y augmente de façon spectaculaire et profite même aux zones voisines.",
+   "qs": [
+    {
+     "q": "Quelle solution est proposée ?",
+     "o": [
+      "Créer de vastes zones marines protégées",
+      "Pêcher davantage",
+      "Construire des digues",
+      "Interdire la navigation"
+     ],
+     "c": "a",
+     "e": "Elles permettent aux populations de poissons de se reconstituer.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quelle part du dioxyde de carbone les océans absorbent-ils ?",
+     "o": [
+      "Près d'un tiers",
+      "La moitié",
+      "Un dixième",
+      "Les trois quarts"
+     ],
+     "c": "a",
+     "e": "Ils absorbent aussi la chaleur excédentaire.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelles conséquences l'acidification a-t-elle ?",
+     "o": [
+      "Elle fragilise les coraux et les coquillages",
+      "Elle augmente les poissons",
+      "Elle refroidit l'eau",
+      "Elle réduit les vagues"
+     ],
+     "c": "a",
+     "e": "Le conférencier cite aussi la hausse de température.",
+     "t": "detail"
+    },
+    {
+     "q": "Que montrent les expériences dans les zones protégées ?",
+     "o": [
+      "La biodiversité augmente et profite aux zones voisines",
+      "Rien ne change",
+      "La pêche diminue",
+      "Les coraux disparaissent"
+     ],
+     "c": "a",
+     "e": "Les résultats arrivent en quelques années.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,313 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Prova 1 — Intervista a uno chef",
+   "passage": "Intervistatore: Chef Rossi, come è nata la sua passione per la cucina? Rossi: Da bambino stavo ore in cucina con mia nonna, che preparava la pasta fatta a mano. Quei profumi non li dimenticherò mai. Intervistatore: Come descriverebbe la sua cucina? Rossi: Tradizionale, ma con un tocco di innovazione. Uso ingredienti locali e di stagione, ma mi piace sperimentare nuove tecniche. Intervistatore: Qual è il piatto più richiesto nel suo ristorante? Rossi: Il risotto allo zafferano con ossobuco, un classico milanese che ho leggermente rivisitato. Intervistatore: Qual è la difficoltà più grande del suo lavoro? Rossi: Gli orari: si lavora quando gli altri si divertono, e il fine settimana è il momento più impegnativo. Intervistatore: Che consiglio darebbe a chi vuole fare lo chef? Rossi: Di avere tanta pazienza e di imparare a lavorare in squadra, perché in cucina nessuno è bravo da solo.",
+   "qs": [
+    {
+     "q": "Come è nata la passione di Rossi per la cucina?",
+     "o": [
+      "Cucinando con la nonna",
+      "Guardando la televisione",
+      "Studiando in una scuola",
+      "Viaggiando"
+     ],
+     "c": "a",
+     "e": "Ricorda i profumi della pasta fatta a mano.",
+     "t": "detail"
+    },
+    {
+     "q": "Come descrive la sua cucina?",
+     "o": [
+      "Tradizionale con un tocco di innovazione",
+      "Solo moderna",
+      "Solo vegetariana",
+      "Internazionale"
+     ],
+     "c": "a",
+     "e": "Usa ingredienti locali e sperimenta nuove tecniche.",
+     "t": "detail"
+    },
+    {
+     "q": "Quali ingredienti usa?",
+     "o": [
+      "Locali e di stagione",
+      "Importati",
+      "Congelati",
+      "Biologici soltanto"
+     ],
+     "c": "a",
+     "e": "Lo dice descrivendo il suo stile.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è il piatto più richiesto?",
+     "o": [
+      "Il risotto allo zafferano con ossobuco",
+      "La pizza",
+      "La lasagna",
+      "Il tiramisù"
+     ],
+     "c": "a",
+     "e": "È un classico milanese rivisitato.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è la difficoltà più grande?",
+     "o": [
+      "Gli orari di lavoro",
+      "Il prezzo degli ingredienti",
+      "La concorrenza",
+      "La burocrazia"
+     ],
+     "c": "a",
+     "e": "Lavora quando gli altri si divertono.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando si lavora di più?",
+     "o": [
+      "Nel fine settimana",
+      "Il lunedì",
+      "Al mattino presto",
+      "In estate soltanto"
+     ],
+     "c": "a",
+     "e": "Lo chef lo dice parlando degli orari.",
+     "t": "detail"
+    },
+    {
+     "q": "Che consiglio dà a chi vuole fare lo chef?",
+     "o": [
+      "Avere pazienza e saper lavorare in squadra",
+      "Studiare all'estero",
+      "Aprire subito un ristorante",
+      "Evitare la tradizione"
+     ],
+     "c": "a",
+     "e": "In cucina nessuno è bravo da solo.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è l'atteggiamento di Rossi verso il lavoro?",
+     "o": [
+      "Appassionato e realistico",
+      "Stanco",
+      "Pessimista",
+      "Indifferente"
+     ],
+     "c": "a",
+     "e": "Racconta con affetto ma riconosce i sacrifici.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Prova 2 — Un annuncio in stazione",
+   "passage": "Speaker: Attenzione, gentili passeggeri. Si informa che il treno regionale numero 2418 per Bologna, in partenza alle 14.20 dal binario 4, è soppresso a causa di uno sciopero del personale. I passeggeri possono utilizzare il treno successivo, in partenza alle 15.05 dal binario 6, oppure richiedere il rimborso del biglietto presso la biglietteria. Si ricorda inoltre che il servizio di autobus sostitutivo per Bologna partirà alle 14.45 dal piazzale davanti alla stazione. I viaggiatori con prenotazione sull'alta velocità non sono interessati dalla modifica. Per ulteriori informazioni è possibile rivolgersi al banco informazioni, aperto fino alle 20, oppure consultare il sito internet della compagnia ferroviaria. Ci scusiamo per il disagio e vi ringraziamo per la comprensione.",
+   "qs": [
+    {
+     "q": "Quale treno è soppresso?",
+     "o": [
+      "Il regionale numero 2418 per Bologna",
+      "L'alta velocità",
+      "Il treno per Roma",
+      "Il treno per Milano"
+     ],
+     "c": "a",
+     "e": "L'annuncio parla di una soppressione.",
+     "t": "detail"
+    },
+    {
+     "q": "A che ora doveva partire?",
+     "o": [
+      "Alle 14.20",
+      "Alle 15.05",
+      "Alle 14.45",
+      "Alle 20.00"
+     ],
+     "c": "a",
+     "e": "Il binario previsto era il quattro.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché è stato soppresso?",
+     "o": [
+      "Per uno sciopero del personale",
+      "Per un guasto",
+      "Per la neve",
+      "Per un incidente"
+     ],
+     "c": "a",
+     "e": "Lo dice la seconda frase dell'annuncio.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è il treno successivo?",
+     "o": [
+      "Quello delle 15.05 dal binario 6",
+      "Quello delle 14.45",
+      "Quello delle 16.00",
+      "Quello delle 13.50"
+     ],
+     "c": "a",
+     "e": "Lo speaker propone un'alternativa.",
+     "t": "detail"
+    },
+    {
+     "q": "Da dove parte l'autobus sostitutivo?",
+     "o": [
+      "Dal piazzale davanti alla stazione",
+      "Dal binario 4",
+      "Dall'aeroporto",
+      "Dalla biglietteria"
+     ],
+     "c": "a",
+     "e": "L'autobus sostitutivo parte alle 14.45 dal piazzale davanti alla stazione.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa possono chiedere i passeggeri?",
+     "o": [
+      "Il rimborso del biglietto",
+      "Un nuovo treno",
+      "Un taxi",
+      "Un albergo"
+     ],
+     "c": "a",
+     "e": "Possono andare alla biglietteria.",
+     "t": "detail"
+    },
+    {
+     "q": "Chi non è interessato dalla modifica?",
+     "o": [
+      "Chi ha prenotato l'alta velocità",
+      "Chi ha un abbonamento",
+      "I bambini",
+      "I turisti"
+     ],
+     "c": "a",
+     "e": "Lo speaker lo precisa verso la fine.",
+     "t": "detail"
+    },
+    {
+     "q": "Fino a che ora è aperto il banco informazioni?",
+     "o": [
+      "Fino alle venti",
+      "Fino alle diciotto",
+      "Fino alle ventidue",
+      "Fino alle quindici"
+     ],
+     "c": "a",
+     "e": "Il servizio è aperto anche per ulteriori informazioni.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Prova 3 — Due amici parlano di una mostra",
+   "passage": "Chiara: Ciao Matteo, sei andato alla mostra su Caravaggio? Matteo: Sì, domenica scorsa. È stata un'esperienza incredibile. Ci sono quaranta opere provenienti da musei di tutto il mondo. Chiara: Hai dovuto fare la coda? Matteo: Un'ora circa, perché non avevo prenotato. Se compri il biglietto online, puoi evitare l'attesa. Chiara: Quanto costa? Matteo: Quindici euro il biglietto intero, ridotto a dieci per gli studenti. Con la guida audio sono tre euro in più. Chiara: Ne vale la pena? Matteo: Assolutamente sì. Mi hanno colpito soprattutto i giochi di luce e ombra nei quadri, che dal vivo sono molto più forti che nelle fotografie. Chiara: Quando finisce? Matteo: Il 30 giugno. Se vuoi, ci andiamo insieme sabato prossimo. Chiara: Volentieri, prenoto io i biglietti stasera!",
+   "qs": [
+    {
+     "q": "Quando è andato alla mostra Matteo?",
+     "o": [
+      "Domenica scorsa",
+      "Sabato",
+      "Ieri",
+      "Lunedì"
+     ],
+     "c": "a",
+     "e": "Lo racconta a Chiara all'inizio.",
+     "t": "detail"
+    },
+    {
+     "q": "Quante opere ci sono?",
+     "o": [
+      "Quaranta",
+      "Quattordici",
+      "Quattrocento",
+      "Ottanta"
+     ],
+     "c": "a",
+     "e": "Provengono da musei di tutto il mondo.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto ha aspettato Matteo?",
+     "o": [
+      "Circa un'ora",
+      "Dieci minuti",
+      "Tre ore",
+      "Mezz'ora"
+     ],
+     "c": "a",
+     "e": "Non aveva prenotato il biglietto.",
+     "t": "detail"
+    },
+    {
+     "q": "Come si può evitare la coda?",
+     "o": [
+      "Comprando il biglietto online",
+      "Arrivando presto",
+      "Andando di sera",
+      "Pagando di più"
+     ],
+     "c": "a",
+     "e": "Matteo consiglia di acquistare il biglietto online per non fare la coda.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto costa il biglietto ridotto?",
+     "o": [
+      "Dieci euro",
+      "Quindici euro",
+      "Tre euro",
+      "Otto euro"
+     ],
+     "c": "a",
+     "e": "Il ridotto è per gli studenti.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto costa in più la guida audio?",
+     "o": [
+      "Tre euro",
+      "Cinque euro",
+      "Due euro",
+      "Dieci euro"
+     ],
+     "c": "a",
+     "e": "È un servizio facoltativo.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa ha colpito di più Matteo?",
+     "o": [
+      "I giochi di luce e ombra",
+      "I colori",
+      "Le cornici",
+      "Le dimensioni"
+     ],
+     "c": "a",
+     "e": "Dal vivo sono più forti che in foto.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa farà Chiara?",
+     "o": [
+      "Prenoterà i biglietti per sabato",
+      "Rifiuterà",
+      "Andrà da sola",
+      "Dimenticherà"
+     ],
+     "c": "a",
+     "e": "Accetta l'invito di Matteo.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

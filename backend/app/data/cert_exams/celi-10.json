@@ -1,0 +1,1501 @@
+{
+ "exam_type": "celi",
+ "lang": "it",
+ "field": null,
+ "mock_no": 10,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Uscita di emergenza. Non ostruire il passaggio. »\nTesto 2 — Messaggio: « Ciao Sara, la cena di stasera è alle nove da Pino. Porto io il vino, tu porta il dolce. Ci vediamo lì! Luca »\nTesto 3 — Annuncio: « Cercasi cameriere per ristorante in centro. Orario serale, dalle 18 alle 24. Telefonare al numero 333 1234567. »\nTesto 4 — Avviso: « Gli uffici comunali restano chiusi giovedì per la festa del patrono. Riapriranno venerdì alle 8. »\nTesto 5 — E-mail: « Caro Marco, ti confermo che il corso di cucina comincia il 5 ottobre. Porta un grembiule e un coltello da cucina. »",
+   "question_text": "Testo 1: Che cosa non bisogna fare?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bloccare il passaggio"
+    },
+    {
+     "id": "b",
+     "text": "Usare l'uscita"
+    },
+    {
+     "id": "c",
+     "text": "Aprire la porta"
+    },
+    {
+     "id": "d",
+     "text": "Spegnere la luce"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il cartello riguarda l'uscita di emergenza.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Uscita di emergenza. Non ostruire il passaggio. »\nTesto 2 — Messaggio: « Ciao Sara, la cena di stasera è alle nove da Pino. Porto io il vino, tu porta il dolce. Ci vediamo lì! Luca »\nTesto 3 — Annuncio: « Cercasi cameriere per ristorante in centro. Orario serale, dalle 18 alle 24. Telefonare al numero 333 1234567. »\nTesto 4 — Avviso: « Gli uffici comunali restano chiusi giovedì per la festa del patrono. Riapriranno venerdì alle 8. »\nTesto 5 — E-mail: « Caro Marco, ti confermo che il corso di cucina comincia il 5 ottobre. Porta un grembiule e un coltello da cucina. »",
+   "question_text": "Testo 2: Che cosa deve portare Sara?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il vino"
+    },
+    {
+     "id": "b",
+     "text": "Il dolce"
+    },
+    {
+     "id": "c",
+     "text": "Il pane"
+    },
+    {
+     "id": "d",
+     "text": "Un regalo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Luca porta il vino alla cena delle nove.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Uscita di emergenza. Non ostruire il passaggio. »\nTesto 2 — Messaggio: « Ciao Sara, la cena di stasera è alle nove da Pino. Porto io il vino, tu porta il dolce. Ci vediamo lì! Luca »\nTesto 3 — Annuncio: « Cercasi cameriere per ristorante in centro. Orario serale, dalle 18 alle 24. Telefonare al numero 333 1234567. »\nTesto 4 — Avviso: « Gli uffici comunali restano chiusi giovedì per la festa del patrono. Riapriranno venerdì alle 8. »\nTesto 5 — E-mail: « Caro Marco, ti confermo che il corso di cucina comincia il 5 ottobre. Porta un grembiule e un coltello da cucina. »",
+   "question_text": "Testo 3: Quando si lavora nel ristorante?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il pomeriggio"
+    },
+    {
+     "id": "b",
+     "text": "La mattina"
+    },
+    {
+     "id": "c",
+     "text": "La sera dalle 18 alle 24"
+    },
+    {
+     "id": "d",
+     "text": "Tutto il giorno"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il ristorante cerca un cameriere in centro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Uscita di emergenza. Non ostruire il passaggio. »\nTesto 2 — Messaggio: « Ciao Sara, la cena di stasera è alle nove da Pino. Porto io il vino, tu porta il dolce. Ci vediamo lì! Luca »\nTesto 3 — Annuncio: « Cercasi cameriere per ristorante in centro. Orario serale, dalle 18 alle 24. Telefonare al numero 333 1234567. »\nTesto 4 — Avviso: « Gli uffici comunali restano chiusi giovedì per la festa del patrono. Riapriranno venerdì alle 8. »\nTesto 5 — E-mail: « Caro Marco, ti confermo che il corso di cucina comincia il 5 ottobre. Porta un grembiule e un coltello da cucina. »",
+   "question_text": "Testo 4: Quando riaprono gli uffici comunali?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sabato"
+    },
+    {
+     "id": "b",
+     "text": "Giovedì mattina"
+    },
+    {
+     "id": "c",
+     "text": "Lunedì"
+    },
+    {
+     "id": "d",
+     "text": "Venerdì alle 8"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Giovedì sono chiusi per la festa del patrono.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Uscita di emergenza. Non ostruire il passaggio. »\nTesto 2 — Messaggio: « Ciao Sara, la cena di stasera è alle nove da Pino. Porto io il vino, tu porta il dolce. Ci vediamo lì! Luca »\nTesto 3 — Annuncio: « Cercasi cameriere per ristorante in centro. Orario serale, dalle 18 alle 24. Telefonare al numero 333 1234567. »\nTesto 4 — Avviso: « Gli uffici comunali restano chiusi giovedì per la festa del patrono. Riapriranno venerdì alle 8. »\nTesto 5 — E-mail: « Caro Marco, ti confermo che il corso di cucina comincia il 5 ottobre. Porta un grembiule e un coltello da cucina. »",
+   "question_text": "Testo 5: Che cosa deve portare Marco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un grembiule e un coltello da cucina"
+    },
+    {
+     "id": "b",
+     "text": "Un libro"
+    },
+    {
+     "id": "c",
+     "text": "Una pentola"
+    },
+    {
+     "id": "d",
+     "text": "Una ricetta"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il corso di cucina comincia il cinque ottobre.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il caffè italiano",
+   "passage": "Per gli italiani il caffè non è solo una bevanda, ma un vero rito quotidiano. Quasi tutti ne bevono almeno uno al giorno, di solito al bar, in piedi davanti al bancone. Un caffè costa poco e si beve in pochi minuti, ma il momento è importante: serve per incontrare gli amici, salutare il barista e cominciare bene la giornata.\nEsistono molti tipi di caffè. Il più comune è l'espresso, piccolo e forte. Chi lo preferisce più lungo ordina un caffè lungo; chi vuole un po' di latte sceglie il caffè macchiato; al mattino molti prendono il cappuccino, che però, secondo la tradizione, non si ordina dopo i pasti. A casa, invece, si usa spesso la moka, una piccola caffettiera che si mette sul fuoco e che è presente in quasi tutte le cucine.\nNegli ultimi anni sono nati anche molti nuovi locali dove il caffè si beve seduti, con calma, spesso con un computer. Alcuni esperti ricordano però che bere troppo caffè può dare problemi di sonno. Per questo consigliano di non superare le tre o quattro tazzine al giorno.",
+   "question_text": "Di che cosa parla il testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Della storia del tè"
+    },
+    {
+     "id": "b",
+     "text": "Dell'importanza del caffè per gli italiani"
+    },
+    {
+     "id": "c",
+     "text": "Dei bar americani"
+    },
+    {
+     "id": "d",
+     "text": "Della cucina del Sud"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo descrive abitudini e tipi di caffè.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il caffè italiano",
+   "passage": "Per gli italiani il caffè non è solo una bevanda, ma un vero rito quotidiano. Quasi tutti ne bevono almeno uno al giorno, di solito al bar, in piedi davanti al bancone. Un caffè costa poco e si beve in pochi minuti, ma il momento è importante: serve per incontrare gli amici, salutare il barista e cominciare bene la giornata.\nEsistono molti tipi di caffè. Il più comune è l'espresso, piccolo e forte. Chi lo preferisce più lungo ordina un caffè lungo; chi vuole un po' di latte sceglie il caffè macchiato; al mattino molti prendono il cappuccino, che però, secondo la tradizione, non si ordina dopo i pasti. A casa, invece, si usa spesso la moka, una piccola caffettiera che si mette sul fuoco e che è presente in quasi tutte le cucine.\nNegli ultimi anni sono nati anche molti nuovi locali dove il caffè si beve seduti, con calma, spesso con un computer. Alcuni esperti ricordano però che bere troppo caffè può dare problemi di sonno. Per questo consigliano di non superare le tre o quattro tazzine al giorno.",
+   "question_text": "Dove si beve di solito il caffè?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In treno"
+    },
+    {
+     "id": "b",
+     "text": "In ufficio"
+    },
+    {
+     "id": "c",
+     "text": "Al bar, in piedi davanti al bancone"
+    },
+    {
+     "id": "d",
+     "text": "In auto"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo lo dice nel primo paragrafo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il caffè italiano",
+   "passage": "Per gli italiani il caffè non è solo una bevanda, ma un vero rito quotidiano. Quasi tutti ne bevono almeno uno al giorno, di solito al bar, in piedi davanti al bancone. Un caffè costa poco e si beve in pochi minuti, ma il momento è importante: serve per incontrare gli amici, salutare il barista e cominciare bene la giornata.\nEsistono molti tipi di caffè. Il più comune è l'espresso, piccolo e forte. Chi lo preferisce più lungo ordina un caffè lungo; chi vuole un po' di latte sceglie il caffè macchiato; al mattino molti prendono il cappuccino, che però, secondo la tradizione, non si ordina dopo i pasti. A casa, invece, si usa spesso la moka, una piccola caffettiera che si mette sul fuoco e che è presente in quasi tutte le cucine.\nNegli ultimi anni sono nati anche molti nuovi locali dove il caffè si beve seduti, con calma, spesso con un computer. Alcuni esperti ricordano però che bere troppo caffè può dare problemi di sonno. Per questo consigliano di non superare le tre o quattro tazzine al giorno.",
+   "question_text": "Perché è importante il momento del caffè?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Si fa da soli"
+    },
+    {
+     "id": "b",
+     "text": "Costa molto"
+    },
+    {
+     "id": "c",
+     "text": "Dura un'ora"
+    },
+    {
+     "id": "d",
+     "text": "Serve a incontrare gli amici e cominciare bene la giornata"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il caffè è un rito quotidiano.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il caffè italiano",
+   "passage": "Per gli italiani il caffè non è solo una bevanda, ma un vero rito quotidiano. Quasi tutti ne bevono almeno uno al giorno, di solito al bar, in piedi davanti al bancone. Un caffè costa poco e si beve in pochi minuti, ma il momento è importante: serve per incontrare gli amici, salutare il barista e cominciare bene la giornata.\nEsistono molti tipi di caffè. Il più comune è l'espresso, piccolo e forte. Chi lo preferisce più lungo ordina un caffè lungo; chi vuole un po' di latte sceglie il caffè macchiato; al mattino molti prendono il cappuccino, che però, secondo la tradizione, non si ordina dopo i pasti. A casa, invece, si usa spesso la moka, una piccola caffettiera che si mette sul fuoco e che è presente in quasi tutte le cucine.\nNegli ultimi anni sono nati anche molti nuovi locali dove il caffè si beve seduti, con calma, spesso con un computer. Alcuni esperti ricordano però che bere troppo caffè può dare problemi di sonno. Per questo consigliano di non superare le tre o quattro tazzine al giorno.",
+   "question_text": "Che cos'è l'espresso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un caffè piccolo e forte"
+    },
+    {
+     "id": "b",
+     "text": "Un caffè con latte"
+    },
+    {
+     "id": "c",
+     "text": "Un caffè lungo"
+    },
+    {
+     "id": "d",
+     "text": "Un caffè freddo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il testo lo definisce come il più comune.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il caffè italiano",
+   "passage": "Per gli italiani il caffè non è solo una bevanda, ma un vero rito quotidiano. Quasi tutti ne bevono almeno uno al giorno, di solito al bar, in piedi davanti al bancone. Un caffè costa poco e si beve in pochi minuti, ma il momento è importante: serve per incontrare gli amici, salutare il barista e cominciare bene la giornata.\nEsistono molti tipi di caffè. Il più comune è l'espresso, piccolo e forte. Chi lo preferisce più lungo ordina un caffè lungo; chi vuole un po' di latte sceglie il caffè macchiato; al mattino molti prendono il cappuccino, che però, secondo la tradizione, non si ordina dopo i pasti. A casa, invece, si usa spesso la moka, una piccola caffettiera che si mette sul fuoco e che è presente in quasi tutte le cucine.\nNegli ultimi anni sono nati anche molti nuovi locali dove il caffè si beve seduti, con calma, spesso con un computer. Alcuni esperti ricordano però che bere troppo caffè può dare problemi di sonno. Per questo consigliano di non superare le tre o quattro tazzine al giorno.",
+   "question_text": "Che cosa aggiunge il caffè macchiato?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Zucchero"
+    },
+    {
+     "id": "b",
+     "text": "Un po' di latte"
+    },
+    {
+     "id": "c",
+     "text": "Panna"
+    },
+    {
+     "id": "d",
+     "text": "Cioccolato"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo cita il latte nel secondo paragrafo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il caffè italiano",
+   "passage": "Per gli italiani il caffè non è solo una bevanda, ma un vero rito quotidiano. Quasi tutti ne bevono almeno uno al giorno, di solito al bar, in piedi davanti al bancone. Un caffè costa poco e si beve in pochi minuti, ma il momento è importante: serve per incontrare gli amici, salutare il barista e cominciare bene la giornata.\nEsistono molti tipi di caffè. Il più comune è l'espresso, piccolo e forte. Chi lo preferisce più lungo ordina un caffè lungo; chi vuole un po' di latte sceglie il caffè macchiato; al mattino molti prendono il cappuccino, che però, secondo la tradizione, non si ordina dopo i pasti. A casa, invece, si usa spesso la moka, una piccola caffettiera che si mette sul fuoco e che è presente in quasi tutte le cucine.\nNegli ultimi anni sono nati anche molti nuovi locali dove il caffè si beve seduti, con calma, spesso con un computer. Alcuni esperti ricordano però che bere troppo caffè può dare problemi di sonno. Per questo consigliano di non superare le tre o quattro tazzine al giorno.",
+   "question_text": "Quando non si ordina il cappuccino, secondo la tradizione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A colazione"
+    },
+    {
+     "id": "b",
+     "text": "Al mattino"
+    },
+    {
+     "id": "c",
+     "text": "Dopo i pasti"
+    },
+    {
+     "id": "d",
+     "text": "Con i dolci"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo dice il secondo paragrafo.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il caffè italiano",
+   "passage": "Per gli italiani il caffè non è solo una bevanda, ma un vero rito quotidiano. Quasi tutti ne bevono almeno uno al giorno, di solito al bar, in piedi davanti al bancone. Un caffè costa poco e si beve in pochi minuti, ma il momento è importante: serve per incontrare gli amici, salutare il barista e cominciare bene la giornata.\nEsistono molti tipi di caffè. Il più comune è l'espresso, piccolo e forte. Chi lo preferisce più lungo ordina un caffè lungo; chi vuole un po' di latte sceglie il caffè macchiato; al mattino molti prendono il cappuccino, che però, secondo la tradizione, non si ordina dopo i pasti. A casa, invece, si usa spesso la moka, una piccola caffettiera che si mette sul fuoco e che è presente in quasi tutte le cucine.\nNegli ultimi anni sono nati anche molti nuovi locali dove il caffè si beve seduti, con calma, spesso con un computer. Alcuni esperti ricordano però che bere troppo caffè può dare problemi di sonno. Per questo consigliano di non superare le tre o quattro tazzine al giorno.",
+   "question_text": "Che cos'è la moka?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un tipo di caffè"
+    },
+    {
+     "id": "b",
+     "text": "Una macchina del bar"
+    },
+    {
+     "id": "c",
+     "text": "Una tazza"
+    },
+    {
+     "id": "d",
+     "text": "Una caffettiera che si mette sul fuoco"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il testo dice che è presente in quasi ogni cucina.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il caffè italiano",
+   "passage": "Per gli italiani il caffè non è solo una bevanda, ma un vero rito quotidiano. Quasi tutti ne bevono almeno uno al giorno, di solito al bar, in piedi davanti al bancone. Un caffè costa poco e si beve in pochi minuti, ma il momento è importante: serve per incontrare gli amici, salutare il barista e cominciare bene la giornata.\nEsistono molti tipi di caffè. Il più comune è l'espresso, piccolo e forte. Chi lo preferisce più lungo ordina un caffè lungo; chi vuole un po' di latte sceglie il caffè macchiato; al mattino molti prendono il cappuccino, che però, secondo la tradizione, non si ordina dopo i pasti. A casa, invece, si usa spesso la moka, una piccola caffettiera che si mette sul fuoco e che è presente in quasi tutte le cucine.\nNegli ultimi anni sono nati anche molti nuovi locali dove il caffè si beve seduti, con calma, spesso con un computer. Alcuni esperti ricordano però che bere troppo caffè può dare problemi di sonno. Per questo consigliano di non superare le tre o quattro tazzine al giorno.",
+   "question_text": "Che cosa è cambiato negli ultimi anni?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sono nati locali dove si beve il caffè seduti"
+    },
+    {
+     "id": "b",
+     "text": "I bar sono chiusi"
+    },
+    {
+     "id": "c",
+     "text": "Il caffè è finito"
+    },
+    {
+     "id": "d",
+     "text": "Nessuno beve caffè"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Sono spesso locali dove si lavora con il computer.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il caffè italiano",
+   "passage": "Per gli italiani il caffè non è solo una bevanda, ma un vero rito quotidiano. Quasi tutti ne bevono almeno uno al giorno, di solito al bar, in piedi davanti al bancone. Un caffè costa poco e si beve in pochi minuti, ma il momento è importante: serve per incontrare gli amici, salutare il barista e cominciare bene la giornata.\nEsistono molti tipi di caffè. Il più comune è l'espresso, piccolo e forte. Chi lo preferisce più lungo ordina un caffè lungo; chi vuole un po' di latte sceglie il caffè macchiato; al mattino molti prendono il cappuccino, che però, secondo la tradizione, non si ordina dopo i pasti. A casa, invece, si usa spesso la moka, una piccola caffettiera che si mette sul fuoco e che è presente in quasi tutte le cucine.\nNegli ultimi anni sono nati anche molti nuovi locali dove il caffè si beve seduti, con calma, spesso con un computer. Alcuni esperti ricordano però che bere troppo caffè può dare problemi di sonno. Per questo consigliano di non superare le tre o quattro tazzine al giorno.",
+   "question_text": "Perché gli esperti consigliano di non bere troppo caffè?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fa ingrassare"
+    },
+    {
+     "id": "b",
+     "text": "Può dare problemi di sonno"
+    },
+    {
+     "id": "c",
+     "text": "Costa troppo"
+    },
+    {
+     "id": "d",
+     "text": "Fa male ai denti"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Consigliano tre o quattro tazzine al massimo.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il caffè italiano",
+   "passage": "Per gli italiani il caffè non è solo una bevanda, ma un vero rito quotidiano. Quasi tutti ne bevono almeno uno al giorno, di solito al bar, in piedi davanti al bancone. Un caffè costa poco e si beve in pochi minuti, ma il momento è importante: serve per incontrare gli amici, salutare il barista e cominciare bene la giornata.\nEsistono molti tipi di caffè. Il più comune è l'espresso, piccolo e forte. Chi lo preferisce più lungo ordina un caffè lungo; chi vuole un po' di latte sceglie il caffè macchiato; al mattino molti prendono il cappuccino, che però, secondo la tradizione, non si ordina dopo i pasti. A casa, invece, si usa spesso la moka, una piccola caffettiera che si mette sul fuoco e che è presente in quasi tutte le cucine.\nNegli ultimi anni sono nati anche molti nuovi locali dove il caffè si beve seduti, con calma, spesso con un computer. Alcuni esperti ricordano però che bere troppo caffè può dare problemi di sonno. Per questo consigliano di non superare le tre o quattro tazzine al giorno.",
+   "question_text": "Qual è il tono del testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Triste"
+    },
+    {
+     "id": "b",
+     "text": "Molto critico"
+    },
+    {
+     "id": "c",
+     "text": "Informativo e simpatico"
+    },
+    {
+     "id": "d",
+     "text": "Drammatico"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo descrive una tradizione con leggerezza.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto un colloquio di lavoro in un'agenzia di viaggi. Mi sono (1) ___ molto presto perché volevo arrivare in anticipo. Appena sono entrato, la direttrice mi ha (2) ___ di sedermi e mi ha fatto molte domande. Mi ha chiesto dove (3) ___ lavorato prima e perché volevo cambiare lavoro. Io le ho (4) ___ che cerco un'esperienza più creativa. Lei mi ha detto che (5) ___ un candidato che parli bene inglese e spagnolo. Se (6) ___ il posto, comincerei già il mese prossimo. La direttrice mi ha (7) ___ che mi farà sapere entro lunedì. Mentre uscivo, ho (8) ___ un altro candidato che aspettava il suo turno. Spero tanto che mi (9) ___, perché questo lavoro è davvero quello che (10) ___!",
+   "question_text": "Spazio 1",
+   "options": [
+    {
+     "id": "a",
+     "text": "svegli"
+    },
+    {
+     "id": "b",
+     "text": "svegliare"
+    },
+    {
+     "id": "c",
+     "text": "svegliando"
+    },
+    {
+     "id": "d",
+     "text": "svegliato"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il riflessivo usa essere e il participio passato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto un colloquio di lavoro in un'agenzia di viaggi. Mi sono (1) ___ molto presto perché volevo arrivare in anticipo. Appena sono entrato, la direttrice mi ha (2) ___ di sedermi e mi ha fatto molte domande. Mi ha chiesto dove (3) ___ lavorato prima e perché volevo cambiare lavoro. Io le ho (4) ___ che cerco un'esperienza più creativa. Lei mi ha detto che (5) ___ un candidato che parli bene inglese e spagnolo. Se (6) ___ il posto, comincerei già il mese prossimo. La direttrice mi ha (7) ___ che mi farà sapere entro lunedì. Mentre uscivo, ho (8) ___ un altro candidato che aspettava il suo turno. Spero tanto che mi (9) ___, perché questo lavoro è davvero quello che (10) ___!",
+   "question_text": "Spazio 2",
+   "options": [
+    {
+     "id": "a",
+     "text": "invitato"
+    },
+    {
+     "id": "b",
+     "text": "invitare"
+    },
+    {
+     "id": "c",
+     "text": "invitando"
+    },
+    {
+     "id": "d",
+     "text": "invita"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Con ha serve il participio passato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto un colloquio di lavoro in un'agenzia di viaggi. Mi sono (1) ___ molto presto perché volevo arrivare in anticipo. Appena sono entrato, la direttrice mi ha (2) ___ di sedermi e mi ha fatto molte domande. Mi ha chiesto dove (3) ___ lavorato prima e perché volevo cambiare lavoro. Io le ho (4) ___ che cerco un'esperienza più creativa. Lei mi ha detto che (5) ___ un candidato che parli bene inglese e spagnolo. Se (6) ___ il posto, comincerei già il mese prossimo. La direttrice mi ha (7) ___ che mi farà sapere entro lunedì. Mentre uscivo, ho (8) ___ un altro candidato che aspettava il suo turno. Spero tanto che mi (9) ___, perché questo lavoro è davvero quello che (10) ___!",
+   "question_text": "Spazio 3",
+   "options": [
+    {
+     "id": "a",
+     "text": "ho stato"
+    },
+    {
+     "id": "b",
+     "text": "avevo"
+    },
+    {
+     "id": "c",
+     "text": "avrò"
+    },
+    {
+     "id": "d",
+     "text": "avessi"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Nel discorso indiretto si usa l'imperfetto.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto un colloquio di lavoro in un'agenzia di viaggi. Mi sono (1) ___ molto presto perché volevo arrivare in anticipo. Appena sono entrato, la direttrice mi ha (2) ___ di sedermi e mi ha fatto molte domande. Mi ha chiesto dove (3) ___ lavorato prima e perché volevo cambiare lavoro. Io le ho (4) ___ che cerco un'esperienza più creativa. Lei mi ha detto che (5) ___ un candidato che parli bene inglese e spagnolo. Se (6) ___ il posto, comincerei già il mese prossimo. La direttrice mi ha (7) ___ che mi farà sapere entro lunedì. Mentre uscivo, ho (8) ___ un altro candidato che aspettava il suo turno. Spero tanto che mi (9) ___, perché questo lavoro è davvero quello che (10) ___!",
+   "question_text": "Spazio 4",
+   "options": [
+    {
+     "id": "a",
+     "text": "rispondendo"
+    },
+    {
+     "id": "b",
+     "text": "rispondere"
+    },
+    {
+     "id": "c",
+     "text": "risposto"
+    },
+    {
+     "id": "d",
+     "text": "rispondo"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Con ho serve il participio passato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto un colloquio di lavoro in un'agenzia di viaggi. Mi sono (1) ___ molto presto perché volevo arrivare in anticipo. Appena sono entrato, la direttrice mi ha (2) ___ di sedermi e mi ha fatto molte domande. Mi ha chiesto dove (3) ___ lavorato prima e perché volevo cambiare lavoro. Io le ho (4) ___ che cerco un'esperienza più creativa. Lei mi ha detto che (5) ___ un candidato che parli bene inglese e spagnolo. Se (6) ___ il posto, comincerei già il mese prossimo. La direttrice mi ha (7) ___ che mi farà sapere entro lunedì. Mentre uscivo, ho (8) ___ un altro candidato che aspettava il suo turno. Spero tanto che mi (9) ___, perché questo lavoro è davvero quello che (10) ___!",
+   "question_text": "Spazio 5",
+   "options": [
+    {
+     "id": "a",
+     "text": "cercasse"
+    },
+    {
+     "id": "b",
+     "text": "cerca stato"
+    },
+    {
+     "id": "c",
+     "text": "cercherà"
+    },
+    {
+     "id": "d",
+     "text": "cercava"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Si riferisce un'affermazione al passato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto un colloquio di lavoro in un'agenzia di viaggi. Mi sono (1) ___ molto presto perché volevo arrivare in anticipo. Appena sono entrato, la direttrice mi ha (2) ___ di sedermi e mi ha fatto molte domande. Mi ha chiesto dove (3) ___ lavorato prima e perché volevo cambiare lavoro. Io le ho (4) ___ che cerco un'esperienza più creativa. Lei mi ha detto che (5) ___ un candidato che parli bene inglese e spagnolo. Se (6) ___ il posto, comincerei già il mese prossimo. La direttrice mi ha (7) ___ che mi farà sapere entro lunedì. Mentre uscivo, ho (8) ___ un altro candidato che aspettava il suo turno. Spero tanto che mi (9) ___, perché questo lavoro è davvero quello che (10) ___!",
+   "question_text": "Spazio 6",
+   "options": [
+    {
+     "id": "a",
+     "text": "ottenessi"
+    },
+    {
+     "id": "b",
+     "text": "ottengo"
+    },
+    {
+     "id": "c",
+     "text": "otterrei"
+    },
+    {
+     "id": "d",
+     "text": "ottenessi stato"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Nel periodo ipotetico si usa il congiuntivo imperfetto.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto un colloquio di lavoro in un'agenzia di viaggi. Mi sono (1) ___ molto presto perché volevo arrivare in anticipo. Appena sono entrato, la direttrice mi ha (2) ___ di sedermi e mi ha fatto molte domande. Mi ha chiesto dove (3) ___ lavorato prima e perché volevo cambiare lavoro. Io le ho (4) ___ che cerco un'esperienza più creativa. Lei mi ha detto che (5) ___ un candidato che parli bene inglese e spagnolo. Se (6) ___ il posto, comincerei già il mese prossimo. La direttrice mi ha (7) ___ che mi farà sapere entro lunedì. Mentre uscivo, ho (8) ___ un altro candidato che aspettava il suo turno. Spero tanto che mi (9) ___, perché questo lavoro è davvero quello che (10) ___!",
+   "question_text": "Spazio 7",
+   "options": [
+    {
+     "id": "a",
+     "text": "assicurare"
+    },
+    {
+     "id": "b",
+     "text": "assicurato"
+    },
+    {
+     "id": "c",
+     "text": "assicurando"
+    },
+    {
+     "id": "d",
+     "text": "assicura"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Con ha serve il participio.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto un colloquio di lavoro in un'agenzia di viaggi. Mi sono (1) ___ molto presto perché volevo arrivare in anticipo. Appena sono entrato, la direttrice mi ha (2) ___ di sedermi e mi ha fatto molte domande. Mi ha chiesto dove (3) ___ lavorato prima e perché volevo cambiare lavoro. Io le ho (4) ___ che cerco un'esperienza più creativa. Lei mi ha detto che (5) ___ un candidato che parli bene inglese e spagnolo. Se (6) ___ il posto, comincerei già il mese prossimo. La direttrice mi ha (7) ___ che mi farà sapere entro lunedì. Mentre uscivo, ho (8) ___ un altro candidato che aspettava il suo turno. Spero tanto che mi (9) ___, perché questo lavoro è davvero quello che (10) ___!",
+   "question_text": "Spazio 8",
+   "options": [
+    {
+     "id": "a",
+     "text": "incontrando"
+    },
+    {
+     "id": "b",
+     "text": "incontrare"
+    },
+    {
+     "id": "c",
+     "text": "incontrato"
+    },
+    {
+     "id": "d",
+     "text": "incontra"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Si racconta un'azione appena accaduta.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto un colloquio di lavoro in un'agenzia di viaggi. Mi sono (1) ___ molto presto perché volevo arrivare in anticipo. Appena sono entrato, la direttrice mi ha (2) ___ di sedermi e mi ha fatto molte domande. Mi ha chiesto dove (3) ___ lavorato prima e perché volevo cambiare lavoro. Io le ho (4) ___ che cerco un'esperienza più creativa. Lei mi ha detto che (5) ___ un candidato che parli bene inglese e spagnolo. Se (6) ___ il posto, comincerei già il mese prossimo. La direttrice mi ha (7) ___ che mi farà sapere entro lunedì. Mentre uscivo, ho (8) ___ un altro candidato che aspettava il suo turno. Spero tanto che mi (9) ___, perché questo lavoro è davvero quello che (10) ___!",
+   "question_text": "Spazio 9",
+   "options": [
+    {
+     "id": "a",
+     "text": "richiamavano"
+    },
+    {
+     "id": "b",
+     "text": "richiamano"
+    },
+    {
+     "id": "c",
+     "text": "richiameranno"
+    },
+    {
+     "id": "d",
+     "text": "richiamino"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dopo spero che si usa il congiuntivo.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto un colloquio di lavoro in un'agenzia di viaggi. Mi sono (1) ___ molto presto perché volevo arrivare in anticipo. Appena sono entrato, la direttrice mi ha (2) ___ di sedermi e mi ha fatto molte domande. Mi ha chiesto dove (3) ___ lavorato prima e perché volevo cambiare lavoro. Io le ho (4) ___ che cerco un'esperienza più creativa. Lei mi ha detto che (5) ___ un candidato che parli bene inglese e spagnolo. Se (6) ___ il posto, comincerei già il mese prossimo. La direttrice mi ha (7) ___ che mi farà sapere entro lunedì. Mentre uscivo, ho (8) ___ un altro candidato che aspettava il suo turno. Spero tanto che mi (9) ___, perché questo lavoro è davvero quello che (10) ___!",
+   "question_text": "Spazio 10",
+   "options": [
+    {
+     "id": "a",
+     "text": "cercavo"
+    },
+    {
+     "id": "b",
+     "text": "cerco stato"
+    },
+    {
+     "id": "c",
+     "text": "cercherò"
+    },
+    {
+     "id": "d",
+     "text": "cercassi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Si descrive un desiderio durato nel tempo.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una e-mail di lavoro",
+   "passage": "Oggetto: Cambio di sede\nGentili collaboratori,\nvi informo che dal primo ottobre il nostro ufficio si trasferirà nella nuova sede di via Dante, a dieci minuti a piedi dalla stazione. Il trasloco avverrà durante il fine settimana del 28 e 29 settembre, quindi lunedì 30 l'ufficio resterà chiuso. Ognuno dovrà preparare i propri oggetti personali in una scatola e scrivere il nome sopra. La nuova sede ha una mensa e un parcheggio per le biciclette. Per qualsiasi domanda potete contattare la signora Elena in segreteria.\nCordiali saluti,\nLa direzione",
+   "question_text": "Qual è lo scopo dell'e-mail?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Annunciare una festa"
+    },
+    {
+     "id": "b",
+     "text": "Comunicare il trasferimento dell'ufficio"
+    },
+    {
+     "id": "c",
+     "text": "Chiedere un incontro"
+    },
+    {
+     "id": "d",
+     "text": "Cercare personale"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo parla di una nuova sede in via Dante.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una e-mail di lavoro",
+   "passage": "Oggetto: Cambio di sede\nGentili collaboratori,\nvi informo che dal primo ottobre il nostro ufficio si trasferirà nella nuova sede di via Dante, a dieci minuti a piedi dalla stazione. Il trasloco avverrà durante il fine settimana del 28 e 29 settembre, quindi lunedì 30 l'ufficio resterà chiuso. Ognuno dovrà preparare i propri oggetti personali in una scatola e scrivere il nome sopra. La nuova sede ha una mensa e un parcheggio per le biciclette. Per qualsiasi domanda potete contattare la signora Elena in segreteria.\nCordiali saluti,\nLa direzione",
+   "question_text": "Da quando si trasferisce l'ufficio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dal 30 settembre"
+    },
+    {
+     "id": "b",
+     "text": "Dal 28 settembre"
+    },
+    {
+     "id": "c",
+     "text": "Dal primo ottobre"
+    },
+    {
+     "id": "d",
+     "text": "Dal 15 ottobre"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il trasloco è nel fine settimana precedente.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una e-mail di lavoro",
+   "passage": "Oggetto: Cambio di sede\nGentili collaboratori,\nvi informo che dal primo ottobre il nostro ufficio si trasferirà nella nuova sede di via Dante, a dieci minuti a piedi dalla stazione. Il trasloco avverrà durante il fine settimana del 28 e 29 settembre, quindi lunedì 30 l'ufficio resterà chiuso. Ognuno dovrà preparare i propri oggetti personali in una scatola e scrivere il nome sopra. La nuova sede ha una mensa e un parcheggio per le biciclette. Per qualsiasi domanda potete contattare la signora Elena in segreteria.\nCordiali saluti,\nLa direzione",
+   "question_text": "Quando resterà chiuso l'ufficio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Martedì 1"
+    },
+    {
+     "id": "b",
+     "text": "Sabato 28"
+    },
+    {
+     "id": "c",
+     "text": "Venerdì 27"
+    },
+    {
+     "id": "d",
+     "text": "Lunedì 30"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il trasloco è nel fine settimana.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una e-mail di lavoro",
+   "passage": "Oggetto: Cambio di sede\nGentili collaboratori,\nvi informo che dal primo ottobre il nostro ufficio si trasferirà nella nuova sede di via Dante, a dieci minuti a piedi dalla stazione. Il trasloco avverrà durante il fine settimana del 28 e 29 settembre, quindi lunedì 30 l'ufficio resterà chiuso. Ognuno dovrà preparare i propri oggetti personali in una scatola e scrivere il nome sopra. La nuova sede ha una mensa e un parcheggio per le biciclette. Per qualsiasi domanda potete contattare la signora Elena in segreteria.\nCordiali saluti,\nLa direzione",
+   "question_text": "Che cosa deve fare ognuno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mettere gli oggetti personali in una scatola con il nome"
+    },
+    {
+     "id": "b",
+     "text": "Portare i mobili"
+    },
+    {
+     "id": "c",
+     "text": "Pulire l'ufficio"
+    },
+    {
+     "id": "d",
+     "text": "Cercare un parcheggio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lo chiede la direzione ai collaboratori.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una e-mail di lavoro",
+   "passage": "Oggetto: Cambio di sede\nGentili collaboratori,\nvi informo che dal primo ottobre il nostro ufficio si trasferirà nella nuova sede di via Dante, a dieci minuti a piedi dalla stazione. Il trasloco avverrà durante il fine settimana del 28 e 29 settembre, quindi lunedì 30 l'ufficio resterà chiuso. Ognuno dovrà preparare i propri oggetti personali in una scatola e scrivere il nome sopra. La nuova sede ha una mensa e un parcheggio per le biciclette. Per qualsiasi domanda potete contattare la signora Elena in segreteria.\nCordiali saluti,\nLa direzione",
+   "question_text": "Che cosa c'è nella nuova sede?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una palestra"
+    },
+    {
+     "id": "b",
+     "text": "Una mensa e un parcheggio per le biciclette"
+    },
+    {
+     "id": "c",
+     "text": "Una piscina"
+    },
+    {
+     "id": "d",
+     "text": "Un asilo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La sede è vicina alla stazione.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Rita, sono Gino. Ho trovato il tuo ombrello in macchina. Te lo porto domani in ufficio. »\nMessaggio 2 : « Gentili ospiti, la colazione è servita dalle sette alle dieci nella sala al piano terra. Buon appetito! »\nMessaggio 3 : « Pronto, sono Teresa. Il mio treno è in ritardo di mezz'ora, arrivo alle sei e mezza. Aspettatemi pure al bar. »\nMessaggio 4 : « Buongiorno, la sua auto è stata revisionata. Può ritirarla da domani alle nove. Il costo è di sessanta euro. »\nMessaggio 5 : « Ciao ragazzi, la partita di sabato è rimandata a domenica per la pioggia. Appuntamento alle dieci al campo. »",
+   "question_text": "Messaggio 1: Dove ha trovato Gino l'ombrello?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In macchina"
+    },
+    {
+     "id": "b",
+     "text": "In ufficio"
+    },
+    {
+     "id": "c",
+     "text": "A casa"
+    },
+    {
+     "id": "d",
+     "text": "Al bar"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Gino lo porterà domani a Rita.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Rita, sono Gino. Ho trovato il tuo ombrello in macchina. Te lo porto domani in ufficio. »\nMessaggio 2 : « Gentili ospiti, la colazione è servita dalle sette alle dieci nella sala al piano terra. Buon appetito! »\nMessaggio 3 : « Pronto, sono Teresa. Il mio treno è in ritardo di mezz'ora, arrivo alle sei e mezza. Aspettatemi pure al bar. »\nMessaggio 4 : « Buongiorno, la sua auto è stata revisionata. Può ritirarla da domani alle nove. Il costo è di sessanta euro. »\nMessaggio 5 : « Ciao ragazzi, la partita di sabato è rimandata a domenica per la pioggia. Appuntamento alle dieci al campo. »",
+   "question_text": "Messaggio 2: Quando è servita la colazione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dalle otto alle undici"
+    },
+    {
+     "id": "b",
+     "text": "Dalle sette alle dieci"
+    },
+    {
+     "id": "c",
+     "text": "Dalle sei alle otto"
+    },
+    {
+     "id": "d",
+     "text": "Dalle nove alle dodici"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La sala è al piano terra.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Rita, sono Gino. Ho trovato il tuo ombrello in macchina. Te lo porto domani in ufficio. »\nMessaggio 2 : « Gentili ospiti, la colazione è servita dalle sette alle dieci nella sala al piano terra. Buon appetito! »\nMessaggio 3 : « Pronto, sono Teresa. Il mio treno è in ritardo di mezz'ora, arrivo alle sei e mezza. Aspettatemi pure al bar. »\nMessaggio 4 : « Buongiorno, la sua auto è stata revisionata. Può ritirarla da domani alle nove. Il costo è di sessanta euro. »\nMessaggio 5 : « Ciao ragazzi, la partita di sabato è rimandata a domenica per la pioggia. Appuntamento alle dieci al campo. »",
+   "question_text": "Messaggio 3: A che ora arriva Teresa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alle sette"
+    },
+    {
+     "id": "b",
+     "text": "Alle sei"
+    },
+    {
+     "id": "c",
+     "text": "Alle sei e mezza"
+    },
+    {
+     "id": "d",
+     "text": "Alle cinque"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il treno ha mezz'ora di ritardo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Rita, sono Gino. Ho trovato il tuo ombrello in macchina. Te lo porto domani in ufficio. »\nMessaggio 2 : « Gentili ospiti, la colazione è servita dalle sette alle dieci nella sala al piano terra. Buon appetito! »\nMessaggio 3 : « Pronto, sono Teresa. Il mio treno è in ritardo di mezz'ora, arrivo alle sei e mezza. Aspettatemi pure al bar. »\nMessaggio 4 : « Buongiorno, la sua auto è stata revisionata. Può ritirarla da domani alle nove. Il costo è di sessanta euro. »\nMessaggio 5 : « Ciao ragazzi, la partita di sabato è rimandata a domenica per la pioggia. Appuntamento alle dieci al campo. »",
+   "question_text": "Messaggio 4: Quanto costa la revisione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quaranta euro"
+    },
+    {
+     "id": "b",
+     "text": "Sei euro"
+    },
+    {
+     "id": "c",
+     "text": "Centosessanta euro"
+    },
+    {
+     "id": "d",
+     "text": "Sessanta euro"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'auto si può ritirare da domani alle nove.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Rita, sono Gino. Ho trovato il tuo ombrello in macchina. Te lo porto domani in ufficio. »\nMessaggio 2 : « Gentili ospiti, la colazione è servita dalle sette alle dieci nella sala al piano terra. Buon appetito! »\nMessaggio 3 : « Pronto, sono Teresa. Il mio treno è in ritardo di mezz'ora, arrivo alle sei e mezza. Aspettatemi pure al bar. »\nMessaggio 4 : « Buongiorno, la sua auto è stata revisionata. Può ritirarla da domani alle nove. Il costo è di sessanta euro. »\nMessaggio 5 : « Ciao ragazzi, la partita di sabato è rimandata a domenica per la pioggia. Appuntamento alle dieci al campo. »",
+   "question_text": "Messaggio 5: Perché la partita è rimandata?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per la pioggia"
+    },
+    {
+     "id": "b",
+     "text": "Per il caldo"
+    },
+    {
+     "id": "c",
+     "text": "Per uno sciopero"
+    },
+    {
+     "id": "d",
+     "text": "Per un lutto"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Si giocherà domenica alle dieci al campo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paola: Pronto, Franco? Come stai? Franco: Bene, grazie. Sto preparando la valigia: domani parto per la Spagna. Paola: Che bello! Per quanto tempo? Franco: Per una settimana. Vado a Valencia per un corso di spagnolo. Paola: Ma dormi in albergo? Franco: No, starò in casa di una famiglia spagnola, così parlo tutto il giorno. Paola: Ottima idea. Hai già studiato un po' di spagnolo? Franco: Sì, ho fatto un corso base di due mesi, ma non so ancora parlare bene. Paola: Vedrai che imparerai molto. Mandami una cartolina!\nDialogo 2 — Cliente: Buonasera, ho prenotato un tavolo per quattro persone a nome Bellini. Cameriere: Un momento, controllo. Sì, ecco, per le otto e mezza. Prego, da questa parte. Cliente: Possiamo sederci vicino alla finestra? Cameriere: Certo, il tavolo vicino alla finestra è libero. Cliente: Una delle mie amiche è vegetariana. Che cosa può mangiare? Cameriere: Abbiamo diversi piatti: la pasta ai funghi, la zuppa di verdure e le melanzane alla parmigiana. Cliente: Perfetto, grazie. Cameriere: Vi porto subito il menù e una bottiglia d'acqua.",
+   "question_text": "Dialogo 1: Dove va Franco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In Francia"
+    },
+    {
+     "id": "b",
+     "text": "In Spagna"
+    },
+    {
+     "id": "c",
+     "text": "In Italia"
+    },
+    {
+     "id": "d",
+     "text": "In Germania"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Parte domani per una settimana.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paola: Pronto, Franco? Come stai? Franco: Bene, grazie. Sto preparando la valigia: domani parto per la Spagna. Paola: Che bello! Per quanto tempo? Franco: Per una settimana. Vado a Valencia per un corso di spagnolo. Paola: Ma dormi in albergo? Franco: No, starò in casa di una famiglia spagnola, così parlo tutto il giorno. Paola: Ottima idea. Hai già studiato un po' di spagnolo? Franco: Sì, ho fatto un corso base di due mesi, ma non so ancora parlare bene. Paola: Vedrai che imparerai molto. Mandami una cartolina!\nDialogo 2 — Cliente: Buonasera, ho prenotato un tavolo per quattro persone a nome Bellini. Cameriere: Un momento, controllo. Sì, ecco, per le otto e mezza. Prego, da questa parte. Cliente: Possiamo sederci vicino alla finestra? Cameriere: Certo, il tavolo vicino alla finestra è libero. Cliente: Una delle mie amiche è vegetariana. Che cosa può mangiare? Cameriere: Abbiamo diversi piatti: la pasta ai funghi, la zuppa di verdure e le melanzane alla parmigiana. Cliente: Perfetto, grazie. Cameriere: Vi porto subito il menù e una bottiglia d'acqua.",
+   "question_text": "Dialogo 1: Perché va a Valencia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per una vacanza"
+    },
+    {
+     "id": "b",
+     "text": "Per lavoro"
+    },
+    {
+     "id": "c",
+     "text": "Per un corso di spagnolo"
+    },
+    {
+     "id": "d",
+     "text": "Per visitare amici"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo dice rispondendo a Paola.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paola: Pronto, Franco? Come stai? Franco: Bene, grazie. Sto preparando la valigia: domani parto per la Spagna. Paola: Che bello! Per quanto tempo? Franco: Per una settimana. Vado a Valencia per un corso di spagnolo. Paola: Ma dormi in albergo? Franco: No, starò in casa di una famiglia spagnola, così parlo tutto il giorno. Paola: Ottima idea. Hai già studiato un po' di spagnolo? Franco: Sì, ho fatto un corso base di due mesi, ma non so ancora parlare bene. Paola: Vedrai che imparerai molto. Mandami una cartolina!\nDialogo 2 — Cliente: Buonasera, ho prenotato un tavolo per quattro persone a nome Bellini. Cameriere: Un momento, controllo. Sì, ecco, per le otto e mezza. Prego, da questa parte. Cliente: Possiamo sederci vicino alla finestra? Cameriere: Certo, il tavolo vicino alla finestra è libero. Cliente: Una delle mie amiche è vegetariana. Che cosa può mangiare? Cameriere: Abbiamo diversi piatti: la pasta ai funghi, la zuppa di verdure e le melanzane alla parmigiana. Cliente: Perfetto, grazie. Cameriere: Vi porto subito il menù e una bottiglia d'acqua.",
+   "question_text": "Dialogo 1: Dove dormirà Franco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In campeggio"
+    },
+    {
+     "id": "b",
+     "text": "In albergo"
+    },
+    {
+     "id": "c",
+     "text": "In ostello"
+    },
+    {
+     "id": "d",
+     "text": "In casa di una famiglia spagnola"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Così parlerà tutto il giorno.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paola: Pronto, Franco? Come stai? Franco: Bene, grazie. Sto preparando la valigia: domani parto per la Spagna. Paola: Che bello! Per quanto tempo? Franco: Per una settimana. Vado a Valencia per un corso di spagnolo. Paola: Ma dormi in albergo? Franco: No, starò in casa di una famiglia spagnola, così parlo tutto il giorno. Paola: Ottima idea. Hai già studiato un po' di spagnolo? Franco: Sì, ho fatto un corso base di due mesi, ma non so ancora parlare bene. Paola: Vedrai che imparerai molto. Mandami una cartolina!\nDialogo 2 — Cliente: Buonasera, ho prenotato un tavolo per quattro persone a nome Bellini. Cameriere: Un momento, controllo. Sì, ecco, per le otto e mezza. Prego, da questa parte. Cliente: Possiamo sederci vicino alla finestra? Cameriere: Certo, il tavolo vicino alla finestra è libero. Cliente: Una delle mie amiche è vegetariana. Che cosa può mangiare? Cameriere: Abbiamo diversi piatti: la pasta ai funghi, la zuppa di verdure e le melanzane alla parmigiana. Cliente: Perfetto, grazie. Cameriere: Vi porto subito il menù e una bottiglia d'acqua.",
+   "question_text": "Dialogo 1: Quanto dura il corso base che ha fatto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Due mesi"
+    },
+    {
+     "id": "b",
+     "text": "Un anno"
+    },
+    {
+     "id": "c",
+     "text": "Una settimana"
+    },
+    {
+     "id": "d",
+     "text": "Sei mesi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Franco ammette di non parlare ancora bene.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paola: Pronto, Franco? Come stai? Franco: Bene, grazie. Sto preparando la valigia: domani parto per la Spagna. Paola: Che bello! Per quanto tempo? Franco: Per una settimana. Vado a Valencia per un corso di spagnolo. Paola: Ma dormi in albergo? Franco: No, starò in casa di una famiglia spagnola, così parlo tutto il giorno. Paola: Ottima idea. Hai già studiato un po' di spagnolo? Franco: Sì, ho fatto un corso base di due mesi, ma non so ancora parlare bene. Paola: Vedrai che imparerai molto. Mandami una cartolina!\nDialogo 2 — Cliente: Buonasera, ho prenotato un tavolo per quattro persone a nome Bellini. Cameriere: Un momento, controllo. Sì, ecco, per le otto e mezza. Prego, da questa parte. Cliente: Possiamo sederci vicino alla finestra? Cameriere: Certo, il tavolo vicino alla finestra è libero. Cliente: Una delle mie amiche è vegetariana. Che cosa può mangiare? Cameriere: Abbiamo diversi piatti: la pasta ai funghi, la zuppa di verdure e le melanzane alla parmigiana. Cliente: Perfetto, grazie. Cameriere: Vi porto subito il menù e una bottiglia d'acqua.",
+   "question_text": "Dialogo 1: Che cosa chiede Paola?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un regalo"
+    },
+    {
+     "id": "b",
+     "text": "Una cartolina"
+    },
+    {
+     "id": "c",
+     "text": "Una telefonata"
+    },
+    {
+     "id": "d",
+     "text": "Una foto"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Lo chiede alla fine della conversazione.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paola: Pronto, Franco? Come stai? Franco: Bene, grazie. Sto preparando la valigia: domani parto per la Spagna. Paola: Che bello! Per quanto tempo? Franco: Per una settimana. Vado a Valencia per un corso di spagnolo. Paola: Ma dormi in albergo? Franco: No, starò in casa di una famiglia spagnola, così parlo tutto il giorno. Paola: Ottima idea. Hai già studiato un po' di spagnolo? Franco: Sì, ho fatto un corso base di due mesi, ma non so ancora parlare bene. Paola: Vedrai che imparerai molto. Mandami una cartolina!\nDialogo 2 — Cliente: Buonasera, ho prenotato un tavolo per quattro persone a nome Bellini. Cameriere: Un momento, controllo. Sì, ecco, per le otto e mezza. Prego, da questa parte. Cliente: Possiamo sederci vicino alla finestra? Cameriere: Certo, il tavolo vicino alla finestra è libero. Cliente: Una delle mie amiche è vegetariana. Che cosa può mangiare? Cameriere: Abbiamo diversi piatti: la pasta ai funghi, la zuppa di verdure e le melanzane alla parmigiana. Cliente: Perfetto, grazie. Cameriere: Vi porto subito il menù e una bottiglia d'acqua.",
+   "question_text": "Dialogo 2: A nome di chi è la prenotazione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Verdi"
+    },
+    {
+     "id": "b",
+     "text": "Rossi"
+    },
+    {
+     "id": "c",
+     "text": "Bellini"
+    },
+    {
+     "id": "d",
+     "text": "Bianchi"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La prenotazione è per quattro persone.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paola: Pronto, Franco? Come stai? Franco: Bene, grazie. Sto preparando la valigia: domani parto per la Spagna. Paola: Che bello! Per quanto tempo? Franco: Per una settimana. Vado a Valencia per un corso di spagnolo. Paola: Ma dormi in albergo? Franco: No, starò in casa di una famiglia spagnola, così parlo tutto il giorno. Paola: Ottima idea. Hai già studiato un po' di spagnolo? Franco: Sì, ho fatto un corso base di due mesi, ma non so ancora parlare bene. Paola: Vedrai che imparerai molto. Mandami una cartolina!\nDialogo 2 — Cliente: Buonasera, ho prenotato un tavolo per quattro persone a nome Bellini. Cameriere: Un momento, controllo. Sì, ecco, per le otto e mezza. Prego, da questa parte. Cliente: Possiamo sederci vicino alla finestra? Cameriere: Certo, il tavolo vicino alla finestra è libero. Cliente: Una delle mie amiche è vegetariana. Che cosa può mangiare? Cameriere: Abbiamo diversi piatti: la pasta ai funghi, la zuppa di verdure e le melanzane alla parmigiana. Cliente: Perfetto, grazie. Cameriere: Vi porto subito il menù e una bottiglia d'acqua.",
+   "question_text": "Dialogo 2: A che ora è prenotato il tavolo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alle sette"
+    },
+    {
+     "id": "b",
+     "text": "Alle otto"
+    },
+    {
+     "id": "c",
+     "text": "Alle nove"
+    },
+    {
+     "id": "d",
+     "text": "Alle otto e mezza"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il cameriere controlla l'elenco.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paola: Pronto, Franco? Come stai? Franco: Bene, grazie. Sto preparando la valigia: domani parto per la Spagna. Paola: Che bello! Per quanto tempo? Franco: Per una settimana. Vado a Valencia per un corso di spagnolo. Paola: Ma dormi in albergo? Franco: No, starò in casa di una famiglia spagnola, così parlo tutto il giorno. Paola: Ottima idea. Hai già studiato un po' di spagnolo? Franco: Sì, ho fatto un corso base di due mesi, ma non so ancora parlare bene. Paola: Vedrai che imparerai molto. Mandami una cartolina!\nDialogo 2 — Cliente: Buonasera, ho prenotato un tavolo per quattro persone a nome Bellini. Cameriere: Un momento, controllo. Sì, ecco, per le otto e mezza. Prego, da questa parte. Cliente: Possiamo sederci vicino alla finestra? Cameriere: Certo, il tavolo vicino alla finestra è libero. Cliente: Una delle mie amiche è vegetariana. Che cosa può mangiare? Cameriere: Abbiamo diversi piatti: la pasta ai funghi, la zuppa di verdure e le melanzane alla parmigiana. Cliente: Perfetto, grazie. Cameriere: Vi porto subito il menù e una bottiglia d'acqua.",
+   "question_text": "Dialogo 2: Dove vuole sedersi il cliente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vicino alla finestra"
+    },
+    {
+     "id": "b",
+     "text": "In giardino"
+    },
+    {
+     "id": "c",
+     "text": "Vicino alla porta"
+    },
+    {
+     "id": "d",
+     "text": "In fondo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il tavolo richiesto è libero.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paola: Pronto, Franco? Come stai? Franco: Bene, grazie. Sto preparando la valigia: domani parto per la Spagna. Paola: Che bello! Per quanto tempo? Franco: Per una settimana. Vado a Valencia per un corso di spagnolo. Paola: Ma dormi in albergo? Franco: No, starò in casa di una famiglia spagnola, così parlo tutto il giorno. Paola: Ottima idea. Hai già studiato un po' di spagnolo? Franco: Sì, ho fatto un corso base di due mesi, ma non so ancora parlare bene. Paola: Vedrai che imparerai molto. Mandami una cartolina!\nDialogo 2 — Cliente: Buonasera, ho prenotato un tavolo per quattro persone a nome Bellini. Cameriere: Un momento, controllo. Sì, ecco, per le otto e mezza. Prego, da questa parte. Cliente: Possiamo sederci vicino alla finestra? Cameriere: Certo, il tavolo vicino alla finestra è libero. Cliente: Una delle mie amiche è vegetariana. Che cosa può mangiare? Cameriere: Abbiamo diversi piatti: la pasta ai funghi, la zuppa di verdure e le melanzane alla parmigiana. Cliente: Perfetto, grazie. Cameriere: Vi porto subito il menù e una bottiglia d'acqua.",
+   "question_text": "Dialogo 2: Che cosa può mangiare l'amica vegetariana?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La carne"
+    },
+    {
+     "id": "b",
+     "text": "La pasta ai funghi"
+    },
+    {
+     "id": "c",
+     "text": "Il pesce"
+    },
+    {
+     "id": "d",
+     "text": "Il pollo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il cameriere elenca diversi piatti senza carne.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paola: Pronto, Franco? Come stai? Franco: Bene, grazie. Sto preparando la valigia: domani parto per la Spagna. Paola: Che bello! Per quanto tempo? Franco: Per una settimana. Vado a Valencia per un corso di spagnolo. Paola: Ma dormi in albergo? Franco: No, starò in casa di una famiglia spagnola, così parlo tutto il giorno. Paola: Ottima idea. Hai già studiato un po' di spagnolo? Franco: Sì, ho fatto un corso base di due mesi, ma non so ancora parlare bene. Paola: Vedrai che imparerai molto. Mandami una cartolina!\nDialogo 2 — Cliente: Buonasera, ho prenotato un tavolo per quattro persone a nome Bellini. Cameriere: Un momento, controllo. Sì, ecco, per le otto e mezza. Prego, da questa parte. Cliente: Possiamo sederci vicino alla finestra? Cameriere: Certo, il tavolo vicino alla finestra è libero. Cliente: Una delle mie amiche è vegetariana. Che cosa può mangiare? Cameriere: Abbiamo diversi piatti: la pasta ai funghi, la zuppa di verdure e le melanzane alla parmigiana. Cliente: Perfetto, grazie. Cameriere: Vi porto subito il menù e una bottiglia d'acqua.",
+   "question_text": "Dialogo 2: Che cosa porta subito il cameriere?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il vino"
+    },
+    {
+     "id": "b",
+     "text": "Il conto"
+    },
+    {
+     "id": "c",
+     "text": "Il menù e una bottiglia d'acqua"
+    },
+    {
+     "id": "d",
+     "text": "Il dolce"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo dice alla fine del dialogo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una presentazione",
+   "passage": "Relatore: Buongiorno a tutti. Oggi vi presento il nostro nuovo progetto di riciclo dei vestiti usati. Come funziona? È molto semplice. Nel nostro quartiere abbiamo installato dieci contenitori gialli, dove potete lasciare vestiti, scarpe e borse che non usate più. Ogni settimana i nostri volontari raccolgono il contenuto e lo portano in un centro di selezione. Gli abiti in buono stato vengono regalati a famiglie in difficoltà; quelli rovinati si trasformano in nuovi tessuti. L'anno scorso abbiamo raccolto cinque tonnellate di vestiti. Se volete partecipare come volontari, potete iscrivervi sul nostro sito oppure venire il sabato mattina alla sede di via Mazzini, dove organizziamo un incontro informativo.",
+   "question_text": "Di che progetto parla il relatore?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Del cibo"
+    },
+    {
+     "id": "b",
+     "text": "Della raccolta di libri"
+    },
+    {
+     "id": "c",
+     "text": "Dei rifiuti plastici"
+    },
+    {
+     "id": "d",
+     "text": "Del riciclo dei vestiti usati"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il progetto riguarda abiti, scarpe e borse.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una presentazione",
+   "passage": "Relatore: Buongiorno a tutti. Oggi vi presento il nostro nuovo progetto di riciclo dei vestiti usati. Come funziona? È molto semplice. Nel nostro quartiere abbiamo installato dieci contenitori gialli, dove potete lasciare vestiti, scarpe e borse che non usate più. Ogni settimana i nostri volontari raccolgono il contenuto e lo portano in un centro di selezione. Gli abiti in buono stato vengono regalati a famiglie in difficoltà; quelli rovinati si trasformano in nuovi tessuti. L'anno scorso abbiamo raccolto cinque tonnellate di vestiti. Se volete partecipare come volontari, potete iscrivervi sul nostro sito oppure venire il sabato mattina alla sede di via Mazzini, dove organizziamo un incontro informativo.",
+   "question_text": "Quanti contenitori ci sono nel quartiere?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dieci"
+    },
+    {
+     "id": "b",
+     "text": "Cinque"
+    },
+    {
+     "id": "c",
+     "text": "Venti"
+    },
+    {
+     "id": "d",
+     "text": "Quindici"
+    }
+   ],
+   "correct": "a",
+   "explanation": "I contenitori gialli sono installati nel quartiere per raccogliere i vestiti usati.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una presentazione",
+   "passage": "Relatore: Buongiorno a tutti. Oggi vi presento il nostro nuovo progetto di riciclo dei vestiti usati. Come funziona? È molto semplice. Nel nostro quartiere abbiamo installato dieci contenitori gialli, dove potete lasciare vestiti, scarpe e borse che non usate più. Ogni settimana i nostri volontari raccolgono il contenuto e lo portano in un centro di selezione. Gli abiti in buono stato vengono regalati a famiglie in difficoltà; quelli rovinati si trasformano in nuovi tessuti. L'anno scorso abbiamo raccolto cinque tonnellate di vestiti. Se volete partecipare come volontari, potete iscrivervi sul nostro sito oppure venire il sabato mattina alla sede di via Mazzini, dove organizziamo un incontro informativo.",
+   "question_text": "Che cosa succede agli abiti in buono stato?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vengono venduti"
+    },
+    {
+     "id": "b",
+     "text": "Vengono regalati a famiglie in difficoltà"
+    },
+    {
+     "id": "c",
+     "text": "Vengono buttati"
+    },
+    {
+     "id": "d",
+     "text": "Vengono bruciati"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Quelli rovinati diventano nuovi tessuti.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una presentazione",
+   "passage": "Relatore: Buongiorno a tutti. Oggi vi presento il nostro nuovo progetto di riciclo dei vestiti usati. Come funziona? È molto semplice. Nel nostro quartiere abbiamo installato dieci contenitori gialli, dove potete lasciare vestiti, scarpe e borse che non usate più. Ogni settimana i nostri volontari raccolgono il contenuto e lo portano in un centro di selezione. Gli abiti in buono stato vengono regalati a famiglie in difficoltà; quelli rovinati si trasformano in nuovi tessuti. L'anno scorso abbiamo raccolto cinque tonnellate di vestiti. Se volete partecipare come volontari, potete iscrivervi sul nostro sito oppure venire il sabato mattina alla sede di via Mazzini, dove organizziamo un incontro informativo.",
+   "question_text": "Quanti vestiti hanno raccolto l'anno scorso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dieci tonnellate"
+    },
+    {
+     "id": "b",
+     "text": "Una tonnellata"
+    },
+    {
+     "id": "c",
+     "text": "Cinque tonnellate"
+    },
+    {
+     "id": "d",
+     "text": "Cento chili"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo dice il relatore verso la fine.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una presentazione",
+   "passage": "Relatore: Buongiorno a tutti. Oggi vi presento il nostro nuovo progetto di riciclo dei vestiti usati. Come funziona? È molto semplice. Nel nostro quartiere abbiamo installato dieci contenitori gialli, dove potete lasciare vestiti, scarpe e borse che non usate più. Ogni settimana i nostri volontari raccolgono il contenuto e lo portano in un centro di selezione. Gli abiti in buono stato vengono regalati a famiglie in difficoltà; quelli rovinati si trasformano in nuovi tessuti. L'anno scorso abbiamo raccolto cinque tonnellate di vestiti. Se volete partecipare come volontari, potete iscrivervi sul nostro sito oppure venire il sabato mattina alla sede di via Mazzini, dove organizziamo un incontro informativo.",
+   "question_text": "Come ci si può iscrivere come volontari?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Solo di persona il lunedì"
+    },
+    {
+     "id": "b",
+     "text": "Per telefono"
+    },
+    {
+     "id": "c",
+     "text": "Per lettera"
+    },
+    {
+     "id": "d",
+     "text": "Sul sito o alla sede in via Mazzini il sabato mattina"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Si organizza un incontro informativo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "writing",
+   "group": "w51",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 1. Hai perso il telefono cellulare in treno. Scrivi un'e-mail all'ufficio oggetti smarriti: descrivi il telefono, di' dove e quando lo hai perso e chiedi come puoi recuperarlo. (almeno 60 parole)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Rispettare la consegna (descrizione, luogo e tempo, richiesta)",
+     "Usare un registro formale",
+     "Scrivere frasi corrette",
+     "Usare formule di apertura e chiusura"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Gentili signori,\n\nieri sera ho perso il mio telefono cellulare sul treno regionale delle 19.15 da Bologna a Firenze. È un telefono nero con una custodia blu e una piccola crepa sullo schermo.\n\nVi chiedo gentilmente se qualcuno lo ha consegnato e come posso recuperarlo. Sono disponibile a venire in ufficio con un documento d'identità.\n\nVi ringrazio in anticipo per la collaborazione.\n\nCordiali saluti,\nLuca Moretti",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 52,
+   "category": "writing",
+   "group": "w52",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 2. Scrivi un testo di circa 100 parole sul tema: «Le feste che mi piacciono». Descrivi una festa che ami, come la celebri e perché ti piace. (almeno 100 parole)",
+   "options": {
+    "min_words": 100,
+    "minutes": 30,
+    "rubric": [
+     "Descrivere la festa e le tradizioni",
+     "Raccontare come viene celebrata",
+     "Spiegare i motivi della preferenza",
+     "Usare connettivi e lessico appropriato"
+    ]
+   },
+   "correct": "w",
+   "explanation": "La mia festa preferita\n\nLa festa che mi piace di più è il Natale. Nella mia famiglia ci prepariamo con molto anticipo: all'inizio di dicembre decoriamo la casa e l'albero, e la sera ascoltiamo musica natalizia mentre prepariamo i biscotti.\n\nIl giorno di Natale ci riuniamo tutti a casa dei nonni. Mia nonna cucina un pranzo enorme con tanti piatti tradizionali, e dopo mangiato scambiamo i regali e giochiamo a tombola. È il momento dell'anno in cui anche gli zii che vivono lontano tornano a casa.\n\nMi piace il Natale perché è una festa di famiglia e di calore. Anche se fuori fa freddo, dentro casa c'è un'atmosfera speciale che mi rende felice e mi fa sentire protetto.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

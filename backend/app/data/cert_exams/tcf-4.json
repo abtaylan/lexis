@@ -1,0 +1,2276 @@
+{
+ "exam_type": "tcf",
+ "lang": "fr",
+ "field": null,
+ "mock_no": 4,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Salon du livre. Entrée gratuite. Samedi et dimanche, de 10 h à 18 h, au parc des expositions. »\nDocument 2 — Message : « Papa, je suis arrivé à la gare. Je prends le bus 12. J'arrive dans vingt minutes. Thomas »\nDocument 3 — Panneau : « Interdit de fumer dans le bâtiment. Espace fumeurs à l'extérieur. »\nDocument 4 — Annonce : « Cherche baby-sitter pour garder deux enfants le mercredi après-midi. Contactez Mme Roux au 06 78 90 12 34. »\nDocument 5 — Courriel : « Votre commande n° 4521 a été expédiée. Vous la recevrez dans trois à cinq jours ouvrables. »",
+   "question_text": "Document 1 : Combien coûte l'entrée du salon ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle est gratuite"
+    },
+    {
+     "id": "b",
+     "text": "Dix euros"
+    },
+    {
+     "id": "c",
+     "text": "Cinq euros"
+    },
+    {
+     "id": "d",
+     "text": "Vingt euros"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'affiche indique clairement une entrée gratuite.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Salon du livre. Entrée gratuite. Samedi et dimanche, de 10 h à 18 h, au parc des expositions. »\nDocument 2 — Message : « Papa, je suis arrivé à la gare. Je prends le bus 12. J'arrive dans vingt minutes. Thomas »\nDocument 3 — Panneau : « Interdit de fumer dans le bâtiment. Espace fumeurs à l'extérieur. »\nDocument 4 — Annonce : « Cherche baby-sitter pour garder deux enfants le mercredi après-midi. Contactez Mme Roux au 06 78 90 12 34. »\nDocument 5 — Courriel : « Votre commande n° 4521 a été expédiée. Vous la recevrez dans trois à cinq jours ouvrables. »",
+   "question_text": "Document 2 : Comment Thomas va-t-il rejoindre son père ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En taxi"
+    },
+    {
+     "id": "b",
+     "text": "En prenant le bus numéro douze"
+    },
+    {
+     "id": "c",
+     "text": "À pied"
+    },
+    {
+     "id": "d",
+     "text": "En train"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il est déjà arrivé à la gare.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Salon du livre. Entrée gratuite. Samedi et dimanche, de 10 h à 18 h, au parc des expositions. »\nDocument 2 — Message : « Papa, je suis arrivé à la gare. Je prends le bus 12. J'arrive dans vingt minutes. Thomas »\nDocument 3 — Panneau : « Interdit de fumer dans le bâtiment. Espace fumeurs à l'extérieur. »\nDocument 4 — Annonce : « Cherche baby-sitter pour garder deux enfants le mercredi après-midi. Contactez Mme Roux au 06 78 90 12 34. »\nDocument 5 — Courriel : « Votre commande n° 4521 a été expédiée. Vous la recevrez dans trois à cinq jours ouvrables. »",
+   "question_text": "Document 3 : Où peut-on fumer ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dans les bureaux"
+    },
+    {
+     "id": "b",
+     "text": "Dans le couloir"
+    },
+    {
+     "id": "c",
+     "text": "À l'extérieur du bâtiment"
+    },
+    {
+     "id": "d",
+     "text": "Nulle part"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le panneau mentionne un espace fumeurs extérieur.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Salon du livre. Entrée gratuite. Samedi et dimanche, de 10 h à 18 h, au parc des expositions. »\nDocument 2 — Message : « Papa, je suis arrivé à la gare. Je prends le bus 12. J'arrive dans vingt minutes. Thomas »\nDocument 3 — Panneau : « Interdit de fumer dans le bâtiment. Espace fumeurs à l'extérieur. »\nDocument 4 — Annonce : « Cherche baby-sitter pour garder deux enfants le mercredi après-midi. Contactez Mme Roux au 06 78 90 12 34. »\nDocument 5 — Courriel : « Votre commande n° 4521 a été expédiée. Vous la recevrez dans trois à cinq jours ouvrables. »",
+   "question_text": "Document 4 : Que cherche Mme Roux ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un jardinier"
+    },
+    {
+     "id": "b",
+     "text": "Un professeur"
+    },
+    {
+     "id": "c",
+     "text": "Une employée de maison"
+    },
+    {
+     "id": "d",
+     "text": "Une baby-sitter pour le mercredi après-midi"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Elle doit faire garder deux enfants.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Salon du livre. Entrée gratuite. Samedi et dimanche, de 10 h à 18 h, au parc des expositions. »\nDocument 2 — Message : « Papa, je suis arrivé à la gare. Je prends le bus 12. J'arrive dans vingt minutes. Thomas »\nDocument 3 — Panneau : « Interdit de fumer dans le bâtiment. Espace fumeurs à l'extérieur. »\nDocument 4 — Annonce : « Cherche baby-sitter pour garder deux enfants le mercredi après-midi. Contactez Mme Roux au 06 78 90 12 34. »\nDocument 5 — Courriel : « Votre commande n° 4521 a été expédiée. Vous la recevrez dans trois à cinq jours ouvrables. »",
+   "question_text": "Document 5 : Quand la commande arrivera-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dans trois à cinq jours ouvrables"
+    },
+    {
+     "id": "b",
+     "text": "Demain"
+    },
+    {
+     "id": "c",
+     "text": "Dans un mois"
+    },
+    {
+     "id": "d",
+     "text": "Dans deux heures"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le courriel annonce l'expédition de la commande.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Bonjour, je suis votre nouveau voisin du troisième étage. J'organise un petit apéritif samedi à 18 h pour faire connaissance. Vous êtes les bienvenus ! »\nDocument 7 — Courriel du service client : « Nous sommes désolés pour le retard de livraison. Pour nous excuser, nous vous offrons un bon de réduction de 10 % sur votre prochaine commande. »\nDocument 8 — Annonce de la gare : « Le train de 14 h 15 pour Toulouse est supprimé. Les voyageurs sont invités à prendre le train de 15 h 05. »\nDocument 9 — Règlement de la piscine : « Les enfants de moins de dix ans doivent être accompagnés d'un adulte. Le port du bonnet est obligatoire. »\nDocument 10 — Offre de stage : « Entreprise de communication cherche stagiaire pour six mois. Bonnes connaissances en anglais et maîtrise des réseaux sociaux demandées. »",
+   "question_text": "Document 6 : Pourquoi le voisin organise-t-il un apéritif ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pour fêter son anniversaire"
+    },
+    {
+     "id": "b",
+     "text": "Pour faire connaissance avec les voisins"
+    },
+    {
+     "id": "c",
+     "text": "Pour déménager"
+    },
+    {
+     "id": "d",
+     "text": "Pour se plaindre"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il vient d'emménager au troisième étage.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Bonjour, je suis votre nouveau voisin du troisième étage. J'organise un petit apéritif samedi à 18 h pour faire connaissance. Vous êtes les bienvenus ! »\nDocument 7 — Courriel du service client : « Nous sommes désolés pour le retard de livraison. Pour nous excuser, nous vous offrons un bon de réduction de 10 % sur votre prochaine commande. »\nDocument 8 — Annonce de la gare : « Le train de 14 h 15 pour Toulouse est supprimé. Les voyageurs sont invités à prendre le train de 15 h 05. »\nDocument 9 — Règlement de la piscine : « Les enfants de moins de dix ans doivent être accompagnés d'un adulte. Le port du bonnet est obligatoire. »\nDocument 10 — Offre de stage : « Entreprise de communication cherche stagiaire pour six mois. Bonnes connaissances en anglais et maîtrise des réseaux sociaux demandées. »",
+   "question_text": "Document 7 : Que reçoit le client pour s'excuser ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un cadeau"
+    },
+    {
+     "id": "b",
+     "text": "Un remboursement total"
+    },
+    {
+     "id": "c",
+     "text": "Un bon de réduction de dix pour cent"
+    },
+    {
+     "id": "d",
+     "text": "Une nouvelle commande gratuite"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La réduction concerne sa prochaine commande.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Bonjour, je suis votre nouveau voisin du troisième étage. J'organise un petit apéritif samedi à 18 h pour faire connaissance. Vous êtes les bienvenus ! »\nDocument 7 — Courriel du service client : « Nous sommes désolés pour le retard de livraison. Pour nous excuser, nous vous offrons un bon de réduction de 10 % sur votre prochaine commande. »\nDocument 8 — Annonce de la gare : « Le train de 14 h 15 pour Toulouse est supprimé. Les voyageurs sont invités à prendre le train de 15 h 05. »\nDocument 9 — Règlement de la piscine : « Les enfants de moins de dix ans doivent être accompagnés d'un adulte. Le port du bonnet est obligatoire. »\nDocument 10 — Offre de stage : « Entreprise de communication cherche stagiaire pour six mois. Bonnes connaissances en anglais et maîtrise des réseaux sociaux demandées. »",
+   "question_text": "Document 8 : Que doivent faire les voyageurs pour Toulouse ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Annuler leur voyage"
+    },
+    {
+     "id": "b",
+     "text": "Attendre demain"
+    },
+    {
+     "id": "c",
+     "text": "Prendre un bus"
+    },
+    {
+     "id": "d",
+     "text": "Prendre le train de quinze heures cinq"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le train de quatorze heures quinze est supprimé.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Bonjour, je suis votre nouveau voisin du troisième étage. J'organise un petit apéritif samedi à 18 h pour faire connaissance. Vous êtes les bienvenus ! »\nDocument 7 — Courriel du service client : « Nous sommes désolés pour le retard de livraison. Pour nous excuser, nous vous offrons un bon de réduction de 10 % sur votre prochaine commande. »\nDocument 8 — Annonce de la gare : « Le train de 14 h 15 pour Toulouse est supprimé. Les voyageurs sont invités à prendre le train de 15 h 05. »\nDocument 9 — Règlement de la piscine : « Les enfants de moins de dix ans doivent être accompagnés d'un adulte. Le port du bonnet est obligatoire. »\nDocument 10 — Offre de stage : « Entreprise de communication cherche stagiaire pour six mois. Bonnes connaissances en anglais et maîtrise des réseaux sociaux demandées. »",
+   "question_text": "Document 9 : Que doivent faire les enfants de moins de dix ans ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Être accompagnés d'un adulte"
+    },
+    {
+     "id": "b",
+     "text": "Porter un gilet"
+    },
+    {
+     "id": "c",
+     "text": "Payer plus cher"
+    },
+    {
+     "id": "d",
+     "text": "Rester dehors"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le règlement fixe cette condition.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Bonjour, je suis votre nouveau voisin du troisième étage. J'organise un petit apéritif samedi à 18 h pour faire connaissance. Vous êtes les bienvenus ! »\nDocument 7 — Courriel du service client : « Nous sommes désolés pour le retard de livraison. Pour nous excuser, nous vous offrons un bon de réduction de 10 % sur votre prochaine commande. »\nDocument 8 — Annonce de la gare : « Le train de 14 h 15 pour Toulouse est supprimé. Les voyageurs sont invités à prendre le train de 15 h 05. »\nDocument 9 — Règlement de la piscine : « Les enfants de moins de dix ans doivent être accompagnés d'un adulte. Le port du bonnet est obligatoire. »\nDocument 10 — Offre de stage : « Entreprise de communication cherche stagiaire pour six mois. Bonnes connaissances en anglais et maîtrise des réseaux sociaux demandées. »",
+   "question_text": "Document 10 : Quelle compétence est demandée au stagiaire ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Savoir conduire"
+    },
+    {
+     "id": "b",
+     "text": "Bien parler anglais et maîtriser les réseaux sociaux"
+    },
+    {
+     "id": "c",
+     "text": "Savoir cuisiner"
+    },
+    {
+     "id": "d",
+     "text": "Connaître la comptabilité"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'offre précise ces connaissances.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les cantines scolaires (B1)",
+   "passage": "Dans de nombreuses écoles françaises, la cantine propose désormais des repas plus équilibrés. Les menus sont conçus avec l'aide de diététiciens, et la part des produits biologiques et locaux augmente chaque année. Certaines écoles offrent aussi un repas végétarien par semaine, ce qui permet de diversifier les apports en protéines et de réduire l'impact environnemental.\nCette évolution ne se fait pas sans difficultés. Les produits de qualité coûtent plus cher, ce qui oblige les communes à augmenter les tarifs ou à chercher des financements. De plus, certains enfants refusent de manger des aliments qu'ils ne connaissent pas. Pour y remédier, des ateliers de goût sont organisés : les élèves découvrent des légumes, apprennent à les cuisiner et à les apprécier.",
+   "question_text": "Quel est le thème du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les vacances"
+    },
+    {
+     "id": "b",
+     "text": "Les devoirs"
+    },
+    {
+     "id": "c",
+     "text": "L'amélioration des repas dans les cantines scolaires"
+    },
+    {
+     "id": "d",
+     "text": "La cuisine de restaurant"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Les menus évoluent vers plus d'équilibre.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les cantines scolaires (B1)",
+   "passage": "Dans de nombreuses écoles françaises, la cantine propose désormais des repas plus équilibrés. Les menus sont conçus avec l'aide de diététiciens, et la part des produits biologiques et locaux augmente chaque année. Certaines écoles offrent aussi un repas végétarien par semaine, ce qui permet de diversifier les apports en protéines et de réduire l'impact environnemental.\nCette évolution ne se fait pas sans difficultés. Les produits de qualité coûtent plus cher, ce qui oblige les communes à augmenter les tarifs ou à chercher des financements. De plus, certains enfants refusent de manger des aliments qu'ils ne connaissent pas. Pour y remédier, des ateliers de goût sont organisés : les élèves découvrent des légumes, apprennent à les cuisiner et à les apprécier.",
+   "question_text": "Qui aide à concevoir les menus ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des professeurs"
+    },
+    {
+     "id": "b",
+     "text": "Des médecins"
+    },
+    {
+     "id": "c",
+     "text": "Des parents"
+    },
+    {
+     "id": "d",
+     "text": "Des diététiciens"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte mentionne leur participation.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les cantines scolaires (B1)",
+   "passage": "Dans de nombreuses écoles françaises, la cantine propose désormais des repas plus équilibrés. Les menus sont conçus avec l'aide de diététiciens, et la part des produits biologiques et locaux augmente chaque année. Certaines écoles offrent aussi un repas végétarien par semaine, ce qui permet de diversifier les apports en protéines et de réduire l'impact environnemental.\nCette évolution ne se fait pas sans difficultés. Les produits de qualité coûtent plus cher, ce qui oblige les communes à augmenter les tarifs ou à chercher des financements. De plus, certains enfants refusent de manger des aliments qu'ils ne connaissent pas. Pour y remédier, des ateliers de goût sont organisés : les élèves découvrent des légumes, apprennent à les cuisiner et à les apprécier.",
+   "question_text": "Quel est l'avantage d'un repas végétarien hebdomadaire ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diversifier les protéines et réduire l'impact environnemental"
+    },
+    {
+     "id": "b",
+     "text": "Réduire le prix à zéro"
+    },
+    {
+     "id": "c",
+     "text": "Gagner du temps"
+    },
+    {
+     "id": "d",
+     "text": "Éviter les légumes"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Cette mesure est présentée comme positive.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les cantines scolaires (B1)",
+   "passage": "Dans de nombreuses écoles françaises, la cantine propose désormais des repas plus équilibrés. Les menus sont conçus avec l'aide de diététiciens, et la part des produits biologiques et locaux augmente chaque année. Certaines écoles offrent aussi un repas végétarien par semaine, ce qui permet de diversifier les apports en protéines et de réduire l'impact environnemental.\nCette évolution ne se fait pas sans difficultés. Les produits de qualité coûtent plus cher, ce qui oblige les communes à augmenter les tarifs ou à chercher des financements. De plus, certains enfants refusent de manger des aliments qu'ils ne connaissent pas. Pour y remédier, des ateliers de goût sont organisés : les élèves découvrent des légumes, apprennent à les cuisiner et à les apprécier.",
+   "question_text": "Quelle difficulté financière est évoquée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les cuisiniers manquent"
+    },
+    {
+     "id": "b",
+     "text": "Les produits de qualité coûtent plus cher"
+    },
+    {
+     "id": "c",
+     "text": "Les écoles ferment"
+    },
+    {
+     "id": "d",
+     "text": "Les familles ne payent pas"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Les communes doivent augmenter les tarifs.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les cantines scolaires (B1)",
+   "passage": "Dans de nombreuses écoles françaises, la cantine propose désormais des repas plus équilibrés. Les menus sont conçus avec l'aide de diététiciens, et la part des produits biologiques et locaux augmente chaque année. Certaines écoles offrent aussi un repas végétarien par semaine, ce qui permet de diversifier les apports en protéines et de réduire l'impact environnemental.\nCette évolution ne se fait pas sans difficultés. Les produits de qualité coûtent plus cher, ce qui oblige les communes à augmenter les tarifs ou à chercher des financements. De plus, certains enfants refusent de manger des aliments qu'ils ne connaissent pas. Pour y remédier, des ateliers de goût sont organisés : les élèves découvrent des légumes, apprennent à les cuisiner et à les apprécier.",
+   "question_text": "Que font les ateliers de goût ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils enseignent la lecture"
+    },
+    {
+     "id": "b",
+     "text": "Ils servent des desserts"
+    },
+    {
+     "id": "c",
+     "text": "Ils font découvrir et apprécier de nouveaux légumes"
+    },
+    {
+     "id": "d",
+     "text": "Ils vendent des produits"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Les élèves apprennent à les cuisiner.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : La semaine de quatre jours à l'école (B2)",
+   "passage": "Plusieurs pays ont expérimenté la semaine de quatre jours à l'école primaire. Cette organisation, qui libère un jour supplémentaire, est défendue par ceux qui estiment que les enfants sont plus reposés et que le rythme est moins éprouvant. Les communes y voient aussi une source d'économies, car moins de jours d'ouverture signifient moins de frais de fonctionnement.\nToutefois, de nombreux chercheurs expriment des réserves. Concentrer les cours sur quatre jours allonge la journée scolaire, ce qui peut fatiguer les élèves, en particulier les plus jeunes. Ils soulignent aussi que ce modèle creuse les inégalités : les enfants de familles aisées profitent de leur jour libre pour des activités éducatives, tandis que les autres restent souvent devant un écran.\nLes études comparatives ne permettent pas de trancher nettement. Les résultats scolaires évoluent peu, mais le bien-être des élèves dépend surtout de la qualité des activités proposées le jour libre. Beaucoup concluent qu'il faut s'interroger moins sur le nombre de jours que sur l'organisation de la journée.",
+   "question_text": "Que présente le texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un manuel"
+    },
+    {
+     "id": "b",
+     "text": "Un nouveau diplôme"
+    },
+    {
+     "id": "c",
+     "text": "Les vacances scolaires"
+    },
+    {
+     "id": "d",
+     "text": "Les avantages et inconvénients de la semaine de quatre jours"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte expose les deux points de vue.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : La semaine de quatre jours à l'école (B2)",
+   "passage": "Plusieurs pays ont expérimenté la semaine de quatre jours à l'école primaire. Cette organisation, qui libère un jour supplémentaire, est défendue par ceux qui estiment que les enfants sont plus reposés et que le rythme est moins éprouvant. Les communes y voient aussi une source d'économies, car moins de jours d'ouverture signifient moins de frais de fonctionnement.\nToutefois, de nombreux chercheurs expriment des réserves. Concentrer les cours sur quatre jours allonge la journée scolaire, ce qui peut fatiguer les élèves, en particulier les plus jeunes. Ils soulignent aussi que ce modèle creuse les inégalités : les enfants de familles aisées profitent de leur jour libre pour des activités éducatives, tandis que les autres restent souvent devant un écran.\nLes études comparatives ne permettent pas de trancher nettement. Les résultats scolaires évoluent peu, mais le bien-être des élèves dépend surtout de la qualité des activités proposées le jour libre. Beaucoup concluent qu'il faut s'interroger moins sur le nombre de jours que sur l'organisation de la journée.",
+   "question_text": "Quel avantage les communes y voient-elles ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des économies de fonctionnement"
+    },
+    {
+     "id": "b",
+     "text": "Plus d'élèves"
+    },
+    {
+     "id": "c",
+     "text": "Plus de professeurs"
+    },
+    {
+     "id": "d",
+     "text": "Moins d'impôts"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Moins de jours d'ouverture réduisent les frais.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : La semaine de quatre jours à l'école (B2)",
+   "passage": "Plusieurs pays ont expérimenté la semaine de quatre jours à l'école primaire. Cette organisation, qui libère un jour supplémentaire, est défendue par ceux qui estiment que les enfants sont plus reposés et que le rythme est moins éprouvant. Les communes y voient aussi une source d'économies, car moins de jours d'ouverture signifient moins de frais de fonctionnement.\nToutefois, de nombreux chercheurs expriment des réserves. Concentrer les cours sur quatre jours allonge la journée scolaire, ce qui peut fatiguer les élèves, en particulier les plus jeunes. Ils soulignent aussi que ce modèle creuse les inégalités : les enfants de familles aisées profitent de leur jour libre pour des activités éducatives, tandis que les autres restent souvent devant un écran.\nLes études comparatives ne permettent pas de trancher nettement. Les résultats scolaires évoluent peu, mais le bien-être des élèves dépend surtout de la qualité des activités proposées le jour libre. Beaucoup concluent qu'il faut s'interroger moins sur le nombre de jours que sur l'organisation de la journée.",
+   "question_text": "Quel inconvénient la journée plus longue entraîne-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Plus de vacances"
+    },
+    {
+     "id": "b",
+     "text": "De la fatigue, surtout chez les plus jeunes"
+    },
+    {
+     "id": "c",
+     "text": "Moins de devoirs"
+    },
+    {
+     "id": "d",
+     "text": "Moins de cantines"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La journée scolaire s'allonge.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : La semaine de quatre jours à l'école (B2)",
+   "passage": "Plusieurs pays ont expérimenté la semaine de quatre jours à l'école primaire. Cette organisation, qui libère un jour supplémentaire, est défendue par ceux qui estiment que les enfants sont plus reposés et que le rythme est moins éprouvant. Les communes y voient aussi une source d'économies, car moins de jours d'ouverture signifient moins de frais de fonctionnement.\nToutefois, de nombreux chercheurs expriment des réserves. Concentrer les cours sur quatre jours allonge la journée scolaire, ce qui peut fatiguer les élèves, en particulier les plus jeunes. Ils soulignent aussi que ce modèle creuse les inégalités : les enfants de familles aisées profitent de leur jour libre pour des activités éducatives, tandis que les autres restent souvent devant un écran.\nLes études comparatives ne permettent pas de trancher nettement. Les résultats scolaires évoluent peu, mais le bien-être des élèves dépend surtout de la qualité des activités proposées le jour libre. Beaucoup concluent qu'il faut s'interroger moins sur le nombre de jours que sur l'organisation de la journée.",
+   "question_text": "Pourquoi ce modèle creuserait-il les inégalités ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les pauvres étudient plus"
+    },
+    {
+     "id": "b",
+     "text": "Les riches travaillent plus"
+    },
+    {
+     "id": "c",
+     "text": "Les enfants aisés profitent du jour libre pour des activités éducatives"
+    },
+    {
+     "id": "d",
+     "text": "Les écoles ferment"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Les autres restent souvent devant un écran.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : La semaine de quatre jours à l'école (B2)",
+   "passage": "Plusieurs pays ont expérimenté la semaine de quatre jours à l'école primaire. Cette organisation, qui libère un jour supplémentaire, est défendue par ceux qui estiment que les enfants sont plus reposés et que le rythme est moins éprouvant. Les communes y voient aussi une source d'économies, car moins de jours d'ouverture signifient moins de frais de fonctionnement.\nToutefois, de nombreux chercheurs expriment des réserves. Concentrer les cours sur quatre jours allonge la journée scolaire, ce qui peut fatiguer les élèves, en particulier les plus jeunes. Ils soulignent aussi que ce modèle creuse les inégalités : les enfants de familles aisées profitent de leur jour libre pour des activités éducatives, tandis que les autres restent souvent devant un écran.\nLes études comparatives ne permettent pas de trancher nettement. Les résultats scolaires évoluent peu, mais le bien-être des élèves dépend surtout de la qualité des activités proposées le jour libre. Beaucoup concluent qu'il faut s'interroger moins sur le nombre de jours que sur l'organisation de la journée.",
+   "question_text": "Que concluent beaucoup de spécialistes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cinq jours sont toujours préférables"
+    },
+    {
+     "id": "b",
+     "text": "Il faut supprimer l'école"
+    },
+    {
+     "id": "c",
+     "text": "Quatre jours sont toujours préférables"
+    },
+    {
+     "id": "d",
+     "text": "L'organisation de la journée compte plus que le nombre de jours"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Les résultats scolaires évoluent peu.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'intelligence émotionnelle au travail (B2–C1)",
+   "passage": "Depuis une vingtaine d'années, l'intelligence émotionnelle, c'est-à-dire la capacité à percevoir et gérer ses émotions et celles des autres, s'est imposée dans le monde de l'entreprise. Les recruteurs la citent parmi les compétences clés, au même titre que les connaissances techniques. Les managers qui la maîtrisent, dit-on, motivent mieux leurs équipes, gèrent plus sereinement les conflits et font preuve d'une plus grande capacité d'adaptation.\nCependant, certains chercheurs invitent à la prudence. Ils observent que la notion est parfois définie de façon floue, ce qui rend difficile sa mesure, et que les tests utilisés pour l'évaluer sont contestés. Ils craignent par ailleurs que cette notion soit instrumentalisée : en demandant aux salariés de « gérer leurs émotions », on risque de leur faire porter la responsabilité de problèmes qui relèvent de l'organisation du travail, comme la surcharge ou le manque de reconnaissance.\nEntre enthousiasme et scepticisme, la position la plus nuancée consiste à voir l'intelligence émotionnelle comme une compétence utile, mais non comme une solution miracle qui dispenserait de réfléchir aux conditions de travail.",
+   "question_text": "Quelle est la position nuancée présentée à la fin ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "C'est une compétence utile mais pas une solution miracle"
+    },
+    {
+     "id": "b",
+     "text": "C'est une compétence inutile"
+    },
+    {
+     "id": "c",
+     "text": "C'est une science exacte"
+    },
+    {
+     "id": "d",
+     "text": "C'est un diplôme"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La conclusion équilibre enthousiasme et scepticisme.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'intelligence émotionnelle au travail (B2–C1)",
+   "passage": "Depuis une vingtaine d'années, l'intelligence émotionnelle, c'est-à-dire la capacité à percevoir et gérer ses émotions et celles des autres, s'est imposée dans le monde de l'entreprise. Les recruteurs la citent parmi les compétences clés, au même titre que les connaissances techniques. Les managers qui la maîtrisent, dit-on, motivent mieux leurs équipes, gèrent plus sereinement les conflits et font preuve d'une plus grande capacité d'adaptation.\nCependant, certains chercheurs invitent à la prudence. Ils observent que la notion est parfois définie de façon floue, ce qui rend difficile sa mesure, et que les tests utilisés pour l'évaluer sont contestés. Ils craignent par ailleurs que cette notion soit instrumentalisée : en demandant aux salariés de « gérer leurs émotions », on risque de leur faire porter la responsabilité de problèmes qui relèvent de l'organisation du travail, comme la surcharge ou le manque de reconnaissance.\nEntre enthousiasme et scepticisme, la position la plus nuancée consiste à voir l'intelligence émotionnelle comme une compétence utile, mais non comme une solution miracle qui dispenserait de réfléchir aux conditions de travail.",
+   "question_text": "Qu'est-ce que l'intelligence émotionnelle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La capacité à calculer"
+    },
+    {
+     "id": "b",
+     "text": "La capacité à percevoir et gérer ses émotions et celles des autres"
+    },
+    {
+     "id": "c",
+     "text": "La capacité à parler plusieurs langues"
+    },
+    {
+     "id": "d",
+     "text": "La capacité à vendre"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le texte en donne la définition au début.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'intelligence émotionnelle au travail (B2–C1)",
+   "passage": "Depuis une vingtaine d'années, l'intelligence émotionnelle, c'est-à-dire la capacité à percevoir et gérer ses émotions et celles des autres, s'est imposée dans le monde de l'entreprise. Les recruteurs la citent parmi les compétences clés, au même titre que les connaissances techniques. Les managers qui la maîtrisent, dit-on, motivent mieux leurs équipes, gèrent plus sereinement les conflits et font preuve d'une plus grande capacité d'adaptation.\nCependant, certains chercheurs invitent à la prudence. Ils observent que la notion est parfois définie de façon floue, ce qui rend difficile sa mesure, et que les tests utilisés pour l'évaluer sont contestés. Ils craignent par ailleurs que cette notion soit instrumentalisée : en demandant aux salariés de « gérer leurs émotions », on risque de leur faire porter la responsabilité de problèmes qui relèvent de l'organisation du travail, comme la surcharge ou le manque de reconnaissance.\nEntre enthousiasme et scepticisme, la position la plus nuancée consiste à voir l'intelligence émotionnelle comme une compétence utile, mais non comme une solution miracle qui dispenserait de réfléchir aux conditions de travail.",
+   "question_text": "Quel avantage les managers doués en ce domaine auraient-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils travaillent moins"
+    },
+    {
+     "id": "b",
+     "text": "Ils gagnent plus d'argent"
+    },
+    {
+     "id": "c",
+     "text": "Ils motivent mieux leurs équipes et gèrent mieux les conflits"
+    },
+    {
+     "id": "d",
+     "text": "Ils voyagent plus"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte cite plusieurs avantages.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'intelligence émotionnelle au travail (B2–C1)",
+   "passage": "Depuis une vingtaine d'années, l'intelligence émotionnelle, c'est-à-dire la capacité à percevoir et gérer ses émotions et celles des autres, s'est imposée dans le monde de l'entreprise. Les recruteurs la citent parmi les compétences clés, au même titre que les connaissances techniques. Les managers qui la maîtrisent, dit-on, motivent mieux leurs équipes, gèrent plus sereinement les conflits et font preuve d'une plus grande capacité d'adaptation.\nCependant, certains chercheurs invitent à la prudence. Ils observent que la notion est parfois définie de façon floue, ce qui rend difficile sa mesure, et que les tests utilisés pour l'évaluer sont contestés. Ils craignent par ailleurs que cette notion soit instrumentalisée : en demandant aux salariés de « gérer leurs émotions », on risque de leur faire porter la responsabilité de problèmes qui relèvent de l'organisation du travail, comme la surcharge ou le manque de reconnaissance.\nEntre enthousiasme et scepticisme, la position la plus nuancée consiste à voir l'intelligence émotionnelle comme une compétence utile, mais non comme une solution miracle qui dispenserait de réfléchir aux conditions de travail.",
+   "question_text": "Pourquoi la mesure de cette notion est-elle difficile ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle est coûteuse"
+    },
+    {
+     "id": "b",
+     "text": "Elle est trop simple"
+    },
+    {
+     "id": "c",
+     "text": "Elle est secrète"
+    },
+    {
+     "id": "d",
+     "text": "Elle est définie de façon floue et les tests sont contestés"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Les chercheurs expriment ces réserves.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'intelligence émotionnelle au travail (B2–C1)",
+   "passage": "Depuis une vingtaine d'années, l'intelligence émotionnelle, c'est-à-dire la capacité à percevoir et gérer ses émotions et celles des autres, s'est imposée dans le monde de l'entreprise. Les recruteurs la citent parmi les compétences clés, au même titre que les connaissances techniques. Les managers qui la maîtrisent, dit-on, motivent mieux leurs équipes, gèrent plus sereinement les conflits et font preuve d'une plus grande capacité d'adaptation.\nCependant, certains chercheurs invitent à la prudence. Ils observent que la notion est parfois définie de façon floue, ce qui rend difficile sa mesure, et que les tests utilisés pour l'évaluer sont contestés. Ils craignent par ailleurs que cette notion soit instrumentalisée : en demandant aux salariés de « gérer leurs émotions », on risque de leur faire porter la responsabilité de problèmes qui relèvent de l'organisation du travail, comme la surcharge ou le manque de reconnaissance.\nEntre enthousiasme et scepticisme, la position la plus nuancée consiste à voir l'intelligence émotionnelle comme une compétence utile, mais non comme une solution miracle qui dispenserait de réfléchir aux conditions de travail.",
+   "question_text": "Quel risque évoque-t-on avec la gestion des émotions des salariés ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Leur faire porter la responsabilité de problèmes d'organisation"
+    },
+    {
+     "id": "b",
+     "text": "Les rendre trop heureux"
+    },
+    {
+     "id": "c",
+     "text": "Les licencier"
+    },
+    {
+     "id": "d",
+     "text": "Les isoler"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Surcharge et manque de reconnaissance sont cités.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Le silence, un luxe moderne ? (C1–C2)",
+   "passage": "Dans un monde saturé de sollicitations sonores, le silence est devenu une denrée rare, au point que certains hôtels en font un argument de vente. Cette raréfaction est d'autant plus problématique que le silence semble jouer un rôle essentiel pour l'équilibre mental : il favorise la concentration, la créativité et la récupération du système nerveux.\nMais le silence n'est pas seulement l'absence de bruit ; il est aussi un état intérieur, qui suppose de se déconnecter volontairement des flux d'informations. Cet effort est d'autant plus difficile que la culture contemporaine valorise la disponibilité permanente et considère comme suspect celui qui ne répond pas immédiatement à un message.\nCertains plaident donc pour un « droit au silence », qui inclurait la protection des espaces calmes dans les villes et le droit de se déconnecter hors des heures de travail. D'autres objectent qu'on ne peut pas légiférer sur un état d'esprit, et que le véritable enjeu reste la responsabilité individuelle dans l'usage des technologies.",
+   "question_text": "Quel est le thème du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le bruit des villes"
+    },
+    {
+     "id": "b",
+     "text": "La rareté et la valeur du silence dans le monde contemporain"
+    },
+    {
+     "id": "c",
+     "text": "La musique"
+    },
+    {
+     "id": "d",
+     "text": "Les hôtels"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le silence est présenté comme un luxe.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Le silence, un luxe moderne ? (C1–C2)",
+   "passage": "Dans un monde saturé de sollicitations sonores, le silence est devenu une denrée rare, au point que certains hôtels en font un argument de vente. Cette raréfaction est d'autant plus problématique que le silence semble jouer un rôle essentiel pour l'équilibre mental : il favorise la concentration, la créativité et la récupération du système nerveux.\nMais le silence n'est pas seulement l'absence de bruit ; il est aussi un état intérieur, qui suppose de se déconnecter volontairement des flux d'informations. Cet effort est d'autant plus difficile que la culture contemporaine valorise la disponibilité permanente et considère comme suspect celui qui ne répond pas immédiatement à un message.\nCertains plaident donc pour un « droit au silence », qui inclurait la protection des espaces calmes dans les villes et le droit de se déconnecter hors des heures de travail. D'autres objectent qu'on ne peut pas légiférer sur un état d'esprit, et que le véritable enjeu reste la responsabilité individuelle dans l'usage des technologies.",
+   "question_text": "Pourquoi le silence est-il important pour l'équilibre mental ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il est rare"
+    },
+    {
+     "id": "b",
+     "text": "Il est gratuit"
+    },
+    {
+     "id": "c",
+     "text": "Il favorise la concentration, la créativité et la récupération"
+    },
+    {
+     "id": "d",
+     "text": "Il rend sourd"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte énumère ces effets.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Le silence, un luxe moderne ? (C1–C2)",
+   "passage": "Dans un monde saturé de sollicitations sonores, le silence est devenu une denrée rare, au point que certains hôtels en font un argument de vente. Cette raréfaction est d'autant plus problématique que le silence semble jouer un rôle essentiel pour l'équilibre mental : il favorise la concentration, la créativité et la récupération du système nerveux.\nMais le silence n'est pas seulement l'absence de bruit ; il est aussi un état intérieur, qui suppose de se déconnecter volontairement des flux d'informations. Cet effort est d'autant plus difficile que la culture contemporaine valorise la disponibilité permanente et considère comme suspect celui qui ne répond pas immédiatement à un message.\nCertains plaident donc pour un « droit au silence », qui inclurait la protection des espaces calmes dans les villes et le droit de se déconnecter hors des heures de travail. D'autres objectent qu'on ne peut pas légiférer sur un état d'esprit, et que le véritable enjeu reste la responsabilité individuelle dans l'usage des technologies.",
+   "question_text": "Pourquoi le silence intérieur est-il difficile à atteindre ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les écrans sont chers"
+    },
+    {
+     "id": "b",
+     "text": "On manque de temps libre"
+    },
+    {
+     "id": "c",
+     "text": "Les maisons sont bruyantes"
+    },
+    {
+     "id": "d",
+     "text": "La culture valorise la disponibilité permanente"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ne pas répondre immédiatement paraît suspect.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Le silence, un luxe moderne ? (C1–C2)",
+   "passage": "Dans un monde saturé de sollicitations sonores, le silence est devenu une denrée rare, au point que certains hôtels en font un argument de vente. Cette raréfaction est d'autant plus problématique que le silence semble jouer un rôle essentiel pour l'équilibre mental : il favorise la concentration, la créativité et la récupération du système nerveux.\nMais le silence n'est pas seulement l'absence de bruit ; il est aussi un état intérieur, qui suppose de se déconnecter volontairement des flux d'informations. Cet effort est d'autant plus difficile que la culture contemporaine valorise la disponibilité permanente et considère comme suspect celui qui ne répond pas immédiatement à un message.\nCertains plaident donc pour un « droit au silence », qui inclurait la protection des espaces calmes dans les villes et le droit de se déconnecter hors des heures de travail. D'autres objectent qu'on ne peut pas légiférer sur un état d'esprit, et que le véritable enjeu reste la responsabilité individuelle dans l'usage des technologies.",
+   "question_text": "Quelle objection est faite au « droit au silence » ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "On ne peut pas légiférer sur un état d'esprit"
+    },
+    {
+     "id": "b",
+     "text": "Il est trop cher"
+    },
+    {
+     "id": "c",
+     "text": "Il est trop ancien"
+    },
+    {
+     "id": "d",
+     "text": "Il est contraire à l'art"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Les opposants insistent sur la responsabilité individuelle.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 30,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je cherche un hôtel pas cher près de la gare. »\nPhrase 2 : « Aujourd'hui, c'est lundi et demain, c'est mardi. »\nPhrase 3 : « Ma sœur a deux enfants : un garçon et une fille. »\nPhrase 4 : « Il y a beaucoup de vent ce matin sur la côte. »\nPhrase 5 : « Je voudrais un billet pour Bordeaux, aller-retour. »",
+   "question_text": "Phrase 1 : Que cherche la personne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un hôtel près de la gare"
+    },
+    {
+     "id": "b",
+     "text": "Un restaurant"
+    },
+    {
+     "id": "c",
+     "text": "Un parking"
+    },
+    {
+     "id": "d",
+     "text": "Un magasin"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elle précise qu'il doit être bon marché.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je cherche un hôtel pas cher près de la gare. »\nPhrase 2 : « Aujourd'hui, c'est lundi et demain, c'est mardi. »\nPhrase 3 : « Ma sœur a deux enfants : un garçon et une fille. »\nPhrase 4 : « Il y a beaucoup de vent ce matin sur la côte. »\nPhrase 5 : « Je voudrais un billet pour Bordeaux, aller-retour. »",
+   "question_text": "Phrase 2 : Quel jour sera-t-on demain ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lundi"
+    },
+    {
+     "id": "b",
+     "text": "Mardi"
+    },
+    {
+     "id": "c",
+     "text": "Mercredi"
+    },
+    {
+     "id": "d",
+     "text": "Dimanche"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La phrase indique qu'aujourd'hui est lundi.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je cherche un hôtel pas cher près de la gare. »\nPhrase 2 : « Aujourd'hui, c'est lundi et demain, c'est mardi. »\nPhrase 3 : « Ma sœur a deux enfants : un garçon et une fille. »\nPhrase 4 : « Il y a beaucoup de vent ce matin sur la côte. »\nPhrase 5 : « Je voudrais un billet pour Bordeaux, aller-retour. »",
+   "question_text": "Phrase 3 : Combien d'enfants la sœur a-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Trois"
+    },
+    {
+     "id": "b",
+     "text": "Un"
+    },
+    {
+     "id": "c",
+     "text": "Deux"
+    },
+    {
+     "id": "d",
+     "text": "Quatre"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Elle a un garçon et une fille, donc deux enfants au total.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je cherche un hôtel pas cher près de la gare. »\nPhrase 2 : « Aujourd'hui, c'est lundi et demain, c'est mardi. »\nPhrase 3 : « Ma sœur a deux enfants : un garçon et une fille. »\nPhrase 4 : « Il y a beaucoup de vent ce matin sur la côte. »\nPhrase 5 : « Je voudrais un billet pour Bordeaux, aller-retour. »",
+   "question_text": "Phrase 4 : Quel temps fait-il sur la côte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il fait très chaud"
+    },
+    {
+     "id": "b",
+     "text": "Il pleut"
+    },
+    {
+     "id": "c",
+     "text": "Il neige"
+    },
+    {
+     "id": "d",
+     "text": "Il y a beaucoup de vent"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La phrase parle du vent ce matin.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je cherche un hôtel pas cher près de la gare. »\nPhrase 2 : « Aujourd'hui, c'est lundi et demain, c'est mardi. »\nPhrase 3 : « Ma sœur a deux enfants : un garçon et une fille. »\nPhrase 4 : « Il y a beaucoup de vent ce matin sur la côte. »\nPhrase 5 : « Je voudrais un billet pour Bordeaux, aller-retour. »",
+   "question_text": "Phrase 5 : Que veut acheter la personne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un billet aller-retour pour Bordeaux"
+    },
+    {
+     "id": "b",
+     "text": "Un billet simple"
+    },
+    {
+     "id": "c",
+     "text": "Un abonnement"
+    },
+    {
+     "id": "d",
+     "text": "Un billet pour Paris"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elle précise le type de billet.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu viens au restaurant avec nous ? Lui : Je voudrais bien, mais j'ai un examen demain, je dois réviser.\nDialogue 7 — Cliente : Vous avez cette robe en bleu ? Vendeuse : Désolée, il ne reste plus que du rouge et du noir.\nDialogue 8 — Lui : Tu sais où est le stylo ? Elle : Il est dans le tiroir du bureau, sous les papiers.\nDialogue 9 — Elle : Tu as de la monnaie pour le parking ? Lui : Oui, j'ai deux euros, ça suffira ?\nDialogue 10 — Lui : Il est midi, tu as faim ? Elle : Oui, allons manger une salade au café d'en face.",
+   "question_text": "Dialogue 6 : Pourquoi l'homme ne vient-il pas ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il est fatigué"
+    },
+    {
+     "id": "b",
+     "text": "Il doit réviser pour un examen"
+    },
+    {
+     "id": "c",
+     "text": "Il travaille"
+    },
+    {
+     "id": "d",
+     "text": "Il est malade"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'examen a lieu demain, donc il doit réviser ce soir.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu viens au restaurant avec nous ? Lui : Je voudrais bien, mais j'ai un examen demain, je dois réviser.\nDialogue 7 — Cliente : Vous avez cette robe en bleu ? Vendeuse : Désolée, il ne reste plus que du rouge et du noir.\nDialogue 8 — Lui : Tu sais où est le stylo ? Elle : Il est dans le tiroir du bureau, sous les papiers.\nDialogue 9 — Elle : Tu as de la monnaie pour le parking ? Lui : Oui, j'ai deux euros, ça suffira ?\nDialogue 10 — Lui : Il est midi, tu as faim ? Elle : Oui, allons manger une salade au café d'en face.",
+   "question_text": "Dialogue 7 : Quelles couleurs sont disponibles ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Blanc et gris"
+    },
+    {
+     "id": "b",
+     "text": "Bleu et vert"
+    },
+    {
+     "id": "c",
+     "text": "Rouge et noir"
+    },
+    {
+     "id": "d",
+     "text": "Jaune et rose"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le bleu est épuisé, il ne reste que du rouge et du noir.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu viens au restaurant avec nous ? Lui : Je voudrais bien, mais j'ai un examen demain, je dois réviser.\nDialogue 7 — Cliente : Vous avez cette robe en bleu ? Vendeuse : Désolée, il ne reste plus que du rouge et du noir.\nDialogue 8 — Lui : Tu sais où est le stylo ? Elle : Il est dans le tiroir du bureau, sous les papiers.\nDialogue 9 — Elle : Tu as de la monnaie pour le parking ? Lui : Oui, j'ai deux euros, ça suffira ?\nDialogue 10 — Lui : Il est midi, tu as faim ? Elle : Oui, allons manger une salade au café d'en face.",
+   "question_text": "Dialogue 8 : Où se trouve le stylo ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dans la voiture"
+    },
+    {
+     "id": "b",
+     "text": "Sur la table"
+    },
+    {
+     "id": "c",
+     "text": "Dans le sac"
+    },
+    {
+     "id": "d",
+     "text": "Dans le tiroir du bureau"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le stylo est dans le tiroir, sous les papiers du bureau.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu viens au restaurant avec nous ? Lui : Je voudrais bien, mais j'ai un examen demain, je dois réviser.\nDialogue 7 — Cliente : Vous avez cette robe en bleu ? Vendeuse : Désolée, il ne reste plus que du rouge et du noir.\nDialogue 8 — Lui : Tu sais où est le stylo ? Elle : Il est dans le tiroir du bureau, sous les papiers.\nDialogue 9 — Elle : Tu as de la monnaie pour le parking ? Lui : Oui, j'ai deux euros, ça suffira ?\nDialogue 10 — Lui : Il est midi, tu as faim ? Elle : Oui, allons manger une salade au café d'en face.",
+   "question_text": "Dialogue 9 : Que propose l'homme pour le parking ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deux euros"
+    },
+    {
+     "id": "b",
+     "text": "Un ticket"
+    },
+    {
+     "id": "c",
+     "text": "Un chèque"
+    },
+    {
+     "id": "d",
+     "text": "Une carte"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il se demande si cela suffira.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu viens au restaurant avec nous ? Lui : Je voudrais bien, mais j'ai un examen demain, je dois réviser.\nDialogue 7 — Cliente : Vous avez cette robe en bleu ? Vendeuse : Désolée, il ne reste plus que du rouge et du noir.\nDialogue 8 — Lui : Tu sais où est le stylo ? Elle : Il est dans le tiroir du bureau, sous les papiers.\nDialogue 9 — Elle : Tu as de la monnaie pour le parking ? Lui : Oui, j'ai deux euros, ça suffira ?\nDialogue 10 — Lui : Il est midi, tu as faim ? Elle : Oui, allons manger une salade au café d'en face.",
+   "question_text": "Dialogue 10 : Où vont-ils manger ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Chez eux"
+    },
+    {
+     "id": "b",
+     "text": "Dans le café d'en face"
+    },
+    {
+     "id": "c",
+     "text": "Dans un restaurant chinois"
+    },
+    {
+     "id": "d",
+     "text": "Au bureau"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ils choisiront une salade.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un centre commercial : « Nous recherchons les parents de Lucas, quatre ans, pull rouge. Il vous attend au point d'information, au rez-de-chaussée. »\nÉchange 12 — Message sur répondeur : « Bonjour, c'est la bibliothèque. Le livre que vous avez réservé est arrivé. Vous avez huit jours pour venir le chercher. »\nÉchange 13 — Elle : Tu as vu les prix des loyers ? Lui : C'est incroyable ! Mon studio a augmenté de cent euros cette année.\nÉchange 14 — Employé : Désolé, le distributeur est en panne. Client : Ce n'est pas grave, je vais retirer de l'argent dans la banque d'à côté.\nÉchange 15 — Guide : Nous sommes maintenant dans la cathédrale, construite au douzième siècle. Elle est ouverte au public du lundi au samedi.",
+   "question_text": "Échange 11 : Où se trouve Lucas ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Au restaurant"
+    },
+    {
+     "id": "b",
+     "text": "Au parking"
+    },
+    {
+     "id": "c",
+     "text": "Au point d'information au rez-de-chaussée"
+    },
+    {
+     "id": "d",
+     "text": "Chez lui"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ses parents doivent venir le chercher.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un centre commercial : « Nous recherchons les parents de Lucas, quatre ans, pull rouge. Il vous attend au point d'information, au rez-de-chaussée. »\nÉchange 12 — Message sur répondeur : « Bonjour, c'est la bibliothèque. Le livre que vous avez réservé est arrivé. Vous avez huit jours pour venir le chercher. »\nÉchange 13 — Elle : Tu as vu les prix des loyers ? Lui : C'est incroyable ! Mon studio a augmenté de cent euros cette année.\nÉchange 14 — Employé : Désolé, le distributeur est en panne. Client : Ce n'est pas grave, je vais retirer de l'argent dans la banque d'à côté.\nÉchange 15 — Guide : Nous sommes maintenant dans la cathédrale, construite au douzième siècle. Elle est ouverte au public du lundi au samedi.",
+   "question_text": "Échange 12 : Combien de temps le livre est-il gardé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une semaine et demie"
+    },
+    {
+     "id": "b",
+     "text": "Un mois"
+    },
+    {
+     "id": "c",
+     "text": "Trois jours"
+    },
+    {
+     "id": "d",
+     "text": "Huit jours"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La bibliothèque donne un délai.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un centre commercial : « Nous recherchons les parents de Lucas, quatre ans, pull rouge. Il vous attend au point d'information, au rez-de-chaussée. »\nÉchange 12 — Message sur répondeur : « Bonjour, c'est la bibliothèque. Le livre que vous avez réservé est arrivé. Vous avez huit jours pour venir le chercher. »\nÉchange 13 — Elle : Tu as vu les prix des loyers ? Lui : C'est incroyable ! Mon studio a augmenté de cent euros cette année.\nÉchange 14 — Employé : Désolé, le distributeur est en panne. Client : Ce n'est pas grave, je vais retirer de l'argent dans la banque d'à côté.\nÉchange 15 — Guide : Nous sommes maintenant dans la cathédrale, construite au douzième siècle. Elle est ouverte au public du lundi au samedi.",
+   "question_text": "Échange 13 : Quelle est l'attitude de l'homme ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il est surpris et mécontent"
+    },
+    {
+     "id": "b",
+     "text": "Il est ravi"
+    },
+    {
+     "id": "c",
+     "text": "Il est indifférent"
+    },
+    {
+     "id": "d",
+     "text": "Il est amusé"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il parle d'une augmentation de cent euros.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un centre commercial : « Nous recherchons les parents de Lucas, quatre ans, pull rouge. Il vous attend au point d'information, au rez-de-chaussée. »\nÉchange 12 — Message sur répondeur : « Bonjour, c'est la bibliothèque. Le livre que vous avez réservé est arrivé. Vous avez huit jours pour venir le chercher. »\nÉchange 13 — Elle : Tu as vu les prix des loyers ? Lui : C'est incroyable ! Mon studio a augmenté de cent euros cette année.\nÉchange 14 — Employé : Désolé, le distributeur est en panne. Client : Ce n'est pas grave, je vais retirer de l'argent dans la banque d'à côté.\nÉchange 15 — Guide : Nous sommes maintenant dans la cathédrale, construite au douzième siècle. Elle est ouverte au public du lundi au samedi.",
+   "question_text": "Échange 14 : Que va faire le client ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Attendre la réparation"
+    },
+    {
+     "id": "b",
+     "text": "Retirer de l'argent à la banque d'à côté"
+    },
+    {
+     "id": "c",
+     "text": "Rentrer chez lui"
+    },
+    {
+     "id": "d",
+     "text": "Payer par chèque"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il ne se fâche pas et choisit une autre solution simple.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un centre commercial : « Nous recherchons les parents de Lucas, quatre ans, pull rouge. Il vous attend au point d'information, au rez-de-chaussée. »\nÉchange 12 — Message sur répondeur : « Bonjour, c'est la bibliothèque. Le livre que vous avez réservé est arrivé. Vous avez huit jours pour venir le chercher. »\nÉchange 13 — Elle : Tu as vu les prix des loyers ? Lui : C'est incroyable ! Mon studio a augmenté de cent euros cette année.\nÉchange 14 — Employé : Désolé, le distributeur est en panne. Client : Ce n'est pas grave, je vais retirer de l'argent dans la banque d'à côté.\nÉchange 15 — Guide : Nous sommes maintenant dans la cathédrale, construite au douzième siècle. Elle est ouverte au public du lundi au samedi.",
+   "question_text": "Échange 15 : Quand la cathédrale est-elle ouverte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le dimanche seulement"
+    },
+    {
+     "id": "b",
+     "text": "Tous les jours"
+    },
+    {
+     "id": "c",
+     "text": "Du lundi au samedi"
+    },
+    {
+     "id": "d",
+     "text": "Seulement le soir"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Elle a été construite au douzième siècle.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers résidents, une coupure d'eau aura lieu mardi de neuf heures à midi pour des travaux sur le réseau. Nous vous conseillons de remplir quelques bouteilles d'eau à l'avance. »\nInterview : Journaliste : Vous êtes cycliste professionnel. Comment vous préparez-vous ? Cycliste : Je m'entraîne vingt heures par semaine et je surveille mon alimentation. Le sommeil est aussi essentiel : je dors au moins neuf heures par nuit. Journaliste : Vous prenez des vacances ? Cycliste : Un mois en automne, sans vélo, pour me reposer la tête et le corps.",
+   "question_text": "Pourquoi y aura-t-il une coupure d'eau ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À cause d'une grève"
+    },
+    {
+     "id": "b",
+     "text": "À cause d'une fuite chez un habitant"
+    },
+    {
+     "id": "c",
+     "text": "À cause de la sécheresse"
+    },
+    {
+     "id": "d",
+     "text": "Pour des travaux sur le réseau"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'annonce donne l'heure et la cause.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers résidents, une coupure d'eau aura lieu mardi de neuf heures à midi pour des travaux sur le réseau. Nous vous conseillons de remplir quelques bouteilles d'eau à l'avance. »\nInterview : Journaliste : Vous êtes cycliste professionnel. Comment vous préparez-vous ? Cycliste : Je m'entraîne vingt heures par semaine et je surveille mon alimentation. Le sommeil est aussi essentiel : je dors au moins neuf heures par nuit. Journaliste : Vous prenez des vacances ? Cycliste : Un mois en automne, sans vélo, pour me reposer la tête et le corps.",
+   "question_text": "Que conseille-t-on aux résidents ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De remplir des bouteilles d'eau à l'avance"
+    },
+    {
+     "id": "b",
+     "text": "De partir"
+    },
+    {
+     "id": "c",
+     "text": "D'éviter la douche"
+    },
+    {
+     "id": "d",
+     "text": "D'acheter un filtre"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Cela permet de s'adapter à la coupure.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers résidents, une coupure d'eau aura lieu mardi de neuf heures à midi pour des travaux sur le réseau. Nous vous conseillons de remplir quelques bouteilles d'eau à l'avance. »\nInterview : Journaliste : Vous êtes cycliste professionnel. Comment vous préparez-vous ? Cycliste : Je m'entraîne vingt heures par semaine et je surveille mon alimentation. Le sommeil est aussi essentiel : je dors au moins neuf heures par nuit. Journaliste : Vous prenez des vacances ? Cycliste : Un mois en automne, sans vélo, pour me reposer la tête et le corps.",
+   "question_text": "Combien d'heures par semaine le cycliste s'entraîne-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dix heures"
+    },
+    {
+     "id": "b",
+     "text": "Vingt heures"
+    },
+    {
+     "id": "c",
+     "text": "Trente heures"
+    },
+    {
+     "id": "d",
+     "text": "Cinq heures"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il surveille aussi son alimentation.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers résidents, une coupure d'eau aura lieu mardi de neuf heures à midi pour des travaux sur le réseau. Nous vous conseillons de remplir quelques bouteilles d'eau à l'avance. »\nInterview : Journaliste : Vous êtes cycliste professionnel. Comment vous préparez-vous ? Cycliste : Je m'entraîne vingt heures par semaine et je surveille mon alimentation. Le sommeil est aussi essentiel : je dors au moins neuf heures par nuit. Journaliste : Vous prenez des vacances ? Cycliste : Un mois en automne, sans vélo, pour me reposer la tête et le corps.",
+   "question_text": "Combien d'heures dort-il par nuit ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Huit heures"
+    },
+    {
+     "id": "b",
+     "text": "Six heures"
+    },
+    {
+     "id": "c",
+     "text": "Au moins neuf heures"
+    },
+    {
+     "id": "d",
+     "text": "Dix heures"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le sommeil est essentiel pour lui.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers résidents, une coupure d'eau aura lieu mardi de neuf heures à midi pour des travaux sur le réseau. Nous vous conseillons de remplir quelques bouteilles d'eau à l'avance. »\nInterview : Journaliste : Vous êtes cycliste professionnel. Comment vous préparez-vous ? Cycliste : Je m'entraîne vingt heures par semaine et je surveille mon alimentation. Le sommeil est aussi essentiel : je dors au moins neuf heures par nuit. Journaliste : Vous prenez des vacances ? Cycliste : Un mois en automne, sans vélo, pour me reposer la tête et le corps.",
+   "question_text": "Que fait-il pendant ses vacances ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il travaille"
+    },
+    {
+     "id": "b",
+     "text": "Il s'entraîne plus"
+    },
+    {
+     "id": "c",
+     "text": "Il voyage en vélo"
+    },
+    {
+     "id": "d",
+     "text": "Il ne fait pas de vélo pendant un mois"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il se repose la tête et le corps.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une psychologue sur les écrans et les enfants (B2)",
+   "passage": "Journaliste : Combien de temps un enfant peut-il passer devant un écran ?\nPsychologue : Cela dépend de l'âge. Avant trois ans, les spécialistes recommandent d'éviter les écrans. Entre trois et six ans, environ trente minutes par jour, de préférence avec un adulte. Après, ce qui compte est moins la durée que le contenu et le moment.\nJournaliste : Pourquoi limiter le temps ?\nPsychologue : Parce que les écrans occupent un temps qui pourrait servir au jeu, au sommeil, aux relations avec les autres. Un enfant qui regarde un écran le soir s'endort plus tard, et dort moins bien.\nJournaliste : Que conseillez-vous aux parents ?\nPsychologue : De donner l'exemple. Si les parents sont toujours sur leur téléphone, il est difficile d'imposer des limites. Je recommande aussi des moments sans écran, comme les repas, et de regarder des programmes ensemble pour en discuter.\nJournaliste : Tous les écrans sont-ils mauvais ?\nPsychologue : Non. Certains contenus éducatifs ou créatifs sont bénéfiques. Le problème est le visionnage passif et prolongé.",
+   "question_text": "Que recommande-t-on avant trois ans ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Éviter les écrans"
+    },
+    {
+     "id": "b",
+     "text": "Trente minutes par jour"
+    },
+    {
+     "id": "c",
+     "text": "Une heure par jour"
+    },
+    {
+     "id": "d",
+     "text": "Deux heures par jour"
+    }
+   ],
+   "correct": "a",
+   "explanation": "C'est la recommandation des spécialistes.",
+   "topic_tag": "rhetorical_purpose"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une psychologue sur les écrans et les enfants (B2)",
+   "passage": "Journaliste : Combien de temps un enfant peut-il passer devant un écran ?\nPsychologue : Cela dépend de l'âge. Avant trois ans, les spécialistes recommandent d'éviter les écrans. Entre trois et six ans, environ trente minutes par jour, de préférence avec un adulte. Après, ce qui compte est moins la durée que le contenu et le moment.\nJournaliste : Pourquoi limiter le temps ?\nPsychologue : Parce que les écrans occupent un temps qui pourrait servir au jeu, au sommeil, aux relations avec les autres. Un enfant qui regarde un écran le soir s'endort plus tard, et dort moins bien.\nJournaliste : Que conseillez-vous aux parents ?\nPsychologue : De donner l'exemple. Si les parents sont toujours sur leur téléphone, il est difficile d'imposer des limites. Je recommande aussi des moments sans écran, comme les repas, et de regarder des programmes ensemble pour en discuter.\nJournaliste : Tous les écrans sont-ils mauvais ?\nPsychologue : Non. Certains contenus éducatifs ou créatifs sont bénéfiques. Le problème est le visionnage passif et prolongé.",
+   "question_text": "Pourquoi limiter le temps d'écran ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il coûte cher"
+    },
+    {
+     "id": "b",
+     "text": "Il remplace le jeu, le sommeil et les relations avec les autres"
+    },
+    {
+     "id": "c",
+     "text": "Il fatigue les yeux uniquement"
+    },
+    {
+     "id": "d",
+     "text": "Il interdit la lecture"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elle donne des exemples précis.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une psychologue sur les écrans et les enfants (B2)",
+   "passage": "Journaliste : Combien de temps un enfant peut-il passer devant un écran ?\nPsychologue : Cela dépend de l'âge. Avant trois ans, les spécialistes recommandent d'éviter les écrans. Entre trois et six ans, environ trente minutes par jour, de préférence avec un adulte. Après, ce qui compte est moins la durée que le contenu et le moment.\nJournaliste : Pourquoi limiter le temps ?\nPsychologue : Parce que les écrans occupent un temps qui pourrait servir au jeu, au sommeil, aux relations avec les autres. Un enfant qui regarde un écran le soir s'endort plus tard, et dort moins bien.\nJournaliste : Que conseillez-vous aux parents ?\nPsychologue : De donner l'exemple. Si les parents sont toujours sur leur téléphone, il est difficile d'imposer des limites. Je recommande aussi des moments sans écran, comme les repas, et de regarder des programmes ensemble pour en discuter.\nJournaliste : Tous les écrans sont-ils mauvais ?\nPsychologue : Non. Certains contenus éducatifs ou créatifs sont bénéfiques. Le problème est le visionnage passif et prolongé.",
+   "question_text": "Quel est l'effet d'un écran le soir ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'enfant a plus d'énergie"
+    },
+    {
+     "id": "b",
+     "text": "L'enfant dort mieux"
+    },
+    {
+     "id": "c",
+     "text": "L'enfant s'endort plus tard et dort moins bien"
+    },
+    {
+     "id": "d",
+     "text": "L'enfant rêve plus"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Elle décrit un impact sur le sommeil.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une psychologue sur les écrans et les enfants (B2)",
+   "passage": "Journaliste : Combien de temps un enfant peut-il passer devant un écran ?\nPsychologue : Cela dépend de l'âge. Avant trois ans, les spécialistes recommandent d'éviter les écrans. Entre trois et six ans, environ trente minutes par jour, de préférence avec un adulte. Après, ce qui compte est moins la durée que le contenu et le moment.\nJournaliste : Pourquoi limiter le temps ?\nPsychologue : Parce que les écrans occupent un temps qui pourrait servir au jeu, au sommeil, aux relations avec les autres. Un enfant qui regarde un écran le soir s'endort plus tard, et dort moins bien.\nJournaliste : Que conseillez-vous aux parents ?\nPsychologue : De donner l'exemple. Si les parents sont toujours sur leur téléphone, il est difficile d'imposer des limites. Je recommande aussi des moments sans écran, comme les repas, et de regarder des programmes ensemble pour en discuter.\nJournaliste : Tous les écrans sont-ils mauvais ?\nPsychologue : Non. Certains contenus éducatifs ou créatifs sont bénéfiques. Le problème est le visionnage passif et prolongé.",
+   "question_text": "Quel conseil donne-t-elle aux parents ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Acheter des tablettes"
+    },
+    {
+     "id": "b",
+     "text": "Cacher les téléphones"
+    },
+    {
+     "id": "c",
+     "text": "Interdire les écrans"
+    },
+    {
+     "id": "d",
+     "text": "Donner l'exemple et prévoir des moments sans écran"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Elle recommande aussi de regarder ensemble.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une psychologue sur les écrans et les enfants (B2)",
+   "passage": "Journaliste : Combien de temps un enfant peut-il passer devant un écran ?\nPsychologue : Cela dépend de l'âge. Avant trois ans, les spécialistes recommandent d'éviter les écrans. Entre trois et six ans, environ trente minutes par jour, de préférence avec un adulte. Après, ce qui compte est moins la durée que le contenu et le moment.\nJournaliste : Pourquoi limiter le temps ?\nPsychologue : Parce que les écrans occupent un temps qui pourrait servir au jeu, au sommeil, aux relations avec les autres. Un enfant qui regarde un écran le soir s'endort plus tard, et dort moins bien.\nJournaliste : Que conseillez-vous aux parents ?\nPsychologue : De donner l'exemple. Si les parents sont toujours sur leur téléphone, il est difficile d'imposer des limites. Je recommande aussi des moments sans écran, comme les repas, et de regarder des programmes ensemble pour en discuter.\nJournaliste : Tous les écrans sont-ils mauvais ?\nPsychologue : Non. Certains contenus éducatifs ou créatifs sont bénéfiques. Le problème est le visionnage passif et prolongé.",
+   "question_text": "Quel est le vrai problème selon elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le visionnage passif et prolongé"
+    },
+    {
+     "id": "b",
+     "text": "Les contenus éducatifs"
+    },
+    {
+     "id": "c",
+     "text": "Le prix des écrans"
+    },
+    {
+     "id": "d",
+     "text": "Les jeux"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Certains contenus sont bénéfiques.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la robotique (C1)",
+   "passage": "Conférencier : Les robots ont longtemps été confinés aux usines, où ils réalisent des tâches répétitives avec une grande précision. Aujourd'hui, ils sortent de ces espaces pour investir des domaines inattendus : la chirurgie, l'agriculture, l'exploration spatiale ou l'aide à la personne. Cette évolution soulève plusieurs questions. Sur le plan économique, certains emplois risquent de disparaître, tandis que d'autres apparaîtront, mais la transition peut être douloureuse pour ceux qui n'ont pas les compétences nécessaires. Sur le plan éthique, qui est responsable lorsqu'un robot autonome commet une erreur : son concepteur, son propriétaire ou la machine elle-même ? Enfin, sur le plan social, l'arrivée de robots dans les maisons de retraite ou les écoles nous oblige à réfléchir à la place que nous voulons laisser aux relations humaines. La technologie, conclut-il, n'est ni bonne ni mauvaise en soi : tout dépend des choix que nous faisons collectivement.",
+   "question_text": "Quelle est la conclusion du conférencier ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les robots sont dangereux"
+    },
+    {
+     "id": "b",
+     "text": "La technologie dépend des choix collectifs"
+    },
+    {
+     "id": "c",
+     "text": "Les robots sont indispensables"
+    },
+    {
+     "id": "d",
+     "text": "Les robots doivent être interdits"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il ne condamne ni ne défend la robotique.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la robotique (C1)",
+   "passage": "Conférencier : Les robots ont longtemps été confinés aux usines, où ils réalisent des tâches répétitives avec une grande précision. Aujourd'hui, ils sortent de ces espaces pour investir des domaines inattendus : la chirurgie, l'agriculture, l'exploration spatiale ou l'aide à la personne. Cette évolution soulève plusieurs questions. Sur le plan économique, certains emplois risquent de disparaître, tandis que d'autres apparaîtront, mais la transition peut être douloureuse pour ceux qui n'ont pas les compétences nécessaires. Sur le plan éthique, qui est responsable lorsqu'un robot autonome commet une erreur : son concepteur, son propriétaire ou la machine elle-même ? Enfin, sur le plan social, l'arrivée de robots dans les maisons de retraite ou les écoles nous oblige à réfléchir à la place que nous voulons laisser aux relations humaines. La technologie, conclut-il, n'est ni bonne ni mauvaise en soi : tout dépend des choix que nous faisons collectivement.",
+   "question_text": "Dans quels domaines les robots s'implantent-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seulement les écoles"
+    },
+    {
+     "id": "b",
+     "text": "Seulement les usines"
+    },
+    {
+     "id": "c",
+     "text": "Chirurgie, agriculture, exploration spatiale et aide à la personne"
+    },
+    {
+     "id": "d",
+     "text": "Seulement les transports"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le conférencier cite des domaines inattendus.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la robotique (C1)",
+   "passage": "Conférencier : Les robots ont longtemps été confinés aux usines, où ils réalisent des tâches répétitives avec une grande précision. Aujourd'hui, ils sortent de ces espaces pour investir des domaines inattendus : la chirurgie, l'agriculture, l'exploration spatiale ou l'aide à la personne. Cette évolution soulève plusieurs questions. Sur le plan économique, certains emplois risquent de disparaître, tandis que d'autres apparaîtront, mais la transition peut être douloureuse pour ceux qui n'ont pas les compétences nécessaires. Sur le plan éthique, qui est responsable lorsqu'un robot autonome commet une erreur : son concepteur, son propriétaire ou la machine elle-même ? Enfin, sur le plan social, l'arrivée de robots dans les maisons de retraite ou les écoles nous oblige à réfléchir à la place que nous voulons laisser aux relations humaines. La technologie, conclut-il, n'est ni bonne ni mauvaise en soi : tout dépend des choix que nous faisons collectivement.",
+   "question_text": "Quel risque économique est évoqué ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La baisse des prix"
+    },
+    {
+     "id": "b",
+     "text": "L'augmentation des salaires"
+    },
+    {
+     "id": "c",
+     "text": "Un manque de robots"
+    },
+    {
+     "id": "d",
+     "text": "La disparition de certains emplois"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Une transition difficile pour certains.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la robotique (C1)",
+   "passage": "Conférencier : Les robots ont longtemps été confinés aux usines, où ils réalisent des tâches répétitives avec une grande précision. Aujourd'hui, ils sortent de ces espaces pour investir des domaines inattendus : la chirurgie, l'agriculture, l'exploration spatiale ou l'aide à la personne. Cette évolution soulève plusieurs questions. Sur le plan économique, certains emplois risquent de disparaître, tandis que d'autres apparaîtront, mais la transition peut être douloureuse pour ceux qui n'ont pas les compétences nécessaires. Sur le plan éthique, qui est responsable lorsqu'un robot autonome commet une erreur : son concepteur, son propriétaire ou la machine elle-même ? Enfin, sur le plan social, l'arrivée de robots dans les maisons de retraite ou les écoles nous oblige à réfléchir à la place que nous voulons laisser aux relations humaines. La technologie, conclut-il, n'est ni bonne ni mauvaise en soi : tout dépend des choix que nous faisons collectivement.",
+   "question_text": "Quelle question éthique est posée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Qui est responsable quand un robot autonome commet une erreur"
+    },
+    {
+     "id": "b",
+     "text": "Le coût des robots"
+    },
+    {
+     "id": "c",
+     "text": "La couleur des robots"
+    },
+    {
+     "id": "d",
+     "text": "La vitesse des robots"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Concepteur, propriétaire ou machine.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il est important que tu ___ à l'heure.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sois"
+    },
+    {
+     "id": "b",
+     "text": "es"
+    },
+    {
+     "id": "c",
+     "text": "seras"
+    },
+    {
+     "id": "d",
+     "text": "serais"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Il est important que » exige le subjonctif : sois.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 60,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle se ___ les mains avant de manger.",
+   "options": [
+    {
+     "id": "a",
+     "text": "lavent"
+    },
+    {
+     "id": "b",
+     "text": "lave"
+    },
+    {
+     "id": "c",
+     "text": "laver"
+    },
+    {
+     "id": "d",
+     "text": "lavant"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le verbe pronominal « se laver » au présent, troisième personne du singulier.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 61,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "C'est le restaurant ___ nous avons dîné hier.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dont"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "où"
+    },
+    {
+     "id": "d",
+     "text": "qui"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le pronom « où » reprend le lieu.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 62,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Nous ___ nos amis la semaine prochaine.",
+   "options": [
+    {
+     "id": "a",
+     "text": "voyions"
+    },
+    {
+     "id": "b",
+     "text": "voyons"
+    },
+    {
+     "id": "c",
+     "text": "avons vu"
+    },
+    {
+     "id": "d",
+     "text": "verrons"
+    }
+   ],
+   "correct": "d",
+   "explanation": "« La semaine prochaine » indique le futur simple.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 63,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il a oublié ___ clés dans la voiture.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ses"
+    },
+    {
+     "id": "b",
+     "text": "ces"
+    },
+    {
+     "id": "c",
+     "text": "mes"
+    },
+    {
+     "id": "d",
+     "text": "leurs"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Ses » exprime la possession de la troisième personne du singulier.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 64,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je ne connais personne ___ puisse m'aider.",
+   "options": [
+    {
+     "id": "a",
+     "text": "que"
+    },
+    {
+     "id": "b",
+     "text": "qui"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Après « personne » dans une phrase négative, on utilise le subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 65,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Si nous avions plus d'argent, nous ___ une maison.",
+   "options": [
+    {
+     "id": "a",
+     "text": "achèterons"
+    },
+    {
+     "id": "b",
+     "text": "achetons"
+    },
+    {
+     "id": "c",
+     "text": "achèterions"
+    },
+    {
+     "id": "d",
+     "text": "achetions"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Après « si + imparfait », on emploie le conditionnel présent.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 66,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle a dit qu'elle ___ en retard.",
+   "options": [
+    {
+     "id": "a",
+     "text": "était"
+    },
+    {
+     "id": "b",
+     "text": "sera"
+    },
+    {
+     "id": "c",
+     "text": "est"
+    },
+    {
+     "id": "d",
+     "text": "serait"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Au discours indirect au passé, le futur devient conditionnel.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 67,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Ils sont partis ___ nous les ayons prévenus.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sans que"
+    },
+    {
+     "id": "b",
+     "text": "parce que"
+    },
+    {
+     "id": "c",
+     "text": "pendant que"
+    },
+    {
+     "id": "d",
+     "text": "puisque"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Sans que » est suivi du subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 68,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "L'exposition ___ nous avons vue était passionnante.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dont"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "où"
+    },
+    {
+     "id": "d",
+     "text": "qui"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Que » est COD de « avons vue ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 69,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je viendrai ___ je pourrai.",
+   "options": [
+    {
+     "id": "a",
+     "text": "avant que"
+    },
+    {
+     "id": "b",
+     "text": "bien que"
+    },
+    {
+     "id": "c",
+     "text": "dès que"
+    },
+    {
+     "id": "d",
+     "text": "jusqu'à ce que"
+    }
+   ],
+   "correct": "c",
+   "explanation": "« Dès que » suivi du futur exprime la condition de temps.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 70,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "C'est ___ meilleur restaurant de la ville.",
+   "options": [
+    {
+     "id": "a",
+     "text": "un des"
+    },
+    {
+     "id": "b",
+     "text": "la"
+    },
+    {
+     "id": "c",
+     "text": "les"
+    },
+    {
+     "id": "d",
+     "text": "le"
+    }
+   ],
+   "correct": "d",
+   "explanation": "« Le meilleur restaurant » est un superlatif masculin singulier.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 71,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Malgré ___ fatigue, elle a terminé le marathon.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sa"
+    },
+    {
+     "id": "b",
+     "text": "son"
+    },
+    {
+     "id": "c",
+     "text": "ses"
+    },
+    {
+     "id": "d",
+     "text": "leur"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Fatigue » est féminin, donc « sa fatigue ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 72,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Bien qu'elle ___ peur, elle a parlé en public.",
+   "options": [
+    {
+     "id": "a",
+     "text": "a"
+    },
+    {
+     "id": "b",
+     "text": "ait"
+    },
+    {
+     "id": "c",
+     "text": "avait"
+    },
+    {
+     "id": "d",
+     "text": "aura"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Bien que » est suivi du subjonctif : ait.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 73,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Les enfants ___ je m'occupe sont adorables.",
+   "options": [
+    {
+     "id": "a",
+     "text": "qui"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "c",
+   "explanation": "On dit « s'occuper de », donc « dont ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 74,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Si j'étais toi, je ___ cette offre.",
+   "options": [
+    {
+     "id": "a",
+     "text": "refusais"
+    },
+    {
+     "id": "b",
+     "text": "refuse"
+    },
+    {
+     "id": "c",
+     "text": "refuserai"
+    },
+    {
+     "id": "d",
+     "text": "refuserais"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La phrase exprime un conseil au conditionnel présent.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 75,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il a travaillé dur ___ réussir son examen.",
+   "options": [
+    {
+     "id": "a",
+     "text": "pour"
+    },
+    {
+     "id": "b",
+     "text": "afin que"
+    },
+    {
+     "id": "c",
+     "text": "à moins de"
+    },
+    {
+     "id": "d",
+     "text": "sans"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Pour + infinitif » exprime le but.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 76,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Nous nous sommes ___ à la gare.",
+   "options": [
+    {
+     "id": "a",
+     "text": "retrouvé"
+    },
+    {
+     "id": "b",
+     "text": "retrouvés"
+    },
+    {
+     "id": "c",
+     "text": "retrouver"
+    },
+    {
+     "id": "d",
+     "text": "retrouvant"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Avec le verbe pronominal, l'accord est avec le sujet pluriel : retrouvés.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 1. Votre voisin fait du bruit tard le soir. Vous lui écrivez un message poli pour expliquer le problème et proposer une solution. (60 mots minimum)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Respecter la consigne et un registre poli",
+     "Expliquer clairement le problème",
+     "Proposer une solution raisonnable",
+     "Écrire des phrases simples et correctes"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Bonjour Monsieur Lambert,\n\nJe suis votre voisin du deuxième étage. Depuis quelques semaines, j'entends de la musique forte chez vous après vingt-trois heures, et j'ai du mal à dormir car je me lève tôt pour travailler.\n\nPourriez-vous baisser le volume après vingt-deux heures ? Je comprends que vous aimez la musique, mais je pense que nous pouvons trouver un arrangement agréable pour tous.\n\nMerci de votre compréhension.\n\nCordialement,\nPaul Girard",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 2. Vous écrivez un article pour le journal de votre école de langues pour raconter comment vous avez commencé à apprendre le français et ce qui vous plaît dans cette langue. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 20,
+    "rubric": [
+     "Respecter la consigne (article)",
+     "Raconter son expérience avec des détails",
+     "Expliquer ce qu'on aime dans la langue",
+     "Utiliser des connecteurs et un vocabulaire varié"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Mon aventure avec le français\n\nJ'ai commencé à apprendre le français il y a deux ans, après avoir voyagé à Paris avec ma famille. Je ne comprenais rien aux panneaux ni au menu du restaurant, et j'ai décidé de m'inscrire à des cours dès mon retour.\n\nAu début, la prononciation était très difficile : les nasales et le « r » me posaient des problèmes. Mais mon professeur m'a conseillé d'écouter des chansons et de regarder des films avec des sous-titres, ce qui m'a beaucoup aidé.\n\nCe que j'aime dans le français, c'est sa musicalité et sa littérature. J'ai lu mon premier roman en français l'an dernier, et j'en ai été très fier. J'aime aussi parler avec mes camarades de classe, qui viennent de pays très différents.\n\nAujourd'hui, je rêve d'étudier à Lyon pendant un semestre. J'encourage tous ceux qui hésitent à se lancer : il n'est jamais trop tard !",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 79,
+   "category": "writing",
+   "group": "w79",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 3. Document 1 : « Il faut apprendre une deuxième langue dès l'école maternelle. » Document 2 : « Apprendre une langue étrangère trop tôt peut gêner l'apprentissage de la langue maternelle. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Présenter correctement les deux points de vue",
+     "Donner une opinion personnelle argumentée",
+     "Structurer le texte avec une introduction, un développement et une conclusion",
+     "Utiliser des connecteurs logiques et un lexique varié"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Apprendre une langue étrangère très tôt\n\nLes deux documents s'opposent sur l'âge idéal pour commencer une deuxième langue. Le premier encourage un apprentissage dès la maternelle, estimant sans doute que les jeunes enfants assimilent plus facilement les sons et le vocabulaire. Le second craint qu'un début trop précoce perturbe la langue maternelle, avant qu'elle soit bien installée.\n\nJe pense que le premier point de vue est plus convaincant, à condition que l'apprentissage reste ludique : chansons, jeux et histoires suffisent à cet âge. De nombreux enfants grandissent d'ailleurs dans des familles bilingues sans difficulté particulière.\n\nCependant, il faut respecter le rythme de chaque enfant et ne pas imposer de pression. L'essentiel est de donner le goût des langues plutôt que de chercher des résultats rapides.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

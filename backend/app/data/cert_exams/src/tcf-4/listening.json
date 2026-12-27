@@ -1,0 +1,394 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je cherche un hôtel pas cher près de la gare. »\nPhrase 2 : « Aujourd'hui, c'est lundi et demain, c'est mardi. »\nPhrase 3 : « Ma sœur a deux enfants : un garçon et une fille. »\nPhrase 4 : « Il y a beaucoup de vent ce matin sur la côte. »\nPhrase 5 : « Je voudrais un billet pour Bordeaux, aller-retour. »",
+   "qs": [
+    {
+     "q": "Phrase 1 : Que cherche la personne ?",
+     "o": [
+      "Un hôtel près de la gare",
+      "Un restaurant",
+      "Un parking",
+      "Un magasin"
+     ],
+     "c": "a",
+     "e": "Elle précise qu'il doit être bon marché.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 2 : Quel jour sera-t-on demain ?",
+     "o": [
+      "Mardi",
+      "Lundi",
+      "Mercredi",
+      "Dimanche"
+     ],
+     "c": "a",
+     "e": "La phrase indique qu'aujourd'hui est lundi.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 3 : Combien d'enfants la sœur a-t-elle ?",
+     "o": [
+      "Deux",
+      "Un",
+      "Trois",
+      "Quatre"
+     ],
+     "c": "a",
+     "e": "Elle a un garçon et une fille, donc deux enfants au total.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 4 : Quel temps fait-il sur la côte ?",
+     "o": [
+      "Il y a beaucoup de vent",
+      "Il pleut",
+      "Il neige",
+      "Il fait très chaud"
+     ],
+     "c": "a",
+     "e": "La phrase parle du vent ce matin.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 5 : Que veut acheter la personne ?",
+     "o": [
+      "Un billet aller-retour pour Bordeaux",
+      "Un billet simple",
+      "Un abonnement",
+      "Un billet pour Paris"
+     ],
+     "c": "a",
+     "e": "Elle précise le type de billet.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu viens au restaurant avec nous ? Lui : Je voudrais bien, mais j'ai un examen demain, je dois réviser.\nDialogue 7 — Cliente : Vous avez cette robe en bleu ? Vendeuse : Désolée, il ne reste plus que du rouge et du noir.\nDialogue 8 — Lui : Tu sais où est le stylo ? Elle : Il est dans le tiroir du bureau, sous les papiers.\nDialogue 9 — Elle : Tu as de la monnaie pour le parking ? Lui : Oui, j'ai deux euros, ça suffira ?\nDialogue 10 — Lui : Il est midi, tu as faim ? Elle : Oui, allons manger une salade au café d'en face.",
+   "qs": [
+    {
+     "q": "Dialogue 6 : Pourquoi l'homme ne vient-il pas ?",
+     "o": [
+      "Il doit réviser pour un examen",
+      "Il est fatigué",
+      "Il travaille",
+      "Il est malade"
+     ],
+     "c": "a",
+     "e": "L'examen a lieu demain, donc il doit réviser ce soir.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 7 : Quelles couleurs sont disponibles ?",
+     "o": [
+      "Rouge et noir",
+      "Bleu et vert",
+      "Blanc et gris",
+      "Jaune et rose"
+     ],
+     "c": "a",
+     "e": "Le bleu est épuisé, il ne reste que du rouge et du noir.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 8 : Où se trouve le stylo ?",
+     "o": [
+      "Dans le tiroir du bureau",
+      "Sur la table",
+      "Dans le sac",
+      "Dans la voiture"
+     ],
+     "c": "a",
+     "e": "Le stylo est dans le tiroir, sous les papiers du bureau.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 9 : Que propose l'homme pour le parking ?",
+     "o": [
+      "Deux euros",
+      "Un ticket",
+      "Un chèque",
+      "Une carte"
+     ],
+     "c": "a",
+     "e": "Il se demande si cela suffira.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 10 : Où vont-ils manger ?",
+     "o": [
+      "Dans le café d'en face",
+      "Chez eux",
+      "Dans un restaurant chinois",
+      "Au bureau"
+     ],
+     "c": "a",
+     "e": "Ils choisiront une salade.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un centre commercial : « Nous recherchons les parents de Lucas, quatre ans, pull rouge. Il vous attend au point d'information, au rez-de-chaussée. »\nÉchange 12 — Message sur répondeur : « Bonjour, c'est la bibliothèque. Le livre que vous avez réservé est arrivé. Vous avez huit jours pour venir le chercher. »\nÉchange 13 — Elle : Tu as vu les prix des loyers ? Lui : C'est incroyable ! Mon studio a augmenté de cent euros cette année.\nÉchange 14 — Employé : Désolé, le distributeur est en panne. Client : Ce n'est pas grave, je vais retirer de l'argent dans la banque d'à côté.\nÉchange 15 — Guide : Nous sommes maintenant dans la cathédrale, construite au douzième siècle. Elle est ouverte au public du lundi au samedi.",
+   "qs": [
+    {
+     "q": "Échange 11 : Où se trouve Lucas ?",
+     "o": [
+      "Au point d'information au rez-de-chaussée",
+      "Au parking",
+      "Au restaurant",
+      "Chez lui"
+     ],
+     "c": "a",
+     "e": "Ses parents doivent venir le chercher.",
+     "t": "announcement"
+    },
+    {
+     "q": "Échange 12 : Combien de temps le livre est-il gardé ?",
+     "o": [
+      "Huit jours",
+      "Un mois",
+      "Trois jours",
+      "Une semaine et demie"
+     ],
+     "c": "a",
+     "e": "La bibliothèque donne un délai.",
+     "t": "detail"
+    },
+    {
+     "q": "Échange 13 : Quelle est l'attitude de l'homme ?",
+     "o": [
+      "Il est surpris et mécontent",
+      "Il est ravi",
+      "Il est indifférent",
+      "Il est amusé"
+     ],
+     "c": "a",
+     "e": "Il parle d'une augmentation de cent euros.",
+     "t": "attitude"
+    },
+    {
+     "q": "Échange 14 : Que va faire le client ?",
+     "o": [
+      "Retirer de l'argent à la banque d'à côté",
+      "Attendre la réparation",
+      "Rentrer chez lui",
+      "Payer par chèque"
+     ],
+     "c": "a",
+     "e": "Il ne se fâche pas et choisit une autre solution simple.",
+     "t": "detail"
+    },
+    {
+     "q": "Échange 15 : Quand la cathédrale est-elle ouverte ?",
+     "o": [
+      "Du lundi au samedi",
+      "Tous les jours",
+      "Le dimanche seulement",
+      "Seulement le soir"
+     ],
+     "c": "a",
+     "e": "Elle a été construite au douzième siècle.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers résidents, une coupure d'eau aura lieu mardi de neuf heures à midi pour des travaux sur le réseau. Nous vous conseillons de remplir quelques bouteilles d'eau à l'avance. »\nInterview : Journaliste : Vous êtes cycliste professionnel. Comment vous préparez-vous ? Cycliste : Je m'entraîne vingt heures par semaine et je surveille mon alimentation. Le sommeil est aussi essentiel : je dors au moins neuf heures par nuit. Journaliste : Vous prenez des vacances ? Cycliste : Un mois en automne, sans vélo, pour me reposer la tête et le corps.",
+   "qs": [
+    {
+     "q": "Pourquoi y aura-t-il une coupure d'eau ?",
+     "o": [
+      "Pour des travaux sur le réseau",
+      "À cause d'une fuite chez un habitant",
+      "À cause de la sécheresse",
+      "À cause d'une grève"
+     ],
+     "c": "a",
+     "e": "L'annonce donne l'heure et la cause.",
+     "t": "announcement"
+    },
+    {
+     "q": "Que conseille-t-on aux résidents ?",
+     "o": [
+      "De remplir des bouteilles d'eau à l'avance",
+      "De partir",
+      "D'éviter la douche",
+      "D'acheter un filtre"
+     ],
+     "c": "a",
+     "e": "Cela permet de s'adapter à la coupure.",
+     "t": "announcement"
+    },
+    {
+     "q": "Combien d'heures par semaine le cycliste s'entraîne-t-il ?",
+     "o": [
+      "Vingt heures",
+      "Dix heures",
+      "Trente heures",
+      "Cinq heures"
+     ],
+     "c": "a",
+     "e": "Il surveille aussi son alimentation.",
+     "t": "detail"
+    },
+    {
+     "q": "Combien d'heures dort-il par nuit ?",
+     "o": [
+      "Au moins neuf heures",
+      "Six heures",
+      "Huit heures",
+      "Dix heures"
+     ],
+     "c": "a",
+     "e": "Le sommeil est essentiel pour lui.",
+     "t": "detail"
+    },
+    {
+     "q": "Que fait-il pendant ses vacances ?",
+     "o": [
+      "Il ne fait pas de vélo pendant un mois",
+      "Il s'entraîne plus",
+      "Il voyage en vélo",
+      "Il travaille"
+     ],
+     "c": "a",
+     "e": "Il se repose la tête et le corps.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Interview d'une psychologue sur les écrans et les enfants (B2)",
+   "passage": "Journaliste : Combien de temps un enfant peut-il passer devant un écran ?\nPsychologue : Cela dépend de l'âge. Avant trois ans, les spécialistes recommandent d'éviter les écrans. Entre trois et six ans, environ trente minutes par jour, de préférence avec un adulte. Après, ce qui compte est moins la durée que le contenu et le moment.\nJournaliste : Pourquoi limiter le temps ?\nPsychologue : Parce que les écrans occupent un temps qui pourrait servir au jeu, au sommeil, aux relations avec les autres. Un enfant qui regarde un écran le soir s'endort plus tard, et dort moins bien.\nJournaliste : Que conseillez-vous aux parents ?\nPsychologue : De donner l'exemple. Si les parents sont toujours sur leur téléphone, il est difficile d'imposer des limites. Je recommande aussi des moments sans écran, comme les repas, et de regarder des programmes ensemble pour en discuter.\nJournaliste : Tous les écrans sont-ils mauvais ?\nPsychologue : Non. Certains contenus éducatifs ou créatifs sont bénéfiques. Le problème est le visionnage passif et prolongé.",
+   "qs": [
+    {
+     "q": "Que recommande-t-on avant trois ans ?",
+     "o": [
+      "Éviter les écrans",
+      "Trente minutes par jour",
+      "Une heure par jour",
+      "Deux heures par jour"
+     ],
+     "c": "a",
+     "e": "C'est la recommandation des spécialistes.",
+     "t": "rhetorical_purpose"
+    },
+    {
+     "q": "Pourquoi limiter le temps d'écran ?",
+     "o": [
+      "Il remplace le jeu, le sommeil et les relations avec les autres",
+      "Il coûte cher",
+      "Il fatigue les yeux uniquement",
+      "Il interdit la lecture"
+     ],
+     "c": "a",
+     "e": "Elle donne des exemples précis.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel est l'effet d'un écran le soir ?",
+     "o": [
+      "L'enfant s'endort plus tard et dort moins bien",
+      "L'enfant dort mieux",
+      "L'enfant a plus d'énergie",
+      "L'enfant rêve plus"
+     ],
+     "c": "a",
+     "e": "Elle décrit un impact sur le sommeil.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel conseil donne-t-elle aux parents ?",
+     "o": [
+      "Donner l'exemple et prévoir des moments sans écran",
+      "Cacher les téléphones",
+      "Interdire les écrans",
+      "Acheter des tablettes"
+     ],
+     "c": "a",
+     "e": "Elle recommande aussi de regarder ensemble.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel est le vrai problème selon elle ?",
+     "o": [
+      "Le visionnage passif et prolongé",
+      "Les contenus éducatifs",
+      "Le prix des écrans",
+      "Les jeux"
+     ],
+     "c": "a",
+     "e": "Certains contenus sont bénéfiques.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Conférence sur la robotique (C1)",
+   "passage": "Conférencier : Les robots ont longtemps été confinés aux usines, où ils réalisent des tâches répétitives avec une grande précision. Aujourd'hui, ils sortent de ces espaces pour investir des domaines inattendus : la chirurgie, l'agriculture, l'exploration spatiale ou l'aide à la personne. Cette évolution soulève plusieurs questions. Sur le plan économique, certains emplois risquent de disparaître, tandis que d'autres apparaîtront, mais la transition peut être douloureuse pour ceux qui n'ont pas les compétences nécessaires. Sur le plan éthique, qui est responsable lorsqu'un robot autonome commet une erreur : son concepteur, son propriétaire ou la machine elle-même ? Enfin, sur le plan social, l'arrivée de robots dans les maisons de retraite ou les écoles nous oblige à réfléchir à la place que nous voulons laisser aux relations humaines. La technologie, conclut-il, n'est ni bonne ni mauvaise en soi : tout dépend des choix que nous faisons collectivement.",
+   "qs": [
+    {
+     "q": "Quelle est la conclusion du conférencier ?",
+     "o": [
+      "La technologie dépend des choix collectifs",
+      "Les robots sont dangereux",
+      "Les robots sont indispensables",
+      "Les robots doivent être interdits"
+     ],
+     "c": "a",
+     "e": "Il ne condamne ni ne défend la robotique.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Dans quels domaines les robots s'implantent-ils ?",
+     "o": [
+      "Chirurgie, agriculture, exploration spatiale et aide à la personne",
+      "Seulement les usines",
+      "Seulement les écoles",
+      "Seulement les transports"
+     ],
+     "c": "a",
+     "e": "Le conférencier cite des domaines inattendus.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel risque économique est évoqué ?",
+     "o": [
+      "La disparition de certains emplois",
+      "L'augmentation des salaires",
+      "Un manque de robots",
+      "La baisse des prix"
+     ],
+     "c": "a",
+     "e": "Une transition difficile pour certains.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle question éthique est posée ?",
+     "o": [
+      "Qui est responsable quand un robot autonome commet une erreur",
+      "Le coût des robots",
+      "La couleur des robots",
+      "La vitesse des robots"
+     ],
+     "c": "a",
+     "e": "Concepteur, propriétaire ou machine.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

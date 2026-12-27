@@ -1,0 +1,33 @@
+=== l1 | Prova 1 — Intervista a uno chef
+Intervistatore: Chef Rossi, come è nata la sua passione per la cucina? Rossi: Da bambino stavo ore in cucina con mia nonna, che preparava la pasta fatta a mano. Quei profumi non li dimenticherò mai. Intervistatore: Come descriverebbe la sua cucina? Rossi: Tradizionale, ma con un tocco di innovazione. Uso ingredienti locali e di stagione, ma mi piace sperimentare nuove tecniche. Intervistatore: Qual è il piatto più richiesto nel suo ristorante? Rossi: Il risotto allo zafferano con ossobuco, un classico milanese che ho leggermente rivisitato. Intervistatore: Qual è la difficoltà più grande del suo lavoro? Rossi: Gli orari: si lavora quando gli altri si divertono, e il fine settimana è il momento più impegnativo. Intervistatore: Che consiglio darebbe a chi vuole fare lo chef? Rossi: Di avere tanta pazienza e di imparare a lavorare in squadra, perché in cucina nessuno è bravo da solo.
+---
+Q|detail|a|Come è nata la passione di Rossi per la cucina?|Cucinando con la nonna|Guardando la televisione|Studiando in una scuola|Viaggiando|Ricorda i profumi della pasta fatta a mano.
+Q|detail|a|Come descrive la sua cucina?|Tradizionale con un tocco di innovazione|Solo moderna|Solo vegetariana|Internazionale|Usa ingredienti locali e sperimenta nuove tecniche.
+Q|detail|a|Quali ingredienti usa?|Locali e di stagione|Importati|Congelati|Biologici soltanto|Lo dice descrivendo il suo stile.
+Q|detail|a|Qual è il piatto più richiesto?|Il risotto allo zafferano con ossobuco|La pizza|La lasagna|Il tiramisù|È un classico milanese rivisitato.
+Q|detail|a|Qual è la difficoltà più grande?|Gli orari di lavoro|Il prezzo degli ingredienti|La concorrenza|La burocrazia|Lavora quando gli altri si divertono.
+Q|detail|a|Quando si lavora di più?|Nel fine settimana|Il lunedì|Al mattino presto|In estate soltanto|Lo chef lo dice parlando degli orari.
+Q|inference|a|Che consiglio dà a chi vuole fare lo chef?|Avere pazienza e saper lavorare in squadra|Studiare all'estero|Aprire subito un ristorante|Evitare la tradizione|In cucina nessuno è bravo da solo.
+Q|inference|a|Qual è l'atteggiamento di Rossi verso il lavoro?|Appassionato e realistico|Stanco|Pessimista|Indifferente|Racconta con affetto ma riconosce i sacrifici.
+=== l2 | Prova 2 — Un annuncio in stazione
+Speaker: Attenzione, gentili passeggeri. Si informa che il treno regionale numero 2418 per Bologna, in partenza alle 14.20 dal binario 4, è soppresso a causa di uno sciopero del personale. I passeggeri possono utilizzare il treno successivo, in partenza alle 15.05 dal binario 6, oppure richiedere il rimborso del biglietto presso la biglietteria. Si ricorda inoltre che il servizio di autobus sostitutivo per Bologna partirà alle 14.45 dal piazzale davanti alla stazione. I viaggiatori con prenotazione sull'alta velocità non sono interessati dalla modifica. Per ulteriori informazioni è possibile rivolgersi al banco informazioni, aperto fino alle 20, oppure consultare il sito internet della compagnia ferroviaria. Ci scusiamo per il disagio e vi ringraziamo per la comprensione.
+---
+Q|detail|a|Quale treno è soppresso?|Il regionale numero 2418 per Bologna|L'alta velocità|Il treno per Roma|Il treno per Milano|L'annuncio parla di una soppressione.
+Q|detail|a|A che ora doveva partire?|Alle 14.20|Alle 15.05|Alle 14.45|Alle 20.00|Il binario previsto era il quattro.
+Q|detail|a|Perché è stato soppresso?|Per uno sciopero del personale|Per un guasto|Per la neve|Per un incidente|Lo dice la seconda frase dell'annuncio.
+Q|detail|a|Qual è il treno successivo?|Quello delle 15.05 dal binario 6|Quello delle 14.45|Quello delle 16.00|Quello delle 13.50|Lo speaker propone un'alternativa.
+Q|detail|a|Da dove parte l'autobus sostitutivo?|Dal piazzale davanti alla stazione|Dal binario 4|Dall'aeroporto|Dalla biglietteria|L'autobus sostitutivo parte alle 14.45 dal piazzale davanti alla stazione.
+Q|detail|a|Che cosa possono chiedere i passeggeri?|Il rimborso del biglietto|Un nuovo treno|Un taxi|Un albergo|Possono andare alla biglietteria.
+Q|detail|a|Chi non è interessato dalla modifica?|Chi ha prenotato l'alta velocità|Chi ha un abbonamento|I bambini|I turisti|Lo speaker lo precisa verso la fine.
+Q|detail|a|Fino a che ora è aperto il banco informazioni?|Fino alle venti|Fino alle diciotto|Fino alle ventidue|Fino alle quindici|Il servizio è aperto anche per ulteriori informazioni.
+=== l3 | Prova 3 — Due amici parlano di una mostra
+Chiara: Ciao Matteo, sei andato alla mostra su Caravaggio? Matteo: Sì, domenica scorsa. È stata un'esperienza incredibile. Ci sono quaranta opere provenienti da musei di tutto il mondo. Chiara: Hai dovuto fare la coda? Matteo: Un'ora circa, perché non avevo prenotato. Se compri il biglietto online, puoi evitare l'attesa. Chiara: Quanto costa? Matteo: Quindici euro il biglietto intero, ridotto a dieci per gli studenti. Con la guida audio sono tre euro in più. Chiara: Ne vale la pena? Matteo: Assolutamente sì. Mi hanno colpito soprattutto i giochi di luce e ombra nei quadri, che dal vivo sono molto più forti che nelle fotografie. Chiara: Quando finisce? Matteo: Il 30 giugno. Se vuoi, ci andiamo insieme sabato prossimo. Chiara: Volentieri, prenoto io i biglietti stasera!
+---
+Q|detail|a|Quando è andato alla mostra Matteo?|Domenica scorsa|Sabato|Ieri|Lunedì|Lo racconta a Chiara all'inizio.
+Q|detail|a|Quante opere ci sono?|Quaranta|Quattordici|Quattrocento|Ottanta|Provengono da musei di tutto il mondo.
+Q|detail|a|Quanto ha aspettato Matteo?|Circa un'ora|Dieci minuti|Tre ore|Mezz'ora|Non aveva prenotato il biglietto.
+Q|detail|a|Come si può evitare la coda?|Comprando il biglietto online|Arrivando presto|Andando di sera|Pagando di più|Matteo consiglia di acquistare il biglietto online per non fare la coda.
+Q|detail|a|Quanto costa il biglietto ridotto?|Dieci euro|Quindici euro|Tre euro|Otto euro|Il ridotto è per gli studenti.
+Q|detail|a|Quanto costa in più la guida audio?|Tre euro|Cinque euro|Due euro|Dieci euro|È un servizio facoltativo.
+Q|detail|a|Che cosa ha colpito di più Matteo?|I giochi di luce e ombra|I colori|Le cornici|Le dimensioni|Dal vivo sono più forti che in foto.
+Q|inference|a|Che cosa farà Chiara?|Prenoterà i biglietti per sabato|Rifiuterà|Andrà da sola|Dimenticherà|Accetta l'invito di Matteo.

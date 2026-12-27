@@ -1,0 +1,265 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Carla dell'ufficio postale. Il suo pacco è arrivato. Può ritirarlo dal lunedì al venerdì, dalle otto alle due. »\nMessaggio 2 : « Ciao Fabio, la partita di domenica è rimandata a causa della pioggia. Ti faccio sapere la nuova data. »\nMessaggio 3 : « Gentili passeggeri, l'autobus numero 12 farà una deviazione per i lavori in via Dante. La fermata è spostata di duecento metri. »\nMessaggio 4 : « Ciao Chiara, il tuo vestito è pronto. La sarta ha accorciato l'orlo. Puoi passare a ritirarlo anche domani. »\nMessaggio 5 : « Buonasera, sono il tecnico della caldaia. Passerò giovedì tra le due e le quattro. Ci sarà qualcuno in casa? »",
+   "qs": [
+    {
+     "q": "Messaggio 1: Fino a che ora si può ritirare il pacco?",
+     "o": [
+      "Fino alle due",
+      "Fino alle otto",
+      "Fino alle quattro",
+      "Fino a sera"
+     ],
+     "c": "a",
+     "e": "Carla indica i giorni e l'orario dell'ufficio postale.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 2: Perché la partita è rimandata?",
+     "o": [
+      "Per la pioggia",
+      "Per uno sciopero",
+      "Per un infortunio",
+      "Per mancanza di giocatori"
+     ],
+     "c": "a",
+     "e": "Fabio riceverà presto la nuova data.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 3: Che cosa cambia per l'autobus 12?",
+     "o": [
+      "La fermata si sposta di duecento metri",
+      "L'autobus non passa più",
+      "L'autobus costa di più",
+      "L'orario è anticipato"
+     ],
+     "c": "a",
+     "e": "La causa sono i lavori in via Dante.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 4: Che cosa ha fatto la sarta?",
+     "o": [
+      "Ha accorciato l'orlo",
+      "Ha cambiato il colore",
+      "Ha allargato il vestito",
+      "Ha cucito un bottone"
+     ],
+     "c": "a",
+     "e": "Il vestito è pronto per il ritiro.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 5: Che cosa chiede il tecnico?",
+     "o": [
+      "Se ci sarà qualcuno in casa",
+      "Il numero della caldaia",
+      "Un pagamento anticipato",
+      "Una chiave"
+     ],
+     "c": "a",
+     "e": "Il tecnico passerà giovedì pomeriggio.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Giulia: Ciao Mario, ho sentito che hai cambiato lavoro. Mario: Sì, da tre mesi lavoro in una piccola azienda che produce biciclette elettriche. Giulia: Ti piace? Mario: Moltissimo. I colleghi sono giovani e simpatici, e lo stipendio è più alto di prima. Giulia: E gli orari? Mario: Lavoro dalle nove alle cinque e al venerdì finisco alle tre. L'unico problema è che l'ufficio è fuori città e devo andare in macchina. Giulia: Quanto tempo ci metti? Mario: Circa quaranta minuti, ma ascolto la musica e non mi pesa. Giulia: Mi fa piacere. Magari un giorno mi fai provare una bicicletta! Mario: Volentieri, ho già pensato di fartela provare.\nDialogo 2 — Cliente: Buonasera, ho comprato questa camicia ieri, ma è troppo piccola. Posso cambiarla? Commessa: Certo, ha lo scontrino? Cliente: Sì, eccolo. Commessa: Vediamo... Abbiamo la stessa camicia nella taglia più grande, ma in colore bianco, non azzurro. Cliente: Va bene anche bianco. Commessa: Perfetto. Dobbiamo però controllare il prezzo: quella bianca costa cinque euro in più. Cliente: Nessun problema, posso pagare la differenza. Commessa: Ecco a lei. Se vuole, può provarla nel camerino. Cliente: Sì, grazie, la provo subito.",
+   "qs": [
+    {
+     "q": "Dialogo 1: Da quanto tempo Mario ha il nuovo lavoro?",
+     "o": [
+      "Da tre mesi",
+      "Da un anno",
+      "Da una settimana",
+      "Da sei mesi"
+     ],
+     "c": "a",
+     "e": "Giulia ha saputo del cambiamento da altri.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Che cosa produce l'azienda?",
+     "o": [
+      "Biciclette elettriche",
+      "Automobili",
+      "Mobili",
+      "Abbigliamento"
+     ],
+     "c": "a",
+     "e": "Mario lo dice subito: l'azienda in cui lavora produce biciclette elettriche.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Che cosa piace a Mario del lavoro?",
+     "o": [
+      "I colleghi e lo stipendio",
+      "La mensa",
+      "La vicinanza a casa",
+      "I viaggi"
+     ],
+     "c": "a",
+     "e": "Mario lo descrive come molto positivo.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Qual è l'unico problema di Mario?",
+     "o": [
+      "L'ufficio è lontano dalla città",
+      "Gli orari",
+      "Il capo",
+      "Lo stipendio"
+     ],
+     "c": "a",
+     "e": "Deve andare in macchina perché l'ufficio si trova fuori città.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Quanto tempo ci mette Mario ad andare al lavoro?",
+     "o": [
+      "Circa quaranta minuti",
+      "Dieci minuti",
+      "Un'ora e mezzo",
+      "Due ore"
+     ],
+     "c": "a",
+     "e": "Mario ascolta la musica durante il tragitto.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Qual è il problema della camicia?",
+     "o": [
+      "È troppo piccola",
+      "È troppo cara",
+      "È rotta",
+      "È sporca"
+     ],
+     "c": "a",
+     "e": "Il cliente l'ha comprata il giorno prima.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che cosa propone la commessa?",
+     "o": [
+      "La stessa camicia in una taglia più grande e in bianco",
+      "Un rimborso",
+      "Una camicia più piccola",
+      "Una giacca"
+     ],
+     "c": "a",
+     "e": "La camicia azzurra non è disponibile nella nuova taglia.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che cosa risponde il cliente?",
+     "o": [
+      "Va bene il colore bianco",
+      "Vuole l'azzurro",
+      "Vuole un rimborso",
+      "Non vuole cambiare"
+     ],
+     "c": "a",
+     "e": "Accetta anche il prezzo più alto.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Quanto deve pagare in più il cliente?",
+     "o": [
+      "Cinque euro",
+      "Dieci euro",
+      "Un euro",
+      "Venti euro"
+     ],
+     "c": "a",
+     "e": "La camicia bianca costa di più.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che cosa fa il cliente alla fine?",
+     "o": [
+      "Prova la camicia nel camerino",
+      "Esce dal negozio",
+      "Chiede un rimborso",
+      "Cambia idea"
+     ],
+     "c": "a",
+     "e": "La commessa gliela offre.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "C3 — Monologo: Una presentazione di un corso",
+   "passage": "Presentatrice: Benvenuti alla presentazione del nuovo corso di cucina italiana per stranieri. Il corso dura dieci settimane e si svolge ogni martedì dalle sei alle otto di sera. Imparerete a preparare i piatti più famosi: la pasta fresca, la pizza, il risotto e naturalmente il tiramisù. Ogni lezione è tenuta da uno chef professionista e si cucina in piccoli gruppi. Alla fine di ogni serata mangeremo insieme ciò che abbiamo preparato. Il costo è di duecentocinquanta euro e comprende tutti gli ingredienti, il grembiule e un libro di ricette. Chi si iscrive entro la fine del mese ha diritto a uno sconto del dieci per cento. Per iscriversi basta compilare il modulo sul nostro sito. I posti sono limitati a quindici persone, quindi vi consiglio di non aspettare.",
+   "qs": [
+    {
+     "q": "Quanto dura il corso?",
+     "o": [
+      "Dieci settimane",
+      "Un mese",
+      "Due settimane",
+      "Un anno"
+     ],
+     "c": "a",
+     "e": "La presentatrice lo dice all'inizio.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando si svolge il corso?",
+     "o": [
+      "Ogni martedì sera",
+      "Ogni sabato mattina",
+      "Ogni giorno",
+      "Ogni lunedì pomeriggio"
+     ],
+     "c": "a",
+     "e": "Le lezioni sono dalle sei alle otto.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa fanno alla fine di ogni lezione?",
+     "o": [
+      "Mangiano insieme ciò che hanno preparato",
+      "Fanno un esame",
+      "Puliscono la cucina",
+      "Cantano"
+     ],
+     "c": "a",
+     "e": "La presentatrice lo descrive come momento conviviale.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa comprende il costo del corso?",
+     "o": [
+      "Gli ingredienti, il grembiule e un libro di ricette",
+      "Solo gli ingredienti",
+      "Solo le lezioni",
+      "Un viaggio in Italia"
+     ],
+     "c": "a",
+     "e": "Il costo è di duecentocinquanta euro.",
+     "t": "detail"
+    },
+    {
+     "q": "Come ci si iscrive?",
+     "o": [
+      "Compilando il modulo sul sito",
+      "Telefonando",
+      "Andando di persona",
+      "Mandando una lettera"
+     ],
+     "c": "a",
+     "e": "I posti sono limitati a quindici persone.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

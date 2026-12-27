@@ -1,0 +1,1501 @@
+{
+ "exam_type": "celi",
+ "lang": "it",
+ "field": null,
+ "mock_no": 2,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Il parcheggio è riservato ai clienti del supermercato. Massimo due ore. »\nTesto 2 — Messaggio: « Giulia, ho lasciato le chiavi dalla portinaia. La cena è nel forno. Ci vediamo stasera. Matteo »\nTesto 3 — Annuncio: « Cercasi babysitter per due bambini, il mercoledì pomeriggio. Dieci euro all'ora. Telefonare dopo le 18. »\nTesto 4 — Avviso del comune: « Da lunedì 3 settembre il mercato si sposterà in via Roma. Resterà aperto dalle 8 alle 13. »\nTesto 5 — E-mail: « Gentile cliente, il suo pacco è arrivato al punto di ritiro. Ha sette giorni di tempo per ritirarlo. »",
+   "question_text": "Testo 1: Per quanto tempo si può lasciare l'auto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per due ore al massimo"
+    },
+    {
+     "id": "b",
+     "text": "Per tutto il giorno"
+    },
+    {
+     "id": "c",
+     "text": "Per mezz'ora"
+    },
+    {
+     "id": "d",
+     "text": "Per una notte"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il cartello indica un limite di tempo per i clienti.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Il parcheggio è riservato ai clienti del supermercato. Massimo due ore. »\nTesto 2 — Messaggio: « Giulia, ho lasciato le chiavi dalla portinaia. La cena è nel forno. Ci vediamo stasera. Matteo »\nTesto 3 — Annuncio: « Cercasi babysitter per due bambini, il mercoledì pomeriggio. Dieci euro all'ora. Telefonare dopo le 18. »\nTesto 4 — Avviso del comune: « Da lunedì 3 settembre il mercato si sposterà in via Roma. Resterà aperto dalle 8 alle 13. »\nTesto 5 — E-mail: « Gentile cliente, il suo pacco è arrivato al punto di ritiro. Ha sette giorni di tempo per ritirarlo. »",
+   "question_text": "Testo 2: Dove sono le chiavi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nel forno"
+    },
+    {
+     "id": "b",
+     "text": "Dalla portinaia"
+    },
+    {
+     "id": "c",
+     "text": "In ufficio"
+    },
+    {
+     "id": "d",
+     "text": "Sotto lo zerbino"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Matteo scrive che ha lasciato le chiavi alla portinaia.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Il parcheggio è riservato ai clienti del supermercato. Massimo due ore. »\nTesto 2 — Messaggio: « Giulia, ho lasciato le chiavi dalla portinaia. La cena è nel forno. Ci vediamo stasera. Matteo »\nTesto 3 — Annuncio: « Cercasi babysitter per due bambini, il mercoledì pomeriggio. Dieci euro all'ora. Telefonare dopo le 18. »\nTesto 4 — Avviso del comune: « Da lunedì 3 settembre il mercato si sposterà in via Roma. Resterà aperto dalle 8 alle 13. »\nTesto 5 — E-mail: « Gentile cliente, il suo pacco è arrivato al punto di ritiro. Ha sette giorni di tempo per ritirarlo. »",
+   "question_text": "Testo 3: Quando deve lavorare la babysitter?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ogni sera"
+    },
+    {
+     "id": "b",
+     "text": "Il martedì mattina"
+    },
+    {
+     "id": "c",
+     "text": "Il mercoledì pomeriggio"
+    },
+    {
+     "id": "d",
+     "text": "Il sabato"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'annuncio indica il giorno e il momento della giornata.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Il parcheggio è riservato ai clienti del supermercato. Massimo due ore. »\nTesto 2 — Messaggio: « Giulia, ho lasciato le chiavi dalla portinaia. La cena è nel forno. Ci vediamo stasera. Matteo »\nTesto 3 — Annuncio: « Cercasi babysitter per due bambini, il mercoledì pomeriggio. Dieci euro all'ora. Telefonare dopo le 18. »\nTesto 4 — Avviso del comune: « Da lunedì 3 settembre il mercato si sposterà in via Roma. Resterà aperto dalle 8 alle 13. »\nTesto 5 — E-mail: « Gentile cliente, il suo pacco è arrivato al punto di ritiro. Ha sette giorni di tempo per ritirarlo. »",
+   "question_text": "Testo 4: Dove sarà il mercato da settembre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In un parcheggio"
+    },
+    {
+     "id": "b",
+     "text": "In piazza"
+    },
+    {
+     "id": "c",
+     "text": "Davanti al comune"
+    },
+    {
+     "id": "d",
+     "text": "In via Roma"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'avviso comunica lo spostamento del mercato.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Il parcheggio è riservato ai clienti del supermercato. Massimo due ore. »\nTesto 2 — Messaggio: « Giulia, ho lasciato le chiavi dalla portinaia. La cena è nel forno. Ci vediamo stasera. Matteo »\nTesto 3 — Annuncio: « Cercasi babysitter per due bambini, il mercoledì pomeriggio. Dieci euro all'ora. Telefonare dopo le 18. »\nTesto 4 — Avviso del comune: « Da lunedì 3 settembre il mercato si sposterà in via Roma. Resterà aperto dalle 8 alle 13. »\nTesto 5 — E-mail: « Gentile cliente, il suo pacco è arrivato al punto di ritiro. Ha sette giorni di tempo per ritirarlo. »",
+   "question_text": "Testo 5: Quanto tempo ha il cliente per ritirare il pacco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sette giorni"
+    },
+    {
+     "id": "b",
+     "text": "Tre giorni"
+    },
+    {
+     "id": "c",
+     "text": "Un mese"
+    },
+    {
+     "id": "d",
+     "text": "Un giorno"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'e-mail indica il tempo di giacenza del pacco.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare le lingue da adulti",
+   "passage": "Molte persone pensano che imparare una lingua straniera sia più facile da bambini. In parte è vero: i bambini hanno una pronuncia migliore e non hanno paura di sbagliare. Tuttavia, gli adulti hanno altri vantaggi. Sanno già come funziona la grammatica nella loro lingua, hanno più esperienza e possono usare strategie di studio più efficaci.\nSecondo gli insegnanti, il segreto per imparare bene è la regolarità. Studiare quindici minuti ogni giorno è più utile che studiare tre ore una volta alla settimana. Inoltre è importante usare la lingua nella vita reale: parlare con persone madrelingua, guardare film con i sottotitoli, leggere articoli su argomenti che interessano.\nMolti adulti, però, rinunciano dopo pochi mesi perché pensano di non fare progressi. Gli esperti consigliano di fissare obiettivi piccoli e concreti, come capire una canzone o ordinare un pasto in un ristorante. Ogni piccolo successo aumenta la motivazione e aiuta a continuare. Infine, non bisogna avere paura degli errori: sbagliare fa parte del processo di apprendimento.",
+   "question_text": "Di che cosa parla il testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Di come insegnare ai bambini"
+    },
+    {
+     "id": "b",
+     "text": "Di come gli adulti possono imparare le lingue"
+    },
+    {
+     "id": "c",
+     "text": "Della storia delle lingue"
+    },
+    {
+     "id": "d",
+     "text": "Dei viaggi all'estero"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo confronta bambini e adulti e dà consigli.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare le lingue da adulti",
+   "passage": "Molte persone pensano che imparare una lingua straniera sia più facile da bambini. In parte è vero: i bambini hanno una pronuncia migliore e non hanno paura di sbagliare. Tuttavia, gli adulti hanno altri vantaggi. Sanno già come funziona la grammatica nella loro lingua, hanno più esperienza e possono usare strategie di studio più efficaci.\nSecondo gli insegnanti, il segreto per imparare bene è la regolarità. Studiare quindici minuti ogni giorno è più utile che studiare tre ore una volta alla settimana. Inoltre è importante usare la lingua nella vita reale: parlare con persone madrelingua, guardare film con i sottotitoli, leggere articoli su argomenti che interessano.\nMolti adulti, però, rinunciano dopo pochi mesi perché pensano di non fare progressi. Gli esperti consigliano di fissare obiettivi piccoli e concreti, come capire una canzone o ordinare un pasto in un ristorante. Ogni piccolo successo aumenta la motivazione e aiuta a continuare. Infine, non bisogna avere paura degli errori: sbagliare fa parte del processo di apprendimento.",
+   "question_text": "Qual è un vantaggio dei bambini?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Conoscono la grammatica"
+    },
+    {
+     "id": "b",
+     "text": "Studiano più ore"
+    },
+    {
+     "id": "c",
+     "text": "Hanno una pronuncia migliore"
+    },
+    {
+     "id": "d",
+     "text": "Hanno più libri"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo lo dice nel primo paragrafo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare le lingue da adulti",
+   "passage": "Molte persone pensano che imparare una lingua straniera sia più facile da bambini. In parte è vero: i bambini hanno una pronuncia migliore e non hanno paura di sbagliare. Tuttavia, gli adulti hanno altri vantaggi. Sanno già come funziona la grammatica nella loro lingua, hanno più esperienza e possono usare strategie di studio più efficaci.\nSecondo gli insegnanti, il segreto per imparare bene è la regolarità. Studiare quindici minuti ogni giorno è più utile che studiare tre ore una volta alla settimana. Inoltre è importante usare la lingua nella vita reale: parlare con persone madrelingua, guardare film con i sottotitoli, leggere articoli su argomenti che interessano.\nMolti adulti, però, rinunciano dopo pochi mesi perché pensano di non fare progressi. Gli esperti consigliano di fissare obiettivi piccoli e concreti, come capire una canzone o ordinare un pasto in un ristorante. Ogni piccolo successo aumenta la motivazione e aiuta a continuare. Infine, non bisogna avere paura degli errori: sbagliare fa parte del processo di apprendimento.",
+   "question_text": "Qual è un vantaggio degli adulti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Parlano più lingue"
+    },
+    {
+     "id": "b",
+     "text": "Non fanno mai errori"
+    },
+    {
+     "id": "c",
+     "text": "Hanno più tempo"
+    },
+    {
+     "id": "d",
+     "text": "Conoscono già la grammatica della loro lingua"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Gli adulti usano strategie di studio più efficaci.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare le lingue da adulti",
+   "passage": "Molte persone pensano che imparare una lingua straniera sia più facile da bambini. In parte è vero: i bambini hanno una pronuncia migliore e non hanno paura di sbagliare. Tuttavia, gli adulti hanno altri vantaggi. Sanno già come funziona la grammatica nella loro lingua, hanno più esperienza e possono usare strategie di studio più efficaci.\nSecondo gli insegnanti, il segreto per imparare bene è la regolarità. Studiare quindici minuti ogni giorno è più utile che studiare tre ore una volta alla settimana. Inoltre è importante usare la lingua nella vita reale: parlare con persone madrelingua, guardare film con i sottotitoli, leggere articoli su argomenti che interessano.\nMolti adulti, però, rinunciano dopo pochi mesi perché pensano di non fare progressi. Gli esperti consigliano di fissare obiettivi piccoli e concreti, come capire una canzone o ordinare un pasto in un ristorante. Ogni piccolo successo aumenta la motivazione e aiuta a continuare. Infine, non bisogna avere paura degli errori: sbagliare fa parte del processo di apprendimento.",
+   "question_text": "Che cosa è più utile secondo gli insegnanti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Studiare un po' ogni giorno"
+    },
+    {
+     "id": "b",
+     "text": "Studiare solo il weekend"
+    },
+    {
+     "id": "c",
+     "text": "Studiare la notte"
+    },
+    {
+     "id": "d",
+     "text": "Studiare solo la grammatica"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il testo parla di regolarità e quindici minuti al giorno.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare le lingue da adulti",
+   "passage": "Molte persone pensano che imparare una lingua straniera sia più facile da bambini. In parte è vero: i bambini hanno una pronuncia migliore e non hanno paura di sbagliare. Tuttavia, gli adulti hanno altri vantaggi. Sanno già come funziona la grammatica nella loro lingua, hanno più esperienza e possono usare strategie di studio più efficaci.\nSecondo gli insegnanti, il segreto per imparare bene è la regolarità. Studiare quindici minuti ogni giorno è più utile che studiare tre ore una volta alla settimana. Inoltre è importante usare la lingua nella vita reale: parlare con persone madrelingua, guardare film con i sottotitoli, leggere articoli su argomenti che interessano.\nMolti adulti, però, rinunciano dopo pochi mesi perché pensano di non fare progressi. Gli esperti consigliano di fissare obiettivi piccoli e concreti, come capire una canzone o ordinare un pasto in un ristorante. Ogni piccolo successo aumenta la motivazione e aiuta a continuare. Infine, non bisogna avere paura degli errori: sbagliare fa parte del processo di apprendimento.",
+   "question_text": "Che cosa si può fare per usare la lingua nella vita reale?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Leggere solo grammatiche"
+    },
+    {
+     "id": "b",
+     "text": "Guardare film con i sottotitoli"
+    },
+    {
+     "id": "c",
+     "text": "Evitare i madrelingua"
+    },
+    {
+     "id": "d",
+     "text": "Studiare da soli"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo cita film, articoli e conversazioni.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare le lingue da adulti",
+   "passage": "Molte persone pensano che imparare una lingua straniera sia più facile da bambini. In parte è vero: i bambini hanno una pronuncia migliore e non hanno paura di sbagliare. Tuttavia, gli adulti hanno altri vantaggi. Sanno già come funziona la grammatica nella loro lingua, hanno più esperienza e possono usare strategie di studio più efficaci.\nSecondo gli insegnanti, il segreto per imparare bene è la regolarità. Studiare quindici minuti ogni giorno è più utile che studiare tre ore una volta alla settimana. Inoltre è importante usare la lingua nella vita reale: parlare con persone madrelingua, guardare film con i sottotitoli, leggere articoli su argomenti che interessano.\nMolti adulti, però, rinunciano dopo pochi mesi perché pensano di non fare progressi. Gli esperti consigliano di fissare obiettivi piccoli e concreti, come capire una canzone o ordinare un pasto in un ristorante. Ogni piccolo successo aumenta la motivazione e aiuta a continuare. Infine, non bisogna avere paura degli errori: sbagliare fa parte del processo di apprendimento.",
+   "question_text": "Perché molti adulti smettono di studiare?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Non trovano libri"
+    },
+    {
+     "id": "b",
+     "text": "Sono troppo stanchi"
+    },
+    {
+     "id": "c",
+     "text": "Pensano di non fare progressi"
+    },
+    {
+     "id": "d",
+     "text": "Trovano la lingua facile"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo parla di rinuncia dopo pochi mesi.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare le lingue da adulti",
+   "passage": "Molte persone pensano che imparare una lingua straniera sia più facile da bambini. In parte è vero: i bambini hanno una pronuncia migliore e non hanno paura di sbagliare. Tuttavia, gli adulti hanno altri vantaggi. Sanno già come funziona la grammatica nella loro lingua, hanno più esperienza e possono usare strategie di studio più efficaci.\nSecondo gli insegnanti, il segreto per imparare bene è la regolarità. Studiare quindici minuti ogni giorno è più utile che studiare tre ore una volta alla settimana. Inoltre è importante usare la lingua nella vita reale: parlare con persone madrelingua, guardare film con i sottotitoli, leggere articoli su argomenti che interessano.\nMolti adulti, però, rinunciano dopo pochi mesi perché pensano di non fare progressi. Gli esperti consigliano di fissare obiettivi piccoli e concreti, come capire una canzone o ordinare un pasto in un ristorante. Ogni piccolo successo aumenta la motivazione e aiuta a continuare. Infine, non bisogna avere paura degli errori: sbagliare fa parte del processo di apprendimento.",
+   "question_text": "Che consiglio danno gli esperti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Leggere i classici"
+    },
+    {
+     "id": "b",
+     "text": "Studiare solo la sera"
+    },
+    {
+     "id": "c",
+     "text": "Cambiare insegnante"
+    },
+    {
+     "id": "d",
+     "text": "Fissare obiettivi piccoli e concreti"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Un esempio è capire una canzone o ordinare al ristorante.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare le lingue da adulti",
+   "passage": "Molte persone pensano che imparare una lingua straniera sia più facile da bambini. In parte è vero: i bambini hanno una pronuncia migliore e non hanno paura di sbagliare. Tuttavia, gli adulti hanno altri vantaggi. Sanno già come funziona la grammatica nella loro lingua, hanno più esperienza e possono usare strategie di studio più efficaci.\nSecondo gli insegnanti, il segreto per imparare bene è la regolarità. Studiare quindici minuti ogni giorno è più utile che studiare tre ore una volta alla settimana. Inoltre è importante usare la lingua nella vita reale: parlare con persone madrelingua, guardare film con i sottotitoli, leggere articoli su argomenti che interessano.\nMolti adulti, però, rinunciano dopo pochi mesi perché pensano di non fare progressi. Gli esperti consigliano di fissare obiettivi piccoli e concreti, come capire una canzone o ordinare un pasto in un ristorante. Ogni piccolo successo aumenta la motivazione e aiuta a continuare. Infine, non bisogna avere paura degli errori: sbagliare fa parte del processo di apprendimento.",
+   "question_text": "Che cosa aumenta la motivazione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ogni piccolo successo"
+    },
+    {
+     "id": "b",
+     "text": "Gli esami difficili"
+    },
+    {
+     "id": "c",
+     "text": "Le vacanze"
+    },
+    {
+     "id": "d",
+     "text": "I voti alti"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il testo lo afferma verso la fine.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare le lingue da adulti",
+   "passage": "Molte persone pensano che imparare una lingua straniera sia più facile da bambini. In parte è vero: i bambini hanno una pronuncia migliore e non hanno paura di sbagliare. Tuttavia, gli adulti hanno altri vantaggi. Sanno già come funziona la grammatica nella loro lingua, hanno più esperienza e possono usare strategie di studio più efficaci.\nSecondo gli insegnanti, il segreto per imparare bene è la regolarità. Studiare quindici minuti ogni giorno è più utile che studiare tre ore una volta alla settimana. Inoltre è importante usare la lingua nella vita reale: parlare con persone madrelingua, guardare film con i sottotitoli, leggere articoli su argomenti che interessano.\nMolti adulti, però, rinunciano dopo pochi mesi perché pensano di non fare progressi. Gli esperti consigliano di fissare obiettivi piccoli e concreti, come capire una canzone o ordinare un pasto in un ristorante. Ogni piccolo successo aumenta la motivazione e aiuta a continuare. Infine, non bisogna avere paura degli errori: sbagliare fa parte del processo di apprendimento.",
+   "question_text": "Che idea esprime l'ultima frase?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gli errori vanno evitati"
+    },
+    {
+     "id": "b",
+     "text": "Gli errori sono parte dell'apprendimento"
+    },
+    {
+     "id": "c",
+     "text": "Gli errori sono gravi"
+    },
+    {
+     "id": "d",
+     "text": "Gli errori sono rari"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo invita a non temere di sbagliare.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare le lingue da adulti",
+   "passage": "Molte persone pensano che imparare una lingua straniera sia più facile da bambini. In parte è vero: i bambini hanno una pronuncia migliore e non hanno paura di sbagliare. Tuttavia, gli adulti hanno altri vantaggi. Sanno già come funziona la grammatica nella loro lingua, hanno più esperienza e possono usare strategie di studio più efficaci.\nSecondo gli insegnanti, il segreto per imparare bene è la regolarità. Studiare quindici minuti ogni giorno è più utile che studiare tre ore una volta alla settimana. Inoltre è importante usare la lingua nella vita reale: parlare con persone madrelingua, guardare film con i sottotitoli, leggere articoli su argomenti che interessano.\nMolti adulti, però, rinunciano dopo pochi mesi perché pensano di non fare progressi. Gli esperti consigliano di fissare obiettivi piccoli e concreti, come capire una canzone o ordinare un pasto in un ristorante. Ogni piccolo successo aumenta la motivazione e aiuta a continuare. Infine, non bisogna avere paura degli errori: sbagliare fa parte del processo di apprendimento.",
+   "question_text": "Qual è il tono del testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Molto critico"
+    },
+    {
+     "id": "b",
+     "text": "Ironico"
+    },
+    {
+     "id": "c",
+     "text": "Incoraggiante"
+    },
+    {
+     "id": "d",
+     "text": "Ufficiale"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo cerca di motivare chi studia.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una serata al cinema",
+   "passage": "Ieri sera ho invitato Paola (1) ___ cinema. Il film cominciava alle nove, ma noi (2) ___ al cinema alle otto e mezza per prendere i biglietti. Davanti alla cassa c'era già una lunga fila e abbiamo dovuto (3) ___ quasi venti minuti. Quando siamo entrati, la sala (4) ___ quasi piena e abbiamo trovato due posti in fondo. Il film, (5) ___ avevo letto molte recensioni positive, mi è piaciuto abbastanza. La storia è semplice, ma gli attori (6) ___ davvero bravi. Paola invece ha detto che le (7) ___ un po' troppo lungo. Dopo il film siamo andati a mangiare qualcosa in una pizzeria vicina. Abbiamo parlato (8) ___ vacanze e abbiamo deciso di partire insieme (9) ___ estate. Torneremo al cinema la settimana (10) ___, perché esce un nuovo film di un regista che ci piace.",
+   "question_text": "Spazio 1",
+   "options": [
+    {
+     "id": "a",
+     "text": "dal"
+    },
+    {
+     "id": "b",
+     "text": "nel"
+    },
+    {
+     "id": "c",
+     "text": "sul"
+    },
+    {
+     "id": "d",
+     "text": "al"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Si dice invitare qualcuno al cinema.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una serata al cinema",
+   "passage": "Ieri sera ho invitato Paola (1) ___ cinema. Il film cominciava alle nove, ma noi (2) ___ al cinema alle otto e mezza per prendere i biglietti. Davanti alla cassa c'era già una lunga fila e abbiamo dovuto (3) ___ quasi venti minuti. Quando siamo entrati, la sala (4) ___ quasi piena e abbiamo trovato due posti in fondo. Il film, (5) ___ avevo letto molte recensioni positive, mi è piaciuto abbastanza. La storia è semplice, ma gli attori (6) ___ davvero bravi. Paola invece ha detto che le (7) ___ un po' troppo lungo. Dopo il film siamo andati a mangiare qualcosa in una pizzeria vicina. Abbiamo parlato (8) ___ vacanze e abbiamo deciso di partire insieme (9) ___ estate. Torneremo al cinema la settimana (10) ___, perché esce un nuovo film di un regista che ci piace.",
+   "question_text": "Spazio 2",
+   "options": [
+    {
+     "id": "a",
+     "text": "siamo arrivati"
+    },
+    {
+     "id": "b",
+     "text": "abbiamo arrivato"
+    },
+    {
+     "id": "c",
+     "text": "arrivammo"
+    },
+    {
+     "id": "d",
+     "text": "arriviamo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Arrivare usa essere e il passato prossimo.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una serata al cinema",
+   "passage": "Ieri sera ho invitato Paola (1) ___ cinema. Il film cominciava alle nove, ma noi (2) ___ al cinema alle otto e mezza per prendere i biglietti. Davanti alla cassa c'era già una lunga fila e abbiamo dovuto (3) ___ quasi venti minuti. Quando siamo entrati, la sala (4) ___ quasi piena e abbiamo trovato due posti in fondo. Il film, (5) ___ avevo letto molte recensioni positive, mi è piaciuto abbastanza. La storia è semplice, ma gli attori (6) ___ davvero bravi. Paola invece ha detto che le (7) ___ un po' troppo lungo. Dopo il film siamo andati a mangiare qualcosa in una pizzeria vicina. Abbiamo parlato (8) ___ vacanze e abbiamo deciso di partire insieme (9) ___ estate. Torneremo al cinema la settimana (10) ___, perché esce un nuovo film di un regista che ci piace.",
+   "question_text": "Spazio 3",
+   "options": [
+    {
+     "id": "a",
+     "text": "aspettato"
+    },
+    {
+     "id": "b",
+     "text": "aspettare"
+    },
+    {
+     "id": "c",
+     "text": "aspettando"
+    },
+    {
+     "id": "d",
+     "text": "aspetto"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Dopo il verbo dovere serve l'infinito.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una serata al cinema",
+   "passage": "Ieri sera ho invitato Paola (1) ___ cinema. Il film cominciava alle nove, ma noi (2) ___ al cinema alle otto e mezza per prendere i biglietti. Davanti alla cassa c'era già una lunga fila e abbiamo dovuto (3) ___ quasi venti minuti. Quando siamo entrati, la sala (4) ___ quasi piena e abbiamo trovato due posti in fondo. Il film, (5) ___ avevo letto molte recensioni positive, mi è piaciuto abbastanza. La storia è semplice, ma gli attori (6) ___ davvero bravi. Paola invece ha detto che le (7) ___ un po' troppo lungo. Dopo il film siamo andati a mangiare qualcosa in una pizzeria vicina. Abbiamo parlato (8) ___ vacanze e abbiamo deciso di partire insieme (9) ___ estate. Torneremo al cinema la settimana (10) ___, perché esce un nuovo film di un regista che ci piace.",
+   "question_text": "Spazio 4",
+   "options": [
+    {
+     "id": "a",
+     "text": "sarebbe"
+    },
+    {
+     "id": "b",
+     "text": "è stata"
+    },
+    {
+     "id": "c",
+     "text": "era"
+    },
+    {
+     "id": "d",
+     "text": "sia"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Si descrive uno stato nel passato, quindi imperfetto.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una serata al cinema",
+   "passage": "Ieri sera ho invitato Paola (1) ___ cinema. Il film cominciava alle nove, ma noi (2) ___ al cinema alle otto e mezza per prendere i biglietti. Davanti alla cassa c'era già una lunga fila e abbiamo dovuto (3) ___ quasi venti minuti. Quando siamo entrati, la sala (4) ___ quasi piena e abbiamo trovato due posti in fondo. Il film, (5) ___ avevo letto molte recensioni positive, mi è piaciuto abbastanza. La storia è semplice, ma gli attori (6) ___ davvero bravi. Paola invece ha detto che le (7) ___ un po' troppo lungo. Dopo il film siamo andati a mangiare qualcosa in una pizzeria vicina. Abbiamo parlato (8) ___ vacanze e abbiamo deciso di partire insieme (9) ___ estate. Torneremo al cinema la settimana (10) ___, perché esce un nuovo film di un regista che ci piace.",
+   "question_text": "Spazio 5",
+   "options": [
+    {
+     "id": "a",
+     "text": "chi"
+    },
+    {
+     "id": "b",
+     "text": "che"
+    },
+    {
+     "id": "c",
+     "text": "dove"
+    },
+    {
+     "id": "d",
+     "text": "di cui"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Si dice leggere recensioni di un film, quindi di cui.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una serata al cinema",
+   "passage": "Ieri sera ho invitato Paola (1) ___ cinema. Il film cominciava alle nove, ma noi (2) ___ al cinema alle otto e mezza per prendere i biglietti. Davanti alla cassa c'era già una lunga fila e abbiamo dovuto (3) ___ quasi venti minuti. Quando siamo entrati, la sala (4) ___ quasi piena e abbiamo trovato due posti in fondo. Il film, (5) ___ avevo letto molte recensioni positive, mi è piaciuto abbastanza. La storia è semplice, ma gli attori (6) ___ davvero bravi. Paola invece ha detto che le (7) ___ un po' troppo lungo. Dopo il film siamo andati a mangiare qualcosa in una pizzeria vicina. Abbiamo parlato (8) ___ vacanze e abbiamo deciso di partire insieme (9) ___ estate. Torneremo al cinema la settimana (10) ___, perché esce un nuovo film di un regista che ci piace.",
+   "question_text": "Spazio 6",
+   "options": [
+    {
+     "id": "a",
+     "text": "erano"
+    },
+    {
+     "id": "b",
+     "text": "sono stati"
+    },
+    {
+     "id": "c",
+     "text": "sarebbero"
+    },
+    {
+     "id": "d",
+     "text": "siano"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Descrizione nel passato: imperfetto, concordato con attori.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una serata al cinema",
+   "passage": "Ieri sera ho invitato Paola (1) ___ cinema. Il film cominciava alle nove, ma noi (2) ___ al cinema alle otto e mezza per prendere i biglietti. Davanti alla cassa c'era già una lunga fila e abbiamo dovuto (3) ___ quasi venti minuti. Quando siamo entrati, la sala (4) ___ quasi piena e abbiamo trovato due posti in fondo. Il film, (5) ___ avevo letto molte recensioni positive, mi è piaciuto abbastanza. La storia è semplice, ma gli attori (6) ___ davvero bravi. Paola invece ha detto che le (7) ___ un po' troppo lungo. Dopo il film siamo andati a mangiare qualcosa in una pizzeria vicina. Abbiamo parlato (8) ___ vacanze e abbiamo deciso di partire insieme (9) ___ estate. Torneremo al cinema la settimana (10) ___, perché esce un nuovo film di un regista che ci piace.",
+   "question_text": "Spazio 7",
+   "options": [
+    {
+     "id": "a",
+     "text": "sembra stato"
+    },
+    {
+     "id": "b",
+     "text": "è sembrato"
+    },
+    {
+     "id": "c",
+     "text": "sembrerebbe stato"
+    },
+    {
+     "id": "d",
+     "text": "sembrato"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il passato prossimo di sembrare vuole essere.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una serata al cinema",
+   "passage": "Ieri sera ho invitato Paola (1) ___ cinema. Il film cominciava alle nove, ma noi (2) ___ al cinema alle otto e mezza per prendere i biglietti. Davanti alla cassa c'era già una lunga fila e abbiamo dovuto (3) ___ quasi venti minuti. Quando siamo entrati, la sala (4) ___ quasi piena e abbiamo trovato due posti in fondo. Il film, (5) ___ avevo letto molte recensioni positive, mi è piaciuto abbastanza. La storia è semplice, ma gli attori (6) ___ davvero bravi. Paola invece ha detto che le (7) ___ un po' troppo lungo. Dopo il film siamo andati a mangiare qualcosa in una pizzeria vicina. Abbiamo parlato (8) ___ vacanze e abbiamo deciso di partire insieme (9) ___ estate. Torneremo al cinema la settimana (10) ___, perché esce un nuovo film di un regista che ci piace.",
+   "question_text": "Spazio 8",
+   "options": [
+    {
+     "id": "a",
+     "text": "alle"
+    },
+    {
+     "id": "b",
+     "text": "nelle"
+    },
+    {
+     "id": "c",
+     "text": "delle"
+    },
+    {
+     "id": "d",
+     "text": "sulle"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Si parla di qualcosa, quindi di più articolo.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una serata al cinema",
+   "passage": "Ieri sera ho invitato Paola (1) ___ cinema. Il film cominciava alle nove, ma noi (2) ___ al cinema alle otto e mezza per prendere i biglietti. Davanti alla cassa c'era già una lunga fila e abbiamo dovuto (3) ___ quasi venti minuti. Quando siamo entrati, la sala (4) ___ quasi piena e abbiamo trovato due posti in fondo. Il film, (5) ___ avevo letto molte recensioni positive, mi è piaciuto abbastanza. La storia è semplice, ma gli attori (6) ___ davvero bravi. Paola invece ha detto che le (7) ___ un po' troppo lungo. Dopo il film siamo andati a mangiare qualcosa in una pizzeria vicina. Abbiamo parlato (8) ___ vacanze e abbiamo deciso di partire insieme (9) ___ estate. Torneremo al cinema la settimana (10) ___, perché esce un nuovo film di un regista che ci piace.",
+   "question_text": "Spazio 9",
+   "options": [
+    {
+     "id": "a",
+     "text": "questo"
+    },
+    {
+     "id": "b",
+     "text": "questa"
+    },
+    {
+     "id": "c",
+     "text": "queste"
+    },
+    {
+     "id": "d",
+     "text": "quest'"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Estate è femminile e inizia con vocale, quindi quest'.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una serata al cinema",
+   "passage": "Ieri sera ho invitato Paola (1) ___ cinema. Il film cominciava alle nove, ma noi (2) ___ al cinema alle otto e mezza per prendere i biglietti. Davanti alla cassa c'era già una lunga fila e abbiamo dovuto (3) ___ quasi venti minuti. Quando siamo entrati, la sala (4) ___ quasi piena e abbiamo trovato due posti in fondo. Il film, (5) ___ avevo letto molte recensioni positive, mi è piaciuto abbastanza. La storia è semplice, ma gli attori (6) ___ davvero bravi. Paola invece ha detto che le (7) ___ un po' troppo lungo. Dopo il film siamo andati a mangiare qualcosa in una pizzeria vicina. Abbiamo parlato (8) ___ vacanze e abbiamo deciso di partire insieme (9) ___ estate. Torneremo al cinema la settimana (10) ___, perché esce un nuovo film di un regista che ci piace.",
+   "question_text": "Spazio 10",
+   "options": [
+    {
+     "id": "a",
+     "text": "prossima"
+    },
+    {
+     "id": "b",
+     "text": "prossimo"
+    },
+    {
+     "id": "c",
+     "text": "prossime"
+    },
+    {
+     "id": "d",
+     "text": "prossimi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Settimana è femminile singolare.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un annuncio di lavoro",
+   "passage": "La pasticceria «Dolce Vita» di Bologna cerca un/una commesso/a per il fine settimana. Il lavoro consiste nell'accogliere i clienti, preparare i pacchetti regalo e occuparsi della cassa. Non è necessaria un'esperienza precedente, ma è richiesto un buon livello di italiano e una grande disponibilità a lavorare il sabato e la domenica. L'orario è dalle 8 alle 14. La paga è di nove euro all'ora e dopo tre mesi, se il lavoro è soddisfacente, è possibile un contratto più lungo. Per candidarsi, inviare il curriculum all'indirizzo lavoro@dolcevita.example entro il 20 ottobre. I candidati selezionati saranno contattati telefonicamente per un colloquio.",
+   "question_text": "Che cosa cerca la pasticceria?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un cuoco a tempo pieno"
+    },
+    {
+     "id": "b",
+     "text": "Una persona per lavorare nel fine settimana"
+    },
+    {
+     "id": "c",
+     "text": "Un fornitore"
+    },
+    {
+     "id": "d",
+     "text": "Un affittuario"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'annuncio parla di un commesso o una commessa per sabato e domenica.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un annuncio di lavoro",
+   "passage": "La pasticceria «Dolce Vita» di Bologna cerca un/una commesso/a per il fine settimana. Il lavoro consiste nell'accogliere i clienti, preparare i pacchetti regalo e occuparsi della cassa. Non è necessaria un'esperienza precedente, ma è richiesto un buon livello di italiano e una grande disponibilità a lavorare il sabato e la domenica. L'orario è dalle 8 alle 14. La paga è di nove euro all'ora e dopo tre mesi, se il lavoro è soddisfacente, è possibile un contratto più lungo. Per candidarsi, inviare il curriculum all'indirizzo lavoro@dolcevita.example entro il 20 ottobre. I candidati selezionati saranno contattati telefonicamente per un colloquio.",
+   "question_text": "Quali sono i compiti del lavoro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Guidare un furgone"
+    },
+    {
+     "id": "b",
+     "text": "Cucinare i dolci"
+    },
+    {
+     "id": "c",
+     "text": "Accogliere i clienti, preparare pacchetti e usare la cassa"
+    },
+    {
+     "id": "d",
+     "text": "Pulire il negozio"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'annuncio elenca tre compiti.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un annuncio di lavoro",
+   "passage": "La pasticceria «Dolce Vita» di Bologna cerca un/una commesso/a per il fine settimana. Il lavoro consiste nell'accogliere i clienti, preparare i pacchetti regalo e occuparsi della cassa. Non è necessaria un'esperienza precedente, ma è richiesto un buon livello di italiano e una grande disponibilità a lavorare il sabato e la domenica. L'orario è dalle 8 alle 14. La paga è di nove euro all'ora e dopo tre mesi, se il lavoro è soddisfacente, è possibile un contratto più lungo. Per candidarsi, inviare il curriculum all'indirizzo lavoro@dolcevita.example entro il 20 ottobre. I candidati selezionati saranno contattati telefonicamente per un colloquio.",
+   "question_text": "Che cosa è richiesto ai candidati?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Patente di guida"
+    },
+    {
+     "id": "b",
+     "text": "Un diploma di cuoco"
+    },
+    {
+     "id": "c",
+     "text": "Molti anni di esperienza"
+    },
+    {
+     "id": "d",
+     "text": "Un buon italiano e disponibilità nel weekend"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Non è necessaria esperienza precedente.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un annuncio di lavoro",
+   "passage": "La pasticceria «Dolce Vita» di Bologna cerca un/una commesso/a per il fine settimana. Il lavoro consiste nell'accogliere i clienti, preparare i pacchetti regalo e occuparsi della cassa. Non è necessaria un'esperienza precedente, ma è richiesto un buon livello di italiano e una grande disponibilità a lavorare il sabato e la domenica. L'orario è dalle 8 alle 14. La paga è di nove euro all'ora e dopo tre mesi, se il lavoro è soddisfacente, è possibile un contratto più lungo. Per candidarsi, inviare il curriculum all'indirizzo lavoro@dolcevita.example entro il 20 ottobre. I candidati selezionati saranno contattati telefonicamente per un colloquio.",
+   "question_text": "Quando può cambiare il contratto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dopo tre mesi, se il lavoro è soddisfacente"
+    },
+    {
+     "id": "b",
+     "text": "Subito"
+    },
+    {
+     "id": "c",
+     "text": "Dopo un anno"
+    },
+    {
+     "id": "d",
+     "text": "Mai"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'annuncio prevede un contratto più lungo a certe condizioni.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un annuncio di lavoro",
+   "passage": "La pasticceria «Dolce Vita» di Bologna cerca un/una commesso/a per il fine settimana. Il lavoro consiste nell'accogliere i clienti, preparare i pacchetti regalo e occuparsi della cassa. Non è necessaria un'esperienza precedente, ma è richiesto un buon livello di italiano e una grande disponibilità a lavorare il sabato e la domenica. L'orario è dalle 8 alle 14. La paga è di nove euro all'ora e dopo tre mesi, se il lavoro è soddisfacente, è possibile un contratto più lungo. Per candidarsi, inviare il curriculum all'indirizzo lavoro@dolcevita.example entro il 20 ottobre. I candidati selezionati saranno contattati telefonicamente per un colloquio.",
+   "question_text": "Come si risponde all'annuncio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Telefonando in negozio"
+    },
+    {
+     "id": "b",
+     "text": "Mandando il curriculum entro il 20 ottobre"
+    },
+    {
+     "id": "c",
+     "text": "Andando di persona"
+    },
+    {
+     "id": "d",
+     "text": "Scrivendo una lettera"
+    }
+   ],
+   "correct": "b",
+   "explanation": "I candidati selezionati saranno poi contattati.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buonasera, la sua prenotazione al ristorante «Da Gino» è confermata per sabato alle venti, per quattro persone. »\nMessaggio 2 : « Ciao Elisa, sono Franco. Ho trovato il tuo libro in macchina. Te lo porto domani, se sei a casa nel pomeriggio. »\nMessaggio 3 : « Passeggeri del volo per Madrid: l'imbarco avviene all'uscita numero otto. Il volo parte con venti minuti di ritardo. »\nMessaggio 4 : « Buongiorno, sono la dottoressa Bianchi. Il suo esame del sangue è pronto. Può ritirarlo dalle 9 alle 12. »\nMessaggio 5 : « Ciao mamma, non preoccuparti, il corso finisce alle sette. Torno a casa in autobus e cenerò con voi. »",
+   "question_text": "Messaggio 1: Per quante persone è la prenotazione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per quattro persone"
+    },
+    {
+     "id": "b",
+     "text": "Per due persone"
+    },
+    {
+     "id": "c",
+     "text": "Per sei persone"
+    },
+    {
+     "id": "d",
+     "text": "Per otto persone"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il messaggio conferma giorno, ora e numero di persone.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buonasera, la sua prenotazione al ristorante «Da Gino» è confermata per sabato alle venti, per quattro persone. »\nMessaggio 2 : « Ciao Elisa, sono Franco. Ho trovato il tuo libro in macchina. Te lo porto domani, se sei a casa nel pomeriggio. »\nMessaggio 3 : « Passeggeri del volo per Madrid: l'imbarco avviene all'uscita numero otto. Il volo parte con venti minuti di ritardo. »\nMessaggio 4 : « Buongiorno, sono la dottoressa Bianchi. Il suo esame del sangue è pronto. Può ritirarlo dalle 9 alle 12. »\nMessaggio 5 : « Ciao mamma, non preoccuparti, il corso finisce alle sette. Torno a casa in autobus e cenerò con voi. »",
+   "question_text": "Messaggio 2: Che cosa propone Franco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Di tenere il libro"
+    },
+    {
+     "id": "b",
+     "text": "Di portare il libro domani"
+    },
+    {
+     "id": "c",
+     "text": "Di vedersi al bar"
+    },
+    {
+     "id": "d",
+     "text": "Di comprare un libro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Franco ha trovato il libro in macchina.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buonasera, la sua prenotazione al ristorante «Da Gino» è confermata per sabato alle venti, per quattro persone. »\nMessaggio 2 : « Ciao Elisa, sono Franco. Ho trovato il tuo libro in macchina. Te lo porto domani, se sei a casa nel pomeriggio. »\nMessaggio 3 : « Passeggeri del volo per Madrid: l'imbarco avviene all'uscita numero otto. Il volo parte con venti minuti di ritardo. »\nMessaggio 4 : « Buongiorno, sono la dottoressa Bianchi. Il suo esame del sangue è pronto. Può ritirarlo dalle 9 alle 12. »\nMessaggio 5 : « Ciao mamma, non preoccuparti, il corso finisce alle sette. Torno a casa in autobus e cenerò con voi. »",
+   "question_text": "Messaggio 3: Che cosa succede al volo per Madrid?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Parte in anticipo"
+    },
+    {
+     "id": "b",
+     "text": "È cancellato"
+    },
+    {
+     "id": "c",
+     "text": "Parte con venti minuti di ritardo"
+    },
+    {
+     "id": "d",
+     "text": "Cambia aeroporto"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'annuncio indica anche l'uscita numero otto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buonasera, la sua prenotazione al ristorante «Da Gino» è confermata per sabato alle venti, per quattro persone. »\nMessaggio 2 : « Ciao Elisa, sono Franco. Ho trovato il tuo libro in macchina. Te lo porto domani, se sei a casa nel pomeriggio. »\nMessaggio 3 : « Passeggeri del volo per Madrid: l'imbarco avviene all'uscita numero otto. Il volo parte con venti minuti di ritardo. »\nMessaggio 4 : « Buongiorno, sono la dottoressa Bianchi. Il suo esame del sangue è pronto. Può ritirarlo dalle 9 alle 12. »\nMessaggio 5 : « Ciao mamma, non preoccuparti, il corso finisce alle sette. Torno a casa in autobus e cenerò con voi. »",
+   "question_text": "Messaggio 4: Quando si può ritirare l'esame?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il sabato"
+    },
+    {
+     "id": "b",
+     "text": "Dalle due alle cinque"
+    },
+    {
+     "id": "c",
+     "text": "Solo di sera"
+    },
+    {
+     "id": "d",
+     "text": "Dalle nove alle dodici"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La dottoressa indica l'orario di ritiro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buonasera, la sua prenotazione al ristorante «Da Gino» è confermata per sabato alle venti, per quattro persone. »\nMessaggio 2 : « Ciao Elisa, sono Franco. Ho trovato il tuo libro in macchina. Te lo porto domani, se sei a casa nel pomeriggio. »\nMessaggio 3 : « Passeggeri del volo per Madrid: l'imbarco avviene all'uscita numero otto. Il volo parte con venti minuti di ritardo. »\nMessaggio 4 : « Buongiorno, sono la dottoressa Bianchi. Il suo esame del sangue è pronto. Può ritirarlo dalle 9 alle 12. »\nMessaggio 5 : « Ciao mamma, non preoccuparti, il corso finisce alle sette. Torno a casa in autobus e cenerò con voi. »",
+   "question_text": "Messaggio 5: Come torna a casa la ragazza?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In autobus"
+    },
+    {
+     "id": "b",
+     "text": "In macchina"
+    },
+    {
+     "id": "c",
+     "text": "A piedi"
+    },
+    {
+     "id": "d",
+     "text": "In treno"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Dice che il corso finisce alle sette.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Anna: Ciao Roberto, come va la nuova casa? Roberto: Bene, ma c'è ancora molto da fare. Abbiamo comprato il divano e il tavolo, ma mancano gli armadi. Anna: Quando arrivano? Roberto: Il negozio dice tra due settimane. Intanto dormiamo con i vestiti in valigia! Anna: Che scomodo. E il quartiere com'è? Roberto: Molto tranquillo. C'è un parco vicino e il supermercato è a cinque minuti a piedi. L'unico problema è il parcheggio, perché la sera è difficile trovare posto. Anna: Allora vengo a trovarvi domenica? Roberto: Certo, ti aspettiamo a pranzo!\nDialogo 2 — Cliente: Buongiorno, vorrei prenotare una camera per due notti, dal 14 al 16 aprile. Receptionist: Certamente. Una camera doppia o due singole? Cliente: Una doppia, possibilmente con vista sul lago. Receptionist: Abbiamo una camera con vista a 110 euro a notte, colazione inclusa. Cliente: Va bene. C'è il parcheggio? Receptionist: Sì, ma costa 10 euro al giorno. Cliente: D'accordo. A che ora si può fare il check-in? Receptionist: Dalle 14. Se arriva prima, può lasciare i bagagli alla reception.",
+   "question_text": "Dialogo 1: Che cosa manca nella nuova casa di Roberto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il divano"
+    },
+    {
+     "id": "b",
+     "text": "Gli armadi"
+    },
+    {
+     "id": "c",
+     "text": "Il tavolo"
+    },
+    {
+     "id": "d",
+     "text": "La cucina"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Roberto dice che hanno già comprato divano e tavolo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Anna: Ciao Roberto, come va la nuova casa? Roberto: Bene, ma c'è ancora molto da fare. Abbiamo comprato il divano e il tavolo, ma mancano gli armadi. Anna: Quando arrivano? Roberto: Il negozio dice tra due settimane. Intanto dormiamo con i vestiti in valigia! Anna: Che scomodo. E il quartiere com'è? Roberto: Molto tranquillo. C'è un parco vicino e il supermercato è a cinque minuti a piedi. L'unico problema è il parcheggio, perché la sera è difficile trovare posto. Anna: Allora vengo a trovarvi domenica? Roberto: Certo, ti aspettiamo a pranzo!\nDialogo 2 — Cliente: Buongiorno, vorrei prenotare una camera per due notti, dal 14 al 16 aprile. Receptionist: Certamente. Una camera doppia o due singole? Cliente: Una doppia, possibilmente con vista sul lago. Receptionist: Abbiamo una camera con vista a 110 euro a notte, colazione inclusa. Cliente: Va bene. C'è il parcheggio? Receptionist: Sì, ma costa 10 euro al giorno. Cliente: D'accordo. A che ora si può fare il check-in? Receptionist: Dalle 14. Se arriva prima, può lasciare i bagagli alla reception.",
+   "question_text": "Dialogo 1: Quando arriveranno gli armadi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tra due mesi"
+    },
+    {
+     "id": "b",
+     "text": "Domani"
+    },
+    {
+     "id": "c",
+     "text": "Tra due settimane"
+    },
+    {
+     "id": "d",
+     "text": "Domenica"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il negozio ha comunicato i tempi di consegna.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Anna: Ciao Roberto, come va la nuova casa? Roberto: Bene, ma c'è ancora molto da fare. Abbiamo comprato il divano e il tavolo, ma mancano gli armadi. Anna: Quando arrivano? Roberto: Il negozio dice tra due settimane. Intanto dormiamo con i vestiti in valigia! Anna: Che scomodo. E il quartiere com'è? Roberto: Molto tranquillo. C'è un parco vicino e il supermercato è a cinque minuti a piedi. L'unico problema è il parcheggio, perché la sera è difficile trovare posto. Anna: Allora vengo a trovarvi domenica? Roberto: Certo, ti aspettiamo a pranzo!\nDialogo 2 — Cliente: Buongiorno, vorrei prenotare una camera per due notti, dal 14 al 16 aprile. Receptionist: Certamente. Una camera doppia o due singole? Cliente: Una doppia, possibilmente con vista sul lago. Receptionist: Abbiamo una camera con vista a 110 euro a notte, colazione inclusa. Cliente: Va bene. C'è il parcheggio? Receptionist: Sì, ma costa 10 euro al giorno. Cliente: D'accordo. A che ora si può fare il check-in? Receptionist: Dalle 14. Se arriva prima, può lasciare i bagagli alla reception.",
+   "question_text": "Dialogo 1: Com'è il quartiere?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lontano dal centro"
+    },
+    {
+     "id": "b",
+     "text": "Rumoroso"
+    },
+    {
+     "id": "c",
+     "text": "Molto caro"
+    },
+    {
+     "id": "d",
+     "text": "Tranquillo, con un parco vicino"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Roberto lo descrive subito dopo la domanda di Anna.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Anna: Ciao Roberto, come va la nuova casa? Roberto: Bene, ma c'è ancora molto da fare. Abbiamo comprato il divano e il tavolo, ma mancano gli armadi. Anna: Quando arrivano? Roberto: Il negozio dice tra due settimane. Intanto dormiamo con i vestiti in valigia! Anna: Che scomodo. E il quartiere com'è? Roberto: Molto tranquillo. C'è un parco vicino e il supermercato è a cinque minuti a piedi. L'unico problema è il parcheggio, perché la sera è difficile trovare posto. Anna: Allora vengo a trovarvi domenica? Roberto: Certo, ti aspettiamo a pranzo!\nDialogo 2 — Cliente: Buongiorno, vorrei prenotare una camera per due notti, dal 14 al 16 aprile. Receptionist: Certamente. Una camera doppia o due singole? Cliente: Una doppia, possibilmente con vista sul lago. Receptionist: Abbiamo una camera con vista a 110 euro a notte, colazione inclusa. Cliente: Va bene. C'è il parcheggio? Receptionist: Sì, ma costa 10 euro al giorno. Cliente: D'accordo. A che ora si può fare il check-in? Receptionist: Dalle 14. Se arriva prima, può lasciare i bagagli alla reception.",
+   "question_text": "Dialogo 1: Qual è l'unico problema del quartiere?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Trovare parcheggio la sera"
+    },
+    {
+     "id": "b",
+     "text": "Il supermercato"
+    },
+    {
+     "id": "c",
+     "text": "Il parco"
+    },
+    {
+     "id": "d",
+     "text": "Il rumore"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Roberto lo dice esplicitamente.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Anna: Ciao Roberto, come va la nuova casa? Roberto: Bene, ma c'è ancora molto da fare. Abbiamo comprato il divano e il tavolo, ma mancano gli armadi. Anna: Quando arrivano? Roberto: Il negozio dice tra due settimane. Intanto dormiamo con i vestiti in valigia! Anna: Che scomodo. E il quartiere com'è? Roberto: Molto tranquillo. C'è un parco vicino e il supermercato è a cinque minuti a piedi. L'unico problema è il parcheggio, perché la sera è difficile trovare posto. Anna: Allora vengo a trovarvi domenica? Roberto: Certo, ti aspettiamo a pranzo!\nDialogo 2 — Cliente: Buongiorno, vorrei prenotare una camera per due notti, dal 14 al 16 aprile. Receptionist: Certamente. Una camera doppia o due singole? Cliente: Una doppia, possibilmente con vista sul lago. Receptionist: Abbiamo una camera con vista a 110 euro a notte, colazione inclusa. Cliente: Va bene. C'è il parcheggio? Receptionist: Sì, ma costa 10 euro al giorno. Cliente: D'accordo. A che ora si può fare il check-in? Receptionist: Dalle 14. Se arriva prima, può lasciare i bagagli alla reception.",
+   "question_text": "Dialogo 1: Che cosa farà Anna domenica?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Andrà al parco"
+    },
+    {
+     "id": "b",
+     "text": "Andrà a pranzo da Roberto"
+    },
+    {
+     "id": "c",
+     "text": "Comprerà un armadio"
+    },
+    {
+     "id": "d",
+     "text": "Partirà per un viaggio"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Roberto la invita a pranzo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Anna: Ciao Roberto, come va la nuova casa? Roberto: Bene, ma c'è ancora molto da fare. Abbiamo comprato il divano e il tavolo, ma mancano gli armadi. Anna: Quando arrivano? Roberto: Il negozio dice tra due settimane. Intanto dormiamo con i vestiti in valigia! Anna: Che scomodo. E il quartiere com'è? Roberto: Molto tranquillo. C'è un parco vicino e il supermercato è a cinque minuti a piedi. L'unico problema è il parcheggio, perché la sera è difficile trovare posto. Anna: Allora vengo a trovarvi domenica? Roberto: Certo, ti aspettiamo a pranzo!\nDialogo 2 — Cliente: Buongiorno, vorrei prenotare una camera per due notti, dal 14 al 16 aprile. Receptionist: Certamente. Una camera doppia o due singole? Cliente: Una doppia, possibilmente con vista sul lago. Receptionist: Abbiamo una camera con vista a 110 euro a notte, colazione inclusa. Cliente: Va bene. C'è il parcheggio? Receptionist: Sì, ma costa 10 euro al giorno. Cliente: D'accordo. A che ora si può fare il check-in? Receptionist: Dalle 14. Se arriva prima, può lasciare i bagagli alla reception.",
+   "question_text": "Dialogo 2: Per quante notti prenota il cliente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per tre notti"
+    },
+    {
+     "id": "b",
+     "text": "Per una notte"
+    },
+    {
+     "id": "c",
+     "text": "Per due notti"
+    },
+    {
+     "id": "d",
+     "text": "Per una settimana"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le date vanno dal quattordici al sedici aprile.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Anna: Ciao Roberto, come va la nuova casa? Roberto: Bene, ma c'è ancora molto da fare. Abbiamo comprato il divano e il tavolo, ma mancano gli armadi. Anna: Quando arrivano? Roberto: Il negozio dice tra due settimane. Intanto dormiamo con i vestiti in valigia! Anna: Che scomodo. E il quartiere com'è? Roberto: Molto tranquillo. C'è un parco vicino e il supermercato è a cinque minuti a piedi. L'unico problema è il parcheggio, perché la sera è difficile trovare posto. Anna: Allora vengo a trovarvi domenica? Roberto: Certo, ti aspettiamo a pranzo!\nDialogo 2 — Cliente: Buongiorno, vorrei prenotare una camera per due notti, dal 14 al 16 aprile. Receptionist: Certamente. Una camera doppia o due singole? Cliente: Una doppia, possibilmente con vista sul lago. Receptionist: Abbiamo una camera con vista a 110 euro a notte, colazione inclusa. Cliente: Va bene. C'è il parcheggio? Receptionist: Sì, ma costa 10 euro al giorno. Cliente: D'accordo. A che ora si può fare il check-in? Receptionist: Dalle 14. Se arriva prima, può lasciare i bagagli alla reception.",
+   "question_text": "Dialogo 2: Che tipo di camera vuole?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Senza colazione"
+    },
+    {
+     "id": "b",
+     "text": "Singola"
+    },
+    {
+     "id": "c",
+     "text": "Con balcone"
+    },
+    {
+     "id": "d",
+     "text": "Doppia con vista sul lago"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il cliente lo specifica nella richiesta.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Anna: Ciao Roberto, come va la nuova casa? Roberto: Bene, ma c'è ancora molto da fare. Abbiamo comprato il divano e il tavolo, ma mancano gli armadi. Anna: Quando arrivano? Roberto: Il negozio dice tra due settimane. Intanto dormiamo con i vestiti in valigia! Anna: Che scomodo. E il quartiere com'è? Roberto: Molto tranquillo. C'è un parco vicino e il supermercato è a cinque minuti a piedi. L'unico problema è il parcheggio, perché la sera è difficile trovare posto. Anna: Allora vengo a trovarvi domenica? Roberto: Certo, ti aspettiamo a pranzo!\nDialogo 2 — Cliente: Buongiorno, vorrei prenotare una camera per due notti, dal 14 al 16 aprile. Receptionist: Certamente. Una camera doppia o due singole? Cliente: Una doppia, possibilmente con vista sul lago. Receptionist: Abbiamo una camera con vista a 110 euro a notte, colazione inclusa. Cliente: Va bene. C'è il parcheggio? Receptionist: Sì, ma costa 10 euro al giorno. Cliente: D'accordo. A che ora si può fare il check-in? Receptionist: Dalle 14. Se arriva prima, può lasciare i bagagli alla reception.",
+   "question_text": "Dialogo 2: Quanto costa la camera per notte?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Centodieci euro con colazione"
+    },
+    {
+     "id": "b",
+     "text": "Cento euro senza colazione"
+    },
+    {
+     "id": "c",
+     "text": "Duecento euro"
+    },
+    {
+     "id": "d",
+     "text": "Cinquanta euro"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il prezzo comprende la colazione.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Anna: Ciao Roberto, come va la nuova casa? Roberto: Bene, ma c'è ancora molto da fare. Abbiamo comprato il divano e il tavolo, ma mancano gli armadi. Anna: Quando arrivano? Roberto: Il negozio dice tra due settimane. Intanto dormiamo con i vestiti in valigia! Anna: Che scomodo. E il quartiere com'è? Roberto: Molto tranquillo. C'è un parco vicino e il supermercato è a cinque minuti a piedi. L'unico problema è il parcheggio, perché la sera è difficile trovare posto. Anna: Allora vengo a trovarvi domenica? Roberto: Certo, ti aspettiamo a pranzo!\nDialogo 2 — Cliente: Buongiorno, vorrei prenotare una camera per due notti, dal 14 al 16 aprile. Receptionist: Certamente. Una camera doppia o due singole? Cliente: Una doppia, possibilmente con vista sul lago. Receptionist: Abbiamo una camera con vista a 110 euro a notte, colazione inclusa. Cliente: Va bene. C'è il parcheggio? Receptionist: Sì, ma costa 10 euro al giorno. Cliente: D'accordo. A che ora si può fare il check-in? Receptionist: Dalle 14. Se arriva prima, può lasciare i bagagli alla reception.",
+   "question_text": "Dialogo 2: Quanto costa il parcheggio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "È gratuito"
+    },
+    {
+     "id": "b",
+     "text": "Dieci euro al giorno"
+    },
+    {
+     "id": "c",
+     "text": "Venti euro al giorno"
+    },
+    {
+     "id": "d",
+     "text": "Cinque euro all'ora"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il receptionist lo dice rispondendo alla domanda.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Anna: Ciao Roberto, come va la nuova casa? Roberto: Bene, ma c'è ancora molto da fare. Abbiamo comprato il divano e il tavolo, ma mancano gli armadi. Anna: Quando arrivano? Roberto: Il negozio dice tra due settimane. Intanto dormiamo con i vestiti in valigia! Anna: Che scomodo. E il quartiere com'è? Roberto: Molto tranquillo. C'è un parco vicino e il supermercato è a cinque minuti a piedi. L'unico problema è il parcheggio, perché la sera è difficile trovare posto. Anna: Allora vengo a trovarvi domenica? Roberto: Certo, ti aspettiamo a pranzo!\nDialogo 2 — Cliente: Buongiorno, vorrei prenotare una camera per due notti, dal 14 al 16 aprile. Receptionist: Certamente. Una camera doppia o due singole? Cliente: Una doppia, possibilmente con vista sul lago. Receptionist: Abbiamo una camera con vista a 110 euro a notte, colazione inclusa. Cliente: Va bene. C'è il parcheggio? Receptionist: Sì, ma costa 10 euro al giorno. Cliente: D'accordo. A che ora si può fare il check-in? Receptionist: Dalle 14. Se arriva prima, può lasciare i bagagli alla reception.",
+   "question_text": "Dialogo 2: Che cosa può fare il cliente se arriva prima delle 14?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aspettare fuori"
+    },
+    {
+     "id": "b",
+     "text": "Entrare subito in camera"
+    },
+    {
+     "id": "c",
+     "text": "Lasciare i bagagli alla reception"
+    },
+    {
+     "id": "d",
+     "text": "Cambiare hotel"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il receptionist offre questa soluzione.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una trasmissione radiofonica sul riciclo",
+   "passage": "Conduttore: Oggi parliamo di riciclo con l'ingegnere ambientale Marco Villa. Marco, perché è così importante? Marco: Perché ogni anno produciamo una quantità enorme di rifiuti. In Italia il riciclo funziona abbastanza bene: circa la metà dei rifiuti urbani viene riciclata. Conduttore: Ma ci sono differenze tra le regioni? Marco: Sì, molte. Al Nord si ricicla di più, mentre in alcune zone del Sud la raccolta differenziata è ancora in difficoltà. Conduttore: Che cosa può fare un cittadino? Marco: Prima di tutto, separare bene i rifiuti: carta, plastica, vetro, organico. Spesso la gente sbaglia, e un solo oggetto sbagliato può rovinare un intero sacco. Poi è importante ridurre i rifiuti, per esempio evitando gli imballaggi inutili. Conduttore: C'è qualcosa di positivo che possiamo ricordare? Marco: Certo: oggi molti oggetti di uso quotidiano, come le magliette o gli zaini, vengono prodotti con la plastica riciclata.",
+   "question_text": "Chi è Marco Villa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un politico"
+    },
+    {
+     "id": "b",
+     "text": "Un giornalista"
+    },
+    {
+     "id": "c",
+     "text": "Un insegnante"
+    },
+    {
+     "id": "d",
+     "text": "Un ingegnere ambientale"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il conduttore lo presenta all'inizio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una trasmissione radiofonica sul riciclo",
+   "passage": "Conduttore: Oggi parliamo di riciclo con l'ingegnere ambientale Marco Villa. Marco, perché è così importante? Marco: Perché ogni anno produciamo una quantità enorme di rifiuti. In Italia il riciclo funziona abbastanza bene: circa la metà dei rifiuti urbani viene riciclata. Conduttore: Ma ci sono differenze tra le regioni? Marco: Sì, molte. Al Nord si ricicla di più, mentre in alcune zone del Sud la raccolta differenziata è ancora in difficoltà. Conduttore: Che cosa può fare un cittadino? Marco: Prima di tutto, separare bene i rifiuti: carta, plastica, vetro, organico. Spesso la gente sbaglia, e un solo oggetto sbagliato può rovinare un intero sacco. Poi è importante ridurre i rifiuti, per esempio evitando gli imballaggi inutili. Conduttore: C'è qualcosa di positivo che possiamo ricordare? Marco: Certo: oggi molti oggetti di uso quotidiano, come le magliette o gli zaini, vengono prodotti con la plastica riciclata.",
+   "question_text": "Quanti rifiuti urbani si riciclano in Italia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Circa la metà"
+    },
+    {
+     "id": "b",
+     "text": "Quasi nessuno"
+    },
+    {
+     "id": "c",
+     "text": "Tutti"
+    },
+    {
+     "id": "d",
+     "text": "Un decimo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Marco dice che il riciclo funziona abbastanza bene.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una trasmissione radiofonica sul riciclo",
+   "passage": "Conduttore: Oggi parliamo di riciclo con l'ingegnere ambientale Marco Villa. Marco, perché è così importante? Marco: Perché ogni anno produciamo una quantità enorme di rifiuti. In Italia il riciclo funziona abbastanza bene: circa la metà dei rifiuti urbani viene riciclata. Conduttore: Ma ci sono differenze tra le regioni? Marco: Sì, molte. Al Nord si ricicla di più, mentre in alcune zone del Sud la raccolta differenziata è ancora in difficoltà. Conduttore: Che cosa può fare un cittadino? Marco: Prima di tutto, separare bene i rifiuti: carta, plastica, vetro, organico. Spesso la gente sbaglia, e un solo oggetto sbagliato può rovinare un intero sacco. Poi è importante ridurre i rifiuti, per esempio evitando gli imballaggi inutili. Conduttore: C'è qualcosa di positivo che possiamo ricordare? Marco: Certo: oggi molti oggetti di uso quotidiano, come le magliette o gli zaini, vengono prodotti con la plastica riciclata.",
+   "question_text": "Dove si ricicla di più?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Al Sud"
+    },
+    {
+     "id": "b",
+     "text": "Al Nord"
+    },
+    {
+     "id": "c",
+     "text": "Al centro"
+    },
+    {
+     "id": "d",
+     "text": "Nelle isole"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Marco confronta le diverse regioni italiane.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una trasmissione radiofonica sul riciclo",
+   "passage": "Conduttore: Oggi parliamo di riciclo con l'ingegnere ambientale Marco Villa. Marco, perché è così importante? Marco: Perché ogni anno produciamo una quantità enorme di rifiuti. In Italia il riciclo funziona abbastanza bene: circa la metà dei rifiuti urbani viene riciclata. Conduttore: Ma ci sono differenze tra le regioni? Marco: Sì, molte. Al Nord si ricicla di più, mentre in alcune zone del Sud la raccolta differenziata è ancora in difficoltà. Conduttore: Che cosa può fare un cittadino? Marco: Prima di tutto, separare bene i rifiuti: carta, plastica, vetro, organico. Spesso la gente sbaglia, e un solo oggetto sbagliato può rovinare un intero sacco. Poi è importante ridurre i rifiuti, per esempio evitando gli imballaggi inutili. Conduttore: C'è qualcosa di positivo che possiamo ricordare? Marco: Certo: oggi molti oggetti di uso quotidiano, come le magliette o gli zaini, vengono prodotti con la plastica riciclata.",
+   "question_text": "Perché è importante separare bene i rifiuti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Occupa meno spazio"
+    },
+    {
+     "id": "b",
+     "text": "Costa meno"
+    },
+    {
+     "id": "c",
+     "text": "Un solo oggetto sbagliato può rovinare un sacco intero"
+    },
+    {
+     "id": "d",
+     "text": "È obbligatorio dalla scuola"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Marco spiega l'errore più comune.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una trasmissione radiofonica sul riciclo",
+   "passage": "Conduttore: Oggi parliamo di riciclo con l'ingegnere ambientale Marco Villa. Marco, perché è così importante? Marco: Perché ogni anno produciamo una quantità enorme di rifiuti. In Italia il riciclo funziona abbastanza bene: circa la metà dei rifiuti urbani viene riciclata. Conduttore: Ma ci sono differenze tra le regioni? Marco: Sì, molte. Al Nord si ricicla di più, mentre in alcune zone del Sud la raccolta differenziata è ancora in difficoltà. Conduttore: Che cosa può fare un cittadino? Marco: Prima di tutto, separare bene i rifiuti: carta, plastica, vetro, organico. Spesso la gente sbaglia, e un solo oggetto sbagliato può rovinare un intero sacco. Poi è importante ridurre i rifiuti, per esempio evitando gli imballaggi inutili. Conduttore: C'è qualcosa di positivo che possiamo ricordare? Marco: Certo: oggi molti oggetti di uso quotidiano, come le magliette o gli zaini, vengono prodotti con la plastica riciclata.",
+   "question_text": "Quale esempio positivo cita Marco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Più auto elettriche"
+    },
+    {
+     "id": "b",
+     "text": "Nuove discariche"
+    },
+    {
+     "id": "c",
+     "text": "Meno plastica nel mare"
+    },
+    {
+     "id": "d",
+     "text": "Oggetti prodotti con plastica riciclata"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Cita magliette e zaini come esempio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "writing",
+   "group": "w51",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 1. Hai perso il tuo zaino sul treno. Scrivi un'e-mail all'ufficio oggetti smarriti: descrivi lo zaino, di' dove e quando l'hai perso e chiedi come puoi recuperarlo. (almeno 60 parole)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Rispettare la consegna (descrizione, luogo e momento, richiesta)",
+     "Usare un registro formale",
+     "Scrivere frasi corrette e chiare",
+     "Usare formule di apertura e chiusura adatte"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Gentili signori,\n\nvi scrivo perché ieri, 12 maggio, ho dimenticato il mio zaino sul treno regionale delle 17.30 da Firenze a Pisa. È uno zaino nero, di tela, con una taschina rossa davanti. Dentro c'erano un computer portatile, un libro di italiano e un quaderno.\n\nVorrei sapere se è stato trovato e come posso recuperarlo. Posso venire nel vostro ufficio anche in questi giorni, con un documento d'identità.\n\nVi ringrazio in anticipo per l'aiuto.\n\nCordiali saluti,\nAnna Costa",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 52,
+   "category": "writing",
+   "group": "w52",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 2. Scrivi un testo di circa 100 parole sul tema: «Vivere in città o in campagna: che cosa preferisci e perché?». Descrivi vantaggi e svantaggi e dai la tua opinione. (almeno 100 parole)",
+   "options": {
+    "min_words": 100,
+    "minutes": 30,
+    "rubric": [
+     "Presentare vantaggi e svantaggi in modo chiaro",
+     "Esprimere un'opinione personale con motivazioni",
+     "Usare connettivi (inoltre, però, quindi, infine)",
+     "Organizzare il testo in paragrafi coerenti"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Città o campagna?\n\nSecondo me vivere in città ha molti vantaggi: ci sono più lavoro, più servizi e più occasioni di incontrare persone. Inoltre si possono usare i mezzi pubblici e non è necessario avere sempre la macchina. Tuttavia la vita in città è anche più cara, più rumorosa e più stressante.\n\nIn campagna, invece, l'aria è più pulita e la vita è più tranquilla. Si vive a contatto con la natura e le case sono spesso meno care. Il problema è che i servizi sono lontani e per andare al lavoro o in ospedale bisogna spesso prendere l'auto.\n\nPersonalmente preferisco la città, perché sono abituato ai ritmi veloci e mi piace avere tutto vicino. Però d'estate vado volentieri in campagna per riposarmi.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

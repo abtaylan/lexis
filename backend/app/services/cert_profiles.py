@@ -71,6 +71,31 @@ PROFILES: dict[str, dict] = {
             {"key": "writing", "label": "Yazma (Production écrite)", "minutes": 60, "count": 1, "writing_tasks": 1},
         ],
     },
+    # TCF Tout public (resmi: CO 29 soru 25 dk, Structures 18 soru 15 dk, CE 29 soru 45 dk, Expression ecrite 3 gorev 60 dk; oral haric)
+    "tcf": {
+        "name": "TCF Tout public", "lang": "fr",
+        "sections": [
+            {"key": "reading", "label": "Okuma (Compréhension écrite)", "minutes": 45, "count": 29, "group_sizes": [5, 5, 5, 5, 5, 4]},
+            {"key": "listening", "label": "Dinleme (Compréhension orale)", "minutes": 25, "count": 29, "group_sizes": [5, 5, 5, 5, 5, 4], "tts": True},
+            {"key": "writing", "label": "Yapılar ve Yazma (Structures + Expression écrite)", "minutes": 75, "count": 21, "writing_tasks": 3},
+        ],
+    },
+    "celi": {
+        "name": "CELI 2 (B1)", "lang": "it",
+        "sections": [
+            {"key": "reading", "label": "Okuma (Comprensione della lettura)", "minutes": 70, "count": 30, "group_sizes": [5, 10, 10, 5]},
+            {"key": "listening", "label": "Dinleme (Comprensione dell'ascolto)", "minutes": 30, "count": 20, "group_sizes": [5, 10, 5], "tts": True},
+            {"key": "writing", "label": "Yazma (Produzione scritta)", "minutes": 50, "count": 2, "writing_tasks": 2},
+        ],
+    },
+    "cils": {
+        "name": "CILS Due (B2)", "lang": "it",
+        "sections": [
+            {"key": "reading", "label": "Okuma (Comprensione della lettura)", "minutes": 70, "count": 30, "group_sizes": [10, 10, 10]},
+            {"key": "listening", "label": "Dinleme (Ascolto)", "minutes": 30, "count": 24, "group_sizes": [8, 8, 8], "tts": True},
+            {"key": "writing", "label": "Yapılar ve Yazma (Analisi delle strutture + Produzione scritta)", "minutes": 120, "count": 22, "writing_tasks": 2},
+        ],
+    },
 }
 
 

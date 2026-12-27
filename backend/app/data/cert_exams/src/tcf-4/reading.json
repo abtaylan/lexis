@@ -1,0 +1,394 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Salon du livre. Entrée gratuite. Samedi et dimanche, de 10 h à 18 h, au parc des expositions. »\nDocument 2 — Message : « Papa, je suis arrivé à la gare. Je prends le bus 12. J'arrive dans vingt minutes. Thomas »\nDocument 3 — Panneau : « Interdit de fumer dans le bâtiment. Espace fumeurs à l'extérieur. »\nDocument 4 — Annonce : « Cherche baby-sitter pour garder deux enfants le mercredi après-midi. Contactez Mme Roux au 06 78 90 12 34. »\nDocument 5 — Courriel : « Votre commande n° 4521 a été expédiée. Vous la recevrez dans trois à cinq jours ouvrables. »",
+   "qs": [
+    {
+     "q": "Document 1 : Combien coûte l'entrée du salon ?",
+     "o": [
+      "Elle est gratuite",
+      "Dix euros",
+      "Cinq euros",
+      "Vingt euros"
+     ],
+     "c": "a",
+     "e": "L'affiche indique clairement une entrée gratuite.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 2 : Comment Thomas va-t-il rejoindre son père ?",
+     "o": [
+      "En prenant le bus numéro douze",
+      "En taxi",
+      "À pied",
+      "En train"
+     ],
+     "c": "a",
+     "e": "Il est déjà arrivé à la gare.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 3 : Où peut-on fumer ?",
+     "o": [
+      "À l'extérieur du bâtiment",
+      "Dans le couloir",
+      "Dans les bureaux",
+      "Nulle part"
+     ],
+     "c": "a",
+     "e": "Le panneau mentionne un espace fumeurs extérieur.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 4 : Que cherche Mme Roux ?",
+     "o": [
+      "Une baby-sitter pour le mercredi après-midi",
+      "Un professeur",
+      "Une employée de maison",
+      "Un jardinier"
+     ],
+     "c": "a",
+     "e": "Elle doit faire garder deux enfants.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 5 : Quand la commande arrivera-t-elle ?",
+     "o": [
+      "Dans trois à cinq jours ouvrables",
+      "Demain",
+      "Dans un mois",
+      "Dans deux heures"
+     ],
+     "c": "a",
+     "e": "Le courriel annonce l'expédition de la commande.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Bonjour, je suis votre nouveau voisin du troisième étage. J'organise un petit apéritif samedi à 18 h pour faire connaissance. Vous êtes les bienvenus ! »\nDocument 7 — Courriel du service client : « Nous sommes désolés pour le retard de livraison. Pour nous excuser, nous vous offrons un bon de réduction de 10 % sur votre prochaine commande. »\nDocument 8 — Annonce de la gare : « Le train de 14 h 15 pour Toulouse est supprimé. Les voyageurs sont invités à prendre le train de 15 h 05. »\nDocument 9 — Règlement de la piscine : « Les enfants de moins de dix ans doivent être accompagnés d'un adulte. Le port du bonnet est obligatoire. »\nDocument 10 — Offre de stage : « Entreprise de communication cherche stagiaire pour six mois. Bonnes connaissances en anglais et maîtrise des réseaux sociaux demandées. »",
+   "qs": [
+    {
+     "q": "Document 6 : Pourquoi le voisin organise-t-il un apéritif ?",
+     "o": [
+      "Pour faire connaissance avec les voisins",
+      "Pour fêter son anniversaire",
+      "Pour déménager",
+      "Pour se plaindre"
+     ],
+     "c": "a",
+     "e": "Il vient d'emménager au troisième étage.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 7 : Que reçoit le client pour s'excuser ?",
+     "o": [
+      "Un bon de réduction de dix pour cent",
+      "Un remboursement total",
+      "Un cadeau",
+      "Une nouvelle commande gratuite"
+     ],
+     "c": "a",
+     "e": "La réduction concerne sa prochaine commande.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 8 : Que doivent faire les voyageurs pour Toulouse ?",
+     "o": [
+      "Prendre le train de quinze heures cinq",
+      "Attendre demain",
+      "Prendre un bus",
+      "Annuler leur voyage"
+     ],
+     "c": "a",
+     "e": "Le train de quatorze heures quinze est supprimé.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 9 : Que doivent faire les enfants de moins de dix ans ?",
+     "o": [
+      "Être accompagnés d'un adulte",
+      "Porter un gilet",
+      "Payer plus cher",
+      "Rester dehors"
+     ],
+     "c": "a",
+     "e": "Le règlement fixe cette condition.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 10 : Quelle compétence est demandée au stagiaire ?",
+     "o": [
+      "Bien parler anglais et maîtriser les réseaux sociaux",
+      "Savoir conduire",
+      "Savoir cuisiner",
+      "Connaître la comptabilité"
+     ],
+     "c": "a",
+     "e": "L'offre précise ces connaissances.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Texte 1 : Les cantines scolaires (B1)",
+   "passage": "Dans de nombreuses écoles françaises, la cantine propose désormais des repas plus équilibrés. Les menus sont conçus avec l'aide de diététiciens, et la part des produits biologiques et locaux augmente chaque année. Certaines écoles offrent aussi un repas végétarien par semaine, ce qui permet de diversifier les apports en protéines et de réduire l'impact environnemental.\nCette évolution ne se fait pas sans difficultés. Les produits de qualité coûtent plus cher, ce qui oblige les communes à augmenter les tarifs ou à chercher des financements. De plus, certains enfants refusent de manger des aliments qu'ils ne connaissent pas. Pour y remédier, des ateliers de goût sont organisés : les élèves découvrent des légumes, apprennent à les cuisiner et à les apprécier.",
+   "qs": [
+    {
+     "q": "Quel est le thème du texte ?",
+     "o": [
+      "L'amélioration des repas dans les cantines scolaires",
+      "Les devoirs",
+      "Les vacances",
+      "La cuisine de restaurant"
+     ],
+     "c": "a",
+     "e": "Les menus évoluent vers plus d'équilibre.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Qui aide à concevoir les menus ?",
+     "o": [
+      "Des diététiciens",
+      "Des médecins",
+      "Des parents",
+      "Des professeurs"
+     ],
+     "c": "a",
+     "e": "Le texte mentionne leur participation.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel est l'avantage d'un repas végétarien hebdomadaire ?",
+     "o": [
+      "Diversifier les protéines et réduire l'impact environnemental",
+      "Réduire le prix à zéro",
+      "Gagner du temps",
+      "Éviter les légumes"
+     ],
+     "c": "a",
+     "e": "Cette mesure est présentée comme positive.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle difficulté financière est évoquée ?",
+     "o": [
+      "Les produits de qualité coûtent plus cher",
+      "Les cuisiniers manquent",
+      "Les écoles ferment",
+      "Les familles ne payent pas"
+     ],
+     "c": "a",
+     "e": "Les communes doivent augmenter les tarifs.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que font les ateliers de goût ?",
+     "o": [
+      "Ils font découvrir et apprécier de nouveaux légumes",
+      "Ils servent des desserts",
+      "Ils enseignent la lecture",
+      "Ils vendent des produits"
+     ],
+     "c": "a",
+     "e": "Les élèves apprennent à les cuisiner.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Texte 2 : La semaine de quatre jours à l'école (B2)",
+   "passage": "Plusieurs pays ont expérimenté la semaine de quatre jours à l'école primaire. Cette organisation, qui libère un jour supplémentaire, est défendue par ceux qui estiment que les enfants sont plus reposés et que le rythme est moins éprouvant. Les communes y voient aussi une source d'économies, car moins de jours d'ouverture signifient moins de frais de fonctionnement.\nToutefois, de nombreux chercheurs expriment des réserves. Concentrer les cours sur quatre jours allonge la journée scolaire, ce qui peut fatiguer les élèves, en particulier les plus jeunes. Ils soulignent aussi que ce modèle creuse les inégalités : les enfants de familles aisées profitent de leur jour libre pour des activités éducatives, tandis que les autres restent souvent devant un écran.\nLes études comparatives ne permettent pas de trancher nettement. Les résultats scolaires évoluent peu, mais le bien-être des élèves dépend surtout de la qualité des activités proposées le jour libre. Beaucoup concluent qu'il faut s'interroger moins sur le nombre de jours que sur l'organisation de la journée.",
+   "qs": [
+    {
+     "q": "Que présente le texte ?",
+     "o": [
+      "Les avantages et inconvénients de la semaine de quatre jours",
+      "Un nouveau diplôme",
+      "Les vacances scolaires",
+      "Un manuel"
+     ],
+     "c": "a",
+     "e": "Le texte expose les deux points de vue.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quel avantage les communes y voient-elles ?",
+     "o": [
+      "Des économies de fonctionnement",
+      "Plus d'élèves",
+      "Plus de professeurs",
+      "Moins d'impôts"
+     ],
+     "c": "a",
+     "e": "Moins de jours d'ouverture réduisent les frais.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel inconvénient la journée plus longue entraîne-t-elle ?",
+     "o": [
+      "De la fatigue, surtout chez les plus jeunes",
+      "Plus de vacances",
+      "Moins de devoirs",
+      "Moins de cantines"
+     ],
+     "c": "a",
+     "e": "La journée scolaire s'allonge.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi ce modèle creuserait-il les inégalités ?",
+     "o": [
+      "Les enfants aisés profitent du jour libre pour des activités éducatives",
+      "Les riches travaillent plus",
+      "Les pauvres étudient plus",
+      "Les écoles ferment"
+     ],
+     "c": "a",
+     "e": "Les autres restent souvent devant un écran.",
+     "t": "inference"
+    },
+    {
+     "q": "Que concluent beaucoup de spécialistes ?",
+     "o": [
+      "L'organisation de la journée compte plus que le nombre de jours",
+      "Il faut supprimer l'école",
+      "Quatre jours sont toujours préférables",
+      "Cinq jours sont toujours préférables"
+     ],
+     "c": "a",
+     "e": "Les résultats scolaires évoluent peu.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Texte 3 : L'intelligence émotionnelle au travail (B2–C1)",
+   "passage": "Depuis une vingtaine d'années, l'intelligence émotionnelle, c'est-à-dire la capacité à percevoir et gérer ses émotions et celles des autres, s'est imposée dans le monde de l'entreprise. Les recruteurs la citent parmi les compétences clés, au même titre que les connaissances techniques. Les managers qui la maîtrisent, dit-on, motivent mieux leurs équipes, gèrent plus sereinement les conflits et font preuve d'une plus grande capacité d'adaptation.\nCependant, certains chercheurs invitent à la prudence. Ils observent que la notion est parfois définie de façon floue, ce qui rend difficile sa mesure, et que les tests utilisés pour l'évaluer sont contestés. Ils craignent par ailleurs que cette notion soit instrumentalisée : en demandant aux salariés de « gérer leurs émotions », on risque de leur faire porter la responsabilité de problèmes qui relèvent de l'organisation du travail, comme la surcharge ou le manque de reconnaissance.\nEntre enthousiasme et scepticisme, la position la plus nuancée consiste à voir l'intelligence émotionnelle comme une compétence utile, mais non comme une solution miracle qui dispenserait de réfléchir aux conditions de travail.",
+   "qs": [
+    {
+     "q": "Quelle est la position nuancée présentée à la fin ?",
+     "o": [
+      "C'est une compétence utile mais pas une solution miracle",
+      "C'est une compétence inutile",
+      "C'est une science exacte",
+      "C'est un diplôme"
+     ],
+     "c": "a",
+     "e": "La conclusion équilibre enthousiasme et scepticisme.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Qu'est-ce que l'intelligence émotionnelle ?",
+     "o": [
+      "La capacité à percevoir et gérer ses émotions et celles des autres",
+      "La capacité à calculer",
+      "La capacité à parler plusieurs langues",
+      "La capacité à vendre"
+     ],
+     "c": "a",
+     "e": "Le texte en donne la définition au début.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel avantage les managers doués en ce domaine auraient-ils ?",
+     "o": [
+      "Ils motivent mieux leurs équipes et gèrent mieux les conflits",
+      "Ils gagnent plus d'argent",
+      "Ils travaillent moins",
+      "Ils voyagent plus"
+     ],
+     "c": "a",
+     "e": "Le texte cite plusieurs avantages.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi la mesure de cette notion est-elle difficile ?",
+     "o": [
+      "Elle est définie de façon floue et les tests sont contestés",
+      "Elle est trop simple",
+      "Elle est secrète",
+      "Elle est coûteuse"
+     ],
+     "c": "a",
+     "e": "Les chercheurs expriment ces réserves.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel risque évoque-t-on avec la gestion des émotions des salariés ?",
+     "o": [
+      "Leur faire porter la responsabilité de problèmes d'organisation",
+      "Les rendre trop heureux",
+      "Les licencier",
+      "Les isoler"
+     ],
+     "c": "a",
+     "e": "Surcharge et manque de reconnaissance sont cités.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r6",
+   "title": "Texte 4 : Le silence, un luxe moderne ? (C1–C2)",
+   "passage": "Dans un monde saturé de sollicitations sonores, le silence est devenu une denrée rare, au point que certains hôtels en font un argument de vente. Cette raréfaction est d'autant plus problématique que le silence semble jouer un rôle essentiel pour l'équilibre mental : il favorise la concentration, la créativité et la récupération du système nerveux.\nMais le silence n'est pas seulement l'absence de bruit ; il est aussi un état intérieur, qui suppose de se déconnecter volontairement des flux d'informations. Cet effort est d'autant plus difficile que la culture contemporaine valorise la disponibilité permanente et considère comme suspect celui qui ne répond pas immédiatement à un message.\nCertains plaident donc pour un « droit au silence », qui inclurait la protection des espaces calmes dans les villes et le droit de se déconnecter hors des heures de travail. D'autres objectent qu'on ne peut pas légiférer sur un état d'esprit, et que le véritable enjeu reste la responsabilité individuelle dans l'usage des technologies.",
+   "qs": [
+    {
+     "q": "Quel est le thème du texte ?",
+     "o": [
+      "La rareté et la valeur du silence dans le monde contemporain",
+      "Le bruit des villes",
+      "La musique",
+      "Les hôtels"
+     ],
+     "c": "a",
+     "e": "Le silence est présenté comme un luxe.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Pourquoi le silence est-il important pour l'équilibre mental ?",
+     "o": [
+      "Il favorise la concentration, la créativité et la récupération",
+      "Il est gratuit",
+      "Il est rare",
+      "Il rend sourd"
+     ],
+     "c": "a",
+     "e": "Le texte énumère ces effets.",
+     "t": "inference"
+    },
+    {
+     "q": "Pourquoi le silence intérieur est-il difficile à atteindre ?",
+     "o": [
+      "La culture valorise la disponibilité permanente",
+      "On manque de temps libre",
+      "Les maisons sont bruyantes",
+      "Les écrans sont chers"
+     ],
+     "c": "a",
+     "e": "Ne pas répondre immédiatement paraît suspect.",
+     "t": "inference"
+    },
+    {
+     "q": "Quelle objection est faite au « droit au silence » ?",
+     "o": [
+      "On ne peut pas légiférer sur un état d'esprit",
+      "Il est trop cher",
+      "Il est trop ancien",
+      "Il est contraire à l'art"
+     ],
+     "c": "a",
+     "e": "Les opposants insistent sur la responsabilité individuelle.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

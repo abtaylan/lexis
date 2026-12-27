@@ -1,0 +1,43 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tâche 1. Vous avez reçu un courriel d'un ami qui vous propose de passer le week-end chez lui. Vous répondez pour accepter, lui demander ce qu'il faut apporter et lui dire à quelle heure vous arriverez. (60 mots minimum)",
+   "data": null,
+   "min_words": 60,
+   "minutes": 15,
+   "rubric": [
+    "Respecter la consigne et le registre amical",
+    "Accepter l'invitation et remercier",
+    "Poser la question sur ce qu'il faut apporter et donner l'heure d'arrivée",
+    "Écrire des phrases simples et correctes"
+   ],
+   "model": "Salut Thomas,\n\nMerci beaucoup pour ton invitation, je suis très content de passer le week-end chez toi ! J'accepte avec plaisir. Est-ce que je dois apporter quelque chose, par exemple des boissons ou un jeu de société ? Dis-moi ce qui te ferait plaisir.\n\nJ'arriverai samedi vers onze heures, en train. Peux-tu venir me chercher à la gare ? Sinon, je prendrai un taxi.\n\nÀ très vite !\nMarc"
+  },
+  {
+   "prompt": "Tâche 2. Vous écrivez un article pour le blog de votre université pour présenter un lieu de votre ville que vous recommandez aux nouveaux étudiants. Vous le décrivez et vous expliquez pourquoi vous l'aimez. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 20,
+   "rubric": [
+    "Respecter la consigne (article de blog)",
+    "Décrire le lieu avec précision",
+    "Expliquer ses raisons avec des exemples",
+    "Utiliser des connecteurs et un vocabulaire varié"
+   ],
+   "model": "Un coin de calme au cœur de la ville\n\nSi vous cherchez un endroit pour étudier ou vous détendre, je vous conseille la bibliothèque municipale, située à dix minutes à pied du campus. C'est un grand bâtiment moderne, avec de larges fenêtres et beaucoup de lumière.\n\nCe que j'aime le plus, c'est l'ambiance : on y travaille dans le silence, mais il y a aussi un petit café où l'on peut discuter entre amis. Les chaises sont confortables, le wifi est gratuit et les horaires sont longs, car la bibliothèque ferme à vingt-deux heures.\n\nPendant les examens, j'y passe presque tous mes après-midi. Les bibliothécaires sont très gentils et m'ont aidé à trouver des livres pour mes cours. De plus, l'inscription est gratuite pour les étudiants.\n\nBref, c'est un lieu agréable et pratique que je recommande à tous les nouveaux arrivants !"
+  },
+  {
+   "prompt": "Tâche 3. Document 1 : « Le télétravail améliore la qualité de vie des salariés. » Document 2 : « Le télétravail isole les salariés et nuit à l'esprit d'équipe. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Présenter correctement les deux points de vue",
+    "Donner une opinion personnelle argumentée",
+    "Structurer le texte avec une introduction, un développement et une conclusion",
+    "Utiliser des connecteurs logiques et un lexique varié"
+   ],
+   "model": "Télétravail : avantage ou inconvénient ?\n\nLes deux documents présentent des avis opposés sur le télétravail. Le premier affirme qu'il améliore la qualité de vie des salariés : on évite les trajets, on gagne du temps et on peut mieux organiser sa journée. Le second, au contraire, estime qu'il isole les employés et affaiblit l'esprit d'équipe, car on ne voit plus ses collègues.\n\nÀ mon avis, les deux arguments sont vrais, mais ils dépendent de la façon dont le télétravail est organisé. Si un salarié travaille chez lui cinq jours par semaine, il risque de se sentir seul. En revanche, deux ou trois jours à la maison permettent de profiter des avantages sans perdre le contact avec l'équipe.\n\nJe pense donc qu'une solution mixte est la meilleure : alterner le travail à distance et la présence au bureau, avec des réunions régulières pour garder un esprit collectif."
+  }
+ ]
+}

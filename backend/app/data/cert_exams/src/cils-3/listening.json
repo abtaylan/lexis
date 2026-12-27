@@ -1,0 +1,313 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Prova 1 — Intervista a un architetto",
+   "passage": "Intervistatore: Architetto Moretti, lei si occupa di ristrutturazione di edifici storici. Qual è la sfida più grande? Moretti: Conciliare la conservazione con le esigenze moderne. Per esempio, in un palazzo del Seicento bisogna installare il riscaldamento e l'impianto elettrico senza rovinare gli affreschi. Intervistatore: Quanto dura un progetto di questo tipo? Moretti: Dipende, ma di solito da due a cinque anni, perché ogni intervento deve essere approvato dalla Soprintendenza. Intervistatore: È un lavoro costoso? Moretti: Molto, e spesso i fondi pubblici non bastano. Per questo cerchiamo anche sponsor privati. Intervistatore: Quale progetto ricorda con più piacere? Moretti: Il recupero di un vecchio mulino sul fiume, trasformato in biblioteca. Oggi è frequentato da centinaia di studenti. Intervistatore: Che consiglio darebbe a un giovane architetto? Moretti: Di studiare la storia, perché senza conoscere il passato non si può progettare il futuro.",
+   "qs": [
+    {
+     "q": "Di che cosa si occupa l'architetto?",
+     "o": [
+      "Ristrutturazione di edifici storici",
+      "Costruzione di grattacieli",
+      "Arredamento",
+      "Urbanistica moderna"
+     ],
+     "c": "a",
+     "e": "Lo dice la domanda iniziale.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è la sfida più grande?",
+     "o": [
+      "Conciliare conservazione ed esigenze moderne",
+      "Trovare operai",
+      "Trovare clienti",
+      "Rispettare i tempi"
+     ],
+     "c": "a",
+     "e": "Lo spiega con l'esempio del palazzo del Seicento.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto dura di solito un progetto?",
+     "o": [
+      "Da due a cinque anni",
+      "Un mese",
+      "Sei mesi",
+      "Dieci anni"
+     ],
+     "c": "a",
+     "e": "Ogni intervento deve essere approvato.",
+     "t": "detail"
+    },
+    {
+     "q": "Chi deve approvare gli interventi?",
+     "o": [
+      "La Soprintendenza",
+      "Il sindaco",
+      "Il proprietario",
+      "Il tribunale"
+     ],
+     "c": "a",
+     "e": "È l'ente che controlla il patrimonio storico.",
+     "t": "detail"
+    },
+    {
+     "q": "Come si finanziano i progetti?",
+     "o": [
+      "Con fondi pubblici e sponsor privati",
+      "Solo con prestiti",
+      "Solo con donazioni",
+      "Con la vendita di opere"
+     ],
+     "c": "a",
+     "e": "I fondi pubblici spesso non bastano.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa è diventato il vecchio mulino?",
+     "o": [
+      "Una biblioteca",
+      "Un museo",
+      "Un ristorante",
+      "Un albergo"
+     ],
+     "c": "a",
+     "e": "Oggi è frequentato da centinaia di studenti.",
+     "t": "detail"
+    },
+    {
+     "q": "Che consiglio dà ai giovani architetti?",
+     "o": [
+      "Studiare la storia",
+      "Viaggiare",
+      "Trovare sponsor",
+      "Imparare l'informatica"
+     ],
+     "c": "a",
+     "e": "Senza passato non si progetta il futuro.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è l'atteggiamento di Moretti verso il proprio lavoro?",
+     "o": [
+      "Appassionato e consapevole delle difficoltà",
+      "Annoiato",
+      "Pessimista",
+      "Indifferente"
+     ],
+     "c": "a",
+     "e": "Parla con soddisfazione ma anche con realismo.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Prova 2 — Comunicazione di un centro sportivo",
+   "passage": "Speaker: Gentili soci, il centro sportivo Riviera comunica alcune novità per il nuovo semestre. A partire dal primo marzo, la piscina sarà aperta anche la domenica mattina, dalle otto alle dodici. Il corso di nuoto per bambini si terrà il martedì e il giovedì alle diciassette, con un massimo di dodici iscritti per gruppo. Nella palestra sono arrivate cinque nuove macchine per l'allenamento cardiovascolare, mentre la sala pesi resterà chiusa per lavori fino al quindici marzo. Segnaliamo inoltre che la tessera annuale subirà un aumento di venti euro, ma chi la rinnova entro la fine di febbraio manterrà il prezzo attuale. Infine, ricordiamo che dal prossimo mese sarà obbligatorio l'uso della cuffia in piscina. Per ogni informazione potete rivolgervi alla segreteria, aperta tutti i giorni dalle nove alle venti.",
+   "qs": [
+    {
+     "q": "Da quando la piscina è aperta la domenica?",
+     "o": [
+      "Dal primo marzo",
+      "Dal quindici marzo",
+      "Da oggi",
+      "Dal prossimo anno"
+     ],
+     "c": "a",
+     "e": "La novità vale per il nuovo semestre.",
+     "t": "detail"
+    },
+    {
+     "q": "In che orario è aperta la domenica?",
+     "o": [
+      "Dalle otto alle dodici",
+      "Dalle nove alle venti",
+      "Dalle dieci alle quattordici",
+      "Dalle sette alle nove"
+     ],
+     "c": "a",
+     "e": "L'apertura è solo al mattino.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando si tiene il corso di nuoto per bambini?",
+     "o": [
+      "Martedì e giovedì alle diciassette",
+      "Lunedì e venerdì",
+      "Sabato mattina",
+      "Domenica"
+     ],
+     "c": "a",
+     "e": "Ogni gruppo ha al massimo dodici iscritti.",
+     "t": "detail"
+    },
+    {
+     "q": "Quante nuove macchine ci sono in palestra?",
+     "o": [
+      "Cinque",
+      "Dodici",
+      "Venti",
+      "Due"
+     ],
+     "c": "a",
+     "e": "Sono per l'allenamento cardiovascolare.",
+     "t": "detail"
+    },
+    {
+     "q": "Fino a quando resta chiusa la sala pesi?",
+     "o": [
+      "Fino al quindici marzo",
+      "Fino al primo marzo",
+      "Fino a giugno",
+      "Fino a fine febbraio"
+     ],
+     "c": "a",
+     "e": "La chiusura è dovuta a lavori.",
+     "t": "detail"
+    },
+    {
+     "q": "Di quanto aumenta la tessera annuale?",
+     "o": [
+      "Venti euro",
+      "Dieci euro",
+      "Cinquanta euro",
+      "Cento euro"
+     ],
+     "c": "a",
+     "e": "Chi rinnova entro febbraio mantiene il prezzo.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa sarà obbligatorio in piscina?",
+     "o": [
+      "La cuffia",
+      "Le ciabatte",
+      "Il costume intero",
+      "Gli occhialini"
+     ],
+     "c": "a",
+     "e": "La regola vale dal prossimo mese.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando è aperta la segreteria?",
+     "o": [
+      "Tutti i giorni dalle nove alle venti",
+      "Solo il lunedì",
+      "Dalle otto alle dodici",
+      "Il sabato"
+     ],
+     "c": "a",
+     "e": "Lo speaker lo ricorda alla fine.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Prova 3 — Una conversazione tra colleghi",
+   "passage": "Sara: Ciao Andrea, hai saputo del nuovo progetto? Andrea: Sì, il direttore vuole trasferire una parte del personale nella sede di Torino. Sara: E tu andresti? Andrea: Non lo so. Mi offrono un aumento del dieci per cento e una casa pagata per un anno, ma dovrei lasciare la mia famiglia. Sara: Tua moglie che dice? Andrea: Lei non può venire con me perché lavora qui e i bambini vanno a scuola. Sara: Capisco. E se tornassi a casa ogni fine settimana? Andrea: Il viaggio dura quattro ore, sarebbe stancante e costoso. Sara: Potresti chiedere di lavorare da casa un paio di giorni a settimana. Andrea: Buona idea. Ne parlerò con il direttore. Se accetta, forse riuscirò a trovare un compromesso. Sara: In ogni caso, in bocca al lupo!",
+   "qs": [
+    {
+     "q": "Di che progetto parlano?",
+     "o": [
+      "Del trasferimento di personale a Torino",
+      "Di una nuova sede a Roma",
+      "Di un corso",
+      "Di una fusione"
+     ],
+     "c": "a",
+     "e": "Il direttore vuole trasferire parte del personale.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa offre l'azienda ad Andrea?",
+     "o": [
+      "Un aumento del dieci per cento e una casa pagata per un anno",
+      "Un'auto",
+      "Un premio",
+      "Una promozione"
+     ],
+     "c": "a",
+     "e": "Sono i vantaggi economici che l'azienda offre per il trasferimento a Torino.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché la moglie non può andare con lui?",
+     "o": [
+      "Lavora qui e i bambini vanno a scuola",
+      "È malata",
+      "Non vuole",
+      "Ha un altro lavoro"
+     ],
+     "c": "a",
+     "e": "Andrea spiega la situazione familiare.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto dura il viaggio?",
+     "o": [
+      "Quattro ore",
+      "Un'ora",
+      "Due ore",
+      "Sei ore"
+     ],
+     "c": "a",
+     "e": "Andrea lo considera stancante e costoso.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa propone Sara?",
+     "o": [
+      "Lavorare da casa un paio di giorni a settimana",
+      "Cambiare lavoro",
+      "Parlare con la moglie",
+      "Rifiutare"
+     ],
+     "c": "a",
+     "e": "È un compromesso possibile.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa farà Andrea?",
+     "o": [
+      "Ne parlerà con il direttore",
+      "Rifiuterà subito",
+      "Accetterà subito",
+      "Si dimetterà"
+     ],
+     "c": "a",
+     "e": "Spera di trovare un compromesso.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è l'atteggiamento di Sara?",
+     "o": [
+      "Comprensivo e di sostegno",
+      "Indifferente",
+      "Critico",
+      "Invidioso"
+     ],
+     "c": "a",
+     "e": "Propone soluzioni e augura buona fortuna.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa significa «in bocca al lupo»?",
+     "o": [
+      "Buona fortuna",
+      "Attenzione",
+      "Addio",
+      "Complimenti"
+     ],
+     "c": "a",
+     "e": "Sara conclude con un augurio.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

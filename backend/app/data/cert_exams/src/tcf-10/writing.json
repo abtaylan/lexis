@@ -1,0 +1,43 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tâche 1. Votre ordinateur est en panne. Vous écrivez un courriel au service après-vente pour décrire le problème, rappeler la date d'achat et demander une réparation. (60 mots minimum)",
+   "data": null,
+   "min_words": 60,
+   "minutes": 15,
+   "rubric": [
+    "Respecter la consigne et le registre formel",
+    "Décrire clairement le problème",
+    "Rappeler la date d'achat",
+    "Demander une solution précise"
+   ],
+   "model": "Madame, Monsieur,\n\nJ'ai acheté un ordinateur portable dans votre magasin le 14 janvier dernier. Depuis une semaine, il ne s'allume plus : l'écran reste noir, même quand je le branche.\n\nComme il est encore sous garantie, je souhaiterais savoir comment le faire réparer ou le faire remplacer. Je peux vous l'apporter avec la facture quand vous voulez.\n\nDans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées.\n\nClaire Fontaine"
+  },
+  {
+   "prompt": "Tâche 2. Vous écrivez un article pour le blog de votre école ou de votre entreprise sur l'importance d'apprendre une langue étrangère. Vous donnez votre expérience et vos conseils. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 20,
+   "rubric": [
+    "Respecter la consigne (article de blog)",
+    "Présenter son expérience personnelle",
+    "Donner des conseils concrets",
+    "Utiliser des connecteurs logiques et un vocabulaire varié"
+   ],
+   "model": "Pourquoi apprendre une langue étrangère ?\n\nApprendre une langue étrangère change la vie. Personnellement, j'ai commencé le français il y a trois ans, d'abord par curiosité, puis parce que j'ai compris que cela m'ouvrait de nombreuses portes : voyager, lire des livres dans la langue originale, rencontrer de nouvelles personnes.\n\nAu début, ce n'est pas facile. On fait des erreurs, on se décourage. Mais j'ai appris que la régularité compte plus que la durée. Dix minutes par jour valent mieux que deux heures une fois par semaine.\n\nMes conseils : écoutez des chansons, regardez des films sous-titrés, et n'ayez pas peur de parler, même si vous faites des fautes. Enfin, trouvez un partenaire d'échange : c'est le meilleur moyen de progresser en s'amusant."
+  },
+  {
+   "prompt": "Tâche 3. Document 1 : « Il faut que chaque citoyen apprenne les gestes de premiers secours. » Document 2 : « Les premiers secours doivent rester l'affaire des professionnels. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Présenter correctement les deux points de vue",
+    "Donner une opinion personnelle argumentée",
+    "Structurer le texte avec une introduction, un développement et une conclusion",
+    "Utiliser des connecteurs logiques et un lexique varié"
+   ],
+   "model": "Les premiers secours : l'affaire de tous ?\n\nLes deux documents présentent deux visions opposées. Le premier estime que chaque citoyen devrait connaître les gestes de premiers secours, car en cas d'arrêt cardiaque, les premières minutes sont décisives. Le second considère que ces actes doivent être réservés aux professionnels, pour éviter les erreurs dangereuses.\n\nÀ mon avis, la première position est plus convaincante. Les secours professionnels mettent parfois plusieurs minutes à arriver, et un geste simple, comme un massage cardiaque, peut sauver une vie en attendant. Une formation courte et accessible suffit à acquérir les réflexes essentiels.\n\nBien sûr, il faut apprendre à reconnaître ses limites et à appeler les secours rapidement. Mais je pense que former le plus grand nombre de personnes est une façon efficace de protéger tout le monde."
+  }
+ ]
+}

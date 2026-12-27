@@ -27,8 +27,11 @@ NEED = {
     "dele": {"reading": 36, "listening": 30, "writing": 2},
     "siele": {"reading": 38, "listening": 38, "writing": 2},
     "delf": {"reading": 22, "listening": 20, "writing": 1},
+    "tcf": {"reading": 29, "listening": 29, "structure": 18, "writing": 3},
+    "celi": {"reading": 30, "listening": 20, "writing": 2},
+    "cils": {"reading": 30, "listening": 24, "structure": 20, "writing": 2},
 }
-LANG = {"ielts": "en", "toefl": "en", "goethe": "de", "testdaf": "de", "dele": "es", "siele": "es", "delf": "fr"}
+LANG = {"ielts": "en", "toefl": "en", "goethe": "de", "testdaf": "de", "dele": "es", "siele": "es", "delf": "fr", "tcf": "fr", "celi": "it", "cils": "it"}
 
 
 SKIP_SHUFFLE = {"tfng", "ynng", "matching_info", "numbers_dates"}
@@ -37,12 +40,20 @@ SKIP_SHUFFLE = {"tfng", "ynng", "matching_info", "numbers_dates"}
 def rebalance(groups):
     """Dogru cevap harflerini dengeler (a,b,c,d dongusu); secenek metinleri bagimsiz oldugu icin guvenli."""
     k = 0
+    k3 = 0
     for g in groups:
         for q in g["qs"]:
-            if q["t"] in SKIP_SHUFFLE or len(q["o"]) != 4:
+            if q["t"] in SKIP_SHUFFLE:
                 continue
-            tgt = k % 4
-            k += 1
+            n = len(q["o"])
+            if n == 4:
+                tgt = k % 4
+                k += 1
+            elif n == 3:
+                tgt = k3 % 3
+                k3 += 1
+            else:
+                continue
             cur = "abcd".index(q["c"])
             q["o"][cur], q["o"][tgt] = q["o"][tgt], q["o"][cur]
             q["c"] = "abcd"[tgt]

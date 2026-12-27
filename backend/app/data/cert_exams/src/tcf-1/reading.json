@@ -1,0 +1,394 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Boulangerie Martin. Ouvert du mardi au samedi, de 7 h à 19 h. Fermé le dimanche et le lundi. »\nDocument 2 — Message : « Salut Léa ! Je suis en retard, j'arrive à 19 h 30 au restaurant. Commande-moi une salade, s'il te plaît. Paul »\nDocument 3 — Panneau dans un parc : « Les chiens doivent être tenus en laisse. Merci de ne pas marcher sur les pelouses. »\nDocument 4 — Annonce : « À louer : petit appartement de 30 m², deuxième étage, sans ascenseur, 450 euros par mois. Libre au 1er mars. »\nDocument 5 — Courriel : « Bonjour, votre colis est arrivé au bureau de poste. Vous pouvez le retirer avec une pièce d'identité avant le 15 mai. »",
+   "qs": [
+    {
+     "q": "Document 1 : Quand la boulangerie est-elle fermée ?",
+     "o": [
+      "Le samedi",
+      "Le dimanche et le lundi",
+      "Le mardi",
+      "Le soir"
+     ],
+     "c": "b",
+     "e": "La boulangerie ouvre du mardi au samedi, donc elle ferme le dimanche et le lundi.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 2 : Que demande Paul à Léa ?",
+     "o": [
+      "De l'attendre dehors",
+      "D'annuler la réservation",
+      "De commander une salade pour lui",
+      "De venir à 19 h 30"
+     ],
+     "c": "c",
+     "e": "Paul est en retard et demande à Léa de commander une salade pour lui.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 3 : Que doivent faire les propriétaires de chiens ?",
+     "o": [
+      "Tenir leur chien en laisse",
+      "Laisser le chien courir",
+      "Ne pas entrer dans le parc",
+      "Nettoyer les pelouses"
+     ],
+     "c": "a",
+     "e": "Le panneau demande de tenir les chiens en laisse.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 4 : Quelle information est donnée sur l'appartement ?",
+     "o": [
+      "Il a un ascenseur",
+      "Il est au deuxième étage sans ascenseur",
+      "Il coûte 30 euros",
+      "Il est déjà loué"
+     ],
+     "c": "b",
+     "e": "L'annonce précise : deuxième étage, sans ascenseur.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 5 : Que doit faire la personne ?",
+     "o": [
+      "Appeler la poste",
+      "Envoyer un colis",
+      "Retirer son colis avant le 15 mai avec une pièce d'identité",
+      "Payer un timbre"
+     ],
+     "c": "c",
+     "e": "Le courriel donne une date limite et une condition.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Annonce de la mairie : « Le marché du jeudi est déplacé place de l'Église pendant les travaux de la rue Victor-Hugo, jusqu'à fin juin. »\nDocument 7 — Courriel d'un collègue : « Je ne pourrai pas venir à la réunion de demain matin car j'ai un rendez-vous chez le médecin. Peux-tu m'envoyer le compte rendu ? »\nDocument 8 — Petite annonce : « Cours de guitare pour débutants à domicile. Premier cours gratuit. Tarif : 25 euros de l'heure. Contactez Samir au 06 12 34 56 78. »\nDocument 9 — Règlement de la bibliothèque : « Chaque adhérent peut emprunter six livres pour trois semaines. Le prêt peut être renouvelé une fois, sauf si le livre est réservé. »\nDocument 10 — Message de l'école : « En raison de la grève des transports, le car scolaire ne circulera pas lundi. Les parents sont invités à conduire leurs enfants à l'école. »",
+   "qs": [
+    {
+     "q": "Document 6 : Pourquoi le marché change-t-il de place ?",
+     "o": [
+      "À cause de travaux dans une rue",
+      "À cause d'un manque de vendeurs",
+      "À cause de la météo",
+      "À cause d'une fête"
+     ],
+     "c": "a",
+     "e": "Les travaux de la rue Victor-Hugo l'expliquent.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 7 : Pourquoi le collègue ne viendra-t-il pas ?",
+     "o": [
+      "Il est en vacances",
+      "Il a un rendez-vous médical",
+      "Il est malade depuis hier",
+      "Il change de travail"
+     ],
+     "c": "b",
+     "e": "Il va chez le médecin demain matin.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 8 : Qu'est-ce qui est gratuit ?",
+     "o": [
+      "Tous les cours",
+      "Le matériel",
+      "Le premier cours",
+      "Le renouvellement"
+     ],
+     "c": "c",
+     "e": "Le premier cours de guitare est offert.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 9 : Quand le prêt ne peut-il pas être renouvelé ?",
+     "o": [
+      "Quand le livre est réservé",
+      "Quand le livre est neuf",
+      "Quand le livre est rendu",
+      "Quand l'adhérent habite loin"
+     ],
+     "c": "a",
+     "e": "Le règlement donne cette exception au renouvellement.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 10 : Que demande l'école aux parents lundi ?",
+     "o": [
+      "De rester à la maison",
+      "D'accompagner leurs enfants à l'école",
+      "De prendre le car",
+      "De prévenir la mairie"
+     ],
+     "c": "b",
+     "e": "Le car ne circule pas à cause de la grève.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Texte 1 : Le vélo en ville (B1)",
+   "passage": "Depuis quelques années, de nombreuses villes françaises encouragent l'usage du vélo. Elles créent des pistes cyclables, installent des parkings à vélos et proposent des aides pour l'achat de vélos électriques. À Strasbourg, par exemple, plus de 16 % des déplacements se font déjà à vélo.\nLes avantages sont nombreux : le vélo ne pollue pas, il est bon pour la santé et il permet souvent d'arriver plus vite qu'en voiture aux heures de pointe. Cependant, certains cyclistes se plaignent du manque de sécurité. Dans les rues étroites, ils doivent partager l'espace avec les voitures et les bus. Les vols de vélos sont aussi un problème fréquent.\nPour y répondre, plusieurs municipalités ont créé des garages sécurisés près des gares et lancent des campagnes de sensibilisation. Elles rappellent aux automobilistes de laisser un mètre de distance quand ils dépassent un cycliste.",
+   "qs": [
+    {
+     "q": "Quel est le sujet principal du texte ?",
+     "o": [
+      "La pollution des villes",
+      "Le développement du vélo en ville",
+      "Les accidents de voiture",
+      "Les transports en commun"
+     ],
+     "c": "b",
+     "e": "Le texte présente les mesures pour le vélo et leurs limites.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quelle proportion des déplacements se fait à vélo à Strasbourg ?",
+     "o": [
+      "Plus de 16 %",
+      "Moins de 5 %",
+      "La moitié",
+      "Tous"
+     ],
+     "c": "a",
+     "e": "Le texte donne ce chiffre comme exemple.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "De quoi se plaignent certains cyclistes ?",
+     "o": [
+      "Du prix des vélos",
+      "De la météo",
+      "Du manque de sécurité",
+      "Du manque de pistes"
+     ],
+     "c": "c",
+     "e": "Ils partagent l'espace avec les voitures et les bus.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que font certaines municipalités contre les vols ?",
+     "o": [
+      "Elles interdisent les vélos",
+      "Elles créent des garages sécurisés près des gares",
+      "Elles vendent des antivols",
+      "Elles ferment les rues"
+     ],
+     "c": "b",
+     "e": "Les garages sécurisés répondent au problème des vols.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle distance les automobilistes doivent-ils laisser en dépassant un cycliste ?",
+     "o": [
+      "Un mètre",
+      "Dix mètres",
+      "Cinq mètres",
+      "Aucune"
+     ],
+     "c": "a",
+     "e": "Les campagnes le rappellent aux automobilistes.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Texte 2 : Les travailleurs de nuit (B2)",
+   "passage": "Plus de trois millions de Français travaillent régulièrement la nuit : infirmiers, chauffeurs, boulangers, agents de sécurité. Or, de nombreuses études montrent que ce rythme n'est pas sans conséquences. Le décalage entre l'horloge biologique et l'activité provoque une fatigue chronique et augmente le risque de troubles du sommeil, de maladies cardiovasculaires et de dépression.\nPour limiter ces effets, la loi encadre strictement le travail de nuit : il doit rester exceptionnel et être justifié par la nature de l'activité. Les salariés bénéficient d'une surveillance médicale renforcée, de repos compensateurs et, souvent, d'une majoration de salaire. Mais cette compensation financière est parfois critiquée, car elle peut inciter les travailleurs à accepter ce rythme malgré les risques.\nCertaines entreprises testent des solutions, comme des rotations plus courtes ou des pauses de sieste pendant la nuit. Les résultats sont encourageants, bien que les syndicats jugent ces mesures encore insuffisantes. Pour eux, la vraie priorité serait de réduire le nombre de postes de nuit qui ne sont pas indispensables.",
+   "qs": [
+    {
+     "q": "Quel est le thème du texte ?",
+     "o": [
+      "Les salaires en France",
+      "Les métiers d'avenir",
+      "Les conséquences du travail de nuit et son encadrement",
+      "Les syndicats"
+     ],
+     "c": "c",
+     "e": "Le texte parle des risques et des mesures de protection.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quel effet le décalage avec l'horloge biologique provoque-t-il ?",
+     "o": [
+      "Une fatigue chronique et des risques pour la santé",
+      "Une meilleure concentration",
+      "Plus de motivation",
+      "Aucun effet"
+     ],
+     "c": "a",
+     "e": "Les études montrent des conséquences graves.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que dit la loi sur le travail de nuit ?",
+     "o": [
+      "Il est libre",
+      "Il doit rester exceptionnel et justifié",
+      "Il est interdit",
+      "Il est obligatoire"
+     ],
+     "c": "b",
+     "e": "La loi l'encadre strictement.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi la majoration de salaire est-elle critiquée ?",
+     "o": [
+      "Elle est trop faible",
+      "Elle est illégale",
+      "Elle peut inciter les travailleurs à accepter malgré les risques",
+      "Elle est impopulaire"
+     ],
+     "c": "c",
+     "e": "Le texte souligne l'effet pervers de la compensation.",
+     "t": "inference"
+    },
+    {
+     "q": "Quelle est la priorité des syndicats ?",
+     "o": [
+      "Réduire le nombre de postes de nuit non indispensables",
+      "Augmenter les salaires de nuit",
+      "Supprimer les pauses",
+      "Allonger les rotations"
+     ],
+     "c": "a",
+     "e": "Ils jugent les mesures insuffisantes.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Texte 3 : L'architecture et le climat (B2–C1)",
+   "passage": "Face au réchauffement climatique, les architectes redécouvrent des savoir-faire anciens. Les maisons traditionnelles du sud de la France, avec leurs murs épais, leurs petites fenêtres et leurs volets, restaient fraîches l'été sans aucune climatisation. Aujourd'hui, plutôt que de multiplier les équipements énergivores, de nombreux concepteurs s'en inspirent.\nCette approche, dite « bioclimatique », consiste à tirer parti de l'environnement : orienter le bâtiment pour capter la lumière en hiver et se protéger du soleil en été, utiliser des matériaux comme le bois ou la terre crue, qui régulent naturellement l'humidité, et favoriser la ventilation naturelle. Elle ne s'oppose pas à la technologie mais en limite le recours.\nLes obstacles sont toutefois réels. La construction bioclimatique demande une étude précise du terrain et exige parfois un budget initial plus élevé, même si les économies d'énergie compensent le surcoût à long terme. Elle se heurte aussi à des normes parfois conçues pour des techniques conventionnelles, ce qui complique les autorisations. Enfin, les habitants doivent apprendre à utiliser leur logement, par exemple en ouvrant les fenêtres au bon moment, ce qui suppose un changement d'habitudes.",
+   "qs": [
+    {
+     "q": "De quoi parle principalement le texte ?",
+     "o": [
+      "De la construction de gratte-ciel",
+      "De l'architecture inspirée du climat et des savoir-faire anciens",
+      "Des prix de l'immobilier",
+      "De la climatisation"
+     ],
+     "c": "b",
+     "e": "L'approche bioclimatique est le fil conducteur.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Pourquoi les maisons traditionnelles du sud restaient-elles fraîches ?",
+     "o": [
+      "Grâce à leurs murs épais et leurs petites fenêtres",
+      "Grâce à la climatisation",
+      "Grâce à leur grande taille",
+      "Grâce à leur toit rouge"
+     ],
+     "c": "a",
+     "e": "Le texte cite murs, fenêtres et volets.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que permettent le bois et la terre crue ?",
+     "o": [
+      "De construire plus vite",
+      "D'isoler du bruit",
+      "De réguler naturellement l'humidité",
+      "De réduire le prix"
+     ],
+     "c": "c",
+     "e": "Ce sont des matériaux naturels aux propriétés utiles.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle relation l'approche bioclimatique a-t-elle avec la technologie ?",
+     "o": [
+      "Elle la rejette complètement",
+      "Elle en limite le recours sans s'y opposer",
+      "Elle l'impose",
+      "Elle l'ignore"
+     ],
+     "c": "b",
+     "e": "Le texte dit qu'elle ne s'oppose pas à la technologie.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel changement demande-t-elle aux habitants ?",
+     "o": [
+      "Apprendre à utiliser leur logement, par exemple ouvrir les fenêtres au bon moment",
+      "Quitter la ville",
+      "Payer plus d'impôts",
+      "Acheter des meubles"
+     ],
+     "c": "a",
+     "e": "Les habitudes doivent évoluer.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r6",
+   "title": "Texte 4 : Éloge de la lenteur (C1–C2)",
+   "passage": "À l'heure où tout s'accélère, la lenteur apparaît comme une forme de résistance. Elle ne se confond pas avec la paresse : elle suppose, au contraire, un choix délibéré de prendre le temps nécessaire pour chaque chose. Les partisans du mouvement « slow » défendent ainsi une alimentation moins industrielle, des déplacements moins pressés et un travail moins fragmenté par les notifications.\nLes critiques objectent que cette philosophie relève d'un certain privilège : seuls ceux qui maîtrisent leur emploi du temps peuvent s'offrir le luxe de ralentir. Pour une caissière ou un livreur soumis à des cadences, la lenteur n'a rien d'une option. L'argument est sérieux, et les défenseurs de la lenteur eux-mêmes admettent qu'une transformation individuelle ne suffit pas : il faudrait repenser l'organisation collective du travail.\nReste que la lenteur ne s'oppose pas à l'efficacité. Plusieurs études suggèrent qu'un rythme moins frénétique améliore la qualité du travail et réduit les erreurs. Il ne s'agit donc pas de tout ralentir, mais de choisir ce qui mérite du temps.",
+   "qs": [
+    {
+     "q": "Quelle est la thèse défendue par les partisans du mouvement « slow » ?",
+     "o": [
+      "Il faut cesser de travailler",
+      "Il faut supprimer la technologie",
+      "Il faut choisir de prendre le temps nécessaire",
+      "Il faut aller plus vite"
+     ],
+     "c": "c",
+     "e": "La lenteur est présentée comme un choix délibéré.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quelle critique est adressée au mouvement ?",
+     "o": [
+      "Il relève d'un privilège pour ceux qui maîtrisent leur emploi du temps",
+      "Il est trop rapide",
+      "Il est illégal",
+      "Il est trop cher"
+     ],
+     "c": "a",
+     "e": "Les critiques parlent d'un luxe de ralentir.",
+     "t": "inference"
+    },
+    {
+     "q": "Que montre l'exemple de la caissière ou du livreur ?",
+     "o": [
+      "Ils aiment la lenteur",
+      "La lenteur n'est pas une option pour tous",
+      "Ils travaillent peu",
+      "Ils sont plus efficaces"
+     ],
+     "c": "b",
+     "e": "Ils sont soumis à des cadences.",
+     "t": "inference"
+    },
+    {
+     "q": "Que reconnaissent les défenseurs de la lenteur ?",
+     "o": [
+      "Que le mouvement est inutile",
+      "Que le travail est facile",
+      "Qu'une transformation individuelle ne suffit pas",
+      "Que les critiques ont tort"
+     ],
+     "c": "c",
+     "e": "Il faudrait repenser l'organisation collective du travail.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

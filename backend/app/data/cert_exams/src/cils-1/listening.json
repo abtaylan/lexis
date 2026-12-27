@@ -1,0 +1,313 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Prova 1 — Un'intervista a una guida alpina",
+   "passage": "Intervistatore: Buongiorno Elena, lei fa la guida alpina da vent'anni. Che cosa l'ha spinta a scegliere questo lavoro? Elena: Sono cresciuta in un paese di montagna e mio padre mi portava sempre in escursione. A diciotto anni ho capito che volevo trasformare la passione in una professione. Intervistatore: Come si diventa guida alpina? Elena: Bisogna superare una selezione tecnica molto severa e poi frequentare un corso che dura tre anni, con esami di roccia, ghiaccio e sci. Intervistatore: Qual è la parte più difficile? Elena: Non è la fatica fisica, ma la responsabilità. Quando accompagni un gruppo, devi decidere se salire o tornare indietro in base al meteo, anche se i clienti sono delusi. Intervistatore: Ha mai avuto paura? Elena: Certo, una volta una tempesta improvvisa ci ha costretti a una notte in un rifugio di emergenza. Ma proprio in quei momenti si capisce quanto la preparazione sia importante.",
+   "qs": [
+    {
+     "q": "Perché Elena ha scelto questo lavoro?",
+     "o": [
+      "Voleva trasformare una passione in professione",
+      "Per guadagnare molto",
+      "Per viaggiare",
+      "Per caso"
+     ],
+     "c": "a",
+     "e": "Il padre la portava in escursione da piccola.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto dura il corso per diventare guida?",
+     "o": [
+      "Tre anni",
+      "Sei mesi",
+      "Un anno",
+      "Dieci anni"
+     ],
+     "c": "a",
+     "e": "Prima c'è una selezione tecnica severa.",
+     "t": "detail"
+    },
+    {
+     "q": "In quali discipline ci sono esami?",
+     "o": [
+      "Roccia, ghiaccio e sci",
+      "Nuoto e corsa",
+      "Vela e canoa",
+      "Ciclismo e tennis"
+     ],
+     "c": "a",
+     "e": "Sono le prove tecniche del corso di guida.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è la parte più difficile secondo Elena?",
+     "o": [
+      "La responsabilità",
+      "La fatica fisica",
+      "Il freddo",
+      "Lo studio"
+     ],
+     "c": "a",
+     "e": "Deve decidere se salire o tornare indietro.",
+     "t": "detail"
+    },
+    {
+     "q": "Da che cosa dipende la decisione di salire?",
+     "o": [
+      "Dal meteo",
+      "Dal prezzo",
+      "Dall'orario",
+      "Dall'età dei clienti"
+     ],
+     "c": "a",
+     "e": "Anche se i clienti sono delusi, la sicurezza viene prima.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa pensa Elena dei clienti delusi?",
+     "o": [
+      "Bisogna pensare alla sicurezza prima",
+      "Hanno sempre ragione",
+      "Vanno rimborsati",
+      "Sono pochi"
+     ],
+     "c": "a",
+     "e": "Il meteo guida le sue scelte.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa è successo una volta?",
+     "o": [
+      "Una tempesta li ha costretti a una notte in rifugio",
+      "Si sono persi",
+      "Hanno perso l'attrezzatura",
+      "Un cliente si è fatto male"
+     ],
+     "c": "a",
+     "e": "Elena racconta un'esperienza di paura.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa ha capito Elena in quei momenti?",
+     "o": [
+      "Quanto è importante la preparazione",
+      "Che il lavoro è pericoloso",
+      "Che deve cambiare lavoro",
+      "Che serve più denaro"
+     ],
+     "c": "a",
+     "e": "Lo dice nell'ultima frase.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Prova 2 — Un annuncio alla radio",
+   "passage": "Speaker: Ascoltatori, vi ricordiamo che sabato prossimo si terrà la quindicesima edizione della Giornata del Verde Pulito. Il ritrovo è alle nove in piazza Garibaldi, dove i volontari riceveranno guanti e sacchi. Il programma prevede la pulizia del parco comunale e delle rive del fiume fino al vecchio ponte. Alle undici ci sarà una pausa con bevande e frutta offerte dal comune, e alle dodici i bambini delle scuole elementari pianteranno venti nuovi alberi. Per partecipare non serve iscriversi, basta presentarsi con scarpe comode e abiti adatti. In caso di pioggia l'iniziativa sarà rinviata alla domenica successiva. Alla fine della mattinata, tutti i partecipanti riceveranno una borsa di tela, realizzata con materiali riciclati. Per informazioni potete scrivere al comune oppure telefonare allo 055 123456.",
+   "qs": [
+    {
+     "q": "Che evento viene annunciato?",
+     "o": [
+      "La Giornata del Verde Pulito",
+      "Un concerto",
+      "Una fiera",
+      "Una maratona"
+     ],
+     "c": "a",
+     "e": "È la quindicesima edizione.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove è il ritrovo?",
+     "o": [
+      "In piazza Garibaldi",
+      "Al parco",
+      "Al ponte",
+      "In comune"
+     ],
+     "c": "a",
+     "e": "Il ritrovo dei volontari è fissato alle nove in piazza Garibaldi.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa riceveranno i volontari?",
+     "o": [
+      "Guanti e sacchi",
+      "Magliette",
+      "Pale",
+      "Cappelli"
+     ],
+     "c": "a",
+     "e": "Il materiale viene dato alla partenza.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa si pulirà?",
+     "o": [
+      "Il parco comunale e le rive del fiume",
+      "Le strade del centro",
+      "Le scuole",
+      "Il lago"
+     ],
+     "c": "a",
+     "e": "La pulizia arriva fino al vecchio ponte.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa faranno i bambini alle dodici?",
+     "o": [
+      "Pianteranno venti alberi",
+      "Giocheranno",
+      "Puliranno il fiume",
+      "Canteranno"
+     ],
+     "c": "a",
+     "e": "Sono i bambini delle scuole elementari.",
+     "t": "detail"
+    },
+    {
+     "q": "Serve iscriversi?",
+     "o": [
+      "No, basta presentarsi",
+      "Sì, in comune",
+      "Sì, sul sito",
+      "Sì, per telefono"
+     ],
+     "c": "a",
+     "e": "Bastano scarpe comode e abiti adatti.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa succede se piove?",
+     "o": [
+      "L'iniziativa è rinviata alla domenica successiva",
+      "Si annulla",
+      "Si fa lo stesso",
+      "Si anticipa"
+     ],
+     "c": "a",
+     "e": "Lo speaker lo annuncia nella parte finale.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa riceveranno alla fine i partecipanti?",
+     "o": [
+      "Una borsa di tela riciclata",
+      "Un attestato",
+      "Un albero",
+      "Un libro"
+     ],
+     "c": "a",
+     "e": "La borsa è fatta con materiali riciclati.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Prova 3 — Una conversazione fra due amici",
+   "passage": "Anna: Allora, Davide, hai deciso di cambiare lavoro? Davide: Sì, ho dato le dimissioni la settimana scorsa. Dopo otto anni in banca avevo bisogno di qualcosa di diverso. Anna: Ma cosa farai? Davide: Aprirò una piccola libreria nel quartiere dove abito. Non guadagnerò come adesso, ma sarò il capo di me stesso e avrò più tempo per la famiglia. Anna: E i soldi per cominciare? Davide: Ho un po' di risparmi e una parte del capitale mi arriva da un finanziamento della regione per i giovani imprenditori. Anna: Ma non hai paura? Davide: Tantissima! Però ho fatto un corso di gestione d'impresa e ho già parlato con alcuni editori. Mia moglie mi sostiene, e questo è fondamentale. Anna: Io ti ammiro. Se hai bisogno di una mano per organizzare l'inaugurazione, conta su di me. Davide: Grazie, Anna, ci conto davvero!",
+   "qs": [
+    {
+     "q": "Da quanto tempo lavorava in banca Davide?",
+     "o": [
+      "Da otto anni",
+      "Da tre anni",
+      "Da vent'anni",
+      "Da un anno"
+     ],
+     "c": "a",
+     "e": "Ha dato le dimissioni la settimana scorsa.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa aprirà?",
+     "o": [
+      "Una libreria",
+      "Un bar",
+      "Un negozio di abiti",
+      "Un ristorante"
+     ],
+     "c": "a",
+     "e": "Sarà nel quartiere dove abita.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché ha scelto di cambiare?",
+     "o": [
+      "Aveva bisogno di qualcosa di diverso",
+      "Era stato licenziato",
+      "Guadagnava poco",
+      "Si è trasferito"
+     ],
+     "c": "a",
+     "e": "Lo dice dopo otto anni in banca.",
+     "t": "detail"
+    },
+    {
+     "q": "Quale vantaggio si aspetta?",
+     "o": [
+      "Più tempo per la famiglia",
+      "Più denaro",
+      "Meno lavoro",
+      "Più vacanze"
+     ],
+     "c": "a",
+     "e": "Sarà il capo di se stesso.",
+     "t": "detail"
+    },
+    {
+     "q": "Da dove arriva parte del capitale?",
+     "o": [
+      "Da un finanziamento della regione",
+      "Da un prestito della banca",
+      "Da un'eredità",
+      "Da un amico"
+     ],
+     "c": "a",
+     "e": "Il finanziamento è per i giovani imprenditori.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa ha fatto per prepararsi?",
+     "o": [
+      "Un corso di gestione d'impresa",
+      "Un viaggio",
+      "Un tirocinio",
+      "Un esame"
+     ],
+     "c": "a",
+     "e": "Ha anche parlato con alcuni editori.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è l'atteggiamento della moglie di Davide?",
+     "o": [
+      "Lo sostiene",
+      "È contraria",
+      "È indifferente",
+      "È preoccupata"
+     ],
+     "c": "a",
+     "e": "Davide dice che il suo sostegno è fondamentale.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa offre Anna?",
+     "o": [
+      "Aiuto per organizzare l'inaugurazione",
+      "Un prestito",
+      "Un lavoro",
+      "Un consiglio legale"
+     ],
+     "c": "a",
+     "e": "Davide accetta volentieri la proposta.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tâche 1. Vous avez perdu votre sac dans un train. Vous écrivez un message au service des objets trouvés pour décrire votre sac et expliquer comment vous récupérer. (60 mots minimum)",
+   "data": null,
+   "min_words": 60,
+   "minutes": 15,
+   "rubric": [
+    "Respecter la consigne et le registre formel",
+    "Décrire le sac et préciser le contexte (train, date)",
+    "Demander comment le récupérer",
+    "Écrire des phrases simples et correctes"
+   ],
+   "model": "Madame, Monsieur,\n\nJ'ai perdu mon sac hier dans le train de Lyon à Paris, qui est arrivé à quatorze heures. C'est un sac noir en cuir, de taille moyenne, avec une petite poche sur le côté. Il contient mon ordinateur et des papiers personnels.\n\nPourriez-vous me dire si quelqu'un l'a retrouvé et comment je peux le récupérer ? Je peux passer à la gare demain matin.\n\nJe vous remercie de votre aide.\n\nCordialement,\nJulie Moreau"
+  },
+  {
+   "prompt": "Tâche 2. Vous écrivez un message sur un forum pour raconter un voyage récent et donner des conseils aux futurs voyageurs. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 20,
+   "rubric": [
+    "Respecter la consigne (message de forum)",
+    "Raconter le voyage avec des détails",
+    "Donner des conseils utiles",
+    "Utiliser des connecteurs et un vocabulaire varié"
+   ],
+   "model": "Mon séjour en Bretagne\n\nJe reviens d'une semaine en Bretagne et je voulais partager mon expérience. Nous avons loué une petite maison près de la mer, à Perros-Guirec. Chaque jour, nous nous promenions sur le sentier des douaniers, qui offre des paysages magnifiques, et nous goûtions les crêpes dans les villages voisins.\n\nVoici mes conseils. D'abord, réservez votre logement longtemps à l'avance, car l'été, tout est complet. Ensuite, prenez des vêtements chauds et un imperméable : le temps change très vite. Enfin, essayez de louer une voiture, car les transports en commun sont rares dans les petits villages.\n\nLe point négatif : certaines plages sont très fréquentées en août. Si vous préférez le calme, allez-y plutôt en juin ou en septembre. Dans l'ensemble, c'était un séjour parfait et je compte y retourner !"
+  },
+  {
+   "prompt": "Tâche 3. Document 1 : « Il faut interdire les voitures dans les centres-villes. » Document 2 : « Interdire les voitures nuirait au commerce et aux personnes à mobilité réduite. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Présenter correctement les deux points de vue",
+    "Donner une opinion personnelle argumentée",
+    "Structurer le texte avec une introduction, un développement et une conclusion",
+    "Utiliser des connecteurs logiques et un lexique varié"
+   ],
+   "model": "Voitures en centre-ville : pour ou contre ?\n\nLes deux documents expriment des avis opposés. Le premier demande l'interdiction totale des voitures dans les centres-villes, en pensant sans doute à la pollution et au bruit. Le second répond qu'une telle mesure nuirait aux commerces, dont les clients viennent parfois en voiture, et aux personnes qui ont du mal à marcher.\n\nJe pense que ni l'interdiction totale ni la liberté complète ne sont de bonnes solutions. Il vaut mieux limiter la circulation, par exemple en réservant certaines rues aux piétons le week-end et en permettant l'accès aux personnes handicapées et aux livraisons.\n\nEn parallèle, il faudrait développer les transports en commun et les parkings en périphérie, afin que chacun puisse venir en ville facilement sans polluer. Ainsi, on protégerait à la fois l'environnement et l'activité commerciale."
+  }
+ ]
+}

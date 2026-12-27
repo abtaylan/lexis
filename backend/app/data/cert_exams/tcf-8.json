@@ -1,0 +1,2276 @@
+{
+ "exam_type": "tcf",
+ "lang": "fr",
+ "field": null,
+ "mock_no": 8,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Spectacle de magie pour enfants, samedi à 15 h, à la salle des fêtes. Entrée : 5 euros. »\nDocument 2 — Message : « Julie, la réunion est annulée. On se voit demain à 9 h. Thomas »\nDocument 3 — Panneau : « Attention ! Sol mouillé. »\nDocument 4 — Annonce : « Cherche colocataire pour grand appartement lumineux près du métro. Loyer : 400 euros par mois. »\nDocument 5 — Courriel : « Votre commande n° 4521 est arrivée au point relais. Vous avez sept jours pour la retirer. »",
+   "question_text": "Document 1 : Combien coûte l'entrée au spectacle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cinq euros"
+    },
+    {
+     "id": "b",
+     "text": "Quinze euros"
+    },
+    {
+     "id": "c",
+     "text": "Gratuit"
+    },
+    {
+     "id": "d",
+     "text": "Cinquante euros"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le spectacle est destiné aux enfants.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Spectacle de magie pour enfants, samedi à 15 h, à la salle des fêtes. Entrée : 5 euros. »\nDocument 2 — Message : « Julie, la réunion est annulée. On se voit demain à 9 h. Thomas »\nDocument 3 — Panneau : « Attention ! Sol mouillé. »\nDocument 4 — Annonce : « Cherche colocataire pour grand appartement lumineux près du métro. Loyer : 400 euros par mois. »\nDocument 5 — Courriel : « Votre commande n° 4521 est arrivée au point relais. Vous avez sept jours pour la retirer. »",
+   "question_text": "Document 2 : Que se passe-t-il demain ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La réunion a lieu"
+    },
+    {
+     "id": "b",
+     "text": "Thomas et Julie se voient à neuf heures"
+    },
+    {
+     "id": "c",
+     "text": "Thomas part en voyage"
+    },
+    {
+     "id": "d",
+     "text": "Julie est absente"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La réunion prévue est annulée.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Spectacle de magie pour enfants, samedi à 15 h, à la salle des fêtes. Entrée : 5 euros. »\nDocument 2 — Message : « Julie, la réunion est annulée. On se voit demain à 9 h. Thomas »\nDocument 3 — Panneau : « Attention ! Sol mouillé. »\nDocument 4 — Annonce : « Cherche colocataire pour grand appartement lumineux près du métro. Loyer : 400 euros par mois. »\nDocument 5 — Courriel : « Votre commande n° 4521 est arrivée au point relais. Vous avez sept jours pour la retirer. »",
+   "question_text": "Document 3 : Que signale le panneau ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le sol est en travaux"
+    },
+    {
+     "id": "b",
+     "text": "La sortie est fermée"
+    },
+    {
+     "id": "c",
+     "text": "Le sol est mouillé"
+    },
+    {
+     "id": "d",
+     "text": "L'ascenseur est en panne"
+    }
+   ],
+   "correct": "c",
+   "explanation": "C'est un avertissement de sécurité.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Spectacle de magie pour enfants, samedi à 15 h, à la salle des fêtes. Entrée : 5 euros. »\nDocument 2 — Message : « Julie, la réunion est annulée. On se voit demain à 9 h. Thomas »\nDocument 3 — Panneau : « Attention ! Sol mouillé. »\nDocument 4 — Annonce : « Cherche colocataire pour grand appartement lumineux près du métro. Loyer : 400 euros par mois. »\nDocument 5 — Courriel : « Votre commande n° 4521 est arrivée au point relais. Vous avez sept jours pour la retirer. »",
+   "question_text": "Document 4 : Quel est le loyer demandé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cent euros par mois"
+    },
+    {
+     "id": "b",
+     "text": "Quarante euros par mois"
+    },
+    {
+     "id": "c",
+     "text": "Mille euros par mois"
+    },
+    {
+     "id": "d",
+     "text": "Quatre cents euros par mois"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'appartement est proche du métro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Spectacle de magie pour enfants, samedi à 15 h, à la salle des fêtes. Entrée : 5 euros. »\nDocument 2 — Message : « Julie, la réunion est annulée. On se voit demain à 9 h. Thomas »\nDocument 3 — Panneau : « Attention ! Sol mouillé. »\nDocument 4 — Annonce : « Cherche colocataire pour grand appartement lumineux près du métro. Loyer : 400 euros par mois. »\nDocument 5 — Courriel : « Votre commande n° 4521 est arrivée au point relais. Vous avez sept jours pour la retirer. »",
+   "question_text": "Document 5 : Combien de temps a-t-on pour retirer la commande ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sept jours"
+    },
+    {
+     "id": "b",
+     "text": "Trois jours"
+    },
+    {
+     "id": "c",
+     "text": "Un mois"
+    },
+    {
+     "id": "d",
+     "text": "Un jour"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le colis est au point relais.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Bonjour, je suis votre voisin du troisième. Pourriez-vous baisser un peu la musique après vingt-deux heures ? Merci de votre compréhension. »\nDocument 7 — Annonce de la mairie : « À partir du 1er septembre, le stationnement sera payant dans le centre-ville de 9 h à 18 h, sauf le dimanche. »\nDocument 8 — Courriel de l'entreprise : « Chers collègues, la cafétéria sera fermée du 5 au 9 août pour des travaux. Un service de sandwichs sera proposé dans le hall. »\nDocument 9 — Notice : « Pour obtenir un meilleur résultat, agiter le flacon avant utilisation. Ne pas avaler. Tenir hors de portée des enfants. »\nDocument 10 — Offre d'emploi : « Association cherche animateur pour accompagner des enfants pendant les vacances d'été. Expérience souhaitée. Contrat de deux mois. »",
+   "question_text": "Document 6 : Que demande le voisin ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De fermer la porte"
+    },
+    {
+     "id": "b",
+     "text": "De baisser la musique après vingt-deux heures"
+    },
+    {
+     "id": "c",
+     "text": "De déménager"
+    },
+    {
+     "id": "d",
+     "text": "D'arrêter de cuisiner"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il demande de la compréhension.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Bonjour, je suis votre voisin du troisième. Pourriez-vous baisser un peu la musique après vingt-deux heures ? Merci de votre compréhension. »\nDocument 7 — Annonce de la mairie : « À partir du 1er septembre, le stationnement sera payant dans le centre-ville de 9 h à 18 h, sauf le dimanche. »\nDocument 8 — Courriel de l'entreprise : « Chers collègues, la cafétéria sera fermée du 5 au 9 août pour des travaux. Un service de sandwichs sera proposé dans le hall. »\nDocument 9 — Notice : « Pour obtenir un meilleur résultat, agiter le flacon avant utilisation. Ne pas avaler. Tenir hors de portée des enfants. »\nDocument 10 — Offre d'emploi : « Association cherche animateur pour accompagner des enfants pendant les vacances d'été. Expérience souhaitée. Contrat de deux mois. »",
+   "question_text": "Document 7 : Quand le stationnement est-il payant ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le dimanche seulement"
+    },
+    {
+     "id": "b",
+     "text": "La nuit"
+    },
+    {
+     "id": "c",
+     "text": "De neuf heures à dix-huit heures, sauf le dimanche"
+    },
+    {
+     "id": "d",
+     "text": "Toute la journée"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La règle commence le premier septembre.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Bonjour, je suis votre voisin du troisième. Pourriez-vous baisser un peu la musique après vingt-deux heures ? Merci de votre compréhension. »\nDocument 7 — Annonce de la mairie : « À partir du 1er septembre, le stationnement sera payant dans le centre-ville de 9 h à 18 h, sauf le dimanche. »\nDocument 8 — Courriel de l'entreprise : « Chers collègues, la cafétéria sera fermée du 5 au 9 août pour des travaux. Un service de sandwichs sera proposé dans le hall. »\nDocument 9 — Notice : « Pour obtenir un meilleur résultat, agiter le flacon avant utilisation. Ne pas avaler. Tenir hors de portée des enfants. »\nDocument 10 — Offre d'emploi : « Association cherche animateur pour accompagner des enfants pendant les vacances d'été. Expérience souhaitée. Contrat de deux mois. »",
+   "question_text": "Document 8 : Que propose l'entreprise pendant la fermeture de la cafétéria ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rien"
+    },
+    {
+     "id": "b",
+     "text": "Des plats chauds"
+    },
+    {
+     "id": "c",
+     "text": "Des tickets"
+    },
+    {
+     "id": "d",
+     "text": "Un service de sandwichs dans le hall"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La fermeture dure du cinq au neuf août.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Bonjour, je suis votre voisin du troisième. Pourriez-vous baisser un peu la musique après vingt-deux heures ? Merci de votre compréhension. »\nDocument 7 — Annonce de la mairie : « À partir du 1er septembre, le stationnement sera payant dans le centre-ville de 9 h à 18 h, sauf le dimanche. »\nDocument 8 — Courriel de l'entreprise : « Chers collègues, la cafétéria sera fermée du 5 au 9 août pour des travaux. Un service de sandwichs sera proposé dans le hall. »\nDocument 9 — Notice : « Pour obtenir un meilleur résultat, agiter le flacon avant utilisation. Ne pas avaler. Tenir hors de portée des enfants. »\nDocument 10 — Offre d'emploi : « Association cherche animateur pour accompagner des enfants pendant les vacances d'été. Expérience souhaitée. Contrat de deux mois. »",
+   "question_text": "Document 9 : Que faut-il faire avant d'utiliser le produit ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Agiter le flacon"
+    },
+    {
+     "id": "b",
+     "text": "Le chauffer"
+    },
+    {
+     "id": "c",
+     "text": "Le diluer"
+    },
+    {
+     "id": "d",
+     "text": "Le congeler"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le produit ne doit pas être avalé.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Bonjour, je suis votre voisin du troisième. Pourriez-vous baisser un peu la musique après vingt-deux heures ? Merci de votre compréhension. »\nDocument 7 — Annonce de la mairie : « À partir du 1er septembre, le stationnement sera payant dans le centre-ville de 9 h à 18 h, sauf le dimanche. »\nDocument 8 — Courriel de l'entreprise : « Chers collègues, la cafétéria sera fermée du 5 au 9 août pour des travaux. Un service de sandwichs sera proposé dans le hall. »\nDocument 9 — Notice : « Pour obtenir un meilleur résultat, agiter le flacon avant utilisation. Ne pas avaler. Tenir hors de portée des enfants. »\nDocument 10 — Offre d'emploi : « Association cherche animateur pour accompagner des enfants pendant les vacances d'été. Expérience souhaitée. Contrat de deux mois. »",
+   "question_text": "Document 10 : Quelle est la durée du contrat ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un an"
+    },
+    {
+     "id": "b",
+     "text": "Deux mois"
+    },
+    {
+     "id": "c",
+     "text": "Une semaine"
+    },
+    {
+     "id": "d",
+     "text": "Six mois"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'emploi concerne les vacances d'été.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les circuits courts (B1)",
+   "passage": "De plus en plus de consommateurs choisissent d'acheter leurs produits directement aux producteurs, sans passer par les supermarchés. C'est ce qu'on appelle les circuits courts. On peut acheter ses légumes sur un marché, dans une ferme, ou grâce à des paniers livrés chaque semaine.\nCes circuits présentent plusieurs avantages. Les produits sont plus frais et souvent de meilleure qualité. Les agriculteurs reçoivent une meilleure rémunération, car il y a moins d'intermédiaires. Enfin, le transport est réduit, ce qui limite la pollution. Cependant, les prix peuvent être un peu plus élevés et le choix est moins large qu'au supermarché.",
+   "question_text": "De quoi parle le texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des voyages"
+    },
+    {
+     "id": "b",
+     "text": "Des supermarchés"
+    },
+    {
+     "id": "c",
+     "text": "Des circuits courts d'achat de produits alimentaires"
+    },
+    {
+     "id": "d",
+     "text": "De la cuisine"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte compare achat direct et achat en grande surface.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les circuits courts (B1)",
+   "passage": "De plus en plus de consommateurs choisissent d'acheter leurs produits directement aux producteurs, sans passer par les supermarchés. C'est ce qu'on appelle les circuits courts. On peut acheter ses légumes sur un marché, dans une ferme, ou grâce à des paniers livrés chaque semaine.\nCes circuits présentent plusieurs avantages. Les produits sont plus frais et souvent de meilleure qualité. Les agriculteurs reçoivent une meilleure rémunération, car il y a moins d'intermédiaires. Enfin, le transport est réduit, ce qui limite la pollution. Cependant, les prix peuvent être un peu plus élevés et le choix est moins large qu'au supermarché.",
+   "question_text": "Où peut-on acheter en circuit court ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seulement au restaurant"
+    },
+    {
+     "id": "b",
+     "text": "Seulement en ligne"
+    },
+    {
+     "id": "c",
+     "text": "Seulement au supermarché"
+    },
+    {
+     "id": "d",
+     "text": "Sur un marché, à la ferme ou via des paniers livrés"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte donne trois exemples.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les circuits courts (B1)",
+   "passage": "De plus en plus de consommateurs choisissent d'acheter leurs produits directement aux producteurs, sans passer par les supermarchés. C'est ce qu'on appelle les circuits courts. On peut acheter ses légumes sur un marché, dans une ferme, ou grâce à des paniers livrés chaque semaine.\nCes circuits présentent plusieurs avantages. Les produits sont plus frais et souvent de meilleure qualité. Les agriculteurs reçoivent une meilleure rémunération, car il y a moins d'intermédiaires. Enfin, le transport est réduit, ce qui limite la pollution. Cependant, les prix peuvent être un peu plus élevés et le choix est moins large qu'au supermarché.",
+   "question_text": "Quel avantage pour les agriculteurs ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une meilleure rémunération"
+    },
+    {
+     "id": "b",
+     "text": "Moins de travail"
+    },
+    {
+     "id": "c",
+     "text": "Plus de vacances"
+    },
+    {
+     "id": "d",
+     "text": "Plus de machines"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il y a moins d'intermédiaires.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les circuits courts (B1)",
+   "passage": "De plus en plus de consommateurs choisissent d'acheter leurs produits directement aux producteurs, sans passer par les supermarchés. C'est ce qu'on appelle les circuits courts. On peut acheter ses légumes sur un marché, dans une ferme, ou grâce à des paniers livrés chaque semaine.\nCes circuits présentent plusieurs avantages. Les produits sont plus frais et souvent de meilleure qualité. Les agriculteurs reçoivent une meilleure rémunération, car il y a moins d'intermédiaires. Enfin, le transport est réduit, ce qui limite la pollution. Cependant, les prix peuvent être un peu plus élevés et le choix est moins large qu'au supermarché.",
+   "question_text": "Quel avantage pour l'environnement ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moins d'eau"
+    },
+    {
+     "id": "b",
+     "text": "Un transport réduit"
+    },
+    {
+     "id": "c",
+     "text": "Plus d'arbres"
+    },
+    {
+     "id": "d",
+     "text": "Moins de déchets"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Cela limite la pollution.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les circuits courts (B1)",
+   "passage": "De plus en plus de consommateurs choisissent d'acheter leurs produits directement aux producteurs, sans passer par les supermarchés. C'est ce qu'on appelle les circuits courts. On peut acheter ses légumes sur un marché, dans une ferme, ou grâce à des paniers livrés chaque semaine.\nCes circuits présentent plusieurs avantages. Les produits sont plus frais et souvent de meilleure qualité. Les agriculteurs reçoivent une meilleure rémunération, car il y a moins d'intermédiaires. Enfin, le transport est réduit, ce qui limite la pollution. Cependant, les prix peuvent être un peu plus élevés et le choix est moins large qu'au supermarché.",
+   "question_text": "Quel inconvénient est cité ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une mauvaise qualité"
+    },
+    {
+     "id": "b",
+     "text": "Des produits moins frais"
+    },
+    {
+     "id": "c",
+     "text": "Des prix un peu plus élevés et un choix moins large"
+    },
+    {
+     "id": "d",
+     "text": "Des horaires fixes"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte nuance les avantages.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le microcrédit (B2)",
+   "passage": "Le microcrédit désigne de très petits prêts accordés à des personnes qui n'ont pas accès aux banques traditionnelles, faute de garanties. Popularisé par l'économiste Muhammad Yunus dans les années 1970 au Bangladesh, il a permis à des millions de personnes, souvent des femmes, de créer une petite activité et de sortir de la pauvreté.\nLe principe est simple : un prêt de quelques dizaines ou centaines d'euros, remboursé en petites sommes, souvent à l'intérieur d'un groupe solidaire. Les taux de remboursement sont généralement très élevés, ce qui montre que les pauvres sont des emprunteurs fiables.\nMais le microcrédit n'est pas une solution miracle. Certaines institutions pratiquent des taux d'intérêt très élevés, et des emprunteurs se sont endettés au-delà de leurs capacités. Les spécialistes insistent donc sur l'importance d'accompagner les bénéficiaires, avec de la formation et un suivi, pour que le crédit soit un véritable outil d'émancipation et non une source de surendettement.",
+   "question_text": "Quel est le sujet du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le commerce international"
+    },
+    {
+     "id": "b",
+     "text": "La banque centrale"
+    },
+    {
+     "id": "c",
+     "text": "Les impôts"
+    },
+    {
+     "id": "d",
+     "text": "Le microcrédit, ses succès et ses limites"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte présente un bilan nuancé.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le microcrédit (B2)",
+   "passage": "Le microcrédit désigne de très petits prêts accordés à des personnes qui n'ont pas accès aux banques traditionnelles, faute de garanties. Popularisé par l'économiste Muhammad Yunus dans les années 1970 au Bangladesh, il a permis à des millions de personnes, souvent des femmes, de créer une petite activité et de sortir de la pauvreté.\nLe principe est simple : un prêt de quelques dizaines ou centaines d'euros, remboursé en petites sommes, souvent à l'intérieur d'un groupe solidaire. Les taux de remboursement sont généralement très élevés, ce qui montre que les pauvres sont des emprunteurs fiables.\nMais le microcrédit n'est pas une solution miracle. Certaines institutions pratiquent des taux d'intérêt très élevés, et des emprunteurs se sont endettés au-delà de leurs capacités. Les spécialistes insistent donc sur l'importance d'accompagner les bénéficiaires, avec de la formation et un suivi, pour que le crédit soit un véritable outil d'émancipation et non une source de surendettement.",
+   "question_text": "À qui s'adresse le microcrédit ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aux personnes sans accès aux banques traditionnelles"
+    },
+    {
+     "id": "b",
+     "text": "Aux grandes entreprises"
+    },
+    {
+     "id": "c",
+     "text": "Aux États"
+    },
+    {
+     "id": "d",
+     "text": "Aux banques"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elles n'ont pas de garanties.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le microcrédit (B2)",
+   "passage": "Le microcrédit désigne de très petits prêts accordés à des personnes qui n'ont pas accès aux banques traditionnelles, faute de garanties. Popularisé par l'économiste Muhammad Yunus dans les années 1970 au Bangladesh, il a permis à des millions de personnes, souvent des femmes, de créer une petite activité et de sortir de la pauvreté.\nLe principe est simple : un prêt de quelques dizaines ou centaines d'euros, remboursé en petites sommes, souvent à l'intérieur d'un groupe solidaire. Les taux de remboursement sont généralement très élevés, ce qui montre que les pauvres sont des emprunteurs fiables.\nMais le microcrédit n'est pas une solution miracle. Certaines institutions pratiquent des taux d'intérêt très élevés, et des emprunteurs se sont endettés au-delà de leurs capacités. Les spécialistes insistent donc sur l'importance d'accompagner les bénéficiaires, avec de la formation et un suivi, pour que le crédit soit un véritable outil d'émancipation et non une source de surendettement.",
+   "question_text": "Que montrent les taux de remboursement élevés ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que les prêts sont trop faibles"
+    },
+    {
+     "id": "b",
+     "text": "Que les pauvres sont des emprunteurs fiables"
+    },
+    {
+     "id": "c",
+     "text": "Que les banques sont riches"
+    },
+    {
+     "id": "d",
+     "text": "Que le microcrédit est inutile"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le texte tire cette conclusion.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le microcrédit (B2)",
+   "passage": "Le microcrédit désigne de très petits prêts accordés à des personnes qui n'ont pas accès aux banques traditionnelles, faute de garanties. Popularisé par l'économiste Muhammad Yunus dans les années 1970 au Bangladesh, il a permis à des millions de personnes, souvent des femmes, de créer une petite activité et de sortir de la pauvreté.\nLe principe est simple : un prêt de quelques dizaines ou centaines d'euros, remboursé en petites sommes, souvent à l'intérieur d'un groupe solidaire. Les taux de remboursement sont généralement très élevés, ce qui montre que les pauvres sont des emprunteurs fiables.\nMais le microcrédit n'est pas une solution miracle. Certaines institutions pratiquent des taux d'intérêt très élevés, et des emprunteurs se sont endettés au-delà de leurs capacités. Les spécialistes insistent donc sur l'importance d'accompagner les bénéficiaires, avec de la formation et un suivi, pour que le crédit soit un véritable outil d'émancipation et non une source de surendettement.",
+   "question_text": "Quel risque le texte signale-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La hausse des salaires"
+    },
+    {
+     "id": "b",
+     "text": "La fermeture des banques"
+    },
+    {
+     "id": "c",
+     "text": "Le surendettement de certains emprunteurs"
+    },
+    {
+     "id": "d",
+     "text": "La baisse des prix"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Certaines institutions pratiquent des taux élevés.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le microcrédit (B2)",
+   "passage": "Le microcrédit désigne de très petits prêts accordés à des personnes qui n'ont pas accès aux banques traditionnelles, faute de garanties. Popularisé par l'économiste Muhammad Yunus dans les années 1970 au Bangladesh, il a permis à des millions de personnes, souvent des femmes, de créer une petite activité et de sortir de la pauvreté.\nLe principe est simple : un prêt de quelques dizaines ou centaines d'euros, remboursé en petites sommes, souvent à l'intérieur d'un groupe solidaire. Les taux de remboursement sont généralement très élevés, ce qui montre que les pauvres sont des emprunteurs fiables.\nMais le microcrédit n'est pas une solution miracle. Certaines institutions pratiquent des taux d'intérêt très élevés, et des emprunteurs se sont endettés au-delà de leurs capacités. Les spécialistes insistent donc sur l'importance d'accompagner les bénéficiaires, avec de la formation et un suivi, pour que le crédit soit un véritable outil d'émancipation et non une source de surendettement.",
+   "question_text": "Que recommandent les spécialistes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Augmenter les taux"
+    },
+    {
+     "id": "b",
+     "text": "Supprimer le microcrédit"
+    },
+    {
+     "id": "c",
+     "text": "Baisser le montant des prêts"
+    },
+    {
+     "id": "d",
+     "text": "Accompagner les bénéficiaires avec formation et suivi"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ils veulent faire du crédit un outil d'émancipation.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : Le patrimoine linguistique (B2–C1)",
+   "passage": "Sur les sept mille langues parlées dans le monde, près de la moitié sont menacées de disparition. Une langue meurt, en moyenne, toutes les deux semaines, souvent quand les derniers locuteurs âgés disparaissent sans avoir transmis leur langue à leurs enfants. Cette perte est d'autant plus grave que chaque langue porte une vision du monde, des savoirs sur la nature et une mémoire collective.\nPlusieurs facteurs expliquent cette érosion : l'urbanisation, qui disperse les communautés, la domination de quelques langues véhiculaires dans l'éducation et les médias, et parfois des politiques assimilationnistes qui ont longtemps dévalorisé les langues minoritaires.\nFace à cette situation, des initiatives se multiplient : enseignement bilingue, enregistrement des derniers locuteurs, applications d'apprentissage, médias locaux. Certaines langues, comme l'hébreu ou le gallois, ont connu une renaissance. Mais les linguistes rappellent que sauver une langue exige avant tout la volonté de ses locuteurs et un espace où elle reste utile au quotidien.",
+   "question_text": "Quel est le message du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De nombreuses langues sont menacées et leur sauvegarde exige l'engagement des locuteurs"
+    },
+    {
+     "id": "b",
+     "text": "Toutes les langues sont stables"
+    },
+    {
+     "id": "c",
+     "text": "Il faut parler une seule langue"
+    },
+    {
+     "id": "d",
+     "text": "Les langues se renouvellent seules"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il présente causes et solutions.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : Le patrimoine linguistique (B2–C1)",
+   "passage": "Sur les sept mille langues parlées dans le monde, près de la moitié sont menacées de disparition. Une langue meurt, en moyenne, toutes les deux semaines, souvent quand les derniers locuteurs âgés disparaissent sans avoir transmis leur langue à leurs enfants. Cette perte est d'autant plus grave que chaque langue porte une vision du monde, des savoirs sur la nature et une mémoire collective.\nPlusieurs facteurs expliquent cette érosion : l'urbanisation, qui disperse les communautés, la domination de quelques langues véhiculaires dans l'éducation et les médias, et parfois des politiques assimilationnistes qui ont longtemps dévalorisé les langues minoritaires.\nFace à cette situation, des initiatives se multiplient : enseignement bilingue, enregistrement des derniers locuteurs, applications d'apprentissage, médias locaux. Certaines langues, comme l'hébreu ou le gallois, ont connu une renaissance. Mais les linguistes rappellent que sauver une langue exige avant tout la volonté de ses locuteurs et un espace où elle reste utile au quotidien.",
+   "question_text": "À quelle fréquence une langue disparaît-elle en moyenne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tous les ans"
+    },
+    {
+     "id": "b",
+     "text": "Toutes les deux semaines"
+    },
+    {
+     "id": "c",
+     "text": "Tous les jours"
+    },
+    {
+     "id": "d",
+     "text": "Tous les siècles"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le texte donne cette fréquence moyenne.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : Le patrimoine linguistique (B2–C1)",
+   "passage": "Sur les sept mille langues parlées dans le monde, près de la moitié sont menacées de disparition. Une langue meurt, en moyenne, toutes les deux semaines, souvent quand les derniers locuteurs âgés disparaissent sans avoir transmis leur langue à leurs enfants. Cette perte est d'autant plus grave que chaque langue porte une vision du monde, des savoirs sur la nature et une mémoire collective.\nPlusieurs facteurs expliquent cette érosion : l'urbanisation, qui disperse les communautés, la domination de quelques langues véhiculaires dans l'éducation et les médias, et parfois des politiques assimilationnistes qui ont longtemps dévalorisé les langues minoritaires.\nFace à cette situation, des initiatives se multiplient : enseignement bilingue, enregistrement des derniers locuteurs, applications d'apprentissage, médias locaux. Certaines langues, comme l'hébreu ou le gallois, ont connu une renaissance. Mais les linguistes rappellent que sauver une langue exige avant tout la volonté de ses locuteurs et un espace où elle reste utile au quotidien.",
+   "question_text": "Pourquoi la perte d'une langue est-elle grave ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle réduit le tourisme"
+    },
+    {
+     "id": "b",
+     "text": "Elle coûte cher"
+    },
+    {
+     "id": "c",
+     "text": "Chaque langue porte une vision du monde, des savoirs et une mémoire"
+    },
+    {
+     "id": "d",
+     "text": "Elle supprime des dictionnaires"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte souligne sa valeur culturelle.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : Le patrimoine linguistique (B2–C1)",
+   "passage": "Sur les sept mille langues parlées dans le monde, près de la moitié sont menacées de disparition. Une langue meurt, en moyenne, toutes les deux semaines, souvent quand les derniers locuteurs âgés disparaissent sans avoir transmis leur langue à leurs enfants. Cette perte est d'autant plus grave que chaque langue porte une vision du monde, des savoirs sur la nature et une mémoire collective.\nPlusieurs facteurs expliquent cette érosion : l'urbanisation, qui disperse les communautés, la domination de quelques langues véhiculaires dans l'éducation et les médias, et parfois des politiques assimilationnistes qui ont longtemps dévalorisé les langues minoritaires.\nFace à cette situation, des initiatives se multiplient : enseignement bilingue, enregistrement des derniers locuteurs, applications d'apprentissage, médias locaux. Certaines langues, comme l'hébreu ou le gallois, ont connu une renaissance. Mais les linguistes rappellent que sauver une langue exige avant tout la volonté de ses locuteurs et un espace où elle reste utile au quotidien.",
+   "question_text": "Quels facteurs expliquent l'érosion des langues ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seulement la migration"
+    },
+    {
+     "id": "b",
+     "text": "Seulement la technologie"
+    },
+    {
+     "id": "c",
+     "text": "Seulement la guerre"
+    },
+    {
+     "id": "d",
+     "text": "L'urbanisation, la domination de langues véhiculaires et les politiques assimilationnistes"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte énumère trois facteurs.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : Le patrimoine linguistique (B2–C1)",
+   "passage": "Sur les sept mille langues parlées dans le monde, près de la moitié sont menacées de disparition. Une langue meurt, en moyenne, toutes les deux semaines, souvent quand les derniers locuteurs âgés disparaissent sans avoir transmis leur langue à leurs enfants. Cette perte est d'autant plus grave que chaque langue porte une vision du monde, des savoirs sur la nature et une mémoire collective.\nPlusieurs facteurs expliquent cette érosion : l'urbanisation, qui disperse les communautés, la domination de quelques langues véhiculaires dans l'éducation et les médias, et parfois des politiques assimilationnistes qui ont longtemps dévalorisé les langues minoritaires.\nFace à cette situation, des initiatives se multiplient : enseignement bilingue, enregistrement des derniers locuteurs, applications d'apprentissage, médias locaux. Certaines langues, comme l'hébreu ou le gallois, ont connu une renaissance. Mais les linguistes rappellent que sauver une langue exige avant tout la volonté de ses locuteurs et un espace où elle reste utile au quotidien.",
+   "question_text": "Quelle condition les linguistes jugent-ils essentielle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La volonté des locuteurs et un espace d'usage au quotidien"
+    },
+    {
+     "id": "b",
+     "text": "Un financement important"
+    },
+    {
+     "id": "c",
+     "text": "Un dictionnaire"
+    },
+    {
+     "id": "d",
+     "text": "Une loi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ils citent les exemples de l'hébreu et du gallois.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : L'intelligence artificielle et la création (C1–C2)",
+   "passage": "L'irruption de l'intelligence artificielle générative dans les domaines de la création bouleverse les certitudes. Des systèmes capables de produire images, textes ou musiques en quelques secondes suscitent à la fois fascination et inquiétude. Pour certains, ils démocratisent la création en offrant à chacun des outils jusque-là réservés aux professionnels. Pour d'autres, ils menacent les métiers artistiques et reposent sur l'utilisation, sans autorisation, d'œuvres existantes.\nAu-delà des enjeux économiques et juridiques, une question plus profonde se pose : qu'est-ce qui fait la valeur d'une œuvre ? Si l'on considère qu'elle réside dans le résultat, une machine peut rivaliser avec l'humain. Mais si l'on estime qu'elle tient à l'intention, à l'expérience vécue et à la singularité d'un regard, alors la production automatisée reste une imitation.\nIl est vraisemblable que la réponse ne sera ni tranchée ni définitive. Les artistes eux-mêmes s'emparent déjà de ces outils, non pour se remplacer, mais pour explorer de nouvelles formes, ce qui suggère que la technologie transforme moins la création qu'elle n'en déplace les frontières.",
+   "question_text": "Quelle est la conclusion de l'auteur ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'intelligence artificielle remplacera les artistes"
+    },
+    {
+     "id": "b",
+     "text": "La technologie déplace les frontières de la création plus qu'elle ne la transforme"
+    },
+    {
+     "id": "c",
+     "text": "L'intelligence artificielle est inutile"
+    },
+    {
+     "id": "d",
+     "text": "La création est menacée de disparition"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Les artistes s'emparent déjà des outils.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : L'intelligence artificielle et la création (C1–C2)",
+   "passage": "L'irruption de l'intelligence artificielle générative dans les domaines de la création bouleverse les certitudes. Des systèmes capables de produire images, textes ou musiques en quelques secondes suscitent à la fois fascination et inquiétude. Pour certains, ils démocratisent la création en offrant à chacun des outils jusque-là réservés aux professionnels. Pour d'autres, ils menacent les métiers artistiques et reposent sur l'utilisation, sans autorisation, d'œuvres existantes.\nAu-delà des enjeux économiques et juridiques, une question plus profonde se pose : qu'est-ce qui fait la valeur d'une œuvre ? Si l'on considère qu'elle réside dans le résultat, une machine peut rivaliser avec l'humain. Mais si l'on estime qu'elle tient à l'intention, à l'expérience vécue et à la singularité d'un regard, alors la production automatisée reste une imitation.\nIl est vraisemblable que la réponse ne sera ni tranchée ni définitive. Les artistes eux-mêmes s'emparent déjà de ces outils, non pour se remplacer, mais pour explorer de nouvelles formes, ce qui suggère que la technologie transforme moins la création qu'elle n'en déplace les frontières.",
+   "question_text": "Quel argument est avancé en faveur de ces outils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils sont plus beaux"
+    },
+    {
+     "id": "b",
+     "text": "Ils sont gratuits"
+    },
+    {
+     "id": "c",
+     "text": "Ils démocratisent la création"
+    },
+    {
+     "id": "d",
+     "text": "Ils sont plus rapides que l'humain"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ils offrent à chacun des outils réservés aux professionnels.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : L'intelligence artificielle et la création (C1–C2)",
+   "passage": "L'irruption de l'intelligence artificielle générative dans les domaines de la création bouleverse les certitudes. Des systèmes capables de produire images, textes ou musiques en quelques secondes suscitent à la fois fascination et inquiétude. Pour certains, ils démocratisent la création en offrant à chacun des outils jusque-là réservés aux professionnels. Pour d'autres, ils menacent les métiers artistiques et reposent sur l'utilisation, sans autorisation, d'œuvres existantes.\nAu-delà des enjeux économiques et juridiques, une question plus profonde se pose : qu'est-ce qui fait la valeur d'une œuvre ? Si l'on considère qu'elle réside dans le résultat, une machine peut rivaliser avec l'humain. Mais si l'on estime qu'elle tient à l'intention, à l'expérience vécue et à la singularité d'un regard, alors la production automatisée reste une imitation.\nIl est vraisemblable que la réponse ne sera ni tranchée ni définitive. Les artistes eux-mêmes s'emparent déjà de ces outils, non pour se remplacer, mais pour explorer de nouvelles formes, ce qui suggère que la technologie transforme moins la création qu'elle n'en déplace les frontières.",
+   "question_text": "Quelle critique est adressée à ces systèmes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils sont trop complexes"
+    },
+    {
+     "id": "b",
+     "text": "Ils sont trop chers"
+    },
+    {
+     "id": "c",
+     "text": "Ils sont trop lents"
+    },
+    {
+     "id": "d",
+     "text": "Ils menacent les métiers et utilisent des œuvres existantes sans autorisation"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte évoque des enjeux économiques et juridiques.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : L'intelligence artificielle et la création (C1–C2)",
+   "passage": "L'irruption de l'intelligence artificielle générative dans les domaines de la création bouleverse les certitudes. Des systèmes capables de produire images, textes ou musiques en quelques secondes suscitent à la fois fascination et inquiétude. Pour certains, ils démocratisent la création en offrant à chacun des outils jusque-là réservés aux professionnels. Pour d'autres, ils menacent les métiers artistiques et reposent sur l'utilisation, sans autorisation, d'œuvres existantes.\nAu-delà des enjeux économiques et juridiques, une question plus profonde se pose : qu'est-ce qui fait la valeur d'une œuvre ? Si l'on considère qu'elle réside dans le résultat, une machine peut rivaliser avec l'humain. Mais si l'on estime qu'elle tient à l'intention, à l'expérience vécue et à la singularité d'un regard, alors la production automatisée reste une imitation.\nIl est vraisemblable que la réponse ne sera ni tranchée ni définitive. Les artistes eux-mêmes s'emparent déjà de ces outils, non pour se remplacer, mais pour explorer de nouvelles formes, ce qui suggère que la technologie transforme moins la création qu'elle n'en déplace les frontières.",
+   "question_text": "Quelle question plus profonde l'auteur pose-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Qu'est-ce qui fait la valeur d'une œuvre ?"
+    },
+    {
+     "id": "b",
+     "text": "Qui paiera les artistes ?"
+    },
+    {
+     "id": "c",
+     "text": "Comment fonctionne l'IA ?"
+    },
+    {
+     "id": "d",
+     "text": "Où stocker les œuvres ?"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il oppose valeur du résultat et valeur de l'intention.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 30,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « J'ai rendez-vous chez le médecin à quatorze heures. »\nPhrase 2 : « Ma sœur travaille dans une banque près de la gare. »\nPhrase 3 : « Tu peux me donner un verre d'eau, s'il te plaît ? »\nPhrase 4 : « Nous allons en Espagne pour les vacances d'été. »\nPhrase 5 : « Il est midi, nous allons déjeuner. »",
+   "question_text": "Phrase 1 : À quelle heure est le rendez-vous ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À quatorze heures"
+    },
+    {
+     "id": "b",
+     "text": "À douze heures"
+    },
+    {
+     "id": "c",
+     "text": "À seize heures"
+    },
+    {
+     "id": "d",
+     "text": "À neuf heures"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le rendez-vous est chez le médecin.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « J'ai rendez-vous chez le médecin à quatorze heures. »\nPhrase 2 : « Ma sœur travaille dans une banque près de la gare. »\nPhrase 3 : « Tu peux me donner un verre d'eau, s'il te plaît ? »\nPhrase 4 : « Nous allons en Espagne pour les vacances d'été. »\nPhrase 5 : « Il est midi, nous allons déjeuner. »",
+   "question_text": "Phrase 2 : Où travaille la sœur ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dans une école"
+    },
+    {
+     "id": "b",
+     "text": "Dans une banque"
+    },
+    {
+     "id": "c",
+     "text": "Dans un hôpital"
+    },
+    {
+     "id": "d",
+     "text": "Dans un magasin"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La banque est près de la gare.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « J'ai rendez-vous chez le médecin à quatorze heures. »\nPhrase 2 : « Ma sœur travaille dans une banque près de la gare. »\nPhrase 3 : « Tu peux me donner un verre d'eau, s'il te plaît ? »\nPhrase 4 : « Nous allons en Espagne pour les vacances d'été. »\nPhrase 5 : « Il est midi, nous allons déjeuner. »",
+   "question_text": "Phrase 3 : Que demande la personne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un thé"
+    },
+    {
+     "id": "b",
+     "text": "Un café"
+    },
+    {
+     "id": "c",
+     "text": "Un verre d'eau"
+    },
+    {
+     "id": "d",
+     "text": "Un jus"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La formule s'il te plaît montre que la demande est polie et simple.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « J'ai rendez-vous chez le médecin à quatorze heures. »\nPhrase 2 : « Ma sœur travaille dans une banque près de la gare. »\nPhrase 3 : « Tu peux me donner un verre d'eau, s'il te plaît ? »\nPhrase 4 : « Nous allons en Espagne pour les vacances d'été. »\nPhrase 5 : « Il est midi, nous allons déjeuner. »",
+   "question_text": "Phrase 4 : Où vont-ils pour les vacances ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En Portugal"
+    },
+    {
+     "id": "b",
+     "text": "En Italie"
+    },
+    {
+     "id": "c",
+     "text": "En Grèce"
+    },
+    {
+     "id": "d",
+     "text": "En Espagne"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ils partent pour les vacances d'été.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « J'ai rendez-vous chez le médecin à quatorze heures. »\nPhrase 2 : « Ma sœur travaille dans une banque près de la gare. »\nPhrase 3 : « Tu peux me donner un verre d'eau, s'il te plaît ? »\nPhrase 4 : « Nous allons en Espagne pour les vacances d'été. »\nPhrase 5 : « Il est midi, nous allons déjeuner. »",
+   "question_text": "Phrase 5 : Que vont-ils faire ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Déjeuner"
+    },
+    {
+     "id": "b",
+     "text": "Dîner"
+    },
+    {
+     "id": "c",
+     "text": "Travailler"
+    },
+    {
+     "id": "d",
+     "text": "Dormir"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'heure indiquée est midi.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as faim ? Lui : Un peu. Je prendrais bien une pizza. Elle : D'accord, je commande.\nDialogue 7 — Lui : Excusez-moi, où est la station de métro ? Elle : Continuez tout droit, puis tournez à gauche au feu rouge.\nDialogue 8 — Elle : Tu peux m'aider à déménager samedi ? Lui : Désolé, je travaille ce jour-là. Mais je suis libre dimanche.\nDialogue 9 — Lui : Tu connais ce film ? Elle : Oui, je l'ai vu la semaine dernière. Il est très drôle.\nDialogue 10 — Elle : Combien de temps dure le trajet ? Lui : Environ quarante minutes en train.",
+   "question_text": "Dialogue 6 : Que va commander la femme ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un sandwich"
+    },
+    {
+     "id": "b",
+     "text": "Une pizza"
+    },
+    {
+     "id": "c",
+     "text": "Une salade"
+    },
+    {
+     "id": "d",
+     "text": "Des pâtes"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'homme a un peu faim et propose une pizza, que la femme commande.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as faim ? Lui : Un peu. Je prendrais bien une pizza. Elle : D'accord, je commande.\nDialogue 7 — Lui : Excusez-moi, où est la station de métro ? Elle : Continuez tout droit, puis tournez à gauche au feu rouge.\nDialogue 8 — Elle : Tu peux m'aider à déménager samedi ? Lui : Désolé, je travaille ce jour-là. Mais je suis libre dimanche.\nDialogue 9 — Lui : Tu connais ce film ? Elle : Oui, je l'ai vu la semaine dernière. Il est très drôle.\nDialogue 10 — Elle : Combien de temps dure le trajet ? Lui : Environ quarante minutes en train.",
+   "question_text": "Dialogue 7 : Que faut-il faire pour aller au métro ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Prendre le bus"
+    },
+    {
+     "id": "b",
+     "text": "Tourner à droite"
+    },
+    {
+     "id": "c",
+     "text": "Tout droit puis à gauche au feu rouge"
+    },
+    {
+     "id": "d",
+     "text": "Traverser le pont"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La réponse donne un itinéraire.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as faim ? Lui : Un peu. Je prendrais bien une pizza. Elle : D'accord, je commande.\nDialogue 7 — Lui : Excusez-moi, où est la station de métro ? Elle : Continuez tout droit, puis tournez à gauche au feu rouge.\nDialogue 8 — Elle : Tu peux m'aider à déménager samedi ? Lui : Désolé, je travaille ce jour-là. Mais je suis libre dimanche.\nDialogue 9 — Lui : Tu connais ce film ? Elle : Oui, je l'ai vu la semaine dernière. Il est très drôle.\nDialogue 10 — Elle : Combien de temps dure le trajet ? Lui : Environ quarante minutes en train.",
+   "question_text": "Dialogue 8 : Pourquoi l'homme ne peut-il pas aider samedi ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il a oublié"
+    },
+    {
+     "id": "b",
+     "text": "Il est malade"
+    },
+    {
+     "id": "c",
+     "text": "Il voyage"
+    },
+    {
+     "id": "d",
+     "text": "Il travaille"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il travaille samedi mais il est libre dimanche pour aider.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as faim ? Lui : Un peu. Je prendrais bien une pizza. Elle : D'accord, je commande.\nDialogue 7 — Lui : Excusez-moi, où est la station de métro ? Elle : Continuez tout droit, puis tournez à gauche au feu rouge.\nDialogue 8 — Elle : Tu peux m'aider à déménager samedi ? Lui : Désolé, je travaille ce jour-là. Mais je suis libre dimanche.\nDialogue 9 — Lui : Tu connais ce film ? Elle : Oui, je l'ai vu la semaine dernière. Il est très drôle.\nDialogue 10 — Elle : Combien de temps dure le trajet ? Lui : Environ quarante minutes en train.",
+   "question_text": "Dialogue 9 : Que pense la femme du film ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il est très drôle"
+    },
+    {
+     "id": "b",
+     "text": "Il est triste"
+    },
+    {
+     "id": "c",
+     "text": "Il est long"
+    },
+    {
+     "id": "d",
+     "text": "Il est ennuyeux"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elle l'a vu la semaine dernière.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as faim ? Lui : Un peu. Je prendrais bien une pizza. Elle : D'accord, je commande.\nDialogue 7 — Lui : Excusez-moi, où est la station de métro ? Elle : Continuez tout droit, puis tournez à gauche au feu rouge.\nDialogue 8 — Elle : Tu peux m'aider à déménager samedi ? Lui : Désolé, je travaille ce jour-là. Mais je suis libre dimanche.\nDialogue 9 — Lui : Tu connais ce film ? Elle : Oui, je l'ai vu la semaine dernière. Il est très drôle.\nDialogue 10 — Elle : Combien de temps dure le trajet ? Lui : Environ quarante minutes en train.",
+   "question_text": "Dialogue 10 : Combien de temps dure le trajet ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vingt minutes"
+    },
+    {
+     "id": "b",
+     "text": "Environ quarante minutes"
+    },
+    {
+     "id": "c",
+     "text": "Une heure"
+    },
+    {
+     "id": "d",
+     "text": "Deux heures"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le trajet se fait en train.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans le train : « Mesdames et messieurs, nous arrivons en gare de Lyon Part-Dieu. Attention à la marche en descendant du train. »\nÉchange 12 — Message : « Bonjour, c'est Clara. J'ai trouvé un appartement qui pourrait vous plaire. Il est au deuxième étage, avec balcon. Rappelez-moi pour le visiter. »\nÉchange 13 — Elle : Tu as fini ton rapport ? Lui : Presque. Il me reste la conclusion, je te l'envoie demain matin sans faute.\nÉchange 14 — Client : L'ordinateur que j'ai acheté chez vous ne s'allume plus. Technicien : Apportez-le avec la facture, nous le réparerons gratuitement s'il est sous garantie.\nÉchange 15 — Guide : La cathédrale a été construite au treizième siècle. On peut monter dans la tour pour avoir une vue sur la ville.",
+   "question_text": "Échange 11 : Où le train arrive-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À Marseille"
+    },
+    {
+     "id": "b",
+     "text": "À Paris"
+    },
+    {
+     "id": "c",
+     "text": "À Lyon Part-Dieu"
+    },
+    {
+     "id": "d",
+     "text": "À Bordeaux"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Les voyageurs sont invités à faire attention à la marche.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans le train : « Mesdames et messieurs, nous arrivons en gare de Lyon Part-Dieu. Attention à la marche en descendant du train. »\nÉchange 12 — Message : « Bonjour, c'est Clara. J'ai trouvé un appartement qui pourrait vous plaire. Il est au deuxième étage, avec balcon. Rappelez-moi pour le visiter. »\nÉchange 13 — Elle : Tu as fini ton rapport ? Lui : Presque. Il me reste la conclusion, je te l'envoie demain matin sans faute.\nÉchange 14 — Client : L'ordinateur que j'ai acheté chez vous ne s'allume plus. Technicien : Apportez-le avec la facture, nous le réparerons gratuitement s'il est sous garantie.\nÉchange 15 — Guide : La cathédrale a été construite au treizième siècle. On peut monter dans la tour pour avoir une vue sur la ville.",
+   "question_text": "Échange 12 : Quelle caractéristique de l'appartement est mentionnée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il est neuf"
+    },
+    {
+     "id": "b",
+     "text": "Il est au rez-de-chaussée"
+    },
+    {
+     "id": "c",
+     "text": "Il est près de la mer"
+    },
+    {
+     "id": "d",
+     "text": "Il est au deuxième étage avec balcon"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Clara propose de le visiter.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans le train : « Mesdames et messieurs, nous arrivons en gare de Lyon Part-Dieu. Attention à la marche en descendant du train. »\nÉchange 12 — Message : « Bonjour, c'est Clara. J'ai trouvé un appartement qui pourrait vous plaire. Il est au deuxième étage, avec balcon. Rappelez-moi pour le visiter. »\nÉchange 13 — Elle : Tu as fini ton rapport ? Lui : Presque. Il me reste la conclusion, je te l'envoie demain matin sans faute.\nÉchange 14 — Client : L'ordinateur que j'ai acheté chez vous ne s'allume plus. Technicien : Apportez-le avec la facture, nous le réparerons gratuitement s'il est sous garantie.\nÉchange 15 — Guide : La cathédrale a été construite au treizième siècle. On peut monter dans la tour pour avoir une vue sur la ville.",
+   "question_text": "Échange 13 : Que reste-t-il à faire à l'homme ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La conclusion du rapport"
+    },
+    {
+     "id": "b",
+     "text": "Le rapport entier"
+    },
+    {
+     "id": "c",
+     "text": "L'introduction"
+    },
+    {
+     "id": "d",
+     "text": "La relecture"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il enverra le rapport demain matin.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans le train : « Mesdames et messieurs, nous arrivons en gare de Lyon Part-Dieu. Attention à la marche en descendant du train. »\nÉchange 12 — Message : « Bonjour, c'est Clara. J'ai trouvé un appartement qui pourrait vous plaire. Il est au deuxième étage, avec balcon. Rappelez-moi pour le visiter. »\nÉchange 13 — Elle : Tu as fini ton rapport ? Lui : Presque. Il me reste la conclusion, je te l'envoie demain matin sans faute.\nÉchange 14 — Client : L'ordinateur que j'ai acheté chez vous ne s'allume plus. Technicien : Apportez-le avec la facture, nous le réparerons gratuitement s'il est sous garantie.\nÉchange 15 — Guide : La cathédrale a été construite au treizième siècle. On peut monter dans la tour pour avoir une vue sur la ville.",
+   "question_text": "Échange 14 : Que doit apporter le client ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seulement l'ordinateur"
+    },
+    {
+     "id": "b",
+     "text": "L'ordinateur et la facture"
+    },
+    {
+     "id": "c",
+     "text": "Le chargeur"
+    },
+    {
+     "id": "d",
+     "text": "La carte d'identité"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La réparation sera gratuite si la garantie est valable.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans le train : « Mesdames et messieurs, nous arrivons en gare de Lyon Part-Dieu. Attention à la marche en descendant du train. »\nÉchange 12 — Message : « Bonjour, c'est Clara. J'ai trouvé un appartement qui pourrait vous plaire. Il est au deuxième étage, avec balcon. Rappelez-moi pour le visiter. »\nÉchange 13 — Elle : Tu as fini ton rapport ? Lui : Presque. Il me reste la conclusion, je te l'envoie demain matin sans faute.\nÉchange 14 — Client : L'ordinateur que j'ai acheté chez vous ne s'allume plus. Technicien : Apportez-le avec la facture, nous le réparerons gratuitement s'il est sous garantie.\nÉchange 15 — Guide : La cathédrale a été construite au treizième siècle. On peut monter dans la tour pour avoir une vue sur la ville.",
+   "question_text": "Échange 15 : Que peut-on faire à la cathédrale ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Visiter un musée"
+    },
+    {
+     "id": "b",
+     "text": "Assister à un concert"
+    },
+    {
+     "id": "c",
+     "text": "Monter dans la tour pour voir la ville"
+    },
+    {
+     "id": "d",
+     "text": "Acheter des souvenirs"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Elle date du treizième siècle.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Le club de randonnée organise une sortie dimanche prochain dans la forêt. Le départ est à huit heures devant la mairie. N'oubliez pas de prendre un pique-nique et de bonnes chaussures. »\nInterview : Journaliste : Vous êtes traductrice depuis quinze ans. Comment votre métier a-t-il évolué ? Traductrice : Les outils de traduction automatique m'aident à gagner du temps, mais ils ne remplacent pas le travail humain, surtout pour la littérature. Journaliste : Pourquoi ? Traductrice : Parce qu'une traduction demande de comprendre les nuances, l'humour et la culture.",
+   "question_text": "À quelle heure part la randonnée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À sept heures"
+    },
+    {
+     "id": "b",
+     "text": "À dix heures"
+    },
+    {
+     "id": "c",
+     "text": "À midi"
+    },
+    {
+     "id": "d",
+     "text": "À huit heures"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le départ est devant la mairie.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Le club de randonnée organise une sortie dimanche prochain dans la forêt. Le départ est à huit heures devant la mairie. N'oubliez pas de prendre un pique-nique et de bonnes chaussures. »\nInterview : Journaliste : Vous êtes traductrice depuis quinze ans. Comment votre métier a-t-il évolué ? Traductrice : Les outils de traduction automatique m'aident à gagner du temps, mais ils ne remplacent pas le travail humain, surtout pour la littérature. Journaliste : Pourquoi ? Traductrice : Parce qu'une traduction demande de comprendre les nuances, l'humour et la culture.",
+   "question_text": "Que faut-il apporter ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un pique-nique et de bonnes chaussures"
+    },
+    {
+     "id": "b",
+     "text": "Un parapluie"
+    },
+    {
+     "id": "c",
+     "text": "Des vélos"
+    },
+    {
+     "id": "d",
+     "text": "De l'argent"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le club l'indique dans l'annonce.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Le club de randonnée organise une sortie dimanche prochain dans la forêt. Le départ est à huit heures devant la mairie. N'oubliez pas de prendre un pique-nique et de bonnes chaussures. »\nInterview : Journaliste : Vous êtes traductrice depuis quinze ans. Comment votre métier a-t-il évolué ? Traductrice : Les outils de traduction automatique m'aident à gagner du temps, mais ils ne remplacent pas le travail humain, surtout pour la littérature. Journaliste : Pourquoi ? Traductrice : Parce qu'une traduction demande de comprendre les nuances, l'humour et la culture.",
+   "question_text": "Comment la traductrice juge-t-elle les outils automatiques ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils sont inutiles"
+    },
+    {
+     "id": "b",
+     "text": "Ils font gagner du temps mais ne remplacent pas le travail humain"
+    },
+    {
+     "id": "c",
+     "text": "Ils sont parfaits"
+    },
+    {
+     "id": "d",
+     "text": "Ils sont dangereux"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elle l'explique pour la littérature surtout.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Le club de randonnée organise une sortie dimanche prochain dans la forêt. Le départ est à huit heures devant la mairie. N'oubliez pas de prendre un pique-nique et de bonnes chaussures. »\nInterview : Journaliste : Vous êtes traductrice depuis quinze ans. Comment votre métier a-t-il évolué ? Traductrice : Les outils de traduction automatique m'aident à gagner du temps, mais ils ne remplacent pas le travail humain, surtout pour la littérature. Journaliste : Pourquoi ? Traductrice : Parce qu'une traduction demande de comprendre les nuances, l'humour et la culture.",
+   "question_text": "Pourquoi la traduction demande-t-elle un travail humain ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il faut connaître l'informatique"
+    },
+    {
+     "id": "b",
+     "text": "Il faut aller vite"
+    },
+    {
+     "id": "c",
+     "text": "Il faut comprendre les nuances, l'humour et la culture"
+    },
+    {
+     "id": "d",
+     "text": "Il faut beaucoup de dictionnaires"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Elle donne trois raisons.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Le club de randonnée organise une sortie dimanche prochain dans la forêt. Le départ est à huit heures devant la mairie. N'oubliez pas de prendre un pique-nique et de bonnes chaussures. »\nInterview : Journaliste : Vous êtes traductrice depuis quinze ans. Comment votre métier a-t-il évolué ? Traductrice : Les outils de traduction automatique m'aident à gagner du temps, mais ils ne remplacent pas le travail humain, surtout pour la littérature. Journaliste : Pourquoi ? Traductrice : Parce qu'une traduction demande de comprendre les nuances, l'humour et la culture.",
+   "question_text": "Depuis combien de temps est-elle traductrice ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vingt ans"
+    },
+    {
+     "id": "b",
+     "text": "Cinq ans"
+    },
+    {
+     "id": "c",
+     "text": "Dix ans"
+    },
+    {
+     "id": "d",
+     "text": "Quinze ans"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le journaliste le rappelle dans sa question.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un sociologue sur les réseaux sociaux (B2)",
+   "passage": "Journaliste : Les réseaux sociaux ont-ils changé nos relations ?\nSociologue : Profondément. Ils permettent de rester en contact avec des proches éloignés et de rencontrer des personnes partageant les mêmes centres d'intérêt. Mais ils transforment aussi la nature de nos relations, en les rendant plus fréquentes mais parfois plus superficielles.\nJournaliste : Quels sont les risques ?\nSociologue : D'abord la comparaison permanente : on voit la vie idéalisée des autres, ce qui peut affecter l'estime de soi. Ensuite la désinformation, qui se propage vite. Enfin, la dépendance, car les plateformes sont conçues pour retenir l'attention.\nJournaliste : Les jeunes sont-ils les plus touchés ?\nSociologue : Ils sont plus exposés, mais pas seuls. Les adultes aussi passent beaucoup de temps sur les réseaux, souvent sans s'en rendre compte.\nJournaliste : Que conseillez-vous ?\nSociologue : De limiter le temps d'écran, de diversifier ses sources d'information et de ne pas confondre popularité en ligne et valeur personnelle.",
+   "question_text": "Quel effet positif des réseaux sociaux est mentionné ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rester en contact avec des proches éloignés"
+    },
+    {
+     "id": "b",
+     "text": "Gagner de l'argent"
+    },
+    {
+     "id": "c",
+     "text": "Éviter la solitude"
+    },
+    {
+     "id": "d",
+     "text": "Dormir mieux"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le sociologue cite aussi les rencontres par centres d'intérêt.",
+   "topic_tag": "rhetorical_purpose"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un sociologue sur les réseaux sociaux (B2)",
+   "passage": "Journaliste : Les réseaux sociaux ont-ils changé nos relations ?\nSociologue : Profondément. Ils permettent de rester en contact avec des proches éloignés et de rencontrer des personnes partageant les mêmes centres d'intérêt. Mais ils transforment aussi la nature de nos relations, en les rendant plus fréquentes mais parfois plus superficielles.\nJournaliste : Quels sont les risques ?\nSociologue : D'abord la comparaison permanente : on voit la vie idéalisée des autres, ce qui peut affecter l'estime de soi. Ensuite la désinformation, qui se propage vite. Enfin, la dépendance, car les plateformes sont conçues pour retenir l'attention.\nJournaliste : Les jeunes sont-ils les plus touchés ?\nSociologue : Ils sont plus exposés, mais pas seuls. Les adultes aussi passent beaucoup de temps sur les réseaux, souvent sans s'en rendre compte.\nJournaliste : Que conseillez-vous ?\nSociologue : De limiter le temps d'écran, de diversifier ses sources d'information et de ne pas confondre popularité en ligne et valeur personnelle.",
+   "question_text": "Comment les relations évoluent-elles selon le sociologue ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elles sont plus rares"
+    },
+    {
+     "id": "b",
+     "text": "Elles sont plus fréquentes mais parfois plus superficielles"
+    },
+    {
+     "id": "c",
+     "text": "Elles sont plus profondes"
+    },
+    {
+     "id": "d",
+     "text": "Elles disparaissent"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il parle de transformation de leur nature.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un sociologue sur les réseaux sociaux (B2)",
+   "passage": "Journaliste : Les réseaux sociaux ont-ils changé nos relations ?\nSociologue : Profondément. Ils permettent de rester en contact avec des proches éloignés et de rencontrer des personnes partageant les mêmes centres d'intérêt. Mais ils transforment aussi la nature de nos relations, en les rendant plus fréquentes mais parfois plus superficielles.\nJournaliste : Quels sont les risques ?\nSociologue : D'abord la comparaison permanente : on voit la vie idéalisée des autres, ce qui peut affecter l'estime de soi. Ensuite la désinformation, qui se propage vite. Enfin, la dépendance, car les plateformes sont conçues pour retenir l'attention.\nJournaliste : Les jeunes sont-ils les plus touchés ?\nSociologue : Ils sont plus exposés, mais pas seuls. Les adultes aussi passent beaucoup de temps sur les réseaux, souvent sans s'en rendre compte.\nJournaliste : Que conseillez-vous ?\nSociologue : De limiter le temps d'écran, de diversifier ses sources d'information et de ne pas confondre popularité en ligne et valeur personnelle.",
+   "question_text": "Quel risque est lié à la comparaison permanente ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une perte de mémoire"
+    },
+    {
+     "id": "b",
+     "text": "Un manque de temps"
+    },
+    {
+     "id": "c",
+     "text": "Un effet sur l'estime de soi"
+    },
+    {
+     "id": "d",
+     "text": "Un manque d'amis"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Les vies idéalisées influencent l'image de soi.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un sociologue sur les réseaux sociaux (B2)",
+   "passage": "Journaliste : Les réseaux sociaux ont-ils changé nos relations ?\nSociologue : Profondément. Ils permettent de rester en contact avec des proches éloignés et de rencontrer des personnes partageant les mêmes centres d'intérêt. Mais ils transforment aussi la nature de nos relations, en les rendant plus fréquentes mais parfois plus superficielles.\nJournaliste : Quels sont les risques ?\nSociologue : D'abord la comparaison permanente : on voit la vie idéalisée des autres, ce qui peut affecter l'estime de soi. Ensuite la désinformation, qui se propage vite. Enfin, la dépendance, car les plateformes sont conçues pour retenir l'attention.\nJournaliste : Les jeunes sont-ils les plus touchés ?\nSociologue : Ils sont plus exposés, mais pas seuls. Les adultes aussi passent beaucoup de temps sur les réseaux, souvent sans s'en rendre compte.\nJournaliste : Que conseillez-vous ?\nSociologue : De limiter le temps d'écran, de diversifier ses sources d'information et de ne pas confondre popularité en ligne et valeur personnelle.",
+   "question_text": "Qui est le plus exposé aux risques ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les personnes âgées"
+    },
+    {
+     "id": "b",
+     "text": "Les enfants seulement"
+    },
+    {
+     "id": "c",
+     "text": "Les adultes seulement"
+    },
+    {
+     "id": "d",
+     "text": "Les jeunes, mais pas seulement"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Les adultes passent aussi beaucoup de temps en ligne.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un sociologue sur les réseaux sociaux (B2)",
+   "passage": "Journaliste : Les réseaux sociaux ont-ils changé nos relations ?\nSociologue : Profondément. Ils permettent de rester en contact avec des proches éloignés et de rencontrer des personnes partageant les mêmes centres d'intérêt. Mais ils transforment aussi la nature de nos relations, en les rendant plus fréquentes mais parfois plus superficielles.\nJournaliste : Quels sont les risques ?\nSociologue : D'abord la comparaison permanente : on voit la vie idéalisée des autres, ce qui peut affecter l'estime de soi. Ensuite la désinformation, qui se propage vite. Enfin, la dépendance, car les plateformes sont conçues pour retenir l'attention.\nJournaliste : Les jeunes sont-ils les plus touchés ?\nSociologue : Ils sont plus exposés, mais pas seuls. Les adultes aussi passent beaucoup de temps sur les réseaux, souvent sans s'en rendre compte.\nJournaliste : Que conseillez-vous ?\nSociologue : De limiter le temps d'écran, de diversifier ses sources d'information et de ne pas confondre popularité en ligne et valeur personnelle.",
+   "question_text": "Quel conseil donne-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Limiter le temps d'écran et diversifier ses sources"
+    },
+    {
+     "id": "b",
+     "text": "Supprimer ses comptes"
+    },
+    {
+     "id": "c",
+     "text": "Publier davantage"
+    },
+    {
+     "id": "d",
+     "text": "Suivre plus de personnes"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il recommande de ne pas confondre popularité et valeur.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur l'urbanisme et la santé (C1)",
+   "passage": "Conférencier : Depuis plusieurs années, les urbanistes et les médecins collaborent de plus en plus étroitement. Ils constatent que la conception des villes influence directement la santé des habitants. Une ville dense, dépourvue d'espaces verts et dominée par la voiture favorise la sédentarité, la pollution et le stress, avec des conséquences sur les maladies cardiovasculaires et respiratoires. À l'inverse, des quartiers où l'on peut marcher ou pédaler en sécurité, où les services sont accessibles à pied et où la nature est présente, améliorent le bien-être physique et mental. Certaines métropoles ont adopté le concept de « ville du quart d'heure », selon lequel les besoins quotidiens doivent être accessibles en quinze minutes de marche ou de vélo. Cette approche suscite néanmoins des critiques : elle risquerait d'enfermer les habitants dans leur quartier et d'accentuer les inégalités entre quartiers favorisés et défavorisés. Le conférencier insiste donc sur la nécessité de l'accompagner de politiques de mixité sociale.",
+   "question_text": "Quel est le thème de la conférence ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le prix des logements"
+    },
+    {
+     "id": "b",
+     "text": "L'influence de l'urbanisme sur la santé des habitants"
+    },
+    {
+     "id": "c",
+     "text": "L'histoire des villes"
+    },
+    {
+     "id": "d",
+     "text": "Les transports en commun"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le conférencier relie ville et santé.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur l'urbanisme et la santé (C1)",
+   "passage": "Conférencier : Depuis plusieurs années, les urbanistes et les médecins collaborent de plus en plus étroitement. Ils constatent que la conception des villes influence directement la santé des habitants. Une ville dense, dépourvue d'espaces verts et dominée par la voiture favorise la sédentarité, la pollution et le stress, avec des conséquences sur les maladies cardiovasculaires et respiratoires. À l'inverse, des quartiers où l'on peut marcher ou pédaler en sécurité, où les services sont accessibles à pied et où la nature est présente, améliorent le bien-être physique et mental. Certaines métropoles ont adopté le concept de « ville du quart d'heure », selon lequel les besoins quotidiens doivent être accessibles en quinze minutes de marche ou de vélo. Cette approche suscite néanmoins des critiques : elle risquerait d'enfermer les habitants dans leur quartier et d'accentuer les inégalités entre quartiers favorisés et défavorisés. Le conférencier insiste donc sur la nécessité de l'accompagner de politiques de mixité sociale.",
+   "question_text": "Quels effets une ville dense sans espaces verts a-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Plus d'activités"
+    },
+    {
+     "id": "b",
+     "text": "Plus de commerces"
+    },
+    {
+     "id": "c",
+     "text": "Sédentarité, pollution et stress"
+    },
+    {
+     "id": "d",
+     "text": "Moins de bruit"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ces facteurs touchent le cœur et les poumons.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur l'urbanisme et la santé (C1)",
+   "passage": "Conférencier : Depuis plusieurs années, les urbanistes et les médecins collaborent de plus en plus étroitement. Ils constatent que la conception des villes influence directement la santé des habitants. Une ville dense, dépourvue d'espaces verts et dominée par la voiture favorise la sédentarité, la pollution et le stress, avec des conséquences sur les maladies cardiovasculaires et respiratoires. À l'inverse, des quartiers où l'on peut marcher ou pédaler en sécurité, où les services sont accessibles à pied et où la nature est présente, améliorent le bien-être physique et mental. Certaines métropoles ont adopté le concept de « ville du quart d'heure », selon lequel les besoins quotidiens doivent être accessibles en quinze minutes de marche ou de vélo. Cette approche suscite néanmoins des critiques : elle risquerait d'enfermer les habitants dans leur quartier et d'accentuer les inégalités entre quartiers favorisés et défavorisés. Le conférencier insiste donc sur la nécessité de l'accompagner de politiques de mixité sociale.",
+   "question_text": "Qu'est-ce que la « ville du quart d'heure » ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une ville avec quinze parcs"
+    },
+    {
+     "id": "b",
+     "text": "Une ville sans voitures"
+    },
+    {
+     "id": "c",
+     "text": "Une ville de quinze quartiers"
+    },
+    {
+     "id": "d",
+     "text": "Les besoins quotidiens accessibles en quinze minutes à pied ou à vélo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le concept répond aux besoins de proximité.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur l'urbanisme et la santé (C1)",
+   "passage": "Conférencier : Depuis plusieurs années, les urbanistes et les médecins collaborent de plus en plus étroitement. Ils constatent que la conception des villes influence directement la santé des habitants. Une ville dense, dépourvue d'espaces verts et dominée par la voiture favorise la sédentarité, la pollution et le stress, avec des conséquences sur les maladies cardiovasculaires et respiratoires. À l'inverse, des quartiers où l'on peut marcher ou pédaler en sécurité, où les services sont accessibles à pied et où la nature est présente, améliorent le bien-être physique et mental. Certaines métropoles ont adopté le concept de « ville du quart d'heure », selon lequel les besoins quotidiens doivent être accessibles en quinze minutes de marche ou de vélo. Cette approche suscite néanmoins des critiques : elle risquerait d'enfermer les habitants dans leur quartier et d'accentuer les inégalités entre quartiers favorisés et défavorisés. Le conférencier insiste donc sur la nécessité de l'accompagner de politiques de mixité sociale.",
+   "question_text": "Quelle critique est formulée contre ce concept ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il risque d'enfermer les habitants et d'accentuer les inégalités"
+    },
+    {
+     "id": "b",
+     "text": "Il est trop cher"
+    },
+    {
+     "id": "c",
+     "text": "Il est trop ancien"
+    },
+    {
+     "id": "d",
+     "text": "Il est trop compliqué"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le conférencier propose des politiques de mixité sociale.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Nous ___ ensemble depuis dix ans.",
+   "options": [
+    {
+     "id": "a",
+     "text": "travaillons"
+    },
+    {
+     "id": "b",
+     "text": "travaillerons"
+    },
+    {
+     "id": "c",
+     "text": "avons travaillé"
+    },
+    {
+     "id": "d",
+     "text": "travaillions"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Depuis dix ans » se construit avec le présent.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 60,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je souhaite que vous ___ à l'heure.",
+   "options": [
+    {
+     "id": "a",
+     "text": "arrivez"
+    },
+    {
+     "id": "b",
+     "text": "arriviez"
+    },
+    {
+     "id": "c",
+     "text": "arriverez"
+    },
+    {
+     "id": "d",
+     "text": "arriveriez"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Souhaiter que » exige le subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 61,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "La maison ___ nous habitons est ancienne.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dont"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "où"
+    },
+    {
+     "id": "d",
+     "text": "qui"
+    }
+   ],
+   "correct": "c",
+   "explanation": "« Où » reprend un complément de lieu : la maison où nous habitons.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 62,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Si j'avais su, je ___ venu.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sois"
+    },
+    {
+     "id": "b",
+     "text": "suis"
+    },
+    {
+     "id": "c",
+     "text": "étais"
+    },
+    {
+     "id": "d",
+     "text": "serais"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le conditionnel passé exprime un regret.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 63,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il est parti sans ___ au revoir.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dire"
+    },
+    {
+     "id": "b",
+     "text": "disant"
+    },
+    {
+     "id": "c",
+     "text": "dit"
+    },
+    {
+     "id": "d",
+     "text": "dira"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Après « sans », on emploie l'infinitif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 64,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle a acheté ___ pommes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "de les"
+    },
+    {
+     "id": "b",
+     "text": "des"
+    },
+    {
+     "id": "c",
+     "text": "du"
+    },
+    {
+     "id": "d",
+     "text": "de la"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Des » est l'article indéfini pluriel.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 65,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je ne crois pas qu'il ___ raison.",
+   "options": [
+    {
+     "id": "a",
+     "text": "aura"
+    },
+    {
+     "id": "b",
+     "text": "a"
+    },
+    {
+     "id": "c",
+     "text": "ait"
+    },
+    {
+     "id": "d",
+     "text": "aurait"
+    }
+   ],
+   "correct": "c",
+   "explanation": "« Ne pas croire que » est suivi du subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 66,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle m'a demandé ___ je faisais.",
+   "options": [
+    {
+     "id": "a",
+     "text": "quoi"
+    },
+    {
+     "id": "b",
+     "text": "ce qui"
+    },
+    {
+     "id": "c",
+     "text": "que"
+    },
+    {
+     "id": "d",
+     "text": "ce que"
+    }
+   ],
+   "correct": "d",
+   "explanation": "« Ce que » introduit une interrogation indirecte COD.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 67,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il fait ___ chaud que nous restons à l'ombre.",
+   "options": [
+    {
+     "id": "a",
+     "text": "si"
+    },
+    {
+     "id": "b",
+     "text": "tant"
+    },
+    {
+     "id": "c",
+     "text": "autant"
+    },
+    {
+     "id": "d",
+     "text": "aussi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Si ... que » exprime la conséquence.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 68,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Les fleurs ___ elle a plantées sont superbes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "qui"
+    },
+    {
+     "id": "b",
+     "text": "qu'"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Que » devient « qu' » devant une voyelle.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 69,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je téléphonerai ___ je serai arrivé.",
+   "options": [
+    {
+     "id": "a",
+     "text": "avant que"
+    },
+    {
+     "id": "b",
+     "text": "dès"
+    },
+    {
+     "id": "c",
+     "text": "dès que"
+    },
+    {
+     "id": "d",
+     "text": "bien que"
+    }
+   ],
+   "correct": "c",
+   "explanation": "« Dès que » se construit avec le futur antérieur ou l'indicatif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 70,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Le film ___ je t'ai parlé sort demain.",
+   "options": [
+    {
+     "id": "a",
+     "text": "où"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "qui"
+    },
+    {
+     "id": "d",
+     "text": "dont"
+    }
+   ],
+   "correct": "d",
+   "explanation": "On dit « parler d'un film ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 71,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Bien qu'il ___ jeune, il est très expérimenté.",
+   "options": [
+    {
+     "id": "a",
+     "text": "soit"
+    },
+    {
+     "id": "b",
+     "text": "est"
+    },
+    {
+     "id": "c",
+     "text": "sera"
+    },
+    {
+     "id": "d",
+     "text": "serait"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Bien que » exige le subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 72,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle est partie ___ ses clés.",
+   "options": [
+    {
+     "id": "a",
+     "text": "avec"
+    },
+    {
+     "id": "b",
+     "text": "sans"
+    },
+    {
+     "id": "c",
+     "text": "dans"
+    },
+    {
+     "id": "d",
+     "text": "pour"
+    }
+   ],
+   "correct": "b",
+   "explanation": "On dit « partir sans ses clés ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 73,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "On a décidé ___ il valait mieux attendre.",
+   "options": [
+    {
+     "id": "a",
+     "text": "à"
+    },
+    {
+     "id": "b",
+     "text": "de"
+    },
+    {
+     "id": "c",
+     "text": "qu'"
+    },
+    {
+     "id": "d",
+     "text": "que"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Après « décider », « qu' » introduit la proposition.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 74,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il s'est excusé ___ son retard.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sur"
+    },
+    {
+     "id": "b",
+     "text": "à"
+    },
+    {
+     "id": "c",
+     "text": "pour"
+    },
+    {
+     "id": "d",
+     "text": "de"
+    }
+   ],
+   "correct": "d",
+   "explanation": "On dit « s'excuser de son retard ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 75,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Ils ont rencontré des gens ___ parlaient français.",
+   "options": [
+    {
+     "id": "a",
+     "text": "qui"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Qui » est sujet de « parlaient ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 76,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Nous espérons ___ vous viendrez nous voir.",
+   "options": [
+    {
+     "id": "a",
+     "text": "de"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "à"
+    },
+    {
+     "id": "d",
+     "text": "pour"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Espérer que » est suivi de l'indicatif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 1. Vous êtes en vacances. Vous écrivez une carte postale à un ami pour lui dire où vous êtes, ce que vous faites et quand vous rentrez. (60 mots minimum)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Respecter la consigne et le registre amical",
+     "Indiquer le lieu et les activités",
+     "Donner la date de retour",
+     "Écrire des phrases simples et correctes"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Cher Mathieu,\n\nJe t'écris depuis Nice, où je passe une semaine de vacances avec ma famille. Il fait très beau, nous allons à la plage le matin et nous visitons la vieille ville l'après-midi. J'ai goûté la socca, une spécialité délicieuse !\n\nNous rentrons samedi prochain. J'espère qu'on pourra se voir dimanche pour que je te raconte tout.\n\nAmitiés,\nHugo",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 2. Vous écrivez un article pour le journal de votre quartier afin de présenter une association que vous connaissez. Vous décrivez ses activités et vous invitez les lecteurs à la rejoindre. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 20,
+    "rubric": [
+     "Respecter la consigne (article de présentation)",
+     "Décrire l'association et ses activités",
+     "Inviter les lecteurs à participer",
+     "Utiliser un registre adapté et des connecteurs"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Une association qui rapproche les voisins\n\nDans notre quartier, l'association « Voisins en fête » réunit depuis cinq ans des habitants de tous âges. Son objectif est simple : créer du lien entre les gens et rendre le quartier plus agréable à vivre.\n\nChaque mois, elle organise un repas partagé dans le jardin public, où chacun apporte un plat. Elle propose aussi des ateliers de réparation de vélos, des cours de cuisine et une bourse d'échange de livres et de vêtements.\n\nCe que j'apprécie, c'est l'ambiance chaleureuse et la possibilité de rencontrer des personnes qu'on ne croiserait pas autrement. Toutes les bonnes volontés sont les bienvenues, même pour quelques heures.\n\nSi vous avez envie de nous rejoindre, venez à notre prochaine réunion, le premier samedi du mois à dix heures, à la salle des associations.",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 79,
+   "category": "writing",
+   "group": "w79",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 3. Document 1 : « Il est préférable de vivre en ville : on y trouve plus d'emplois et de services. » Document 2 : « Vivre à la campagne est préférable : la vie y est plus calme et plus saine. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Présenter correctement les deux points de vue",
+     "Donner une opinion personnelle argumentée",
+     "Structurer le texte avec une introduction, un développement et une conclusion",
+     "Utiliser des connecteurs logiques et un lexique varié"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Ville ou campagne ?\n\nLes deux documents présentent deux visions opposées de la vie. Le premier défend la ville, qui offre davantage d'emplois, de transports et de services culturels ou médicaux. Le second préfère la campagne, où la vie est plus calme, l'air plus pur et le contact avec la nature plus facile.\n\nÀ mon avis, le choix dépend avant tout de l'étape de la vie. Pour un jeune qui commence sa carrière ou qui fait des études, la ville offre plus d'opportunités. En revanche, pour une famille avec des enfants ou pour des retraités, la campagne peut apporter une meilleure qualité de vie.\n\nAujourd'hui, le télétravail et les petites villes bien équipées permettent d'avoir un peu des deux. Je pense donc que l'essentiel est de choisir un lieu adapté à ses besoins plutôt que d'opposer systématiquement ville et campagne.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

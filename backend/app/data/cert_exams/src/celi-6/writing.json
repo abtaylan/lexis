@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Prova 1. Sei stato/a male e non puoi andare a lavorare. Scrivi un'e-mail al tuo capo: spiega perché non vieni, di' per quanto tempo pensi di restare a casa e proponi come organizzare il lavoro. (almeno 60 parole)",
+   "data": null,
+   "min_words": 60,
+   "minutes": 15,
+   "rubric": [
+    "Rispettare la consegna (motivo, durata, proposta)",
+    "Usare un registro formale",
+    "Scrivere frasi corrette",
+    "Usare formule di apertura e chiusura"
+   ],
+   "model": "Gentile dottor Bianchi,\n\nle scrivo per informarla che oggi non potrò venire in ufficio perché ho la febbre alta e il medico mi ha consigliato di restare a casa. Penso di poter tornare lunedì prossimo.\n\nNel frattempo, posso lavorare da casa sui documenti più urgenti e rispondere alle e-mail dei clienti. Ho già avvisato la collega Marta per la riunione di domani.\n\nLa ringrazio per la comprensione.\n\nCordiali saluti,\nFrancesca Neri"
+  },
+  {
+   "prompt": "Prova 2. Scrivi un testo di circa 100 parole sul tema: «Un posto che mi piace molto». Descrivi il luogo, racconta che cosa fai lì e spiega perché è importante per te. (almeno 100 parole)",
+   "data": null,
+   "min_words": 100,
+   "minutes": 30,
+   "rubric": [
+    "Descrivere il luogo con dettagli",
+    "Raccontare le attività svolte lì",
+    "Spiegare l'importanza personale del luogo",
+    "Usare connettivi e lessico adatto"
+   ],
+   "model": "Il mio posto preferito\n\nIl posto che amo di più è un piccolo parco vicino a casa mia. Ci sono molti alberi, alcune panchine e un laghetto dove vivono le anatre. D'estate l'ombra è fresca e d'autunno i colori delle foglie sono bellissimi.\n\nQuando ho tempo, vado lì con un libro e mi siedo vicino all'acqua. A volte faccio una passeggiata con la mia amica, altre volte porto un panino e pranzo all'aperto. Nel fine settimana ci sono anche molte famiglie con bambini e l'atmosfera è molto allegra.\n\nPer me questo parco è importante perché è un luogo dove posso rilassarmi dopo una settimana di lavoro. Inoltre mi ricorda il giardino della casa dove sono cresciuta e mi fa sentire un po' a casa anche in una città nuova."
+  }
+ ]
+}

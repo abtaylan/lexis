@@ -1,0 +1,265 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao, sono Chiara. Sabato sera facciamo una cena a sorpresa per Anna. Porta una bottiglia di vino e non dire niente a nessuno! »\nMessaggio 2 : « Gentile cliente, la sua prenotazione del volo per Londra è stata modificata. La partenza è ora alle 6.50 invece che alle 8. »\nMessaggio 3 : « Signori passeggeri, vi informiamo che questo treno ha un ritardo di quindici minuti a causa di un guasto. »\nMessaggio 4 : « Buongiorno, sono la maestra di Luca. Domani i bambini devono portare una merenda sana e una bottiglietta d'acqua. »\nMessaggio 5 : « Ciao Gianni, ho ricevuto il tuo messaggio. Purtroppo non posso aiutarti con il trasloco sabato, ma domenica sono libero. »",
+   "qs": [
+    {
+     "q": "Messaggio 1: Che cosa deve portare l'ascoltatore?",
+     "o": [
+      "Una bottiglia di vino",
+      "Un dolce",
+      "Un regalo",
+      "Dei fiori"
+     ],
+     "c": "a",
+     "e": "Chiara organizza una cena a sorpresa.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 2: Che cosa cambia nel volo?",
+     "o": [
+      "L'orario di partenza",
+      "La destinazione",
+      "Il prezzo",
+      "Il numero del posto"
+     ],
+     "c": "a",
+     "e": "La partenza è anticipata.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 3: Perché il treno è in ritardo?",
+     "o": [
+      "A causa di un guasto",
+      "A causa di uno sciopero",
+      "A causa della neve",
+      "A causa di un incidente"
+     ],
+     "c": "a",
+     "e": "Il ritardo è di quindici minuti.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 4: Che cosa devono portare i bambini?",
+     "o": [
+      "Una merenda sana e una bottiglietta d'acqua",
+      "Un libro",
+      "Un gioco",
+      "Una felpa"
+     ],
+     "c": "a",
+     "e": "La maestra lo comunica per il giorno dopo.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 5: Quando può aiutare con il trasloco?",
+     "o": [
+      "Domenica",
+      "Sabato",
+      "Venerdì",
+      "Mai"
+     ],
+     "c": "a",
+     "e": "Non può aiutare il sabato.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Tina: Che bello rivederti, Paolo! Come va l'università? Paolo: Bene, ma sono molto stanco. Ho tre esami a giugno e devo ancora studiare molto. Tina: Quale ti preoccupa di più? Paolo: Diritto privato. È una materia difficile, con tantissimi articoli da ricordare. Tina: Studi da solo? Paolo: No, abbiamo formato un gruppo di quattro persone. Ci incontriamo in biblioteca tre volte alla settimana. Tina: Che bella idea. Io non ci sono mai riuscita: mi distraevo. Paolo: All'inizio succedeva anche a noi, ma poi abbiamo stabilito delle regole: niente telefono e una pausa ogni ora.\nDialogo 2 — Cliente: Buongiorno, ho un problema con la connessione internet. Da due giorni va molto lenta. Operatore: Mi dispiace. Può dirmi il suo numero di cliente? Cliente: Sì, è il 4521. Operatore: Grazie. Vedo che c'è un guasto nella sua zona. I tecnici stanno lavorando e il servizio sarà ripristinato entro domani sera. Cliente: Ma io lavoro da casa, non posso aspettare così tanto! Operatore: Capisco. Posso offrirle un abbonamento mobile con dati illimitati per due giorni, gratis. Cliente: Va bene, può essere una soluzione. Operatore: Perfetto. Le invio un messaggio con le istruzioni.",
+   "qs": [
+    {
+     "q": "Dialogo 1: Quanti esami ha Paolo a giugno?",
+     "o": [
+      "Tre",
+      "Due",
+      "Quattro",
+      "Uno"
+     ],
+     "c": "a",
+     "e": "Paolo dice di essere stanco.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Quale materia preoccupa Paolo?",
+     "o": [
+      "Diritto privato",
+      "Storia",
+      "Matematica",
+      "Medicina"
+     ],
+     "c": "a",
+     "e": "È una materia con molti articoli da ricordare.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Quante persone ci sono nel gruppo di studio?",
+     "o": [
+      "Quattro",
+      "Due",
+      "Sei",
+      "Dieci"
+     ],
+     "c": "a",
+     "e": "Si incontrano tre volte alla settimana.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Dove studiano?",
+     "o": [
+      "In biblioteca",
+      "A casa di Paolo",
+      "In un bar",
+      "In un parco"
+     ],
+     "c": "a",
+     "e": "Il gruppo si incontra in un luogo di studio.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Quali regole hanno stabilito?",
+     "o": [
+      "Niente telefono e una pausa ogni ora",
+      "Studiare solo di notte",
+      "Parlare molto",
+      "Mangiare insieme"
+     ],
+     "c": "a",
+     "e": "Le regole servono per non distrarsi.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Qual è il problema del cliente?",
+     "o": [
+      "Internet è molto lento",
+      "Il telefono è rotto",
+      "La bolletta è alta",
+      "La linea non c'è"
+     ],
+     "c": "a",
+     "e": "Il problema dura da due giorni.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Qual è il numero di cliente?",
+     "o": [
+      "Quattro cinque due uno",
+      "Cinque quattro uno due",
+      "Quattro due cinque uno",
+      "Due quattro cinque uno"
+     ],
+     "c": "a",
+     "e": "L'operatore lo chiede per controllare.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Quando sarà risolto il guasto?",
+     "o": [
+      "Entro domani sera",
+      "Subito",
+      "Tra una settimana",
+      "Oggi pomeriggio"
+     ],
+     "c": "a",
+     "e": "I tecnici stanno lavorando.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Perché il cliente è preoccupato?",
+     "o": [
+      "Lavora da casa",
+      "Deve uscire",
+      "Ha un esame",
+      "Ha un viaggio"
+     ],
+     "c": "a",
+     "e": "Il cliente non può aspettare così tanto.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che cosa offre l'operatore?",
+     "o": [
+      "Un abbonamento mobile con dati illimitati per due giorni",
+      "Uno sconto",
+      "Un nuovo contratto",
+      "Un rimborso"
+     ],
+     "c": "a",
+     "e": "L'offerta dell'operatore è gratuita e dura due giorni, in attesa della riparazione.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "C3 — Monologo: Un notiziario locale",
+   "passage": "Speaker: Buonasera, ecco le notizie principali della nostra città. Da lunedì prossimo comincerà la sperimentazione della nuova linea di autobus elettrici, che collegherà la stazione con l'ospedale ogni quindici minuti. Il biglietto costerà come quello degli altri autobus. Nel fine settimana, inoltre, la biblioteca comunale organizza una grande vendita di libri usati, con prezzi da uno a cinque euro; i soldi serviranno a comprare nuovi libri per i bambini. Per quanto riguarda il tempo, domani sarà nuvoloso al mattino, con possibili piogge nel pomeriggio, mentre da giovedì tornerà il sole e la temperatura salirà fino a ventiquattro gradi. Infine, ricordiamo che martedì il servizio di raccolta dei rifiuti sarà sospeso a causa di una manifestazione sindacale.",
+   "qs": [
+    {
+     "q": "Quale linea comincia lunedì?",
+     "o": [
+      "Una linea di autobus elettrici",
+      "Una linea di treni",
+      "Una linea di tram",
+      "Una linea di metro"
+     ],
+     "c": "a",
+     "e": "Collegherà la stazione con l'ospedale.",
+     "t": "detail"
+    },
+    {
+     "q": "Ogni quanto passano gli autobus?",
+     "o": [
+      "Ogni quindici minuti",
+      "Ogni ora",
+      "Ogni cinque minuti",
+      "Ogni mezz'ora"
+     ],
+     "c": "a",
+     "e": "Il biglietto costa come per gli altri autobus.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto costano i libri usati?",
+     "o": [
+      "Da uno a cinque euro",
+      "Sono gratuiti",
+      "Da dieci a venti euro",
+      "Cinquanta euro"
+     ],
+     "c": "a",
+     "e": "La vendita è nel fine settimana.",
+     "t": "detail"
+    },
+    {
+     "q": "Come sarà il tempo giovedì?",
+     "o": [
+      "Soleggiato, con temperature fino a ventiquattro gradi",
+      "Piovoso",
+      "Nevoso",
+      "Freddo"
+     ],
+     "c": "a",
+     "e": "Domani invece il pomeriggio sarà piovoso.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché martedì non ci sarà la raccolta dei rifiuti?",
+     "o": [
+      "A causa di una manifestazione sindacale",
+      "A causa della pioggia",
+      "Per una festa",
+      "Per un guasto"
+     ],
+     "c": "a",
+     "e": "Lo speaker lo ricorda alla fine.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

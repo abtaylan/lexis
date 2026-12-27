@@ -1,0 +1,43 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tâche 1. Vous avez perdu votre parapluie dans un restaurant. Vous écrivez un courriel au restaurant pour décrire l'objet, dire quand vous l'avez perdu et demander comment le récupérer. (60 mots minimum)",
+   "data": null,
+   "min_words": 60,
+   "minutes": 15,
+   "rubric": [
+    "Respecter la consigne et le registre formel",
+    "Décrire l'objet perdu avec précision",
+    "Indiquer le moment de la perte",
+    "Demander une solution pour le récupérer"
+   ],
+   "model": "Madame, Monsieur,\n\nJ'ai dîné dans votre restaurant samedi dernier vers vingt heures, à la table près de la fenêtre. En partant, j'ai oublié mon parapluie : il est noir, avec un manche en bois et une initiale gravée, un L.\n\nPourriez-vous vérifier si vous l'avez retrouvé ? Si c'est le cas, je peux passer le récupérer cette semaine, à l'heure qui vous convient.\n\nJe vous remercie par avance de votre aide.\n\nCordialement,\nLaurent Martin"
+  },
+  {
+   "prompt": "Tâche 2. Vous participez à un forum sur internet consacré aux voyages. Vous racontez votre meilleur souvenir de voyage et vous expliquez pourquoi il restera important pour vous. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 20,
+   "rubric": [
+    "Respecter la consigne (message de forum)",
+    "Raconter le souvenir avec des détails",
+    "Expliquer son importance personnelle",
+    "Utiliser les temps du passé et des connecteurs variés"
+   ],
+   "model": "Mon plus beau voyage\n\nMon meilleur souvenir de voyage remonte à l'été dernier, quand j'ai passé une semaine en Corse avec ma sœur. Nous avions loué une petite voiture et nous avons pris les routes de montagne, sans programme précis. Un soir, nous avons découvert par hasard une plage presque déserte où nous avons dîné en regardant le coucher du soleil.\n\nCe moment restera gravé dans ma mémoire parce que nous n'avions pas passé autant de temps ensemble depuis des années. Entre le travail et les enfants, nous avions toujours trop peu d'occasions de nous parler tranquillement.\n\nCe voyage m'a appris qu'il n'est pas nécessaire d'aller très loin pour vivre une belle aventure : il suffit de prendre le temps. Et vous, quel est votre plus beau souvenir ?"
+  },
+  {
+   "prompt": "Tâche 3. Document 1 : « Il faut interdire les téléphones portables à l'école. » Document 2 : « Les téléphones portables sont un outil pédagogique utile pour les élèves. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Présenter correctement les deux points de vue",
+    "Donner une opinion personnelle argumentée",
+    "Structurer le texte avec une introduction, un développement et une conclusion",
+    "Utiliser des connecteurs logiques et un lexique varié"
+   ],
+   "model": "Les téléphones portables à l'école\n\nLes deux documents s'opposent sur la place du téléphone portable à l'école. Le premier demande son interdiction pour limiter les distractions, les conflits et la dépendance aux écrans. Le second y voit au contraire un outil pédagogique, qui permet de faire des recherches, de se documenter et d'apprendre de façon plus interactive.\n\nPour ma part, je pense qu'une position intermédiaire est préférable. Pendant les cours, le téléphone devrait rester rangé, sauf lorsque l'enseignant l'utilise dans un but précis, par exemple pour une recherche en classe. En revanche, pendant les pauses, les élèves devraient pouvoir s'en servir librement.\n\nAinsi, on garderait les avantages de cet outil tout en protégeant la concentration des élèves. L'essentiel est d'apprendre aux jeunes à l'utiliser de manière responsable."
+  }
+ ]
+}

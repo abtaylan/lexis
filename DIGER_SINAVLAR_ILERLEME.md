@@ -66,3 +66,15 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - Profil: `cert_profiles.py` → `delf`; derleyici: `build_cert_mock.py` NEED/LANG; ön yüz: CERT_LANG ve hasMock'a `delf` eklendi.
 - Konuşma (production orale) kapsam dışı. Metinler yerel doğrulama olmadan hazırlanmıştır.
 - Yükleme: `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/delf-$i.json --yaz }`
+
+## TCF Tout public (fr) — Deneme 1–10 HAZIR
+- Biçim: Okuma 29 + Dinleme 29 + Yapılar 18 (yazma aşamasında "Cümle kurma") + Yazma 3 görev (60/120/120 kelime). Konuşma yok.
+- Dosyalar: backend/app/data/cert_exams/tcf-1.json … tcf-10.json (her biri 79 madde, derleme OK)
+- Yükleme: `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/tcf-$i.json --yaz }`
+- Not: İçerik Claude tarafından yazıldı; anadil gözden geçirmesi önerilir.
+
+## CELI 2 (B1) — Mock 1-10 (tamam)
+- Format: Okuma 30 (5/10/10/5), Dinleme 20 (5/10/5), Yazma 2 görev (e-posta 60 kelime + kompozisyon 100 kelime); sözlü bölüm dahil değil.
+- Dosyalar: `backend/app/data/cert_exams/celi-1.json … celi-10.json` (kaynak: `src/celi-N/`), profil `cert_profiles.py` içinde "celi".
+- Yükleme: `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/celi-$i.json --yaz }`
+- Not: metinler yerli uzman gözden geçirmesi önerilir.

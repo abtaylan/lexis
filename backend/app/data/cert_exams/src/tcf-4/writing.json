@@ -1,0 +1,43 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tâche 1. Votre voisin fait du bruit tard le soir. Vous lui écrivez un message poli pour expliquer le problème et proposer une solution. (60 mots minimum)",
+   "data": null,
+   "min_words": 60,
+   "minutes": 15,
+   "rubric": [
+    "Respecter la consigne et un registre poli",
+    "Expliquer clairement le problème",
+    "Proposer une solution raisonnable",
+    "Écrire des phrases simples et correctes"
+   ],
+   "model": "Bonjour Monsieur Lambert,\n\nJe suis votre voisin du deuxième étage. Depuis quelques semaines, j'entends de la musique forte chez vous après vingt-trois heures, et j'ai du mal à dormir car je me lève tôt pour travailler.\n\nPourriez-vous baisser le volume après vingt-deux heures ? Je comprends que vous aimez la musique, mais je pense que nous pouvons trouver un arrangement agréable pour tous.\n\nMerci de votre compréhension.\n\nCordialement,\nPaul Girard"
+  },
+  {
+   "prompt": "Tâche 2. Vous écrivez un article pour le journal de votre école de langues pour raconter comment vous avez commencé à apprendre le français et ce qui vous plaît dans cette langue. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 20,
+   "rubric": [
+    "Respecter la consigne (article)",
+    "Raconter son expérience avec des détails",
+    "Expliquer ce qu'on aime dans la langue",
+    "Utiliser des connecteurs et un vocabulaire varié"
+   ],
+   "model": "Mon aventure avec le français\n\nJ'ai commencé à apprendre le français il y a deux ans, après avoir voyagé à Paris avec ma famille. Je ne comprenais rien aux panneaux ni au menu du restaurant, et j'ai décidé de m'inscrire à des cours dès mon retour.\n\nAu début, la prononciation était très difficile : les nasales et le « r » me posaient des problèmes. Mais mon professeur m'a conseillé d'écouter des chansons et de regarder des films avec des sous-titres, ce qui m'a beaucoup aidé.\n\nCe que j'aime dans le français, c'est sa musicalité et sa littérature. J'ai lu mon premier roman en français l'an dernier, et j'en ai été très fier. J'aime aussi parler avec mes camarades de classe, qui viennent de pays très différents.\n\nAujourd'hui, je rêve d'étudier à Lyon pendant un semestre. J'encourage tous ceux qui hésitent à se lancer : il n'est jamais trop tard !"
+  },
+  {
+   "prompt": "Tâche 3. Document 1 : « Il faut apprendre une deuxième langue dès l'école maternelle. » Document 2 : « Apprendre une langue étrangère trop tôt peut gêner l'apprentissage de la langue maternelle. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Présenter correctement les deux points de vue",
+    "Donner une opinion personnelle argumentée",
+    "Structurer le texte avec une introduction, un développement et une conclusion",
+    "Utiliser des connecteurs logiques et un lexique varié"
+   ],
+   "model": "Apprendre une langue étrangère très tôt\n\nLes deux documents s'opposent sur l'âge idéal pour commencer une deuxième langue. Le premier encourage un apprentissage dès la maternelle, estimant sans doute que les jeunes enfants assimilent plus facilement les sons et le vocabulaire. Le second craint qu'un début trop précoce perturbe la langue maternelle, avant qu'elle soit bien installée.\n\nJe pense que le premier point de vue est plus convaincant, à condition que l'apprentissage reste ludique : chansons, jeux et histoires suffisent à cet âge. De nombreux enfants grandissent d'ailleurs dans des familles bilingues sans difficulté particulière.\n\nCependant, il faut respecter le rythme de chaque enfant et ne pas imposer de pression. L'essentiel est de donner le goût des langues plutôt que de chercher des résultats rapides."
+  }
+ ]
+}

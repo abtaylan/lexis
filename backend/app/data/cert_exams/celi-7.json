@@ -1,0 +1,1501 @@
+{
+ "exam_type": "celi",
+ "lang": "it",
+ "field": null,
+ "mock_no": 7,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Per favore, spegnete il telefono cellulare durante lo spettacolo. »\nTesto 2 — Messaggio: « Mamma, sono andato a giocare a calcio con Pietro. Torno per cena, verso le otto. Marco »\nTesto 3 — Annuncio: « Cerco un passaggio in auto da Padova a Milano il venerdì sera. Divido le spese. Rispondere a questa e-mail. »\nTesto 4 — Avviso: « Da domani il bar dell'università aprirà alle 7.30. Chiuderà alle 17. »\nTesto 5 — E-mail: « Gentile signora Rossi, la sua visita è fissata per il 12 marzo alle 10.15. Si prega di portare gli esami precedenti. »",
+   "question_text": "Testo 1: Che cosa devono fare gli spettatori?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Spegnere il telefono"
+    },
+    {
+     "id": "b",
+     "text": "Parlare piano"
+    },
+    {
+     "id": "c",
+     "text": "Restare seduti"
+    },
+    {
+     "id": "d",
+     "text": "Applaudire"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il cartello riguarda il comportamento durante lo spettacolo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Per favore, spegnete il telefono cellulare durante lo spettacolo. »\nTesto 2 — Messaggio: « Mamma, sono andato a giocare a calcio con Pietro. Torno per cena, verso le otto. Marco »\nTesto 3 — Annuncio: « Cerco un passaggio in auto da Padova a Milano il venerdì sera. Divido le spese. Rispondere a questa e-mail. »\nTesto 4 — Avviso: « Da domani il bar dell'università aprirà alle 7.30. Chiuderà alle 17. »\nTesto 5 — E-mail: « Gentile signora Rossi, la sua visita è fissata per il 12 marzo alle 10.15. Si prega di portare gli esami precedenti. »",
+   "question_text": "Testo 2: Quando torna a casa Marco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A mezzogiorno"
+    },
+    {
+     "id": "b",
+     "text": "Verso le otto, per cena"
+    },
+    {
+     "id": "c",
+     "text": "Dopo mezzanotte"
+    },
+    {
+     "id": "d",
+     "text": "Domani"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Marco è andato a giocare a calcio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Per favore, spegnete il telefono cellulare durante lo spettacolo. »\nTesto 2 — Messaggio: « Mamma, sono andato a giocare a calcio con Pietro. Torno per cena, verso le otto. Marco »\nTesto 3 — Annuncio: « Cerco un passaggio in auto da Padova a Milano il venerdì sera. Divido le spese. Rispondere a questa e-mail. »\nTesto 4 — Avviso: « Da domani il bar dell'università aprirà alle 7.30. Chiuderà alle 17. »\nTesto 5 — E-mail: « Gentile signora Rossi, la sua visita è fissata per il 12 marzo alle 10.15. Si prega di portare gli esami precedenti. »",
+   "question_text": "Testo 3: Che cosa cerca l'autore dell'annuncio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un appartamento"
+    },
+    {
+     "id": "b",
+     "text": "Un lavoro"
+    },
+    {
+     "id": "c",
+     "text": "Un passaggio in auto"
+    },
+    {
+     "id": "d",
+     "text": "Un treno"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Vuole viaggiare il venerdì sera dividendo le spese.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Per favore, spegnete il telefono cellulare durante lo spettacolo. »\nTesto 2 — Messaggio: « Mamma, sono andato a giocare a calcio con Pietro. Torno per cena, verso le otto. Marco »\nTesto 3 — Annuncio: « Cerco un passaggio in auto da Padova a Milano il venerdì sera. Divido le spese. Rispondere a questa e-mail. »\nTesto 4 — Avviso: « Da domani il bar dell'università aprirà alle 7.30. Chiuderà alle 17. »\nTesto 5 — E-mail: « Gentile signora Rossi, la sua visita è fissata per il 12 marzo alle 10.15. Si prega di portare gli esami precedenti. »",
+   "question_text": "Testo 4: A che ora chiude il bar?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alle quattordici"
+    },
+    {
+     "id": "b",
+     "text": "Alle sette e mezza"
+    },
+    {
+     "id": "c",
+     "text": "Alle diciotto"
+    },
+    {
+     "id": "d",
+     "text": "Alle diciassette"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il bar apre alle sette e mezza da domani.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Per favore, spegnete il telefono cellulare durante lo spettacolo. »\nTesto 2 — Messaggio: « Mamma, sono andato a giocare a calcio con Pietro. Torno per cena, verso le otto. Marco »\nTesto 3 — Annuncio: « Cerco un passaggio in auto da Padova a Milano il venerdì sera. Divido le spese. Rispondere a questa e-mail. »\nTesto 4 — Avviso: « Da domani il bar dell'università aprirà alle 7.30. Chiuderà alle 17. »\nTesto 5 — E-mail: « Gentile signora Rossi, la sua visita è fissata per il 12 marzo alle 10.15. Si prega di portare gli esami precedenti. »",
+   "question_text": "Testo 5: Che cosa deve portare la signora Rossi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gli esami precedenti"
+    },
+    {
+     "id": "b",
+     "text": "La tessera sanitaria"
+    },
+    {
+     "id": "c",
+     "text": "Un certificato"
+    },
+    {
+     "id": "d",
+     "text": "Una ricetta"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La visita è fissata per il dodici marzo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: I mercatini di Natale",
+   "passage": "Ogni anno, tra la fine di novembre e Natale, molte città italiane si riempiono di mercatini natalizi. I più famosi si trovano nelle regioni del Nord, come l'Alto Adige, dove la tradizione è influenzata dai paesi di lingua tedesca. Nelle piazze si vedono piccole casette di legno illuminate dove si vendono decorazioni, giocattoli, dolci e oggetti di artigianato.\nVisitare un mercatino non significa solo fare acquisti. Molte persone ci vanno per passeggiare, bere una bevanda calda e stare in compagnia. Uno dei prodotti più amati è il vin brulé, un vino caldo con spezie, accompagnato da biscotti e castagne arrostite. Per i bambini ci sono spesso giostre, spettacoli e la casa di Babbo Natale.\nIl successo dei mercatini porta però anche problemi. Nei fine settimana le strade sono molto affollate e i prezzi di alberghi e ristoranti aumentano. Per questo gli esperti consigliano di visitare i mercatini nei giorni feriali e di prenotare con molto anticipo. Alcuni comuni hanno introdotto sistemi di prenotazione per limitare il numero dei visitatori e per proteggere i centri storici.",
+   "question_text": "Di che cosa parla il testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Della storia di Natale"
+    },
+    {
+     "id": "b",
+     "text": "Dei mercatini di Natale in Italia"
+    },
+    {
+     "id": "c",
+     "text": "Di un viaggio in Germania"
+    },
+    {
+     "id": "d",
+     "text": "Dei ristoranti del Nord"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo descrive i mercatini e i loro effetti.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: I mercatini di Natale",
+   "passage": "Ogni anno, tra la fine di novembre e Natale, molte città italiane si riempiono di mercatini natalizi. I più famosi si trovano nelle regioni del Nord, come l'Alto Adige, dove la tradizione è influenzata dai paesi di lingua tedesca. Nelle piazze si vedono piccole casette di legno illuminate dove si vendono decorazioni, giocattoli, dolci e oggetti di artigianato.\nVisitare un mercatino non significa solo fare acquisti. Molte persone ci vanno per passeggiare, bere una bevanda calda e stare in compagnia. Uno dei prodotti più amati è il vin brulé, un vino caldo con spezie, accompagnato da biscotti e castagne arrostite. Per i bambini ci sono spesso giostre, spettacoli e la casa di Babbo Natale.\nIl successo dei mercatini porta però anche problemi. Nei fine settimana le strade sono molto affollate e i prezzi di alberghi e ristoranti aumentano. Per questo gli esperti consigliano di visitare i mercatini nei giorni feriali e di prenotare con molto anticipo. Alcuni comuni hanno introdotto sistemi di prenotazione per limitare il numero dei visitatori e per proteggere i centri storici.",
+   "question_text": "Dove si trovano i mercatini più famosi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sulle isole"
+    },
+    {
+     "id": "b",
+     "text": "Nel Sud"
+    },
+    {
+     "id": "c",
+     "text": "Nelle regioni del Nord"
+    },
+    {
+     "id": "d",
+     "text": "Solo a Roma"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo cita l'Alto Adige.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: I mercatini di Natale",
+   "passage": "Ogni anno, tra la fine di novembre e Natale, molte città italiane si riempiono di mercatini natalizi. I più famosi si trovano nelle regioni del Nord, come l'Alto Adige, dove la tradizione è influenzata dai paesi di lingua tedesca. Nelle piazze si vedono piccole casette di legno illuminate dove si vendono decorazioni, giocattoli, dolci e oggetti di artigianato.\nVisitare un mercatino non significa solo fare acquisti. Molte persone ci vanno per passeggiare, bere una bevanda calda e stare in compagnia. Uno dei prodotti più amati è il vin brulé, un vino caldo con spezie, accompagnato da biscotti e castagne arrostite. Per i bambini ci sono spesso giostre, spettacoli e la casa di Babbo Natale.\nIl successo dei mercatini porta però anche problemi. Nei fine settimana le strade sono molto affollate e i prezzi di alberghi e ristoranti aumentano. Per questo gli esperti consigliano di visitare i mercatini nei giorni feriali e di prenotare con molto anticipo. Alcuni comuni hanno introdotto sistemi di prenotazione per limitare il numero dei visitatori e per proteggere i centri storici.",
+   "question_text": "Che cosa si vende nelle casette di legno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Libri scolastici"
+    },
+    {
+     "id": "b",
+     "text": "Auto"
+    },
+    {
+     "id": "c",
+     "text": "Elettrodomestici"
+    },
+    {
+     "id": "d",
+     "text": "Decorazioni, giocattoli, dolci e artigianato"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La descrizione è nel primo paragrafo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: I mercatini di Natale",
+   "passage": "Ogni anno, tra la fine di novembre e Natale, molte città italiane si riempiono di mercatini natalizi. I più famosi si trovano nelle regioni del Nord, come l'Alto Adige, dove la tradizione è influenzata dai paesi di lingua tedesca. Nelle piazze si vedono piccole casette di legno illuminate dove si vendono decorazioni, giocattoli, dolci e oggetti di artigianato.\nVisitare un mercatino non significa solo fare acquisti. Molte persone ci vanno per passeggiare, bere una bevanda calda e stare in compagnia. Uno dei prodotti più amati è il vin brulé, un vino caldo con spezie, accompagnato da biscotti e castagne arrostite. Per i bambini ci sono spesso giostre, spettacoli e la casa di Babbo Natale.\nIl successo dei mercatini porta però anche problemi. Nei fine settimana le strade sono molto affollate e i prezzi di alberghi e ristoranti aumentano. Per questo gli esperti consigliano di visitare i mercatini nei giorni feriali e di prenotare con molto anticipo. Alcuni comuni hanno introdotto sistemi di prenotazione per limitare il numero dei visitatori e per proteggere i centri storici.",
+   "question_text": "Che cos'è il vin brulé?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un vino caldo con spezie"
+    },
+    {
+     "id": "b",
+     "text": "Un dolce"
+    },
+    {
+     "id": "c",
+     "text": "Un formaggio"
+    },
+    {
+     "id": "d",
+     "text": "Una bevanda fredda"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il testo lo definisce nel secondo paragrafo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: I mercatini di Natale",
+   "passage": "Ogni anno, tra la fine di novembre e Natale, molte città italiane si riempiono di mercatini natalizi. I più famosi si trovano nelle regioni del Nord, come l'Alto Adige, dove la tradizione è influenzata dai paesi di lingua tedesca. Nelle piazze si vedono piccole casette di legno illuminate dove si vendono decorazioni, giocattoli, dolci e oggetti di artigianato.\nVisitare un mercatino non significa solo fare acquisti. Molte persone ci vanno per passeggiare, bere una bevanda calda e stare in compagnia. Uno dei prodotti più amati è il vin brulé, un vino caldo con spezie, accompagnato da biscotti e castagne arrostite. Per i bambini ci sono spesso giostre, spettacoli e la casa di Babbo Natale.\nIl successo dei mercatini porta però anche problemi. Nei fine settimana le strade sono molto affollate e i prezzi di alberghi e ristoranti aumentano. Per questo gli esperti consigliano di visitare i mercatini nei giorni feriali e di prenotare con molto anticipo. Alcuni comuni hanno introdotto sistemi di prenotazione per limitare il numero dei visitatori e per proteggere i centri storici.",
+   "question_text": "Che cosa c'è per i bambini?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Soltanto biscotti"
+    },
+    {
+     "id": "b",
+     "text": "Giostre, spettacoli e la casa di Babbo Natale"
+    },
+    {
+     "id": "c",
+     "text": "Scuole"
+    },
+    {
+     "id": "d",
+     "text": "Musei"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo li cita come attrazioni per i più piccoli.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: I mercatini di Natale",
+   "passage": "Ogni anno, tra la fine di novembre e Natale, molte città italiane si riempiono di mercatini natalizi. I più famosi si trovano nelle regioni del Nord, come l'Alto Adige, dove la tradizione è influenzata dai paesi di lingua tedesca. Nelle piazze si vedono piccole casette di legno illuminate dove si vendono decorazioni, giocattoli, dolci e oggetti di artigianato.\nVisitare un mercatino non significa solo fare acquisti. Molte persone ci vanno per passeggiare, bere una bevanda calda e stare in compagnia. Uno dei prodotti più amati è il vin brulé, un vino caldo con spezie, accompagnato da biscotti e castagne arrostite. Per i bambini ci sono spesso giostre, spettacoli e la casa di Babbo Natale.\nIl successo dei mercatini porta però anche problemi. Nei fine settimana le strade sono molto affollate e i prezzi di alberghi e ristoranti aumentano. Per questo gli esperti consigliano di visitare i mercatini nei giorni feriali e di prenotare con molto anticipo. Alcuni comuni hanno introdotto sistemi di prenotazione per limitare il numero dei visitatori e per proteggere i centri storici.",
+   "question_text": "Perché le persone vanno ai mercatini?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per studiare"
+    },
+    {
+     "id": "b",
+     "text": "Per lavorare"
+    },
+    {
+     "id": "c",
+     "text": "Per passeggiare e stare in compagnia"
+    },
+    {
+     "id": "d",
+     "text": "Per fare sport"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo dice che non si va solo per fare acquisti.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: I mercatini di Natale",
+   "passage": "Ogni anno, tra la fine di novembre e Natale, molte città italiane si riempiono di mercatini natalizi. I più famosi si trovano nelle regioni del Nord, come l'Alto Adige, dove la tradizione è influenzata dai paesi di lingua tedesca. Nelle piazze si vedono piccole casette di legno illuminate dove si vendono decorazioni, giocattoli, dolci e oggetti di artigianato.\nVisitare un mercatino non significa solo fare acquisti. Molte persone ci vanno per passeggiare, bere una bevanda calda e stare in compagnia. Uno dei prodotti più amati è il vin brulé, un vino caldo con spezie, accompagnato da biscotti e castagne arrostite. Per i bambini ci sono spesso giostre, spettacoli e la casa di Babbo Natale.\nIl successo dei mercatini porta però anche problemi. Nei fine settimana le strade sono molto affollate e i prezzi di alberghi e ristoranti aumentano. Per questo gli esperti consigliano di visitare i mercatini nei giorni feriali e di prenotare con molto anticipo. Alcuni comuni hanno introdotto sistemi di prenotazione per limitare il numero dei visitatori e per proteggere i centri storici.",
+   "question_text": "Quali problemi causa il successo dei mercatini?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Strade vuote"
+    },
+    {
+     "id": "b",
+     "text": "Troppo silenzio"
+    },
+    {
+     "id": "c",
+     "text": "Mancanza di bevande"
+    },
+    {
+     "id": "d",
+     "text": "Strade affollate e prezzi più alti"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il testo li cita nel terzo paragrafo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: I mercatini di Natale",
+   "passage": "Ogni anno, tra la fine di novembre e Natale, molte città italiane si riempiono di mercatini natalizi. I più famosi si trovano nelle regioni del Nord, come l'Alto Adige, dove la tradizione è influenzata dai paesi di lingua tedesca. Nelle piazze si vedono piccole casette di legno illuminate dove si vendono decorazioni, giocattoli, dolci e oggetti di artigianato.\nVisitare un mercatino non significa solo fare acquisti. Molte persone ci vanno per passeggiare, bere una bevanda calda e stare in compagnia. Uno dei prodotti più amati è il vin brulé, un vino caldo con spezie, accompagnato da biscotti e castagne arrostite. Per i bambini ci sono spesso giostre, spettacoli e la casa di Babbo Natale.\nIl successo dei mercatini porta però anche problemi. Nei fine settimana le strade sono molto affollate e i prezzi di alberghi e ristoranti aumentano. Per questo gli esperti consigliano di visitare i mercatini nei giorni feriali e di prenotare con molto anticipo. Alcuni comuni hanno introdotto sistemi di prenotazione per limitare il numero dei visitatori e per proteggere i centri storici.",
+   "question_text": "Quando conviene visitare i mercatini?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nei giorni feriali"
+    },
+    {
+     "id": "b",
+     "text": "Nel weekend"
+    },
+    {
+     "id": "c",
+     "text": "Solo a Natale"
+    },
+    {
+     "id": "d",
+     "text": "Di notte"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Gli esperti consigliano di evitare la folla.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: I mercatini di Natale",
+   "passage": "Ogni anno, tra la fine di novembre e Natale, molte città italiane si riempiono di mercatini natalizi. I più famosi si trovano nelle regioni del Nord, come l'Alto Adige, dove la tradizione è influenzata dai paesi di lingua tedesca. Nelle piazze si vedono piccole casette di legno illuminate dove si vendono decorazioni, giocattoli, dolci e oggetti di artigianato.\nVisitare un mercatino non significa solo fare acquisti. Molte persone ci vanno per passeggiare, bere una bevanda calda e stare in compagnia. Uno dei prodotti più amati è il vin brulé, un vino caldo con spezie, accompagnato da biscotti e castagne arrostite. Per i bambini ci sono spesso giostre, spettacoli e la casa di Babbo Natale.\nIl successo dei mercatini porta però anche problemi. Nei fine settimana le strade sono molto affollate e i prezzi di alberghi e ristoranti aumentano. Per questo gli esperti consigliano di visitare i mercatini nei giorni feriali e di prenotare con molto anticipo. Alcuni comuni hanno introdotto sistemi di prenotazione per limitare il numero dei visitatori e per proteggere i centri storici.",
+   "question_text": "Perché alcuni comuni hanno introdotto sistemi di prenotazione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per guadagnare di più"
+    },
+    {
+     "id": "b",
+     "text": "Per limitare il numero dei visitatori e proteggere i centri storici"
+    },
+    {
+     "id": "c",
+     "text": "Per vendere biglietti"
+    },
+    {
+     "id": "d",
+     "text": "Per chiudere i mercatini"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo lo dice nell'ultima frase.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: I mercatini di Natale",
+   "passage": "Ogni anno, tra la fine di novembre e Natale, molte città italiane si riempiono di mercatini natalizi. I più famosi si trovano nelle regioni del Nord, come l'Alto Adige, dove la tradizione è influenzata dai paesi di lingua tedesca. Nelle piazze si vedono piccole casette di legno illuminate dove si vendono decorazioni, giocattoli, dolci e oggetti di artigianato.\nVisitare un mercatino non significa solo fare acquisti. Molte persone ci vanno per passeggiare, bere una bevanda calda e stare in compagnia. Uno dei prodotti più amati è il vin brulé, un vino caldo con spezie, accompagnato da biscotti e castagne arrostite. Per i bambini ci sono spesso giostre, spettacoli e la casa di Babbo Natale.\nIl successo dei mercatini porta però anche problemi. Nei fine settimana le strade sono molto affollate e i prezzi di alberghi e ristoranti aumentano. Per questo gli esperti consigliano di visitare i mercatini nei giorni feriali e di prenotare con molto anticipo. Alcuni comuni hanno introdotto sistemi di prenotazione per limitare il numero dei visitatori e per proteggere i centri storici.",
+   "question_text": "Qual è il tono del testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Poetico"
+    },
+    {
+     "id": "b",
+     "text": "Molto critico"
+    },
+    {
+     "id": "c",
+     "text": "Informativo e positivo, con qualche avvertimento"
+    },
+    {
+     "id": "d",
+     "text": "Drammatico"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo descrive e consiglia.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un viaggio in treno",
+   "passage": "L'estate scorsa ho (1) ___ un viaggio in treno da Roma a Venezia con la mia famiglia. Siamo partiti la mattina presto e (2) ___ il treno delle sette. Il viaggio è durato quasi quattro ore, ma non ci siamo annoiati perché (3) ___ molte cose da guardare dal finestrino. Quando siamo (4) ___ a Firenze, una signora anziana si è seduta accanto a me e abbiamo cominciato a chiacchierare. Mi ha raccontato che (5) ___ a Venezia per incontrare la sua nipotina. Il treno è arrivato in orario e (6) ___ appena il tempo di salutare la signora prima di uscire dalla stazione. Fuori, (7) ___ un sole bellissimo. Prima di (8) ___ in albergo, abbiamo preso un vaporetto per andare in Piazza San Marco. Penso che (9) ___ una delle città più belle del mondo. Se potrò, (10) ___ ancora l'anno prossimo.",
+   "question_text": "Spazio 1",
+   "options": [
+    {
+     "id": "a",
+     "text": "faccio"
+    },
+    {
+     "id": "b",
+     "text": "fare"
+    },
+    {
+     "id": "c",
+     "text": "facendo"
+    },
+    {
+     "id": "d",
+     "text": "fatto"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Con ho serve il participio passato di fare.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un viaggio in treno",
+   "passage": "L'estate scorsa ho (1) ___ un viaggio in treno da Roma a Venezia con la mia famiglia. Siamo partiti la mattina presto e (2) ___ il treno delle sette. Il viaggio è durato quasi quattro ore, ma non ci siamo annoiati perché (3) ___ molte cose da guardare dal finestrino. Quando siamo (4) ___ a Firenze, una signora anziana si è seduta accanto a me e abbiamo cominciato a chiacchierare. Mi ha raccontato che (5) ___ a Venezia per incontrare la sua nipotina. Il treno è arrivato in orario e (6) ___ appena il tempo di salutare la signora prima di uscire dalla stazione. Fuori, (7) ___ un sole bellissimo. Prima di (8) ___ in albergo, abbiamo preso un vaporetto per andare in Piazza San Marco. Penso che (9) ___ una delle città più belle del mondo. Se potrò, (10) ___ ancora l'anno prossimo.",
+   "question_text": "Spazio 2",
+   "options": [
+    {
+     "id": "a",
+     "text": "abbiamo preso"
+    },
+    {
+     "id": "b",
+     "text": "siamo presi"
+    },
+    {
+     "id": "c",
+     "text": "prendiamo"
+    },
+    {
+     "id": "d",
+     "text": "prendessimo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Prendere usa avere nel passato prossimo.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un viaggio in treno",
+   "passage": "L'estate scorsa ho (1) ___ un viaggio in treno da Roma a Venezia con la mia famiglia. Siamo partiti la mattina presto e (2) ___ il treno delle sette. Il viaggio è durato quasi quattro ore, ma non ci siamo annoiati perché (3) ___ molte cose da guardare dal finestrino. Quando siamo (4) ___ a Firenze, una signora anziana si è seduta accanto a me e abbiamo cominciato a chiacchierare. Mi ha raccontato che (5) ___ a Venezia per incontrare la sua nipotina. Il treno è arrivato in orario e (6) ___ appena il tempo di salutare la signora prima di uscire dalla stazione. Fuori, (7) ___ un sole bellissimo. Prima di (8) ___ in albergo, abbiamo preso un vaporetto per andare in Piazza San Marco. Penso che (9) ___ una delle città più belle del mondo. Se potrò, (10) ___ ancora l'anno prossimo.",
+   "question_text": "Spazio 3",
+   "options": [
+    {
+     "id": "a",
+     "text": "ci sono state"
+    },
+    {
+     "id": "b",
+     "text": "c'erano"
+    },
+    {
+     "id": "c",
+     "text": "ci saranno"
+    },
+    {
+     "id": "d",
+     "text": "ci siano"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Si descrive una situazione nel passato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un viaggio in treno",
+   "passage": "L'estate scorsa ho (1) ___ un viaggio in treno da Roma a Venezia con la mia famiglia. Siamo partiti la mattina presto e (2) ___ il treno delle sette. Il viaggio è durato quasi quattro ore, ma non ci siamo annoiati perché (3) ___ molte cose da guardare dal finestrino. Quando siamo (4) ___ a Firenze, una signora anziana si è seduta accanto a me e abbiamo cominciato a chiacchierare. Mi ha raccontato che (5) ___ a Venezia per incontrare la sua nipotina. Il treno è arrivato in orario e (6) ___ appena il tempo di salutare la signora prima di uscire dalla stazione. Fuori, (7) ___ un sole bellissimo. Prima di (8) ___ in albergo, abbiamo preso un vaporetto per andare in Piazza San Marco. Penso che (9) ___ una delle città più belle del mondo. Se potrò, (10) ___ ancora l'anno prossimo.",
+   "question_text": "Spazio 4",
+   "options": [
+    {
+     "id": "a",
+     "text": "arrivando"
+    },
+    {
+     "id": "b",
+     "text": "arrivato"
+    },
+    {
+     "id": "c",
+     "text": "arrivati"
+    },
+    {
+     "id": "d",
+     "text": "arrivare"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Con siamo il participio concorda con il soggetto plurale.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un viaggio in treno",
+   "passage": "L'estate scorsa ho (1) ___ un viaggio in treno da Roma a Venezia con la mia famiglia. Siamo partiti la mattina presto e (2) ___ il treno delle sette. Il viaggio è durato quasi quattro ore, ma non ci siamo annoiati perché (3) ___ molte cose da guardare dal finestrino. Quando siamo (4) ___ a Firenze, una signora anziana si è seduta accanto a me e abbiamo cominciato a chiacchierare. Mi ha raccontato che (5) ___ a Venezia per incontrare la sua nipotina. Il treno è arrivato in orario e (6) ___ appena il tempo di salutare la signora prima di uscire dalla stazione. Fuori, (7) ___ un sole bellissimo. Prima di (8) ___ in albergo, abbiamo preso un vaporetto per andare in Piazza San Marco. Penso che (9) ___ una delle città più belle del mondo. Se potrò, (10) ___ ancora l'anno prossimo.",
+   "question_text": "Spazio 5",
+   "options": [
+    {
+     "id": "a",
+     "text": "è andando"
+    },
+    {
+     "id": "b",
+     "text": "va stato"
+    },
+    {
+     "id": "c",
+     "text": "andare"
+    },
+    {
+     "id": "d",
+     "text": "andava"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Nel discorso indiretto al passato si usa l'imperfetto.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un viaggio in treno",
+   "passage": "L'estate scorsa ho (1) ___ un viaggio in treno da Roma a Venezia con la mia famiglia. Siamo partiti la mattina presto e (2) ___ il treno delle sette. Il viaggio è durato quasi quattro ore, ma non ci siamo annoiati perché (3) ___ molte cose da guardare dal finestrino. Quando siamo (4) ___ a Firenze, una signora anziana si è seduta accanto a me e abbiamo cominciato a chiacchierare. Mi ha raccontato che (5) ___ a Venezia per incontrare la sua nipotina. Il treno è arrivato in orario e (6) ___ appena il tempo di salutare la signora prima di uscire dalla stazione. Fuori, (7) ___ un sole bellissimo. Prima di (8) ___ in albergo, abbiamo preso un vaporetto per andare in Piazza San Marco. Penso che (9) ___ una delle città più belle del mondo. Se potrò, (10) ___ ancora l'anno prossimo.",
+   "question_text": "Spazio 6",
+   "options": [
+    {
+     "id": "a",
+     "text": "abbiamo avuto"
+    },
+    {
+     "id": "b",
+     "text": "siamo avuti"
+    },
+    {
+     "id": "c",
+     "text": "avevamo stati"
+    },
+    {
+     "id": "d",
+     "text": "avremmo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Con avere si usa il passato prossimo.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un viaggio in treno",
+   "passage": "L'estate scorsa ho (1) ___ un viaggio in treno da Roma a Venezia con la mia famiglia. Siamo partiti la mattina presto e (2) ___ il treno delle sette. Il viaggio è durato quasi quattro ore, ma non ci siamo annoiati perché (3) ___ molte cose da guardare dal finestrino. Quando siamo (4) ___ a Firenze, una signora anziana si è seduta accanto a me e abbiamo cominciato a chiacchierare. Mi ha raccontato che (5) ___ a Venezia per incontrare la sua nipotina. Il treno è arrivato in orario e (6) ___ appena il tempo di salutare la signora prima di uscire dalla stazione. Fuori, (7) ___ un sole bellissimo. Prima di (8) ___ in albergo, abbiamo preso un vaporetto per andare in Piazza San Marco. Penso che (9) ___ una delle città più belle del mondo. Se potrò, (10) ___ ancora l'anno prossimo.",
+   "question_text": "Spazio 7",
+   "options": [
+    {
+     "id": "a",
+     "text": "c'è stato"
+    },
+    {
+     "id": "b",
+     "text": "c'era"
+    },
+    {
+     "id": "c",
+     "text": "ci sarà"
+    },
+    {
+     "id": "d",
+     "text": "ci sia"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Si descrive il tempo nel passato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un viaggio in treno",
+   "passage": "L'estate scorsa ho (1) ___ un viaggio in treno da Roma a Venezia con la mia famiglia. Siamo partiti la mattina presto e (2) ___ il treno delle sette. Il viaggio è durato quasi quattro ore, ma non ci siamo annoiati perché (3) ___ molte cose da guardare dal finestrino. Quando siamo (4) ___ a Firenze, una signora anziana si è seduta accanto a me e abbiamo cominciato a chiacchierare. Mi ha raccontato che (5) ___ a Venezia per incontrare la sua nipotina. Il treno è arrivato in orario e (6) ___ appena il tempo di salutare la signora prima di uscire dalla stazione. Fuori, (7) ___ un sole bellissimo. Prima di (8) ___ in albergo, abbiamo preso un vaporetto per andare in Piazza San Marco. Penso che (9) ___ una delle città più belle del mondo. Se potrò, (10) ___ ancora l'anno prossimo.",
+   "question_text": "Spazio 8",
+   "options": [
+    {
+     "id": "a",
+     "text": "andando"
+    },
+    {
+     "id": "b",
+     "text": "andato"
+    },
+    {
+     "id": "c",
+     "text": "andare"
+    },
+    {
+     "id": "d",
+     "text": "vado"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Dopo prima di serve l'infinito.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un viaggio in treno",
+   "passage": "L'estate scorsa ho (1) ___ un viaggio in treno da Roma a Venezia con la mia famiglia. Siamo partiti la mattina presto e (2) ___ il treno delle sette. Il viaggio è durato quasi quattro ore, ma non ci siamo annoiati perché (3) ___ molte cose da guardare dal finestrino. Quando siamo (4) ___ a Firenze, una signora anziana si è seduta accanto a me e abbiamo cominciato a chiacchierare. Mi ha raccontato che (5) ___ a Venezia per incontrare la sua nipotina. Il treno è arrivato in orario e (6) ___ appena il tempo di salutare la signora prima di uscire dalla stazione. Fuori, (7) ___ un sole bellissimo. Prima di (8) ___ in albergo, abbiamo preso un vaporetto per andare in Piazza San Marco. Penso che (9) ___ una delle città più belle del mondo. Se potrò, (10) ___ ancora l'anno prossimo.",
+   "question_text": "Spazio 9",
+   "options": [
+    {
+     "id": "a",
+     "text": "fosse"
+    },
+    {
+     "id": "b",
+     "text": "è"
+    },
+    {
+     "id": "c",
+     "text": "sarebbe"
+    },
+    {
+     "id": "d",
+     "text": "sia"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dopo penso che serve il congiuntivo presente.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un viaggio in treno",
+   "passage": "L'estate scorsa ho (1) ___ un viaggio in treno da Roma a Venezia con la mia famiglia. Siamo partiti la mattina presto e (2) ___ il treno delle sette. Il viaggio è durato quasi quattro ore, ma non ci siamo annoiati perché (3) ___ molte cose da guardare dal finestrino. Quando siamo (4) ___ a Firenze, una signora anziana si è seduta accanto a me e abbiamo cominciato a chiacchierare. Mi ha raccontato che (5) ___ a Venezia per incontrare la sua nipotina. Il treno è arrivato in orario e (6) ___ appena il tempo di salutare la signora prima di uscire dalla stazione. Fuori, (7) ___ un sole bellissimo. Prima di (8) ___ in albergo, abbiamo preso un vaporetto per andare in Piazza San Marco. Penso che (9) ___ una delle città più belle del mondo. Se potrò, (10) ___ ancora l'anno prossimo.",
+   "question_text": "Spazio 10",
+   "options": [
+    {
+     "id": "a",
+     "text": "tornerò"
+    },
+    {
+     "id": "b",
+     "text": "torno stato"
+    },
+    {
+     "id": "c",
+     "text": "tornavo"
+    },
+    {
+     "id": "d",
+     "text": "tornassi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Dopo se potrò si usa il futuro.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un avviso",
+   "passage": "Gentili condomini,\nvi informiamo che lunedì 15 aprile, dalle 8 alle 17, l'ascensore dell'edificio sarà fuori servizio per un intervento di manutenzione. Durante questo periodo sarà necessario usare le scale. Per le persone anziane o con difficoltà motorie sarà disponibile un servizio di aiuto: basta telefonare al portiere, signor Carlo, al numero 06 123456, entro venerdì. Vi preghiamo inoltre di non lasciare biciclette o altri oggetti nell'androne, perché i tecnici dovranno portare dei materiali. Ci scusiamo per il disagio e ringraziamo tutti per la collaborazione.\nL'amministratore",
+   "question_text": "Qual è lo scopo dell'avviso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Chiedere soldi"
+    },
+    {
+     "id": "b",
+     "text": "Avvisare di un intervento all'ascensore"
+    },
+    {
+     "id": "c",
+     "text": "Annunciare una festa"
+    },
+    {
+     "id": "d",
+     "text": "Cercare un portiere"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'ascensore sarà fuori servizio per manutenzione.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un avviso",
+   "passage": "Gentili condomini,\nvi informiamo che lunedì 15 aprile, dalle 8 alle 17, l'ascensore dell'edificio sarà fuori servizio per un intervento di manutenzione. Durante questo periodo sarà necessario usare le scale. Per le persone anziane o con difficoltà motorie sarà disponibile un servizio di aiuto: basta telefonare al portiere, signor Carlo, al numero 06 123456, entro venerdì. Vi preghiamo inoltre di non lasciare biciclette o altri oggetti nell'androne, perché i tecnici dovranno portare dei materiali. Ci scusiamo per il disagio e ringraziamo tutti per la collaborazione.\nL'amministratore",
+   "question_text": "Quando sarà fuori servizio l'ascensore?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tutto il mese"
+    },
+    {
+     "id": "b",
+     "text": "Venerdì sera"
+    },
+    {
+     "id": "c",
+     "text": "Lunedì 15 aprile dalle 8 alle 17"
+    },
+    {
+     "id": "d",
+     "text": "Sabato mattina"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'avviso indica data e orario.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un avviso",
+   "passage": "Gentili condomini,\nvi informiamo che lunedì 15 aprile, dalle 8 alle 17, l'ascensore dell'edificio sarà fuori servizio per un intervento di manutenzione. Durante questo periodo sarà necessario usare le scale. Per le persone anziane o con difficoltà motorie sarà disponibile un servizio di aiuto: basta telefonare al portiere, signor Carlo, al numero 06 123456, entro venerdì. Vi preghiamo inoltre di non lasciare biciclette o altri oggetti nell'androne, perché i tecnici dovranno portare dei materiali. Ci scusiamo per il disagio e ringraziamo tutti per la collaborazione.\nL'amministratore",
+   "question_text": "Che cosa possono fare le persone con difficoltà motorie?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Usare le scale da sole"
+    },
+    {
+     "id": "b",
+     "text": "Restare a casa"
+    },
+    {
+     "id": "c",
+     "text": "Chiamare un taxi"
+    },
+    {
+     "id": "d",
+     "text": "Telefonare al portiere per avere aiuto"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Devono telefonare entro venerdì.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un avviso",
+   "passage": "Gentili condomini,\nvi informiamo che lunedì 15 aprile, dalle 8 alle 17, l'ascensore dell'edificio sarà fuori servizio per un intervento di manutenzione. Durante questo periodo sarà necessario usare le scale. Per le persone anziane o con difficoltà motorie sarà disponibile un servizio di aiuto: basta telefonare al portiere, signor Carlo, al numero 06 123456, entro venerdì. Vi preghiamo inoltre di non lasciare biciclette o altri oggetti nell'androne, perché i tecnici dovranno portare dei materiali. Ci scusiamo per il disagio e ringraziamo tutti per la collaborazione.\nL'amministratore",
+   "question_text": "Che cosa non bisogna lasciare nell'androne?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Biciclette o altri oggetti"
+    },
+    {
+     "id": "b",
+     "text": "Auto"
+    },
+    {
+     "id": "c",
+     "text": "Sacchi dei rifiuti"
+    },
+    {
+     "id": "d",
+     "text": "Scarpe"
+    }
+   ],
+   "correct": "a",
+   "explanation": "I tecnici porteranno materiali.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un avviso",
+   "passage": "Gentili condomini,\nvi informiamo che lunedì 15 aprile, dalle 8 alle 17, l'ascensore dell'edificio sarà fuori servizio per un intervento di manutenzione. Durante questo periodo sarà necessario usare le scale. Per le persone anziane o con difficoltà motorie sarà disponibile un servizio di aiuto: basta telefonare al portiere, signor Carlo, al numero 06 123456, entro venerdì. Vi preghiamo inoltre di non lasciare biciclette o altri oggetti nell'androne, perché i tecnici dovranno portare dei materiali. Ci scusiamo per il disagio e ringraziamo tutti per la collaborazione.\nL'amministratore",
+   "question_text": "Chi ha scritto l'avviso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il portiere"
+    },
+    {
+     "id": "b",
+     "text": "L'amministratore del condominio"
+    },
+    {
+     "id": "c",
+     "text": "Un tecnico"
+    },
+    {
+     "id": "d",
+     "text": "Un residente"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'avviso è firmato alla fine.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Laura, ti ricordo che domani sera la cena da Franca comincia alle otto. Porta il dolce che hai preparato la settimana scorsa. »\nMessaggio 2 : « Buongiorno, la sua auto è pronta. Abbiamo cambiato i freni, il costo totale è di duecentoquaranta euro. Può passare a ritirarla fino alle sei. »\nMessaggio 3 : « Gentili viaggiatori, il volo per Barcellona è stato posticipato alle diciannove e trenta. Ci scusiamo per il disagio. »\nMessaggio 4 : « Ciao Anna, ho un biglietto in più per il concerto di sabato. Ti va di venire con me? Se sì, rispondimi entro stasera. »\nMessaggio 5 : « Signora Verdi, la sua richiesta di rinnovo del passaporto è stata accettata. Può ritirarlo in questura dal lunedì al venerdì. »",
+   "question_text": "Messaggio 1: Che cosa deve portare Laura?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il dolce preparato la settimana scorsa"
+    },
+    {
+     "id": "b",
+     "text": "Il vino"
+    },
+    {
+     "id": "c",
+     "text": "Un regalo"
+    },
+    {
+     "id": "d",
+     "text": "Un libro"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La cena comincia alle otto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Laura, ti ricordo che domani sera la cena da Franca comincia alle otto. Porta il dolce che hai preparato la settimana scorsa. »\nMessaggio 2 : « Buongiorno, la sua auto è pronta. Abbiamo cambiato i freni, il costo totale è di duecentoquaranta euro. Può passare a ritirarla fino alle sei. »\nMessaggio 3 : « Gentili viaggiatori, il volo per Barcellona è stato posticipato alle diciannove e trenta. Ci scusiamo per il disagio. »\nMessaggio 4 : « Ciao Anna, ho un biglietto in più per il concerto di sabato. Ti va di venire con me? Se sì, rispondimi entro stasera. »\nMessaggio 5 : « Signora Verdi, la sua richiesta di rinnovo del passaporto è stata accettata. Può ritirarlo in questura dal lunedì al venerdì. »",
+   "question_text": "Messaggio 2: Quanto costa la riparazione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Centoquaranta euro"
+    },
+    {
+     "id": "b",
+     "text": "Duecentoquaranta euro"
+    },
+    {
+     "id": "c",
+     "text": "Quattrocento euro"
+    },
+    {
+     "id": "d",
+     "text": "Ottanta euro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il meccanico ha cambiato i freni.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Laura, ti ricordo che domani sera la cena da Franca comincia alle otto. Porta il dolce che hai preparato la settimana scorsa. »\nMessaggio 2 : « Buongiorno, la sua auto è pronta. Abbiamo cambiato i freni, il costo totale è di duecentoquaranta euro. Può passare a ritirarla fino alle sei. »\nMessaggio 3 : « Gentili viaggiatori, il volo per Barcellona è stato posticipato alle diciannove e trenta. Ci scusiamo per il disagio. »\nMessaggio 4 : « Ciao Anna, ho un biglietto in più per il concerto di sabato. Ti va di venire con me? Se sì, rispondimi entro stasera. »\nMessaggio 5 : « Signora Verdi, la sua richiesta di rinnovo del passaporto è stata accettata. Può ritirarlo in questura dal lunedì al venerdì. »",
+   "question_text": "Messaggio 3: Quando parte il volo per Barcellona?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alle ventuno"
+    },
+    {
+     "id": "b",
+     "text": "Alle diciotto"
+    },
+    {
+     "id": "c",
+     "text": "Alle diciannove e trenta"
+    },
+    {
+     "id": "d",
+     "text": "Alle dodici"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il volo è stato posticipato.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Laura, ti ricordo che domani sera la cena da Franca comincia alle otto. Porta il dolce che hai preparato la settimana scorsa. »\nMessaggio 2 : « Buongiorno, la sua auto è pronta. Abbiamo cambiato i freni, il costo totale è di duecentoquaranta euro. Può passare a ritirarla fino alle sei. »\nMessaggio 3 : « Gentili viaggiatori, il volo per Barcellona è stato posticipato alle diciannove e trenta. Ci scusiamo per il disagio. »\nMessaggio 4 : « Ciao Anna, ho un biglietto in più per il concerto di sabato. Ti va di venire con me? Se sì, rispondimi entro stasera. »\nMessaggio 5 : « Signora Verdi, la sua richiesta di rinnovo del passaporto è stata accettata. Può ritirarlo in questura dal lunedì al venerdì. »",
+   "question_text": "Messaggio 4: Che cosa propone la persona?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Di fare una gita"
+    },
+    {
+     "id": "b",
+     "text": "Di andare al cinema"
+    },
+    {
+     "id": "c",
+     "text": "Di cenare fuori"
+    },
+    {
+     "id": "d",
+     "text": "Di andare insieme a un concerto"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ha un biglietto in più per sabato.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Laura, ti ricordo che domani sera la cena da Franca comincia alle otto. Porta il dolce che hai preparato la settimana scorsa. »\nMessaggio 2 : « Buongiorno, la sua auto è pronta. Abbiamo cambiato i freni, il costo totale è di duecentoquaranta euro. Può passare a ritirarla fino alle sei. »\nMessaggio 3 : « Gentili viaggiatori, il volo per Barcellona è stato posticipato alle diciannove e trenta. Ci scusiamo per il disagio. »\nMessaggio 4 : « Ciao Anna, ho un biglietto in più per il concerto di sabato. Ti va di venire con me? Se sì, rispondimi entro stasera. »\nMessaggio 5 : « Signora Verdi, la sua richiesta di rinnovo del passaporto è stata accettata. Può ritirarlo in questura dal lunedì al venerdì. »",
+   "question_text": "Messaggio 5: Dove si ritira il passaporto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In questura"
+    },
+    {
+     "id": "b",
+     "text": "In comune"
+    },
+    {
+     "id": "c",
+     "text": "All'ambasciata"
+    },
+    {
+     "id": "d",
+     "text": "In banca"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La richiesta è stata accettata.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paolo: Allora Giulia, com'è andato il colloquio? Giulia: Bene, credo. Mi hanno fatto molte domande sulla mia esperienza e poi mi hanno chiesto se parlo altre lingue. Paolo: E tu che cosa hai risposto? Giulia: Che parlo inglese e un po' di francese. Il direttore ha detto che è importante perché l'azienda ha clienti in tutta Europa. Paolo: Quando ti faranno sapere? Giulia: Entro la fine della settimana. Paolo: Sei nervosa? Giulia: Un po'. Questo lavoro mi interessa molto perché è vicino a casa e l'orario è flessibile. Paolo: Vedrai che andrà bene. Se ti prendono, festeggiamo con una pizza!\nDialogo 2 — Turista: Scusi, può aiutarmi? Cerco il museo archeologico. Passante: Certo. Vada dritto fino al semaforo, poi giri a sinistra. Dopo circa duecento metri vedrà una grande piazza e il museo è proprio lì, a destra. Turista: Grazie. È aperto oggi? Passante: Sì, ma chiude presto, alle quattro. Turista: E quanto costa il biglietto? Passante: Dodici euro, ma se ha meno di venticinque anni è gratuito, basta mostrare un documento. Turista: Perfetto, ho ventidue anni. Passante: Allora è fortunato! Si ricordi che dentro non si possono fare fotografie con il flash.",
+   "question_text": "Dialogo 1: Di che cosa hanno parlato al colloquio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dello stipendio"
+    },
+    {
+     "id": "b",
+     "text": "Dell'esperienza e delle lingue"
+    },
+    {
+     "id": "c",
+     "text": "Del tempo libero"
+    },
+    {
+     "id": "d",
+     "text": "Dell'università"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Giulia riassume le domande ricevute.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paolo: Allora Giulia, com'è andato il colloquio? Giulia: Bene, credo. Mi hanno fatto molte domande sulla mia esperienza e poi mi hanno chiesto se parlo altre lingue. Paolo: E tu che cosa hai risposto? Giulia: Che parlo inglese e un po' di francese. Il direttore ha detto che è importante perché l'azienda ha clienti in tutta Europa. Paolo: Quando ti faranno sapere? Giulia: Entro la fine della settimana. Paolo: Sei nervosa? Giulia: Un po'. Questo lavoro mi interessa molto perché è vicino a casa e l'orario è flessibile. Paolo: Vedrai che andrà bene. Se ti prendono, festeggiamo con una pizza!\nDialogo 2 — Turista: Scusi, può aiutarmi? Cerco il museo archeologico. Passante: Certo. Vada dritto fino al semaforo, poi giri a sinistra. Dopo circa duecento metri vedrà una grande piazza e il museo è proprio lì, a destra. Turista: Grazie. È aperto oggi? Passante: Sì, ma chiude presto, alle quattro. Turista: E quanto costa il biglietto? Passante: Dodici euro, ma se ha meno di venticinque anni è gratuito, basta mostrare un documento. Turista: Perfetto, ho ventidue anni. Passante: Allora è fortunato! Si ricordi che dentro non si possono fare fotografie con il flash.",
+   "question_text": "Dialogo 1: Quali lingue parla Giulia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tedesco"
+    },
+    {
+     "id": "b",
+     "text": "Spagnolo"
+    },
+    {
+     "id": "c",
+     "text": "Inglese e un po' di francese"
+    },
+    {
+     "id": "d",
+     "text": "Arabo"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il direttore le ritiene importanti per i clienti europei.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paolo: Allora Giulia, com'è andato il colloquio? Giulia: Bene, credo. Mi hanno fatto molte domande sulla mia esperienza e poi mi hanno chiesto se parlo altre lingue. Paolo: E tu che cosa hai risposto? Giulia: Che parlo inglese e un po' di francese. Il direttore ha detto che è importante perché l'azienda ha clienti in tutta Europa. Paolo: Quando ti faranno sapere? Giulia: Entro la fine della settimana. Paolo: Sei nervosa? Giulia: Un po'. Questo lavoro mi interessa molto perché è vicino a casa e l'orario è flessibile. Paolo: Vedrai che andrà bene. Se ti prendono, festeggiamo con una pizza!\nDialogo 2 — Turista: Scusi, può aiutarmi? Cerco il museo archeologico. Passante: Certo. Vada dritto fino al semaforo, poi giri a sinistra. Dopo circa duecento metri vedrà una grande piazza e il museo è proprio lì, a destra. Turista: Grazie. È aperto oggi? Passante: Sì, ma chiude presto, alle quattro. Turista: E quanto costa il biglietto? Passante: Dodici euro, ma se ha meno di venticinque anni è gratuito, basta mostrare un documento. Turista: Perfetto, ho ventidue anni. Passante: Allora è fortunato! Si ricordi che dentro non si possono fare fotografie con il flash.",
+   "question_text": "Dialogo 1: Quando avrà una risposta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Oggi"
+    },
+    {
+     "id": "b",
+     "text": "Domani"
+    },
+    {
+     "id": "c",
+     "text": "Tra un mese"
+    },
+    {
+     "id": "d",
+     "text": "Entro la fine della settimana"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Giulia lo dice rispondendo a Paolo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paolo: Allora Giulia, com'è andato il colloquio? Giulia: Bene, credo. Mi hanno fatto molte domande sulla mia esperienza e poi mi hanno chiesto se parlo altre lingue. Paolo: E tu che cosa hai risposto? Giulia: Che parlo inglese e un po' di francese. Il direttore ha detto che è importante perché l'azienda ha clienti in tutta Europa. Paolo: Quando ti faranno sapere? Giulia: Entro la fine della settimana. Paolo: Sei nervosa? Giulia: Un po'. Questo lavoro mi interessa molto perché è vicino a casa e l'orario è flessibile. Paolo: Vedrai che andrà bene. Se ti prendono, festeggiamo con una pizza!\nDialogo 2 — Turista: Scusi, può aiutarmi? Cerco il museo archeologico. Passante: Certo. Vada dritto fino al semaforo, poi giri a sinistra. Dopo circa duecento metri vedrà una grande piazza e il museo è proprio lì, a destra. Turista: Grazie. È aperto oggi? Passante: Sì, ma chiude presto, alle quattro. Turista: E quanto costa il biglietto? Passante: Dodici euro, ma se ha meno di venticinque anni è gratuito, basta mostrare un documento. Turista: Perfetto, ho ventidue anni. Passante: Allora è fortunato! Si ricordi che dentro non si possono fare fotografie con il flash.",
+   "question_text": "Dialogo 1: Perché Giulia è interessata al lavoro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "È vicino a casa e l'orario è flessibile"
+    },
+    {
+     "id": "b",
+     "text": "Paga molto"
+    },
+    {
+     "id": "c",
+     "text": "È all'estero"
+    },
+    {
+     "id": "d",
+     "text": "È facile"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lo spiega dopo aver ammesso di essere un po' nervosa.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paolo: Allora Giulia, com'è andato il colloquio? Giulia: Bene, credo. Mi hanno fatto molte domande sulla mia esperienza e poi mi hanno chiesto se parlo altre lingue. Paolo: E tu che cosa hai risposto? Giulia: Che parlo inglese e un po' di francese. Il direttore ha detto che è importante perché l'azienda ha clienti in tutta Europa. Paolo: Quando ti faranno sapere? Giulia: Entro la fine della settimana. Paolo: Sei nervosa? Giulia: Un po'. Questo lavoro mi interessa molto perché è vicino a casa e l'orario è flessibile. Paolo: Vedrai che andrà bene. Se ti prendono, festeggiamo con una pizza!\nDialogo 2 — Turista: Scusi, può aiutarmi? Cerco il museo archeologico. Passante: Certo. Vada dritto fino al semaforo, poi giri a sinistra. Dopo circa duecento metri vedrà una grande piazza e il museo è proprio lì, a destra. Turista: Grazie. È aperto oggi? Passante: Sì, ma chiude presto, alle quattro. Turista: E quanto costa il biglietto? Passante: Dodici euro, ma se ha meno di venticinque anni è gratuito, basta mostrare un documento. Turista: Perfetto, ho ventidue anni. Passante: Allora è fortunato! Si ricordi che dentro non si possono fare fotografie con il flash.",
+   "question_text": "Dialogo 1: Che cosa propone Paolo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una cena al ristorante"
+    },
+    {
+     "id": "b",
+     "text": "Una pizza per festeggiare"
+    },
+    {
+     "id": "c",
+     "text": "Un viaggio"
+    },
+    {
+     "id": "d",
+     "text": "Un regalo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Paolo vuole festeggiare se Giulia sarà presa.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paolo: Allora Giulia, com'è andato il colloquio? Giulia: Bene, credo. Mi hanno fatto molte domande sulla mia esperienza e poi mi hanno chiesto se parlo altre lingue. Paolo: E tu che cosa hai risposto? Giulia: Che parlo inglese e un po' di francese. Il direttore ha detto che è importante perché l'azienda ha clienti in tutta Europa. Paolo: Quando ti faranno sapere? Giulia: Entro la fine della settimana. Paolo: Sei nervosa? Giulia: Un po'. Questo lavoro mi interessa molto perché è vicino a casa e l'orario è flessibile. Paolo: Vedrai che andrà bene. Se ti prendono, festeggiamo con una pizza!\nDialogo 2 — Turista: Scusi, può aiutarmi? Cerco il museo archeologico. Passante: Certo. Vada dritto fino al semaforo, poi giri a sinistra. Dopo circa duecento metri vedrà una grande piazza e il museo è proprio lì, a destra. Turista: Grazie. È aperto oggi? Passante: Sì, ma chiude presto, alle quattro. Turista: E quanto costa il biglietto? Passante: Dodici euro, ma se ha meno di venticinque anni è gratuito, basta mostrare un documento. Turista: Perfetto, ho ventidue anni. Passante: Allora è fortunato! Si ricordi che dentro non si possono fare fotografie con il flash.",
+   "question_text": "Dialogo 2: Che cosa cerca il turista?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La stazione"
+    },
+    {
+     "id": "b",
+     "text": "Una farmacia"
+    },
+    {
+     "id": "c",
+     "text": "Il museo archeologico"
+    },
+    {
+     "id": "d",
+     "text": "Un ristorante"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il passante gli dà indicazioni.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paolo: Allora Giulia, com'è andato il colloquio? Giulia: Bene, credo. Mi hanno fatto molte domande sulla mia esperienza e poi mi hanno chiesto se parlo altre lingue. Paolo: E tu che cosa hai risposto? Giulia: Che parlo inglese e un po' di francese. Il direttore ha detto che è importante perché l'azienda ha clienti in tutta Europa. Paolo: Quando ti faranno sapere? Giulia: Entro la fine della settimana. Paolo: Sei nervosa? Giulia: Un po'. Questo lavoro mi interessa molto perché è vicino a casa e l'orario è flessibile. Paolo: Vedrai che andrà bene. Se ti prendono, festeggiamo con una pizza!\nDialogo 2 — Turista: Scusi, può aiutarmi? Cerco il museo archeologico. Passante: Certo. Vada dritto fino al semaforo, poi giri a sinistra. Dopo circa duecento metri vedrà una grande piazza e il museo è proprio lì, a destra. Turista: Grazie. È aperto oggi? Passante: Sì, ma chiude presto, alle quattro. Turista: E quanto costa il biglietto? Passante: Dodici euro, ma se ha meno di venticinque anni è gratuito, basta mostrare un documento. Turista: Perfetto, ho ventidue anni. Passante: Allora è fortunato! Si ricordi che dentro non si possono fare fotografie con il flash.",
+   "question_text": "Dialogo 2: Dove si trova il museo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A sinistra della stazione"
+    },
+    {
+     "id": "b",
+     "text": "Dietro il semaforo"
+    },
+    {
+     "id": "c",
+     "text": "In una via stretta"
+    },
+    {
+     "id": "d",
+     "text": "In una piazza, a destra"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Bisogna girare a sinistra al semaforo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paolo: Allora Giulia, com'è andato il colloquio? Giulia: Bene, credo. Mi hanno fatto molte domande sulla mia esperienza e poi mi hanno chiesto se parlo altre lingue. Paolo: E tu che cosa hai risposto? Giulia: Che parlo inglese e un po' di francese. Il direttore ha detto che è importante perché l'azienda ha clienti in tutta Europa. Paolo: Quando ti faranno sapere? Giulia: Entro la fine della settimana. Paolo: Sei nervosa? Giulia: Un po'. Questo lavoro mi interessa molto perché è vicino a casa e l'orario è flessibile. Paolo: Vedrai che andrà bene. Se ti prendono, festeggiamo con una pizza!\nDialogo 2 — Turista: Scusi, può aiutarmi? Cerco il museo archeologico. Passante: Certo. Vada dritto fino al semaforo, poi giri a sinistra. Dopo circa duecento metri vedrà una grande piazza e il museo è proprio lì, a destra. Turista: Grazie. È aperto oggi? Passante: Sì, ma chiude presto, alle quattro. Turista: E quanto costa il biglietto? Passante: Dodici euro, ma se ha meno di venticinque anni è gratuito, basta mostrare un documento. Turista: Perfetto, ho ventidue anni. Passante: Allora è fortunato! Si ricordi che dentro non si possono fare fotografie con il flash.",
+   "question_text": "Dialogo 2: A che ora chiude il museo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alle quattro"
+    },
+    {
+     "id": "b",
+     "text": "Alle sei"
+    },
+    {
+     "id": "c",
+     "text": "Alle otto"
+    },
+    {
+     "id": "d",
+     "text": "A mezzogiorno"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il passante dice che chiude presto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paolo: Allora Giulia, com'è andato il colloquio? Giulia: Bene, credo. Mi hanno fatto molte domande sulla mia esperienza e poi mi hanno chiesto se parlo altre lingue. Paolo: E tu che cosa hai risposto? Giulia: Che parlo inglese e un po' di francese. Il direttore ha detto che è importante perché l'azienda ha clienti in tutta Europa. Paolo: Quando ti faranno sapere? Giulia: Entro la fine della settimana. Paolo: Sei nervosa? Giulia: Un po'. Questo lavoro mi interessa molto perché è vicino a casa e l'orario è flessibile. Paolo: Vedrai che andrà bene. Se ti prendono, festeggiamo con una pizza!\nDialogo 2 — Turista: Scusi, può aiutarmi? Cerco il museo archeologico. Passante: Certo. Vada dritto fino al semaforo, poi giri a sinistra. Dopo circa duecento metri vedrà una grande piazza e il museo è proprio lì, a destra. Turista: Grazie. È aperto oggi? Passante: Sì, ma chiude presto, alle quattro. Turista: E quanto costa il biglietto? Passante: Dodici euro, ma se ha meno di venticinque anni è gratuito, basta mostrare un documento. Turista: Perfetto, ho ventidue anni. Passante: Allora è fortunato! Si ricordi che dentro non si possono fare fotografie con il flash.",
+   "question_text": "Dialogo 2: Perché il turista non paga?",
+   "options": [
+    {
+     "id": "a",
+     "text": "È un insegnante"
+    },
+    {
+     "id": "b",
+     "text": "Ha meno di venticinque anni"
+    },
+    {
+     "id": "c",
+     "text": "È straniero"
+    },
+    {
+     "id": "d",
+     "text": "Ha una tessera"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il turista dice di avere ventidue anni, quindi rientra nella gratuità.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paolo: Allora Giulia, com'è andato il colloquio? Giulia: Bene, credo. Mi hanno fatto molte domande sulla mia esperienza e poi mi hanno chiesto se parlo altre lingue. Paolo: E tu che cosa hai risposto? Giulia: Che parlo inglese e un po' di francese. Il direttore ha detto che è importante perché l'azienda ha clienti in tutta Europa. Paolo: Quando ti faranno sapere? Giulia: Entro la fine della settimana. Paolo: Sei nervosa? Giulia: Un po'. Questo lavoro mi interessa molto perché è vicino a casa e l'orario è flessibile. Paolo: Vedrai che andrà bene. Se ti prendono, festeggiamo con una pizza!\nDialogo 2 — Turista: Scusi, può aiutarmi? Cerco il museo archeologico. Passante: Certo. Vada dritto fino al semaforo, poi giri a sinistra. Dopo circa duecento metri vedrà una grande piazza e il museo è proprio lì, a destra. Turista: Grazie. È aperto oggi? Passante: Sì, ma chiude presto, alle quattro. Turista: E quanto costa il biglietto? Passante: Dodici euro, ma se ha meno di venticinque anni è gratuito, basta mostrare un documento. Turista: Perfetto, ho ventidue anni. Passante: Allora è fortunato! Si ricordi che dentro non si possono fare fotografie con il flash.",
+   "question_text": "Dialogo 2: Che cosa non si può fare nel museo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Toccare i quadri"
+    },
+    {
+     "id": "b",
+     "text": "Parlare"
+    },
+    {
+     "id": "c",
+     "text": "Usare il flash per le fotografie"
+    },
+    {
+     "id": "d",
+     "text": "Portare borse"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il passante lo ricorda alla fine.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una lezione sull'alimentazione",
+   "passage": "Insegnante: Oggi parliamo di alimentazione equilibrata. La dieta mediterranea, tipica dell'Italia, è considerata una delle più sane del mondo. Si basa soprattutto su verdure, frutta, legumi, cereali integrali e olio d'oliva. La carne rossa si mangia poche volte alla settimana, mentre il pesce è consigliato almeno due volte. Un'altra regola importante è fare colazione: chi salta il primo pasto della giornata tende a mangiare di più nelle ore successive. È inoltre utile mangiare lentamente, perché il cervello ha bisogno di circa venti minuti per capire di essere sazio. Naturalmente, per stare bene non basta mangiare in modo sano: bisogna anche muoversi ogni giorno, per esempio camminando almeno mezz'ora. Per la prossima lezione vi chiedo di scrivere che cosa mangiate in una settimana e di portare l'elenco.",
+   "question_text": "Su che cosa si basa la dieta mediterranea?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Su pasta e basta"
+    },
+    {
+     "id": "b",
+     "text": "Su carne e dolci"
+    },
+    {
+     "id": "c",
+     "text": "Su cibi fritti"
+    },
+    {
+     "id": "d",
+     "text": "Su verdure, frutta, legumi, cereali e olio d'oliva"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'insegnante la definisce una delle diete più sane.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una lezione sull'alimentazione",
+   "passage": "Insegnante: Oggi parliamo di alimentazione equilibrata. La dieta mediterranea, tipica dell'Italia, è considerata una delle più sane del mondo. Si basa soprattutto su verdure, frutta, legumi, cereali integrali e olio d'oliva. La carne rossa si mangia poche volte alla settimana, mentre il pesce è consigliato almeno due volte. Un'altra regola importante è fare colazione: chi salta il primo pasto della giornata tende a mangiare di più nelle ore successive. È inoltre utile mangiare lentamente, perché il cervello ha bisogno di circa venti minuti per capire di essere sazio. Naturalmente, per stare bene non basta mangiare in modo sano: bisogna anche muoversi ogni giorno, per esempio camminando almeno mezz'ora. Per la prossima lezione vi chiedo di scrivere che cosa mangiate in una settimana e di portare l'elenco.",
+   "question_text": "Quante volte si consiglia di mangiare pesce?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Almeno due volte alla settimana"
+    },
+    {
+     "id": "b",
+     "text": "Ogni giorno"
+    },
+    {
+     "id": "c",
+     "text": "Una volta al mese"
+    },
+    {
+     "id": "d",
+     "text": "Mai"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La carne rossa si consuma meno.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una lezione sull'alimentazione",
+   "passage": "Insegnante: Oggi parliamo di alimentazione equilibrata. La dieta mediterranea, tipica dell'Italia, è considerata una delle più sane del mondo. Si basa soprattutto su verdure, frutta, legumi, cereali integrali e olio d'oliva. La carne rossa si mangia poche volte alla settimana, mentre il pesce è consigliato almeno due volte. Un'altra regola importante è fare colazione: chi salta il primo pasto della giornata tende a mangiare di più nelle ore successive. È inoltre utile mangiare lentamente, perché il cervello ha bisogno di circa venti minuti per capire di essere sazio. Naturalmente, per stare bene non basta mangiare in modo sano: bisogna anche muoversi ogni giorno, per esempio camminando almeno mezz'ora. Per la prossima lezione vi chiedo di scrivere che cosa mangiate in una settimana e di portare l'elenco.",
+   "question_text": "Che cosa succede a chi salta la colazione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dimagrisce"
+    },
+    {
+     "id": "b",
+     "text": "Tende a mangiare di più dopo"
+    },
+    {
+     "id": "c",
+     "text": "Si sente meglio"
+    },
+    {
+     "id": "d",
+     "text": "Dorme di più"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'insegnante spiega un effetto sul resto della giornata.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una lezione sull'alimentazione",
+   "passage": "Insegnante: Oggi parliamo di alimentazione equilibrata. La dieta mediterranea, tipica dell'Italia, è considerata una delle più sane del mondo. Si basa soprattutto su verdure, frutta, legumi, cereali integrali e olio d'oliva. La carne rossa si mangia poche volte alla settimana, mentre il pesce è consigliato almeno due volte. Un'altra regola importante è fare colazione: chi salta il primo pasto della giornata tende a mangiare di più nelle ore successive. È inoltre utile mangiare lentamente, perché il cervello ha bisogno di circa venti minuti per capire di essere sazio. Naturalmente, per stare bene non basta mangiare in modo sano: bisogna anche muoversi ogni giorno, per esempio camminando almeno mezz'ora. Per la prossima lezione vi chiedo di scrivere che cosa mangiate in una settimana e di portare l'elenco.",
+   "question_text": "Perché è utile mangiare lentamente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Si digerisce meno"
+    },
+    {
+     "id": "b",
+     "text": "Il cibo è più caldo"
+    },
+    {
+     "id": "c",
+     "text": "Il cervello impiega circa venti minuti per sentirsi sazio"
+    },
+    {
+     "id": "d",
+     "text": "Si spende meno"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'insegnante dà una spiegazione fisiologica.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una lezione sull'alimentazione",
+   "passage": "Insegnante: Oggi parliamo di alimentazione equilibrata. La dieta mediterranea, tipica dell'Italia, è considerata una delle più sane del mondo. Si basa soprattutto su verdure, frutta, legumi, cereali integrali e olio d'oliva. La carne rossa si mangia poche volte alla settimana, mentre il pesce è consigliato almeno due volte. Un'altra regola importante è fare colazione: chi salta il primo pasto della giornata tende a mangiare di più nelle ore successive. È inoltre utile mangiare lentamente, perché il cervello ha bisogno di circa venti minuti per capire di essere sazio. Naturalmente, per stare bene non basta mangiare in modo sano: bisogna anche muoversi ogni giorno, per esempio camminando almeno mezz'ora. Per la prossima lezione vi chiedo di scrivere che cosa mangiate in una settimana e di portare l'elenco.",
+   "question_text": "Che cosa devono fare gli studenti per la prossima lezione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Preparare una presentazione"
+    },
+    {
+     "id": "b",
+     "text": "Cucinare un piatto"
+    },
+    {
+     "id": "c",
+     "text": "Leggere un libro"
+    },
+    {
+     "id": "d",
+     "text": "Scrivere che cosa mangiano in una settimana"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Devono portare un elenco.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "writing",
+   "group": "w51",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 1. Hai ricevuto un regalo da una zia che vive in Italia. Scrivile un'e-mail: ringraziala, di' che cosa pensi del regalo e raccontale che cosa fai di bello in questo periodo. (almeno 60 parole)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Rispettare la consegna (ringraziamento, opinione, notizie)",
+     "Usare un registro adatto a un familiare",
+     "Scrivere frasi semplici e corrette",
+     "Concludere con saluti"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Cara zia Maria,\n\ngrazie mille per il bellissimo regalo! La sciarpa è morbidissima e il colore mi piace tantissimo: la userò subito perché qui comincia a fare freddo.\n\nIn questo periodo sto bene. Lavoro molto, ma nel fine settimana vado spesso a camminare con i miei amici. Sto anche studiando italiano ogni giorno, così quando verrò a trovarti potremo parlare meglio.\n\nTi mando un grande abbraccio e spero di vederti presto!\n\nCon affetto,\nYusuf",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 52,
+   "category": "writing",
+   "group": "w52",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 2. Scrivi un testo di circa 100 parole sul tema: «Un viaggio che vorrei fare». Racconta dove vorresti andare, con chi, che cosa vorresti vedere e perché. (almeno 100 parole)",
+   "options": {
+    "min_words": 100,
+    "minutes": 30,
+    "rubric": [
+     "Descrivere la meta e i motivi della scelta",
+     "Usare il condizionale per esprimere desideri",
+     "Indicare attività e compagni di viaggio",
+     "Usare connettivi e un testo ben organizzato"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Il viaggio dei miei sogni\n\nIl viaggio che mi piacerebbe fare è un giro dell'Italia in treno. Vorrei partire da Torino, attraversare la Toscana, arrivare a Roma e poi scendere fino alla Sicilia. Mi piacerebbe viaggiare con la mia migliore amica, perché ama l'arte e la buona cucina come me.\n\nDurante il viaggio vorremmo visitare i musei, assaggiare i piatti tipici di ogni regione e fare qualche passeggiata in campagna e sul mare. Resteremmo in ogni città due o tre giorni, per avere il tempo di conoscerla bene.\n\nDesidero fare questo viaggio perché studio l'italiano da molti anni e vorrei vedere con i miei occhi i luoghi di cui ho letto. Sono sicura che sarebbe un'esperienza indimenticabile.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

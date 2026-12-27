@@ -1,0 +1,265 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono l'infermiera dello studio del dottor Neri. Il suo appuntamento è spostato da martedì a giovedì alle quindici. »\nMessaggio 2 : « Ciao Luca, mi sono dimenticato di dirti che domani il corso di inglese comincia alle otto e non alle nove. »\nMessaggio 3 : « Gentili passeggeri, a causa dello sciopero, i treni regionali circoleranno solo dalle dieci alle quindici. »\nMessaggio 4 : « Buonasera, sono Rita. Ho trovato un portafoglio in via Mazzini. Se è tuo, chiamami al numero che ti scrivo. »\nMessaggio 5 : « Signora Neri, la riparazione del frigorifero costa novanta euro. Se è d'accordo, domani posso sistemarlo. »",
+   "qs": [
+    {
+     "q": "Messaggio 1: Quando è il nuovo appuntamento?",
+     "o": [
+      "Giovedì alle quindici",
+      "Martedì alle quindici",
+      "Giovedì alle nove",
+      "Lunedì"
+     ],
+     "c": "a",
+     "e": "L'infermiera comunica un cambio di giorno.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 2: Che cosa cambia nel corso di inglese?",
+     "o": [
+      "L'orario di inizio",
+      "L'aula",
+      "L'insegnante",
+      "Il costo"
+     ],
+     "c": "a",
+     "e": "Il corso comincia un'ora prima.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 3: Perché i treni circolano poco?",
+     "o": [
+      "Per uno sciopero",
+      "Per la neve",
+      "Per lavori",
+      "Per una festa"
+     ],
+     "c": "a",
+     "e": "Il messaggio indica anche l'orario in cui i treni circolano.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 4: Che cosa ha trovato Rita?",
+     "o": [
+      "Un portafoglio",
+      "Una borsa",
+      "Un telefono",
+      "Le chiavi"
+     ],
+     "c": "a",
+     "e": "Rita l'ha trovato in via Mazzini.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 5: Quanto costa la riparazione?",
+     "o": [
+      "Novanta euro",
+      "Cinquanta euro",
+      "Centocinquanta euro",
+      "Nove euro"
+     ],
+     "c": "a",
+     "e": "Il tecnico propone di intervenire il giorno dopo.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Marco: Ciao Elena, domani sera sei libera? Elena: Perché? Marco: Vorrei invitarti a vedere la partita a casa mia. Gioca la nazionale. Elena: Mi piacerebbe, ma non mi piace molto il calcio. Marco: Possiamo mangiare una pizza e guardare la partita insieme ad altri amici. Elena: In questo caso va bene. A che ora comincia? Marco: Alle nove, ma i miei amici arrivano alle otto. Elena: Porto io le bibite. Marco: Grazie! Mi raccomando, vieni con una sciarpa azzurra. Elena: Va bene, ne ho una vecchia in casa.\nDialogo 2 — Viaggiatore: Buongiorno, vorrei un biglietto per Firenze, per favore. Bigliettaia: Andata e ritorno o solo andata? Viaggiatore: Andata e ritorno, partenza domani e ritorno domenica. Bigliettaia: Abbiamo un treno alle 9.10 che arriva alle 11.30. Costa 38 euro in seconda classe. Viaggiatore: Non c'è un treno più veloce? Bigliettaia: Sì, l'Alta Velocità alle 9.30 arriva alle 10.45 ma costa 55 euro. Viaggiatore: Preferisco risparmiare, prendo quello delle 9.10. Bigliettaia: Perfetto. Il binario è il quattro, e il treno parte tra venti minuti. Viaggiatore: Grazie mille, arrivederci.",
+   "qs": [
+    {
+     "q": "Dialogo 1: Che cosa propone Marco a Elena?",
+     "o": [
+      "Di vedere la partita a casa sua",
+      "Di andare allo stadio",
+      "Di cenare fuori",
+      "Di fare una gita"
+     ],
+     "c": "a",
+     "e": "Marco spiega che gioca la nazionale.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Perché Elena è un po' incerta?",
+     "o": [
+      "Non le piace molto il calcio",
+      "È occupata",
+      "È malata",
+      "Non conosce Marco"
+     ],
+     "c": "a",
+     "e": "Poi accetta perché ci sarà anche una pizza.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: A che ora comincia la partita?",
+     "o": [
+      "Alle nove",
+      "Alle otto",
+      "Alle dieci",
+      "Alle sette"
+     ],
+     "c": "a",
+     "e": "Gli amici di Marco arrivano alle otto.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Che cosa porta Elena?",
+     "o": [
+      "Le bibite",
+      "La pizza",
+      "I dolci",
+      "Una radio"
+     ],
+     "c": "a",
+     "e": "Elena offre di portare le bibite alla serata a casa di Marco.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Che cosa chiede Marco a Elena di portare?",
+     "o": [
+      "Una sciarpa azzurra",
+      "Una maglietta",
+      "Un cappello",
+      "Una bandiera"
+     ],
+     "c": "a",
+     "e": "Marco la raccomanda alla fine.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che biglietto vuole il viaggiatore?",
+     "o": [
+      "Andata e ritorno",
+      "Solo andata",
+      "Un abbonamento",
+      "Un biglietto di prima classe"
+     ],
+     "c": "a",
+     "e": "Parte domani e torna domenica.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Quanto costa il treno delle 9.10?",
+     "o": [
+      "Trentotto euro",
+      "Cinquantacinque euro",
+      "Venti euro",
+      "Cento euro"
+     ],
+     "c": "a",
+     "e": "È un biglietto di seconda classe.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: A che ora arriva l'Alta Velocità?",
+     "o": [
+      "Alle dieci e quarantacinque",
+      "Alle undici e mezza",
+      "Alle nove e dieci",
+      "Alle dodici"
+     ],
+     "c": "a",
+     "e": "Il treno parte alle nove e mezza e arriva alle dieci e quarantacinque.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Perché il viaggiatore sceglie il treno delle 9.10?",
+     "o": [
+      "Per risparmiare",
+      "Perché è più veloce",
+      "Perché è l'unico",
+      "Perché è più comodo"
+     ],
+     "c": "a",
+     "e": "Lo dice chiaramente dopo il prezzo dell'altro treno.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Da quale binario parte il treno?",
+     "o": [
+      "Dal binario quattro",
+      "Dal binario due",
+      "Dal binario dieci",
+      "Dal binario uno"
+     ],
+     "c": "a",
+     "e": "La bigliettaia lo indica alla fine.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "C3 — Monologo: Un annuncio radiofonico",
+   "passage": "Speaker: Buongiorno ascoltatori, ecco gli eventi del fine settimana nella nostra città. Sabato sera alle ventuno, in piazza del Duomo, ci sarà un concerto gratuito della banda cittadina, con musiche di compositori italiani. Domenica mattina, dalle nove alle tredici, si svolgerà il mercato dell'antiquariato lungo il fiume: potrete trovare mobili, libri antichi e oggetti d'arte. Per i bambini, domenica pomeriggio, alle quindici, il teatro comunale organizza uno spettacolo di burattini, con biglietto a cinque euro. In caso di pioggia, il concerto di sabato sarà rinviato a lunedì sera, mentre il mercato resterà aperto solo se il tempo lo permetterà. Per informazioni potete consultare il sito del comune o telefonare allo sportello turistico, aperto dal lunedì al sabato.",
+   "qs": [
+    {
+     "q": "Quando comincia il concerto?",
+     "o": [
+      "Sabato sera alle ventuno",
+      "Domenica mattina",
+      "Lunedì sera",
+      "Sabato alle quindici"
+     ],
+     "c": "a",
+     "e": "Si tiene in piazza del Duomo.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa si vende al mercato?",
+     "o": [
+      "Mobili, libri antichi e oggetti d'arte",
+      "Frutta e verdura",
+      "Vestiti",
+      "Biciclette"
+     ],
+     "c": "a",
+     "e": "Il mercato è dell'antiquariato.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto costa lo spettacolo per i bambini?",
+     "o": [
+      "Cinque euro",
+      "È gratuito",
+      "Dieci euro",
+      "Venti euro"
+     ],
+     "c": "a",
+     "e": "Si svolge domenica pomeriggio.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa succede al concerto se piove?",
+     "o": [
+      "È rinviato a lunedì sera",
+      "È annullato",
+      "Si fa in teatro",
+      "Si fa domenica"
+     ],
+     "c": "a",
+     "e": "Lo speaker spiega il piano in caso di pioggia.",
+     "t": "detail"
+    },
+    {
+     "q": "Come si possono avere informazioni?",
+     "o": [
+      "Dal sito del comune o dallo sportello turistico",
+      "Solo al telefono",
+      "Solo di persona",
+      "Dai giornali"
+     ],
+     "c": "a",
+     "e": "Lo sportello è aperto dal lunedì al sabato.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

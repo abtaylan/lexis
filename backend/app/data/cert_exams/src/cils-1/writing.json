@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Prova 1. Scrivi una lettera a un amico che vuole studiare in Italia. Racconta la tua esperienza di studio, dai due consigli utili e spiega perché secondo te vale la pena vivere un'esperienza all'estero. (almeno 100 parole)",
+   "data": null,
+   "min_words": 100,
+   "minutes": 30,
+   "rubric": [
+    "Rispettare la consegna (esperienza, consigli, motivazione)",
+    "Usare un registro informale coerente",
+    "Usare tempi verbali e connettivi corretti",
+    "Organizzare il testo in paragrafi"
+   ],
+   "model": "Caro Hamid,\n\nho saputo che vuoi venire a studiare in Italia e ne sono felicissimo! Voglio raccontarti la mia esperienza: l'anno scorso ho frequentato un corso di lingua a Perugia per sei mesi. All'inizio non è stato facile, perché non capivo quando gli italiani parlavano velocemente, ma dopo qualche settimana ho cominciato a sentirmi a mio agio.\n\nTi do due consigli. Primo, cerca di abitare con studenti italiani: parlerai tutti i giorni e imparerai molte espressioni che non si trovano nei libri. Secondo, non avere paura di sbagliare, perché gli italiani apprezzano chi prova a parlare la loro lingua.\n\nSecondo me vale la pena vivere all'estero perché si impara non solo una lingua, ma anche un modo diverso di pensare. Se decidi di partire, io ti aiuterò volentieri!\n\nUn abbraccio,\nKarim"
+  },
+  {
+   "prompt": "Prova 2. Scrivi un testo argomentativo di almeno 150 parole sul tema: «Il lavoro a distanza: vantaggi e svantaggi». Esprimi la tua opinione e concludi con una proposta. (almeno 150 parole)",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Presentare vantaggi e svantaggi con esempi",
+    "Esprimere e motivare una posizione personale",
+    "Usare connettivi argomentativi e registro adeguato",
+    "Concludere con una proposta coerente"
+   ],
+   "model": "Il lavoro a distanza: vantaggi e svantaggi\n\nNegli ultimi anni il lavoro a distanza si è diffuso in moltissime aziende. Questo cambiamento ha portato vantaggi evidenti: si risparmia il tempo degli spostamenti, si riducono il traffico e l'inquinamento, e molte persone riescono a organizzare meglio la propria giornata, dedicando più tempo alla famiglia.\n\nTuttavia, lavorare da casa ha anche degli svantaggi. Spesso è difficile separare la vita privata dal lavoro e si rischia di lavorare più ore del dovuto. Inoltre, chi lavora da solo può sentirsi isolato e perdere le occasioni di scambio con i colleghi, che sono importanti per imparare e per creare nuove idee.\n\nSecondo me, la soluzione migliore non è né il lavoro completamente a distanza né quello sempre in ufficio. Credo che sarebbe utile un modello misto, con alcuni giorni a casa e altri in sede, per unire i vantaggi delle due soluzioni.\n\nIn conclusione, propongo che le aziende lascino ai dipendenti la libertà di scegliere, entro certi limiti, il proprio equilibrio tra casa e ufficio, perché un lavoratore sereno è anche più produttivo."
+  }
+ ]
+}

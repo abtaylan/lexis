@@ -1,0 +1,2276 @@
+{
+ "exam_type": "tcf",
+ "lang": "fr",
+ "field": null,
+ "mock_no": 9,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Exposition de photographies du 3 au 20 mai, musée de la Ville. Ouvert tous les jours sauf le lundi. »\nDocument 2 — Message : « Maman, je suis à la bibliothèque avec Inès. On révise pour l'examen. Je rentre à 18 h. Théo »\nDocument 3 — Panneau : « Sortie de secours. Ne pas obstruer. »\nDocument 4 — Annonce : « Cours de guitare pour débutants, à domicile. 20 euros l'heure. Contactez Marc au 06 12 34 56 78. »\nDocument 5 — Courriel : « Bonjour, votre réservation à l'hôtel du Lac est confirmée pour deux nuits, du 12 au 14 juillet. »",
+   "question_text": "Document 1 : Quel jour le musée est-il fermé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le lundi"
+    },
+    {
+     "id": "b",
+     "text": "Le dimanche"
+    },
+    {
+     "id": "c",
+     "text": "Le samedi"
+    },
+    {
+     "id": "d",
+     "text": "Le mardi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'exposition dure du trois au vingt mai.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Exposition de photographies du 3 au 20 mai, musée de la Ville. Ouvert tous les jours sauf le lundi. »\nDocument 2 — Message : « Maman, je suis à la bibliothèque avec Inès. On révise pour l'examen. Je rentre à 18 h. Théo »\nDocument 3 — Panneau : « Sortie de secours. Ne pas obstruer. »\nDocument 4 — Annonce : « Cours de guitare pour débutants, à domicile. 20 euros l'heure. Contactez Marc au 06 12 34 56 78. »\nDocument 5 — Courriel : « Bonjour, votre réservation à l'hôtel du Lac est confirmée pour deux nuits, du 12 au 14 juillet. »",
+   "question_text": "Document 2 : Que fait Théo ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il joue"
+    },
+    {
+     "id": "b",
+     "text": "Il révise à la bibliothèque"
+    },
+    {
+     "id": "c",
+     "text": "Il dort"
+    },
+    {
+     "id": "d",
+     "text": "Il fait du sport"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il rentrera à dix-huit heures.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Exposition de photographies du 3 au 20 mai, musée de la Ville. Ouvert tous les jours sauf le lundi. »\nDocument 2 — Message : « Maman, je suis à la bibliothèque avec Inès. On révise pour l'examen. Je rentre à 18 h. Théo »\nDocument 3 — Panneau : « Sortie de secours. Ne pas obstruer. »\nDocument 4 — Annonce : « Cours de guitare pour débutants, à domicile. 20 euros l'heure. Contactez Marc au 06 12 34 56 78. »\nDocument 5 — Courriel : « Bonjour, votre réservation à l'hôtel du Lac est confirmée pour deux nuits, du 12 au 14 juillet. »",
+   "question_text": "Document 3 : Que signifie le panneau ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La sortie est payante"
+    },
+    {
+     "id": "b",
+     "text": "La sortie est fermée"
+    },
+    {
+     "id": "c",
+     "text": "Il faut laisser libre la sortie de secours"
+    },
+    {
+     "id": "d",
+     "text": "La sortie est interdite"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le panneau demande de ne pas l'obstruer.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Exposition de photographies du 3 au 20 mai, musée de la Ville. Ouvert tous les jours sauf le lundi. »\nDocument 2 — Message : « Maman, je suis à la bibliothèque avec Inès. On révise pour l'examen. Je rentre à 18 h. Théo »\nDocument 3 — Panneau : « Sortie de secours. Ne pas obstruer. »\nDocument 4 — Annonce : « Cours de guitare pour débutants, à domicile. 20 euros l'heure. Contactez Marc au 06 12 34 56 78. »\nDocument 5 — Courriel : « Bonjour, votre réservation à l'hôtel du Lac est confirmée pour deux nuits, du 12 au 14 juillet. »",
+   "question_text": "Document 4 : Combien coûte une heure de cours ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cinquante euros"
+    },
+    {
+     "id": "b",
+     "text": "Dix euros"
+    },
+    {
+     "id": "c",
+     "text": "Trente euros"
+    },
+    {
+     "id": "d",
+     "text": "Vingt euros"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Les cours sont à domicile.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Exposition de photographies du 3 au 20 mai, musée de la Ville. Ouvert tous les jours sauf le lundi. »\nDocument 2 — Message : « Maman, je suis à la bibliothèque avec Inès. On révise pour l'examen. Je rentre à 18 h. Théo »\nDocument 3 — Panneau : « Sortie de secours. Ne pas obstruer. »\nDocument 4 — Annonce : « Cours de guitare pour débutants, à domicile. 20 euros l'heure. Contactez Marc au 06 12 34 56 78. »\nDocument 5 — Courriel : « Bonjour, votre réservation à l'hôtel du Lac est confirmée pour deux nuits, du 12 au 14 juillet. »",
+   "question_text": "Document 5 : Combien de nuits la réservation couvre-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deux nuits"
+    },
+    {
+     "id": "b",
+     "text": "Une nuit"
+    },
+    {
+     "id": "c",
+     "text": "Quatre nuits"
+    },
+    {
+     "id": "d",
+     "text": "Une semaine"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elle va du douze au quatorze juillet.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « J'ai trouvé ton portefeuille dans le bus. Je l'ai déposé au commissariat de la rue Victor-Hugo. Tu peux le récupérer avec ta carte d'identité. »\nDocument 7 — Annonce de la gare : « En raison de travaux, les trains entre Lille et Paris auront en moyenne trente minutes de retard jusqu'à la fin du mois. »\nDocument 8 — Courriel : « Nous avons le plaisir de vous informer que votre candidature a été retenue. Merci de nous retourner le contrat signé avant vendredi. »\nDocument 9 — Règlement de la piscine : « Le bonnet de bain est obligatoire. Il est interdit de courir autour des bassins. »\nDocument 10 — Offre : « Abonnement mensuel à la salle de sport : 25 euros. Premier mois offert pour toute inscription avant le 15 septembre. »",
+   "question_text": "Document 6 : Où se trouve le portefeuille ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dans le bus"
+    },
+    {
+     "id": "b",
+     "text": "Au commissariat de la rue Victor-Hugo"
+    },
+    {
+     "id": "c",
+     "text": "Chez la personne"
+    },
+    {
+     "id": "d",
+     "text": "À la gare"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il faut une carte d'identité pour le récupérer.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « J'ai trouvé ton portefeuille dans le bus. Je l'ai déposé au commissariat de la rue Victor-Hugo. Tu peux le récupérer avec ta carte d'identité. »\nDocument 7 — Annonce de la gare : « En raison de travaux, les trains entre Lille et Paris auront en moyenne trente minutes de retard jusqu'à la fin du mois. »\nDocument 8 — Courriel : « Nous avons le plaisir de vous informer que votre candidature a été retenue. Merci de nous retourner le contrat signé avant vendredi. »\nDocument 9 — Règlement de la piscine : « Le bonnet de bain est obligatoire. Il est interdit de courir autour des bassins. »\nDocument 10 — Offre : « Abonnement mensuel à la salle de sport : 25 euros. Premier mois offert pour toute inscription avant le 15 septembre. »",
+   "question_text": "Document 7 : Pourquoi les trains ont-ils du retard ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À cause d'une grève"
+    },
+    {
+     "id": "b",
+     "text": "À cause de la neige"
+    },
+    {
+     "id": "c",
+     "text": "À cause de travaux"
+    },
+    {
+     "id": "d",
+     "text": "À cause d'un accident"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le retard est d'environ trente minutes.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « J'ai trouvé ton portefeuille dans le bus. Je l'ai déposé au commissariat de la rue Victor-Hugo. Tu peux le récupérer avec ta carte d'identité. »\nDocument 7 — Annonce de la gare : « En raison de travaux, les trains entre Lille et Paris auront en moyenne trente minutes de retard jusqu'à la fin du mois. »\nDocument 8 — Courriel : « Nous avons le plaisir de vous informer que votre candidature a été retenue. Merci de nous retourner le contrat signé avant vendredi. »\nDocument 9 — Règlement de la piscine : « Le bonnet de bain est obligatoire. Il est interdit de courir autour des bassins. »\nDocument 10 — Offre : « Abonnement mensuel à la salle de sport : 25 euros. Premier mois offert pour toute inscription avant le 15 septembre. »",
+   "question_text": "Document 8 : Que doit faire la personne avant vendredi ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Téléphoner"
+    },
+    {
+     "id": "b",
+     "text": "Passer un entretien"
+    },
+    {
+     "id": "c",
+     "text": "Envoyer son CV"
+    },
+    {
+     "id": "d",
+     "text": "Retourner le contrat signé"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Sa candidature a été retenue.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « J'ai trouvé ton portefeuille dans le bus. Je l'ai déposé au commissariat de la rue Victor-Hugo. Tu peux le récupérer avec ta carte d'identité. »\nDocument 7 — Annonce de la gare : « En raison de travaux, les trains entre Lille et Paris auront en moyenne trente minutes de retard jusqu'à la fin du mois. »\nDocument 8 — Courriel : « Nous avons le plaisir de vous informer que votre candidature a été retenue. Merci de nous retourner le contrat signé avant vendredi. »\nDocument 9 — Règlement de la piscine : « Le bonnet de bain est obligatoire. Il est interdit de courir autour des bassins. »\nDocument 10 — Offre : « Abonnement mensuel à la salle de sport : 25 euros. Premier mois offert pour toute inscription avant le 15 septembre. »",
+   "question_text": "Document 9 : Qu'est-ce qui est interdit à la piscine ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Courir autour des bassins"
+    },
+    {
+     "id": "b",
+     "text": "Nager"
+    },
+    {
+     "id": "c",
+     "text": "Plonger"
+    },
+    {
+     "id": "d",
+     "text": "Crier"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le bonnet est aussi obligatoire.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « J'ai trouvé ton portefeuille dans le bus. Je l'ai déposé au commissariat de la rue Victor-Hugo. Tu peux le récupérer avec ta carte d'identité. »\nDocument 7 — Annonce de la gare : « En raison de travaux, les trains entre Lille et Paris auront en moyenne trente minutes de retard jusqu'à la fin du mois. »\nDocument 8 — Courriel : « Nous avons le plaisir de vous informer que votre candidature a été retenue. Merci de nous retourner le contrat signé avant vendredi. »\nDocument 9 — Règlement de la piscine : « Le bonnet de bain est obligatoire. Il est interdit de courir autour des bassins. »\nDocument 10 — Offre : « Abonnement mensuel à la salle de sport : 25 euros. Premier mois offert pour toute inscription avant le 15 septembre. »",
+   "question_text": "Document 10 : Quand le premier mois est-il offert ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Toute l'année"
+    },
+    {
+     "id": "b",
+     "text": "Pour toute inscription avant le quinze septembre"
+    },
+    {
+     "id": "c",
+     "text": "Après le quinze"
+    },
+    {
+     "id": "d",
+     "text": "Pour les étudiants"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'abonnement mensuel coûte vingt-cinq euros.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les jeux vidéo (B1)",
+   "passage": "Les jeux vidéo ont longtemps eu mauvaise réputation, souvent associés à la violence ou à l'isolement. Pourtant, ils sont aujourd'hui l'un des loisirs les plus répandus : en France, près d'un habitant sur deux joue régulièrement, et l'âge moyen des joueurs dépasse trente ans.\nLes études montrent que les jeux vidéo peuvent aussi avoir des effets positifs. Certains développent la rapidité de réaction, la coordination ou la capacité à résoudre des problèmes. D'autres, joués en ligne, permettent de rester en contact avec des amis ou de rencontrer de nouvelles personnes. Cependant, un usage excessif peut nuire au sommeil et aux résultats scolaires, c'est pourquoi les spécialistes recommandent de fixer des limites de temps.",
+   "question_text": "Quelle idée le texte défend-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les jeux vidéo sont pour les enfants"
+    },
+    {
+     "id": "b",
+     "text": "Les jeux vidéo sont dangereux"
+    },
+    {
+     "id": "c",
+     "text": "Les jeux vidéo ont des effets positifs mais demandent des limites"
+    },
+    {
+     "id": "d",
+     "text": "Les jeux vidéo sont inutiles"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte nuance l'image négative.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les jeux vidéo (B1)",
+   "passage": "Les jeux vidéo ont longtemps eu mauvaise réputation, souvent associés à la violence ou à l'isolement. Pourtant, ils sont aujourd'hui l'un des loisirs les plus répandus : en France, près d'un habitant sur deux joue régulièrement, et l'âge moyen des joueurs dépasse trente ans.\nLes études montrent que les jeux vidéo peuvent aussi avoir des effets positifs. Certains développent la rapidité de réaction, la coordination ou la capacité à résoudre des problèmes. D'autres, joués en ligne, permettent de rester en contact avec des amis ou de rencontrer de nouvelles personnes. Cependant, un usage excessif peut nuire au sommeil et aux résultats scolaires, c'est pourquoi les spécialistes recommandent de fixer des limites de temps.",
+   "question_text": "Quelle part des Français joue régulièrement ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tous"
+    },
+    {
+     "id": "b",
+     "text": "Un sur dix"
+    },
+    {
+     "id": "c",
+     "text": "Un sur vingt"
+    },
+    {
+     "id": "d",
+     "text": "Près d'un habitant sur deux"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte donne une proportion approximative.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les jeux vidéo (B1)",
+   "passage": "Les jeux vidéo ont longtemps eu mauvaise réputation, souvent associés à la violence ou à l'isolement. Pourtant, ils sont aujourd'hui l'un des loisirs les plus répandus : en France, près d'un habitant sur deux joue régulièrement, et l'âge moyen des joueurs dépasse trente ans.\nLes études montrent que les jeux vidéo peuvent aussi avoir des effets positifs. Certains développent la rapidité de réaction, la coordination ou la capacité à résoudre des problèmes. D'autres, joués en ligne, permettent de rester en contact avec des amis ou de rencontrer de nouvelles personnes. Cependant, un usage excessif peut nuire au sommeil et aux résultats scolaires, c'est pourquoi les spécialistes recommandent de fixer des limites de temps.",
+   "question_text": "Quel âge moyen les joueurs ont-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Plus de trente ans"
+    },
+    {
+     "id": "b",
+     "text": "Dix ans"
+    },
+    {
+     "id": "c",
+     "text": "Quinze ans"
+    },
+    {
+     "id": "d",
+     "text": "Vingt ans"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ce ne sont pas seulement des adolescents.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les jeux vidéo (B1)",
+   "passage": "Les jeux vidéo ont longtemps eu mauvaise réputation, souvent associés à la violence ou à l'isolement. Pourtant, ils sont aujourd'hui l'un des loisirs les plus répandus : en France, près d'un habitant sur deux joue régulièrement, et l'âge moyen des joueurs dépasse trente ans.\nLes études montrent que les jeux vidéo peuvent aussi avoir des effets positifs. Certains développent la rapidité de réaction, la coordination ou la capacité à résoudre des problèmes. D'autres, joués en ligne, permettent de rester en contact avec des amis ou de rencontrer de nouvelles personnes. Cependant, un usage excessif peut nuire au sommeil et aux résultats scolaires, c'est pourquoi les spécialistes recommandent de fixer des limites de temps.",
+   "question_text": "Quel effet positif est cité ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un meilleur sommeil"
+    },
+    {
+     "id": "b",
+     "text": "La rapidité de réaction et la résolution de problèmes"
+    },
+    {
+     "id": "c",
+     "text": "De meilleures notes"
+    },
+    {
+     "id": "d",
+     "text": "Moins de stress"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Les jeux en ligne permettent aussi de rester en contact.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les jeux vidéo (B1)",
+   "passage": "Les jeux vidéo ont longtemps eu mauvaise réputation, souvent associés à la violence ou à l'isolement. Pourtant, ils sont aujourd'hui l'un des loisirs les plus répandus : en France, près d'un habitant sur deux joue régulièrement, et l'âge moyen des joueurs dépasse trente ans.\nLes études montrent que les jeux vidéo peuvent aussi avoir des effets positifs. Certains développent la rapidité de réaction, la coordination ou la capacité à résoudre des problèmes. D'autres, joués en ligne, permettent de rester en contact avec des amis ou de rencontrer de nouvelles personnes. Cependant, un usage excessif peut nuire au sommeil et aux résultats scolaires, c'est pourquoi les spécialistes recommandent de fixer des limites de temps.",
+   "question_text": "Quel conseil donnent les spécialistes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jouer seul"
+    },
+    {
+     "id": "b",
+     "text": "Arrêter de jouer"
+    },
+    {
+     "id": "c",
+     "text": "Fixer des limites de temps"
+    },
+    {
+     "id": "d",
+     "text": "Jouer plus"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Un usage excessif nuit au sommeil.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le bruit en ville (B2)",
+   "passage": "Le bruit est devenu l'une des principales nuisances en milieu urbain. Selon l'Organisation mondiale de la santé, une exposition prolongée à des niveaux sonores élevés peut provoquer des troubles du sommeil, du stress, voire des maladies cardiovasculaires. Les principales sources de bruit sont le trafic routier, les chantiers et les activités de loisirs.\nPour lutter contre ce problème, les villes disposent de plusieurs moyens : réduction de la vitesse des voitures, revêtements routiers silencieux, murs antibruit, ou encore création de zones de calme. Certaines municipalités ont aussi mis en place des capteurs sonores pour mesurer précisément le niveau de bruit et identifier les quartiers les plus touchés.\nMais ces mesures ont un coût et se heurtent parfois à des intérêts contradictoires : les commerçants et les organisateurs d'événements défendent la vie nocturne, alors que les riverains réclament la tranquillité. L'enjeu est donc de trouver un équilibre entre l'animation de la ville et le droit au repos.",
+   "question_text": "De quoi parle le texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des écoles"
+    },
+    {
+     "id": "b",
+     "text": "Du trafic routier uniquement"
+    },
+    {
+     "id": "c",
+     "text": "Des concerts"
+    },
+    {
+     "id": "d",
+     "text": "Du bruit en ville, de ses effets et des solutions"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il présente problème, solutions et enjeux.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le bruit en ville (B2)",
+   "passage": "Le bruit est devenu l'une des principales nuisances en milieu urbain. Selon l'Organisation mondiale de la santé, une exposition prolongée à des niveaux sonores élevés peut provoquer des troubles du sommeil, du stress, voire des maladies cardiovasculaires. Les principales sources de bruit sont le trafic routier, les chantiers et les activités de loisirs.\nPour lutter contre ce problème, les villes disposent de plusieurs moyens : réduction de la vitesse des voitures, revêtements routiers silencieux, murs antibruit, ou encore création de zones de calme. Certaines municipalités ont aussi mis en place des capteurs sonores pour mesurer précisément le niveau de bruit et identifier les quartiers les plus touchés.\nMais ces mesures ont un coût et se heurtent parfois à des intérêts contradictoires : les commerçants et les organisateurs d'événements défendent la vie nocturne, alors que les riverains réclament la tranquillité. L'enjeu est donc de trouver un équilibre entre l'animation de la ville et le droit au repos.",
+   "question_text": "Quels effets l'exposition prolongée au bruit peut-elle avoir ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Troubles du sommeil, stress et maladies cardiovasculaires"
+    },
+    {
+     "id": "b",
+     "text": "Une meilleure concentration"
+    },
+    {
+     "id": "c",
+     "text": "Une perte de poids"
+    },
+    {
+     "id": "d",
+     "text": "Aucun effet"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'OMS alerte sur ces risques.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le bruit en ville (B2)",
+   "passage": "Le bruit est devenu l'une des principales nuisances en milieu urbain. Selon l'Organisation mondiale de la santé, une exposition prolongée à des niveaux sonores élevés peut provoquer des troubles du sommeil, du stress, voire des maladies cardiovasculaires. Les principales sources de bruit sont le trafic routier, les chantiers et les activités de loisirs.\nPour lutter contre ce problème, les villes disposent de plusieurs moyens : réduction de la vitesse des voitures, revêtements routiers silencieux, murs antibruit, ou encore création de zones de calme. Certaines municipalités ont aussi mis en place des capteurs sonores pour mesurer précisément le niveau de bruit et identifier les quartiers les plus touchés.\nMais ces mesures ont un coût et se heurtent parfois à des intérêts contradictoires : les commerçants et les organisateurs d'événements défendent la vie nocturne, alors que les riverains réclament la tranquillité. L'enjeu est donc de trouver un équilibre entre l'animation de la ville et le droit au repos.",
+   "question_text": "Quelle mesure est citée pour lutter contre le bruit ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Interdire tous les chantiers"
+    },
+    {
+     "id": "b",
+     "text": "Réduire la vitesse des voitures"
+    },
+    {
+     "id": "c",
+     "text": "Supprimer les commerces"
+    },
+    {
+     "id": "d",
+     "text": "Fermer les rues la nuit"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le texte cite aussi les murs antibruit.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le bruit en ville (B2)",
+   "passage": "Le bruit est devenu l'une des principales nuisances en milieu urbain. Selon l'Organisation mondiale de la santé, une exposition prolongée à des niveaux sonores élevés peut provoquer des troubles du sommeil, du stress, voire des maladies cardiovasculaires. Les principales sources de bruit sont le trafic routier, les chantiers et les activités de loisirs.\nPour lutter contre ce problème, les villes disposent de plusieurs moyens : réduction de la vitesse des voitures, revêtements routiers silencieux, murs antibruit, ou encore création de zones de calme. Certaines municipalités ont aussi mis en place des capteurs sonores pour mesurer précisément le niveau de bruit et identifier les quartiers les plus touchés.\nMais ces mesures ont un coût et se heurtent parfois à des intérêts contradictoires : les commerçants et les organisateurs d'événements défendent la vie nocturne, alors que les riverains réclament la tranquillité. L'enjeu est donc de trouver un équilibre entre l'animation de la ville et le droit au repos.",
+   "question_text": "À quoi servent les capteurs sonores ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À enregistrer des conversations"
+    },
+    {
+     "id": "b",
+     "text": "À réduire le bruit"
+    },
+    {
+     "id": "c",
+     "text": "À mesurer le bruit et identifier les quartiers les plus touchés"
+    },
+    {
+     "id": "d",
+     "text": "À décorer"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ils fournissent des mesures précises.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le bruit en ville (B2)",
+   "passage": "Le bruit est devenu l'une des principales nuisances en milieu urbain. Selon l'Organisation mondiale de la santé, une exposition prolongée à des niveaux sonores élevés peut provoquer des troubles du sommeil, du stress, voire des maladies cardiovasculaires. Les principales sources de bruit sont le trafic routier, les chantiers et les activités de loisirs.\nPour lutter contre ce problème, les villes disposent de plusieurs moyens : réduction de la vitesse des voitures, revêtements routiers silencieux, murs antibruit, ou encore création de zones de calme. Certaines municipalités ont aussi mis en place des capteurs sonores pour mesurer précisément le niveau de bruit et identifier les quartiers les plus touchés.\nMais ces mesures ont un coût et se heurtent parfois à des intérêts contradictoires : les commerçants et les organisateurs d'événements défendent la vie nocturne, alors que les riverains réclament la tranquillité. L'enjeu est donc de trouver un équilibre entre l'animation de la ville et le droit au repos.",
+   "question_text": "Quel conflit d'intérêts est mentionné ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entre voitures et vélos"
+    },
+    {
+     "id": "b",
+     "text": "Entre élus et habitants"
+    },
+    {
+     "id": "c",
+     "text": "Entre touristes et habitants"
+    },
+    {
+     "id": "d",
+     "text": "Entre la vie nocturne défendue par les commerçants et la tranquillité réclamée par les riverains"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte conclut sur la recherche d'un équilibre.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'héritage des Lumières (B2–C1)",
+   "passage": "Le XVIIIe siècle européen, souvent appelé « siècle des Lumières », a vu naître des idées qui continuent de structurer nos sociétés : la liberté de pensée, la tolérance, l'égalité devant la loi et la souveraineté du peuple. Des philosophes comme Voltaire, Rousseau ou Montesquieu ont contesté l'absolutisme et défendu la raison comme instrument du progrès.\nCet héritage est toutefois ambigu. Les mêmes penseurs qui proclamaient l'universalité des droits ont parfois toléré, voire justifié, l'esclavage et la hiérarchie des peuples. Des historiens soulignent ainsi que les Lumières portent à la fois un idéal d'émancipation et les germes de l'impérialisme européen.\nAujourd'hui, le débat porte moins sur l'adhésion ou le rejet de cet héritage que sur la manière de le prolonger de façon critique. Faut-il le défendre comme un socle universel ou le relire à la lumière des critiques postcoloniales ? La question reste ouverte.",
+   "question_text": "Quelle est la thèse du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'héritage des Lumières est ambigu et doit être relu de manière critique"
+    },
+    {
+     "id": "b",
+     "text": "Les Lumières sont sans défaut"
+    },
+    {
+     "id": "c",
+     "text": "Les Lumières sont à rejeter"
+    },
+    {
+     "id": "d",
+     "text": "Les Lumières n'ont eu aucun effet"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le débat actuel porte sur la manière de prolonger cet héritage.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'héritage des Lumières (B2–C1)",
+   "passage": "Le XVIIIe siècle européen, souvent appelé « siècle des Lumières », a vu naître des idées qui continuent de structurer nos sociétés : la liberté de pensée, la tolérance, l'égalité devant la loi et la souveraineté du peuple. Des philosophes comme Voltaire, Rousseau ou Montesquieu ont contesté l'absolutisme et défendu la raison comme instrument du progrès.\nCet héritage est toutefois ambigu. Les mêmes penseurs qui proclamaient l'universalité des droits ont parfois toléré, voire justifié, l'esclavage et la hiérarchie des peuples. Des historiens soulignent ainsi que les Lumières portent à la fois un idéal d'émancipation et les germes de l'impérialisme européen.\nAujourd'hui, le débat porte moins sur l'adhésion ou le rejet de cet héritage que sur la manière de le prolonger de façon critique. Faut-il le défendre comme un socle universel ou le relire à la lumière des critiques postcoloniales ? La question reste ouverte.",
+   "question_text": "Quelles idées sont nées au siècle des Lumières ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le communisme"
+    },
+    {
+     "id": "b",
+     "text": "Liberté de pensée, tolérance, égalité devant la loi, souveraineté du peuple"
+    },
+    {
+     "id": "c",
+     "text": "Le capitalisme"
+    },
+    {
+     "id": "d",
+     "text": "La monarchie absolue"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ces idées structurent encore nos sociétés.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'héritage des Lumières (B2–C1)",
+   "passage": "Le XVIIIe siècle européen, souvent appelé « siècle des Lumières », a vu naître des idées qui continuent de structurer nos sociétés : la liberté de pensée, la tolérance, l'égalité devant la loi et la souveraineté du peuple. Des philosophes comme Voltaire, Rousseau ou Montesquieu ont contesté l'absolutisme et défendu la raison comme instrument du progrès.\nCet héritage est toutefois ambigu. Les mêmes penseurs qui proclamaient l'universalité des droits ont parfois toléré, voire justifié, l'esclavage et la hiérarchie des peuples. Des historiens soulignent ainsi que les Lumières portent à la fois un idéal d'émancipation et les germes de l'impérialisme européen.\nAujourd'hui, le débat porte moins sur l'adhésion ou le rejet de cet héritage que sur la manière de le prolonger de façon critique. Faut-il le défendre comme un socle universel ou le relire à la lumière des critiques postcoloniales ? La question reste ouverte.",
+   "question_text": "Quelle contradiction les historiens soulignent-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les philosophes étaient jeunes"
+    },
+    {
+     "id": "b",
+     "text": "Les philosophes étaient pauvres"
+    },
+    {
+     "id": "c",
+     "text": "Des penseurs défendant l'universalité des droits ont toléré l'esclavage"
+    },
+    {
+     "id": "d",
+     "text": "Les philosophes refusaient la raison"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'héritage est à la fois émancipateur et ambigu.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'héritage des Lumières (B2–C1)",
+   "passage": "Le XVIIIe siècle européen, souvent appelé « siècle des Lumières », a vu naître des idées qui continuent de structurer nos sociétés : la liberté de pensée, la tolérance, l'égalité devant la loi et la souveraineté du peuple. Des philosophes comme Voltaire, Rousseau ou Montesquieu ont contesté l'absolutisme et défendu la raison comme instrument du progrès.\nCet héritage est toutefois ambigu. Les mêmes penseurs qui proclamaient l'universalité des droits ont parfois toléré, voire justifié, l'esclavage et la hiérarchie des peuples. Des historiens soulignent ainsi que les Lumières portent à la fois un idéal d'émancipation et les germes de l'impérialisme européen.\nAujourd'hui, le débat porte moins sur l'adhésion ou le rejet de cet héritage que sur la manière de le prolonger de façon critique. Faut-il le défendre comme un socle universel ou le relire à la lumière des critiques postcoloniales ? La question reste ouverte.",
+   "question_text": "Que signifie « relire » cet héritage ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le traduire"
+    },
+    {
+     "id": "b",
+     "text": "L'oublier"
+    },
+    {
+     "id": "c",
+     "text": "Le défendre sans nuance"
+    },
+    {
+     "id": "d",
+     "text": "L'examiner à la lumière des critiques postcoloniales"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte oppose deux manières de l'aborder.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'héritage des Lumières (B2–C1)",
+   "passage": "Le XVIIIe siècle européen, souvent appelé « siècle des Lumières », a vu naître des idées qui continuent de structurer nos sociétés : la liberté de pensée, la tolérance, l'égalité devant la loi et la souveraineté du peuple. Des philosophes comme Voltaire, Rousseau ou Montesquieu ont contesté l'absolutisme et défendu la raison comme instrument du progrès.\nCet héritage est toutefois ambigu. Les mêmes penseurs qui proclamaient l'universalité des droits ont parfois toléré, voire justifié, l'esclavage et la hiérarchie des peuples. Des historiens soulignent ainsi que les Lumières portent à la fois un idéal d'émancipation et les germes de l'impérialisme européen.\nAujourd'hui, le débat porte moins sur l'adhésion ou le rejet de cet héritage que sur la manière de le prolonger de façon critique. Faut-il le défendre comme un socle universel ou le relire à la lumière des critiques postcoloniales ? La question reste ouverte.",
+   "question_text": "Quel est l'état du débat actuel ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La question reste ouverte"
+    },
+    {
+     "id": "b",
+     "text": "Le débat est clos"
+    },
+    {
+     "id": "c",
+     "text": "Le débat est impossible"
+    },
+    {
+     "id": "d",
+     "text": "Le débat est résolu"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le texte termine sur une interrogation.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : La décroissance (C1–C2)",
+   "passage": "Le concept de décroissance, longtemps cantonné aux marges du débat économique, gagne en visibilité à mesure que les limites écologiques de la croissance deviennent évidentes. Ses partisans soutiennent qu'une économie fondée sur la croissance perpétuelle de la production est incompatible avec des ressources finies, et plaident pour une réduction planifiée de la consommation matérielle, au profit de la sobriété et du bien-être collectif.\nLeurs détracteurs objectent que la croissance reste indispensable pour financer les services publics, réduire le chômage et permettre aux pays les moins développés de sortir de la pauvreté. Ils font valoir que l'innovation technologique permettra de découpler croissance et impact environnemental, bien que ce découplage ne soit pas encore démontré à l'échelle nécessaire.\nAu-delà de ces positions antagonistes, une question demeure : peut-on transformer en profondeur nos modes de vie sans susciter de résistances sociales ? L'histoire montre que les transitions ne réussissent que lorsqu'elles sont perçues comme justes, ce qui suppose de répartir équitablement les efforts.",
+   "question_text": "Quelle est la question de fond posée par l'auteur ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La croissance est-elle infinie ?"
+    },
+    {
+     "id": "b",
+     "text": "Peut-on transformer nos modes de vie sans susciter de résistances sociales ?"
+    },
+    {
+     "id": "c",
+     "text": "L'innovation est-elle utile ?"
+    },
+    {
+     "id": "d",
+     "text": "Les ressources sont-elles rares ?"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il insiste sur la justice des transitions.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : La décroissance (C1–C2)",
+   "passage": "Le concept de décroissance, longtemps cantonné aux marges du débat économique, gagne en visibilité à mesure que les limites écologiques de la croissance deviennent évidentes. Ses partisans soutiennent qu'une économie fondée sur la croissance perpétuelle de la production est incompatible avec des ressources finies, et plaident pour une réduction planifiée de la consommation matérielle, au profit de la sobriété et du bien-être collectif.\nLeurs détracteurs objectent que la croissance reste indispensable pour financer les services publics, réduire le chômage et permettre aux pays les moins développés de sortir de la pauvreté. Ils font valoir que l'innovation technologique permettra de découpler croissance et impact environnemental, bien que ce découplage ne soit pas encore démontré à l'échelle nécessaire.\nAu-delà de ces positions antagonistes, une question demeure : peut-on transformer en profondeur nos modes de vie sans susciter de résistances sociales ? L'histoire montre que les transitions ne réussissent que lorsqu'elles sont perçues comme justes, ce qui suppose de répartir équitablement les efforts.",
+   "question_text": "Que soutiennent les partisans de la décroissance ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La technologie résoudra tout"
+    },
+    {
+     "id": "b",
+     "text": "La croissance est toujours bonne"
+    },
+    {
+     "id": "c",
+     "text": "Une économie fondée sur la croissance perpétuelle est incompatible avec des ressources finies"
+    },
+    {
+     "id": "d",
+     "text": "Il faut produire plus"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ils plaident pour la sobriété.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : La décroissance (C1–C2)",
+   "passage": "Le concept de décroissance, longtemps cantonné aux marges du débat économique, gagne en visibilité à mesure que les limites écologiques de la croissance deviennent évidentes. Ses partisans soutiennent qu'une économie fondée sur la croissance perpétuelle de la production est incompatible avec des ressources finies, et plaident pour une réduction planifiée de la consommation matérielle, au profit de la sobriété et du bien-être collectif.\nLeurs détracteurs objectent que la croissance reste indispensable pour financer les services publics, réduire le chômage et permettre aux pays les moins développés de sortir de la pauvreté. Ils font valoir que l'innovation technologique permettra de découpler croissance et impact environnemental, bien que ce découplage ne soit pas encore démontré à l'échelle nécessaire.\nAu-delà de ces positions antagonistes, une question demeure : peut-on transformer en profondeur nos modes de vie sans susciter de résistances sociales ? L'histoire montre que les transitions ne réussissent que lorsqu'elles sont perçues comme justes, ce qui suppose de répartir équitablement les efforts.",
+   "question_text": "Quel argument les détracteurs opposent-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La croissance détruit l'emploi"
+    },
+    {
+     "id": "b",
+     "text": "La croissance est dangereuse"
+    },
+    {
+     "id": "c",
+     "text": "La croissance est inutile"
+    },
+    {
+     "id": "d",
+     "text": "La croissance finance les services publics et réduit la pauvreté"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ils font valoir aussi l'innovation.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : La décroissance (C1–C2)",
+   "passage": "Le concept de décroissance, longtemps cantonné aux marges du débat économique, gagne en visibilité à mesure que les limites écologiques de la croissance deviennent évidentes. Ses partisans soutiennent qu'une économie fondée sur la croissance perpétuelle de la production est incompatible avec des ressources finies, et plaident pour une réduction planifiée de la consommation matérielle, au profit de la sobriété et du bien-être collectif.\nLeurs détracteurs objectent que la croissance reste indispensable pour financer les services publics, réduire le chômage et permettre aux pays les moins développés de sortir de la pauvreté. Ils font valoir que l'innovation technologique permettra de découpler croissance et impact environnemental, bien que ce découplage ne soit pas encore démontré à l'échelle nécessaire.\nAu-delà de ces positions antagonistes, une question demeure : peut-on transformer en profondeur nos modes de vie sans susciter de résistances sociales ? L'histoire montre que les transitions ne réussissent que lorsqu'elles sont perçues comme justes, ce qui suppose de répartir équitablement les efforts.",
+   "question_text": "Quelle réserve est faite sur le découplage ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il n'est pas encore démontré à l'échelle nécessaire"
+    },
+    {
+     "id": "b",
+     "text": "Il est impossible"
+    },
+    {
+     "id": "c",
+     "text": "Il est déjà réalisé"
+    },
+    {
+     "id": "d",
+     "text": "Il est trop cher"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le texte reste prudent sur l'innovation.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 30,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Il y a un grand supermarché à côté de la gare. »\nPhrase 2 : « Je mange du poisson le vendredi. »\nPhrase 3 : « Mon anniversaire est le douze mars. »\nPhrase 4 : « Nous avons deux chats et un chien. »\nPhrase 5 : « Le cours de français commence à neuf heures. »",
+   "question_text": "Phrase 1 : Où est le supermarché ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À côté de la gare"
+    },
+    {
+     "id": "b",
+     "text": "Près de l'école"
+    },
+    {
+     "id": "c",
+     "text": "En face de la banque"
+    },
+    {
+     "id": "d",
+     "text": "Derrière l'église"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La phrase donne une indication de lieu.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Il y a un grand supermarché à côté de la gare. »\nPhrase 2 : « Je mange du poisson le vendredi. »\nPhrase 3 : « Mon anniversaire est le douze mars. »\nPhrase 4 : « Nous avons deux chats et un chien. »\nPhrase 5 : « Le cours de français commence à neuf heures. »",
+   "question_text": "Phrase 2 : Quand la personne mange-t-elle du poisson ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le lundi"
+    },
+    {
+     "id": "b",
+     "text": "Le vendredi"
+    },
+    {
+     "id": "c",
+     "text": "Le dimanche"
+    },
+    {
+     "id": "d",
+     "text": "Tous les jours"
+    }
+   ],
+   "correct": "b",
+   "explanation": "C'est une habitude hebdomadaire.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Il y a un grand supermarché à côté de la gare. »\nPhrase 2 : « Je mange du poisson le vendredi. »\nPhrase 3 : « Mon anniversaire est le douze mars. »\nPhrase 4 : « Nous avons deux chats et un chien. »\nPhrase 5 : « Le cours de français commence à neuf heures. »",
+   "question_text": "Phrase 3 : Quelle est la date de l'anniversaire ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le douze mai"
+    },
+    {
+     "id": "b",
+     "text": "Le deux mars"
+    },
+    {
+     "id": "c",
+     "text": "Le douze mars"
+    },
+    {
+     "id": "d",
+     "text": "Le vingt mars"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La personne donne le jour et le mois.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Il y a un grand supermarché à côté de la gare. »\nPhrase 2 : « Je mange du poisson le vendredi. »\nPhrase 3 : « Mon anniversaire est le douze mars. »\nPhrase 4 : « Nous avons deux chats et un chien. »\nPhrase 5 : « Le cours de français commence à neuf heures. »",
+   "question_text": "Phrase 4 : Combien d'animaux la famille a-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cinq"
+    },
+    {
+     "id": "b",
+     "text": "Deux"
+    },
+    {
+     "id": "c",
+     "text": "Quatre"
+    },
+    {
+     "id": "d",
+     "text": "Trois"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Elle a deux chats et un chien.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Il y a un grand supermarché à côté de la gare. »\nPhrase 2 : « Je mange du poisson le vendredi. »\nPhrase 3 : « Mon anniversaire est le douze mars. »\nPhrase 4 : « Nous avons deux chats et un chien. »\nPhrase 5 : « Le cours de français commence à neuf heures. »",
+   "question_text": "Phrase 5 : À quelle heure commence le cours ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À neuf heures"
+    },
+    {
+     "id": "b",
+     "text": "À dix heures"
+    },
+    {
+     "id": "c",
+     "text": "À huit heures"
+    },
+    {
+     "id": "d",
+     "text": "À midi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le cours est un cours de français.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Lui : Il fait froid aujourd'hui, n'oublie pas ton manteau. Elle : Oui, merci, je prends aussi mon écharpe.\nDialogue 7 — Elle : Vous avez une table pour quatre personnes ? Serveur : Oui, par ici, près de la fenêtre.\nDialogue 8 — Lui : J'ai raté mon examen. Elle : Ne t'inquiète pas, tu pourras le repasser en septembre.\nDialogue 9 — Elle : Tu viens à la soirée de Léa ? Lui : Je voudrais bien, mais je dois garder mon petit frère.\nDialogue 10 — Lui : Qu'est-ce que tu as acheté ? Elle : Un cadeau pour ma mère, un joli foulard bleu.",
+   "question_text": "Dialogue 6 : Qu'est-ce que la femme va prendre ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Son parapluie"
+    },
+    {
+     "id": "b",
+     "text": "Son manteau et son écharpe"
+    },
+    {
+     "id": "c",
+     "text": "Ses gants"
+    },
+    {
+     "id": "d",
+     "text": "Son sac"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il fait froid aujourd'hui.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Lui : Il fait froid aujourd'hui, n'oublie pas ton manteau. Elle : Oui, merci, je prends aussi mon écharpe.\nDialogue 7 — Elle : Vous avez une table pour quatre personnes ? Serveur : Oui, par ici, près de la fenêtre.\nDialogue 8 — Lui : J'ai raté mon examen. Elle : Ne t'inquiète pas, tu pourras le repasser en septembre.\nDialogue 9 — Elle : Tu viens à la soirée de Léa ? Lui : Je voudrais bien, mais je dois garder mon petit frère.\nDialogue 10 — Lui : Qu'est-ce que tu as acheté ? Elle : Un cadeau pour ma mère, un joli foulard bleu.",
+   "question_text": "Dialogue 7 : Où le serveur installe-t-il les clients ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Au fond"
+    },
+    {
+     "id": "b",
+     "text": "Près de la porte"
+    },
+    {
+     "id": "c",
+     "text": "Près de la fenêtre"
+    },
+    {
+     "id": "d",
+     "text": "Dehors"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ils veulent une table pour quatre personnes.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Lui : Il fait froid aujourd'hui, n'oublie pas ton manteau. Elle : Oui, merci, je prends aussi mon écharpe.\nDialogue 7 — Elle : Vous avez une table pour quatre personnes ? Serveur : Oui, par ici, près de la fenêtre.\nDialogue 8 — Lui : J'ai raté mon examen. Elle : Ne t'inquiète pas, tu pourras le repasser en septembre.\nDialogue 9 — Elle : Tu viens à la soirée de Léa ? Lui : Je voudrais bien, mais je dois garder mon petit frère.\nDialogue 10 — Lui : Qu'est-ce que tu as acheté ? Elle : Un cadeau pour ma mère, un joli foulard bleu.",
+   "question_text": "Dialogue 8 : Quand l'homme pourra-t-il repasser l'examen ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En décembre"
+    },
+    {
+     "id": "b",
+     "text": "En juin"
+    },
+    {
+     "id": "c",
+     "text": "Demain"
+    },
+    {
+     "id": "d",
+     "text": "En septembre"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La femme le rassure en disant qu'il pourra repasser l'examen en septembre.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Lui : Il fait froid aujourd'hui, n'oublie pas ton manteau. Elle : Oui, merci, je prends aussi mon écharpe.\nDialogue 7 — Elle : Vous avez une table pour quatre personnes ? Serveur : Oui, par ici, près de la fenêtre.\nDialogue 8 — Lui : J'ai raté mon examen. Elle : Ne t'inquiète pas, tu pourras le repasser en septembre.\nDialogue 9 — Elle : Tu viens à la soirée de Léa ? Lui : Je voudrais bien, mais je dois garder mon petit frère.\nDialogue 10 — Lui : Qu'est-ce que tu as acheté ? Elle : Un cadeau pour ma mère, un joli foulard bleu.",
+   "question_text": "Dialogue 9 : Pourquoi l'homme ne peut-il pas aller à la soirée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il doit garder son petit frère"
+    },
+    {
+     "id": "b",
+     "text": "Il est malade"
+    },
+    {
+     "id": "c",
+     "text": "Il travaille"
+    },
+    {
+     "id": "d",
+     "text": "Il voyage"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il aimerait venir mais doit garder son petit frère ce soir-là.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Lui : Il fait froid aujourd'hui, n'oublie pas ton manteau. Elle : Oui, merci, je prends aussi mon écharpe.\nDialogue 7 — Elle : Vous avez une table pour quatre personnes ? Serveur : Oui, par ici, près de la fenêtre.\nDialogue 8 — Lui : J'ai raté mon examen. Elle : Ne t'inquiète pas, tu pourras le repasser en septembre.\nDialogue 9 — Elle : Tu viens à la soirée de Léa ? Lui : Je voudrais bien, mais je dois garder mon petit frère.\nDialogue 10 — Lui : Qu'est-ce que tu as acheté ? Elle : Un cadeau pour ma mère, un joli foulard bleu.",
+   "question_text": "Dialogue 10 : Qu'a acheté la femme ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un livre"
+    },
+    {
+     "id": "b",
+     "text": "Un foulard bleu pour sa mère"
+    },
+    {
+     "id": "c",
+     "text": "Un sac"
+    },
+    {
+     "id": "d",
+     "text": "Des fleurs"
+    }
+   ],
+   "correct": "b",
+   "explanation": "C'est un cadeau pour sa mère : un joli foulard de couleur bleue.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un centre commercial : « Un enfant de cinq ans, prénommé Lucas, vêtu d'un pull rouge, a été perdu. Ses parents sont priés de venir à l'accueil. »\nÉchange 12 — Message : « Bonjour, c'est Isabelle. Je vous appelle au sujet de l'annonce du poste de vendeur. Pourriez-vous me rappeler ? Je suis disponible toute la matinée. »\nÉchange 13 — Elle : Tu as vu la nouvelle exposition ? Lui : Oui, c'était très intéressant, mais il y avait trop de monde pour bien profiter des œuvres.\nÉchange 14 — Client : Mon forfait téléphonique est trop cher. Conseillère : Je peux vous proposer une offre moins chère, avec moins de données mais des appels illimités.\nÉchange 15 — Guide : Ce château a été construit au quinzième siècle. Il est ouvert au public de dix heures à dix-sept heures, sauf le mardi.",
+   "question_text": "Échange 11 : Que doivent faire les parents de Lucas ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Appeler la police"
+    },
+    {
+     "id": "b",
+     "text": "Quitter le magasin"
+    },
+    {
+     "id": "c",
+     "text": "Venir à l'accueil"
+    },
+    {
+     "id": "d",
+     "text": "Attendre dehors"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'enfant porte un pull rouge.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un centre commercial : « Un enfant de cinq ans, prénommé Lucas, vêtu d'un pull rouge, a été perdu. Ses parents sont priés de venir à l'accueil. »\nÉchange 12 — Message : « Bonjour, c'est Isabelle. Je vous appelle au sujet de l'annonce du poste de vendeur. Pourriez-vous me rappeler ? Je suis disponible toute la matinée. »\nÉchange 13 — Elle : Tu as vu la nouvelle exposition ? Lui : Oui, c'était très intéressant, mais il y avait trop de monde pour bien profiter des œuvres.\nÉchange 14 — Client : Mon forfait téléphonique est trop cher. Conseillère : Je peux vous proposer une offre moins chère, avec moins de données mais des appels illimités.\nÉchange 15 — Guide : Ce château a été construit au quinzième siècle. Il est ouvert au public de dix heures à dix-sept heures, sauf le mardi.",
+   "question_text": "Échange 12 : Pourquoi Isabelle appelle-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pour un achat"
+    },
+    {
+     "id": "b",
+     "text": "Pour un rendez-vous"
+    },
+    {
+     "id": "c",
+     "text": "Pour une réclamation"
+    },
+    {
+     "id": "d",
+     "text": "À propos du poste de vendeur"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Elle demande qu'on la rappelle.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un centre commercial : « Un enfant de cinq ans, prénommé Lucas, vêtu d'un pull rouge, a été perdu. Ses parents sont priés de venir à l'accueil. »\nÉchange 12 — Message : « Bonjour, c'est Isabelle. Je vous appelle au sujet de l'annonce du poste de vendeur. Pourriez-vous me rappeler ? Je suis disponible toute la matinée. »\nÉchange 13 — Elle : Tu as vu la nouvelle exposition ? Lui : Oui, c'était très intéressant, mais il y avait trop de monde pour bien profiter des œuvres.\nÉchange 14 — Client : Mon forfait téléphonique est trop cher. Conseillère : Je peux vous proposer une offre moins chère, avec moins de données mais des appels illimités.\nÉchange 15 — Guide : Ce château a été construit au quinzième siècle. Il est ouvert au public de dix heures à dix-sept heures, sauf le mardi.",
+   "question_text": "Échange 13 : Qu'a pensé l'homme de l'exposition ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "C'était intéressant mais il y avait trop de monde"
+    },
+    {
+     "id": "b",
+     "text": "C'était ennuyeux"
+    },
+    {
+     "id": "c",
+     "text": "C'était décevant"
+    },
+    {
+     "id": "d",
+     "text": "C'était trop court"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il a trouvé l'exposition intéressante.",
+   "topic_tag": "opinion"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un centre commercial : « Un enfant de cinq ans, prénommé Lucas, vêtu d'un pull rouge, a été perdu. Ses parents sont priés de venir à l'accueil. »\nÉchange 12 — Message : « Bonjour, c'est Isabelle. Je vous appelle au sujet de l'annonce du poste de vendeur. Pourriez-vous me rappeler ? Je suis disponible toute la matinée. »\nÉchange 13 — Elle : Tu as vu la nouvelle exposition ? Lui : Oui, c'était très intéressant, mais il y avait trop de monde pour bien profiter des œuvres.\nÉchange 14 — Client : Mon forfait téléphonique est trop cher. Conseillère : Je peux vous proposer une offre moins chère, avec moins de données mais des appels illimités.\nÉchange 15 — Guide : Ce château a été construit au quinzième siècle. Il est ouvert au public de dix heures à dix-sept heures, sauf le mardi.",
+   "question_text": "Échange 14 : Que propose la conseillère ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une offre plus chère"
+    },
+    {
+     "id": "b",
+     "text": "Une offre moins chère avec moins de données et des appels illimités"
+    },
+    {
+     "id": "c",
+     "text": "Un nouveau téléphone"
+    },
+    {
+     "id": "d",
+     "text": "Aucune offre"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elle répond à un client mécontent du prix.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un centre commercial : « Un enfant de cinq ans, prénommé Lucas, vêtu d'un pull rouge, a été perdu. Ses parents sont priés de venir à l'accueil. »\nÉchange 12 — Message : « Bonjour, c'est Isabelle. Je vous appelle au sujet de l'annonce du poste de vendeur. Pourriez-vous me rappeler ? Je suis disponible toute la matinée. »\nÉchange 13 — Elle : Tu as vu la nouvelle exposition ? Lui : Oui, c'était très intéressant, mais il y avait trop de monde pour bien profiter des œuvres.\nÉchange 14 — Client : Mon forfait téléphonique est trop cher. Conseillère : Je peux vous proposer une offre moins chère, avec moins de données mais des appels illimités.\nÉchange 15 — Guide : Ce château a été construit au quinzième siècle. Il est ouvert au public de dix heures à dix-sept heures, sauf le mardi.",
+   "question_text": "Échange 15 : Quel jour le château est-il fermé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le dimanche"
+    },
+    {
+     "id": "b",
+     "text": "Le lundi"
+    },
+    {
+     "id": "c",
+     "text": "Le mardi"
+    },
+    {
+     "id": "d",
+     "text": "Le samedi"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il est ouvert de dix heures à dix-sept heures.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Le concours de pâtisserie aura lieu samedi à quatorze heures à la salle polyvalente. Les participants doivent s'inscrire avant jeudi soir auprès de Madame Bernard. Les gâteaux seront dégustés par un jury de professionnels. »\nInterview : Journaliste : Vous êtes jardinier au parc municipal. Quelle est la période la plus intense ? Jardinier : Le printemps, car c'est le moment des plantations. Il faut préparer la terre et planter des milliers de fleurs. Journaliste : Et l'hiver ? Jardinier : Plus calme, mais on taille les arbres et on entretient le matériel.",
+   "question_text": "Quand a lieu le concours de pâtisserie ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vendredi à dix heures"
+    },
+    {
+     "id": "b",
+     "text": "Dimanche à midi"
+    },
+    {
+     "id": "c",
+     "text": "Jeudi soir"
+    },
+    {
+     "id": "d",
+     "text": "Samedi à quatorze heures"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il se tient à la salle polyvalente.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Le concours de pâtisserie aura lieu samedi à quatorze heures à la salle polyvalente. Les participants doivent s'inscrire avant jeudi soir auprès de Madame Bernard. Les gâteaux seront dégustés par un jury de professionnels. »\nInterview : Journaliste : Vous êtes jardinier au parc municipal. Quelle est la période la plus intense ? Jardinier : Le printemps, car c'est le moment des plantations. Il faut préparer la terre et planter des milliers de fleurs. Journaliste : Et l'hiver ? Jardinier : Plus calme, mais on taille les arbres et on entretient le matériel.",
+   "question_text": "Auprès de qui faut-il s'inscrire ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Madame Bernard"
+    },
+    {
+     "id": "b",
+     "text": "Monsieur Martin"
+    },
+    {
+     "id": "c",
+     "text": "Le maire"
+    },
+    {
+     "id": "d",
+     "text": "Le jury"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'inscription doit avoir lieu avant jeudi soir.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Le concours de pâtisserie aura lieu samedi à quatorze heures à la salle polyvalente. Les participants doivent s'inscrire avant jeudi soir auprès de Madame Bernard. Les gâteaux seront dégustés par un jury de professionnels. »\nInterview : Journaliste : Vous êtes jardinier au parc municipal. Quelle est la période la plus intense ? Jardinier : Le printemps, car c'est le moment des plantations. Il faut préparer la terre et planter des milliers de fleurs. Journaliste : Et l'hiver ? Jardinier : Plus calme, mais on taille les arbres et on entretient le matériel.",
+   "question_text": "Quelle est la période la plus intense pour le jardinier ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'été"
+    },
+    {
+     "id": "b",
+     "text": "Le printemps"
+    },
+    {
+     "id": "c",
+     "text": "L'automne"
+    },
+    {
+     "id": "d",
+     "text": "L'hiver"
+    }
+   ],
+   "correct": "b",
+   "explanation": "C'est le moment des plantations.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Le concours de pâtisserie aura lieu samedi à quatorze heures à la salle polyvalente. Les participants doivent s'inscrire avant jeudi soir auprès de Madame Bernard. Les gâteaux seront dégustés par un jury de professionnels. »\nInterview : Journaliste : Vous êtes jardinier au parc municipal. Quelle est la période la plus intense ? Jardinier : Le printemps, car c'est le moment des plantations. Il faut préparer la terre et planter des milliers de fleurs. Journaliste : Et l'hiver ? Jardinier : Plus calme, mais on taille les arbres et on entretient le matériel.",
+   "question_text": "Que fait-on au printemps ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "On répare le matériel"
+    },
+    {
+     "id": "b",
+     "text": "On taille les arbres"
+    },
+    {
+     "id": "c",
+     "text": "On prépare la terre et on plante des fleurs"
+    },
+    {
+     "id": "d",
+     "text": "On ferme le parc"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Des milliers de fleurs sont plantées.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Le concours de pâtisserie aura lieu samedi à quatorze heures à la salle polyvalente. Les participants doivent s'inscrire avant jeudi soir auprès de Madame Bernard. Les gâteaux seront dégustés par un jury de professionnels. »\nInterview : Journaliste : Vous êtes jardinier au parc municipal. Quelle est la période la plus intense ? Jardinier : Le printemps, car c'est le moment des plantations. Il faut préparer la terre et planter des milliers de fleurs. Journaliste : Et l'hiver ? Jardinier : Plus calme, mais on taille les arbres et on entretient le matériel.",
+   "question_text": "Que fait-on en hiver ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "On arrose"
+    },
+    {
+     "id": "b",
+     "text": "On plante des fleurs"
+    },
+    {
+     "id": "c",
+     "text": "On récolte"
+    },
+    {
+     "id": "d",
+     "text": "On taille les arbres et on entretient le matériel"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'hiver est plus calme mais on taille les arbres et on entretient le matériel.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un chef d'entreprise sur le management (B2)",
+   "passage": "Journaliste : Vous dirigez une entreprise de quatre-vingts salariés. Quelle est votre philosophie de management ?\nChef d'entreprise : Je crois à la confiance et à l'autonomie. Chaque employé doit comprendre les objectifs et avoir la liberté de choisir comment les atteindre.\nJournaliste : Cela ne crée-t-il pas des difficultés de coordination ?\nChef d'entreprise : Si, parfois. C'est pourquoi nous organisons des réunions courtes chaque semaine pour partager les avancées et résoudre les problèmes.\nJournaliste : Comment gérez-vous les erreurs ?\nChef d'entreprise : Nous les considérons comme une source d'apprentissage. Un salarié qui craint de se tromper n'ose pas innover.\nJournaliste : Quels résultats avez-vous observés ?\nChef d'entreprise : Une baisse du taux de départ de vingt pour cent en trois ans, et une hausse de la satisfaction des équipes.\nJournaliste : Un conseil à un jeune manager ?\nChef d'entreprise : Écouter beaucoup, parler moins, et reconnaître les réussites de chacun.",
+   "question_text": "Quelle est la philosophie du chef d'entreprise ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La confiance et l'autonomie des employés"
+    },
+    {
+     "id": "b",
+     "text": "Le contrôle strict"
+    },
+    {
+     "id": "c",
+     "text": "La compétition"
+    },
+    {
+     "id": "d",
+     "text": "La hiérarchie"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il veut que chacun choisisse comment atteindre les objectifs.",
+   "topic_tag": "rhetorical_purpose"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un chef d'entreprise sur le management (B2)",
+   "passage": "Journaliste : Vous dirigez une entreprise de quatre-vingts salariés. Quelle est votre philosophie de management ?\nChef d'entreprise : Je crois à la confiance et à l'autonomie. Chaque employé doit comprendre les objectifs et avoir la liberté de choisir comment les atteindre.\nJournaliste : Cela ne crée-t-il pas des difficultés de coordination ?\nChef d'entreprise : Si, parfois. C'est pourquoi nous organisons des réunions courtes chaque semaine pour partager les avancées et résoudre les problèmes.\nJournaliste : Comment gérez-vous les erreurs ?\nChef d'entreprise : Nous les considérons comme une source d'apprentissage. Un salarié qui craint de se tromper n'ose pas innover.\nJournaliste : Quels résultats avez-vous observés ?\nChef d'entreprise : Une baisse du taux de départ de vingt pour cent en trois ans, et une hausse de la satisfaction des équipes.\nJournaliste : Un conseil à un jeune manager ?\nChef d'entreprise : Écouter beaucoup, parler moins, et reconnaître les réussites de chacun.",
+   "question_text": "Comment gère-t-il la coordination ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Par des rapports quotidiens"
+    },
+    {
+     "id": "b",
+     "text": "Par des réunions courtes chaque semaine"
+    },
+    {
+     "id": "c",
+     "text": "Par un logiciel"
+    },
+    {
+     "id": "d",
+     "text": "Par des appels"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ces réunions servent à partager les avancées.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un chef d'entreprise sur le management (B2)",
+   "passage": "Journaliste : Vous dirigez une entreprise de quatre-vingts salariés. Quelle est votre philosophie de management ?\nChef d'entreprise : Je crois à la confiance et à l'autonomie. Chaque employé doit comprendre les objectifs et avoir la liberté de choisir comment les atteindre.\nJournaliste : Cela ne crée-t-il pas des difficultés de coordination ?\nChef d'entreprise : Si, parfois. C'est pourquoi nous organisons des réunions courtes chaque semaine pour partager les avancées et résoudre les problèmes.\nJournaliste : Comment gérez-vous les erreurs ?\nChef d'entreprise : Nous les considérons comme une source d'apprentissage. Un salarié qui craint de se tromper n'ose pas innover.\nJournaliste : Quels résultats avez-vous observés ?\nChef d'entreprise : Une baisse du taux de départ de vingt pour cent en trois ans, et une hausse de la satisfaction des équipes.\nJournaliste : Un conseil à un jeune manager ?\nChef d'entreprise : Écouter beaucoup, parler moins, et reconnaître les réussites de chacun.",
+   "question_text": "Comment considère-t-il les erreurs ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Comme des échecs"
+    },
+    {
+     "id": "b",
+     "text": "Comme des fautes graves"
+    },
+    {
+     "id": "c",
+     "text": "Comme une source d'apprentissage"
+    },
+    {
+     "id": "d",
+     "text": "Comme un manque de talent"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Un salarié qui craint de se tromper n'ose pas innover.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un chef d'entreprise sur le management (B2)",
+   "passage": "Journaliste : Vous dirigez une entreprise de quatre-vingts salariés. Quelle est votre philosophie de management ?\nChef d'entreprise : Je crois à la confiance et à l'autonomie. Chaque employé doit comprendre les objectifs et avoir la liberté de choisir comment les atteindre.\nJournaliste : Cela ne crée-t-il pas des difficultés de coordination ?\nChef d'entreprise : Si, parfois. C'est pourquoi nous organisons des réunions courtes chaque semaine pour partager les avancées et résoudre les problèmes.\nJournaliste : Comment gérez-vous les erreurs ?\nChef d'entreprise : Nous les considérons comme une source d'apprentissage. Un salarié qui craint de se tromper n'ose pas innover.\nJournaliste : Quels résultats avez-vous observés ?\nChef d'entreprise : Une baisse du taux de départ de vingt pour cent en trois ans, et une hausse de la satisfaction des équipes.\nJournaliste : Un conseil à un jeune manager ?\nChef d'entreprise : Écouter beaucoup, parler moins, et reconnaître les réussites de chacun.",
+   "question_text": "Quel résultat a-t-il observé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une hausse des départs"
+    },
+    {
+     "id": "b",
+     "text": "Une hausse des salaires"
+    },
+    {
+     "id": "c",
+     "text": "Une baisse des ventes"
+    },
+    {
+     "id": "d",
+     "text": "Une baisse du taux de départ de vingt pour cent en trois ans"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La satisfaction des équipes a aussi augmenté.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un chef d'entreprise sur le management (B2)",
+   "passage": "Journaliste : Vous dirigez une entreprise de quatre-vingts salariés. Quelle est votre philosophie de management ?\nChef d'entreprise : Je crois à la confiance et à l'autonomie. Chaque employé doit comprendre les objectifs et avoir la liberté de choisir comment les atteindre.\nJournaliste : Cela ne crée-t-il pas des difficultés de coordination ?\nChef d'entreprise : Si, parfois. C'est pourquoi nous organisons des réunions courtes chaque semaine pour partager les avancées et résoudre les problèmes.\nJournaliste : Comment gérez-vous les erreurs ?\nChef d'entreprise : Nous les considérons comme une source d'apprentissage. Un salarié qui craint de se tromper n'ose pas innover.\nJournaliste : Quels résultats avez-vous observés ?\nChef d'entreprise : Une baisse du taux de départ de vingt pour cent en trois ans, et une hausse de la satisfaction des équipes.\nJournaliste : Un conseil à un jeune manager ?\nChef d'entreprise : Écouter beaucoup, parler moins, et reconnaître les réussites de chacun.",
+   "question_text": "Quel conseil donne-t-il à un jeune manager ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Écouter beaucoup, parler moins et reconnaître les réussites"
+    },
+    {
+     "id": "b",
+     "text": "Parler beaucoup"
+    },
+    {
+     "id": "c",
+     "text": "Contrôler chaque tâche"
+    },
+    {
+     "id": "d",
+     "text": "Éviter les réunions"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il insiste sur l'écoute et sur la reconnaissance des réussites de chacun.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la robotique médicale (C1)",
+   "passage": "Conférencier : La robotique médicale connaît un essor spectaculaire. En chirurgie, des robots assistés permettent d'opérer avec une précision supérieure à celle de la main humaine, par de très petites incisions, ce qui réduit les douleurs postopératoires et accélère la guérison. En rééducation, des exosquelettes aident des patients paralysés à marcher à nouveau. Dans les maisons de retraite, des robots compagnons stimulent la mémoire et luttent contre l'isolement. Malgré ces avancées, plusieurs questions éthiques se posent : qui est responsable en cas d'erreur, le chirurgien ou le constructeur ? Comment garantir la confidentialité des données de santé collectées par ces machines ? Enfin, le coût élevé de ces technologies risque d'accroître les inégalités d'accès aux soins. Le conférencier conclut que le robot doit rester un outil au service du soignant, et non un substitut de la relation humaine, essentielle à la guérison.",
+   "question_text": "Quelle est la conclusion du conférencier ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le robot remplacera les médecins"
+    },
+    {
+     "id": "b",
+     "text": "Le robot doit rester un outil au service du soignant"
+    },
+    {
+     "id": "c",
+     "text": "Il faut interdire les robots"
+    },
+    {
+     "id": "d",
+     "text": "Les robots sont trop chers"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La relation humaine reste essentielle.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la robotique médicale (C1)",
+   "passage": "Conférencier : La robotique médicale connaît un essor spectaculaire. En chirurgie, des robots assistés permettent d'opérer avec une précision supérieure à celle de la main humaine, par de très petites incisions, ce qui réduit les douleurs postopératoires et accélère la guérison. En rééducation, des exosquelettes aident des patients paralysés à marcher à nouveau. Dans les maisons de retraite, des robots compagnons stimulent la mémoire et luttent contre l'isolement. Malgré ces avancées, plusieurs questions éthiques se posent : qui est responsable en cas d'erreur, le chirurgien ou le constructeur ? Comment garantir la confidentialité des données de santé collectées par ces machines ? Enfin, le coût élevé de ces technologies risque d'accroître les inégalités d'accès aux soins. Le conférencier conclut que le robot doit rester un outil au service du soignant, et non un substitut de la relation humaine, essentielle à la guérison.",
+   "question_text": "Quel avantage la chirurgie assistée par robot offre-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un coût plus bas"
+    },
+    {
+     "id": "b",
+     "text": "Une opération plus longue"
+    },
+    {
+     "id": "c",
+     "text": "Une précision supérieure et moins de douleurs postopératoires"
+    },
+    {
+     "id": "d",
+     "text": "Moins d'anesthésie"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Elle permet de petites incisions.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la robotique médicale (C1)",
+   "passage": "Conférencier : La robotique médicale connaît un essor spectaculaire. En chirurgie, des robots assistés permettent d'opérer avec une précision supérieure à celle de la main humaine, par de très petites incisions, ce qui réduit les douleurs postopératoires et accélère la guérison. En rééducation, des exosquelettes aident des patients paralysés à marcher à nouveau. Dans les maisons de retraite, des robots compagnons stimulent la mémoire et luttent contre l'isolement. Malgré ces avancées, plusieurs questions éthiques se posent : qui est responsable en cas d'erreur, le chirurgien ou le constructeur ? Comment garantir la confidentialité des données de santé collectées par ces machines ? Enfin, le coût élevé de ces technologies risque d'accroître les inégalités d'accès aux soins. Le conférencier conclut que le robot doit rester un outil au service du soignant, et non un substitut de la relation humaine, essentielle à la guérison.",
+   "question_text": "À quoi servent les exosquelettes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À soigner la vue"
+    },
+    {
+     "id": "b",
+     "text": "À soulever des charges"
+    },
+    {
+     "id": "c",
+     "text": "À opérer"
+    },
+    {
+     "id": "d",
+     "text": "À aider des patients paralysés à marcher"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ils concernent la rééducation.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la robotique médicale (C1)",
+   "passage": "Conférencier : La robotique médicale connaît un essor spectaculaire. En chirurgie, des robots assistés permettent d'opérer avec une précision supérieure à celle de la main humaine, par de très petites incisions, ce qui réduit les douleurs postopératoires et accélère la guérison. En rééducation, des exosquelettes aident des patients paralysés à marcher à nouveau. Dans les maisons de retraite, des robots compagnons stimulent la mémoire et luttent contre l'isolement. Malgré ces avancées, plusieurs questions éthiques se posent : qui est responsable en cas d'erreur, le chirurgien ou le constructeur ? Comment garantir la confidentialité des données de santé collectées par ces machines ? Enfin, le coût élevé de ces technologies risque d'accroître les inégalités d'accès aux soins. Le conférencier conclut que le robot doit rester un outil au service du soignant, et non un substitut de la relation humaine, essentielle à la guérison.",
+   "question_text": "Quelle question éthique est évoquée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Qui est responsable en cas d'erreur"
+    },
+    {
+     "id": "b",
+     "text": "Quel est le prix de la batterie"
+    },
+    {
+     "id": "c",
+     "text": "Quelle couleur choisir"
+    },
+    {
+     "id": "d",
+     "text": "Quelle langue utiliser"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le conférencier cite aussi les données de santé.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle ___ arrivée hier soir.",
+   "options": [
+    {
+     "id": "a",
+     "text": "est"
+    },
+    {
+     "id": "b",
+     "text": "a"
+    },
+    {
+     "id": "c",
+     "text": "était"
+    },
+    {
+     "id": "d",
+     "text": "sera"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Arriver » se conjugue avec être au passé composé.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 60,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il faut que nous ___ ce soir.",
+   "options": [
+    {
+     "id": "a",
+     "text": "partons"
+    },
+    {
+     "id": "b",
+     "text": "partions"
+    },
+    {
+     "id": "c",
+     "text": "partirons"
+    },
+    {
+     "id": "d",
+     "text": "partirions"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Il faut que » est suivi du subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 61,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Le livre ___ tu m'as parlé est introuvable.",
+   "options": [
+    {
+     "id": "a",
+     "text": "qui"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "c",
+   "explanation": "On dit « parler d'un livre ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 62,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Quand tu ___ à Paris, appelle-moi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sois"
+    },
+    {
+     "id": "b",
+     "text": "es"
+    },
+    {
+     "id": "c",
+     "text": "serais"
+    },
+    {
+     "id": "d",
+     "text": "seras"
+    }
+   ],
+   "correct": "d",
+   "explanation": "« Quand » se construit avec le futur pour une action à venir.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 63,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il n'y a ___ de place dans la voiture.",
+   "options": [
+    {
+     "id": "a",
+     "text": "plus"
+    },
+    {
+     "id": "b",
+     "text": "jamais"
+    },
+    {
+     "id": "c",
+     "text": "rien"
+    },
+    {
+     "id": "d",
+     "text": "aucun"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Ne ... plus » exprime l'absence actuelle.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 64,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "C'est la raison ___ elle est partie.",
+   "options": [
+    {
+     "id": "a",
+     "text": "laquelle"
+    },
+    {
+     "id": "b",
+     "text": "pour laquelle"
+    },
+    {
+     "id": "c",
+     "text": "à laquelle"
+    },
+    {
+     "id": "d",
+     "text": "dont"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Pour laquelle » exprime la cause.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 65,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il a dit qu'il ___ le lendemain.",
+   "options": [
+    {
+     "id": "a",
+     "text": "viendra"
+    },
+    {
+     "id": "b",
+     "text": "vient"
+    },
+    {
+     "id": "c",
+     "text": "viendrait"
+    },
+    {
+     "id": "d",
+     "text": "vienne"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Au discours indirect au passé, le futur devient conditionnel.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 66,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je suis sûr qu'il ___ à l'heure.",
+   "options": [
+    {
+     "id": "a",
+     "text": "arriverait"
+    },
+    {
+     "id": "b",
+     "text": "arrive"
+    },
+    {
+     "id": "c",
+     "text": "arrivât"
+    },
+    {
+     "id": "d",
+     "text": "arrivera"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Après « être sûr que » affirmatif, on emploie l'indicatif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 67,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il parle ___ une personne qui connaît le sujet.",
+   "options": [
+    {
+     "id": "a",
+     "text": "comme"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "ainsi"
+    },
+    {
+     "id": "d",
+     "text": "si"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Comme » introduit une comparaison.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 68,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Les gens ___ habitent ici sont sympathiques.",
+   "options": [
+    {
+     "id": "a",
+     "text": "que"
+    },
+    {
+     "id": "b",
+     "text": "qui"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Qui » est sujet de « habitent ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 69,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle a pleuré ___ elle était triste.",
+   "options": [
+    {
+     "id": "a",
+     "text": "afin qu'"
+    },
+    {
+     "id": "b",
+     "text": "pour"
+    },
+    {
+     "id": "c",
+     "text": "parce qu'"
+    },
+    {
+     "id": "d",
+     "text": "bien qu'"
+    }
+   ],
+   "correct": "c",
+   "explanation": "« Parce que » exprime la cause.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 70,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "On ne peut pas ___ sans lunettes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "lirai"
+    },
+    {
+     "id": "b",
+     "text": "lu"
+    },
+    {
+     "id": "c",
+     "text": "lisant"
+    },
+    {
+     "id": "d",
+     "text": "lire"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Après « pouvoir », on emploie l'infinitif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 71,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Pour que tout ___ bien, il faut s'organiser.",
+   "options": [
+    {
+     "id": "a",
+     "text": "se passe"
+    },
+    {
+     "id": "b",
+     "text": "se passe-t-il"
+    },
+    {
+     "id": "c",
+     "text": "se passera"
+    },
+    {
+     "id": "d",
+     "text": "se passerait"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Pour que » exige le subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 72,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je doute qu'elle ___ la réponse.",
+   "options": [
+    {
+     "id": "a",
+     "text": "connaît"
+    },
+    {
+     "id": "b",
+     "text": "connaisse"
+    },
+    {
+     "id": "c",
+     "text": "connaîtra"
+    },
+    {
+     "id": "d",
+     "text": "connaissait"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Douter que » est suivi du subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 73,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il est parti ___ que nous arrivions.",
+   "options": [
+    {
+     "id": "a",
+     "text": "depuis"
+    },
+    {
+     "id": "b",
+     "text": "après"
+    },
+    {
+     "id": "c",
+     "text": "avant"
+    },
+    {
+     "id": "d",
+     "text": "pendant"
+    }
+   ],
+   "correct": "c",
+   "explanation": "« Avant que » est suivi du subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 74,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle s'intéresse ___ la peinture.",
+   "options": [
+    {
+     "id": "a",
+     "text": "pour"
+    },
+    {
+     "id": "b",
+     "text": "de"
+    },
+    {
+     "id": "c",
+     "text": "sur"
+    },
+    {
+     "id": "d",
+     "text": "à"
+    }
+   ],
+   "correct": "d",
+   "explanation": "On dit « s'intéresser à ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 75,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Voici le film ___ j'ai besoin pour mon cours.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dont"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "qui"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "a",
+   "explanation": "On dit « avoir besoin de quelque chose ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 76,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Si vous ___ plus tôt, vous auriez trouvé une place.",
+   "options": [
+    {
+     "id": "a",
+     "text": "veniez"
+    },
+    {
+     "id": "b",
+     "text": "étiez venu"
+    },
+    {
+     "id": "c",
+     "text": "viendrez"
+    },
+    {
+     "id": "d",
+     "text": "viendriez"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Après « si + plus-que-parfait », on emploie le conditionnel passé.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 1. Vous voulez organiser une fête pour l'anniversaire d'un ami. Vous écrivez un message à des amis pour les inviter, indiquer la date, le lieu et ce qu'ils doivent apporter. (60 mots minimum)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Respecter la consigne et le registre amical",
+     "Donner la date, l'heure et le lieu",
+     "Préciser ce que chacun doit apporter",
+     "Écrire des phrases simples et correctes"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Salut à tous,\n\nJe prépare une surprise pour l'anniversaire de Samir ! La fête aura lieu samedi 18 mai à partir de 19 heures chez moi, au 12 rue des Lilas. Il ne doit rien savoir, alors soyez discrets.\n\nPour le repas, chacun peut apporter quelque chose à partager : un plat salé, un dessert ou des boissons. Moi, je m'occupe du gâteau et de la musique.\n\nDites-moi vite si vous pouvez venir !\n\nÀ bientôt,\nNadia",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 2. Vous écrivez à un ami pour lui raconter une journée difficile au travail ou à l'école et lui expliquer comment vous avez réagi. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 20,
+    "rubric": [
+     "Respecter la consigne (lettre à un ami)",
+     "Raconter les événements dans l'ordre",
+     "Exprimer ses sentiments et sa réaction",
+     "Utiliser les temps du passé et des connecteurs"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Salut Karim,\n\nJe voulais te raconter ma journée d'hier, qui a été vraiment compliquée. D'abord, mon réveil n'a pas sonné et je suis arrivé en retard à une réunion importante. Ensuite, mon ordinateur est tombé en panne au moment où je devais présenter mon projet.\n\nJ'étais très stressé et j'ai failli tout abandonner. Mais j'ai respiré un grand coup et j'ai décidé de présenter mon travail sans écran, en m'appuyant sur mes notes. À ma grande surprise, mon chef m'a félicité pour mon calme et la clarté de mon exposé.\n\nFinalement, la journée s'est bien terminée, même si j'étais épuisé le soir. Cette expérience m'a appris qu'il ne faut pas paniquer devant l'imprévu. Et toi, comment vas-tu ? Raconte-moi vite !\n\nÀ bientôt,\nAhmed",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 79,
+   "category": "writing",
+   "group": "w79",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 3. Document 1 : « Les devoirs à la maison devraient être supprimés. » Document 2 : « Les devoirs à la maison sont indispensables pour apprendre. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Présenter correctement les deux points de vue",
+     "Donner une opinion personnelle argumentée",
+     "Structurer le texte avec une introduction, un développement et une conclusion",
+     "Utiliser des connecteurs logiques et un lexique varié"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Faut-il supprimer les devoirs ?\n\nLes deux documents s'opposent sur la place des devoirs. Le premier propose de les supprimer, car ils fatiguent les élèves, prennent du temps libre et creusent les inégalités entre ceux qui sont aidés à la maison et les autres. Le second les juge indispensables, parce qu'ils permettent de réviser, d'approfondir et de développer l'autonomie.\n\nÀ mon avis, il ne faut pas les supprimer, mais les repenser. Des devoirs courts, utiles et adaptés au niveau de chaque élève ont un vrai intérêt. En revanche, des devoirs trop longs ou répétitifs sont inefficaces.\n\nOn pourrait aussi organiser des séances d'étude accompagnée à l'école, pour que tous les élèves aient les mêmes chances. Ainsi, on garderait les bénéfices des devoirs tout en réduisant leurs inconvénients.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

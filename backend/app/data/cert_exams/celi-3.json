@@ -1,0 +1,1501 @@
+{
+ "exam_type": "celi",
+ "lang": "it",
+ "field": null,
+ "mock_no": 3,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello in piscina: « È obbligatorio indossare la cuffia. Vietato correre intorno alle vasche. »\nTesto 2 — Messaggio: « Francesco, la riunione di domani è alle 10 e non alle 9. Porta anche il computer. Chiara »\nTesto 3 — Annuncio: « Vendo bicicletta da città, in ottimo stato, 90 euro. Chiamare il numero 333 123456 dopo le 19. »\nTesto 4 — Avviso della scuola: « Le lezioni di lunedì 6 maggio sono sospese per un problema al riscaldamento. Si riprende martedì. »\nTesto 5 — E-mail: « Gentile socio, la quota annuale del circolo è di 40 euro. Può pagare con bonifico entro il 31 gennaio. »",
+   "question_text": "Testo 1: Che cosa è obbligatorio in piscina?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Indossare la cuffia"
+    },
+    {
+     "id": "b",
+     "text": "Portare l'asciugamano"
+    },
+    {
+     "id": "c",
+     "text": "Fare la doccia fredda"
+    },
+    {
+     "id": "d",
+     "text": "Nuotare in fila"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il cartello elenca un obbligo e un divieto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello in piscina: « È obbligatorio indossare la cuffia. Vietato correre intorno alle vasche. »\nTesto 2 — Messaggio: « Francesco, la riunione di domani è alle 10 e non alle 9. Porta anche il computer. Chiara »\nTesto 3 — Annuncio: « Vendo bicicletta da città, in ottimo stato, 90 euro. Chiamare il numero 333 123456 dopo le 19. »\nTesto 4 — Avviso della scuola: « Le lezioni di lunedì 6 maggio sono sospese per un problema al riscaldamento. Si riprende martedì. »\nTesto 5 — E-mail: « Gentile socio, la quota annuale del circolo è di 40 euro. Può pagare con bonifico entro il 31 gennaio. »",
+   "question_text": "Testo 2: Che cosa cambia per la riunione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il luogo"
+    },
+    {
+     "id": "b",
+     "text": "L'orario"
+    },
+    {
+     "id": "c",
+     "text": "Il giorno"
+    },
+    {
+     "id": "d",
+     "text": "I partecipanti"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La riunione è spostata dalle nove alle dieci.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello in piscina: « È obbligatorio indossare la cuffia. Vietato correre intorno alle vasche. »\nTesto 2 — Messaggio: « Francesco, la riunione di domani è alle 10 e non alle 9. Porta anche il computer. Chiara »\nTesto 3 — Annuncio: « Vendo bicicletta da città, in ottimo stato, 90 euro. Chiamare il numero 333 123456 dopo le 19. »\nTesto 4 — Avviso della scuola: « Le lezioni di lunedì 6 maggio sono sospese per un problema al riscaldamento. Si riprende martedì. »\nTesto 5 — E-mail: « Gentile socio, la quota annuale del circolo è di 40 euro. Può pagare con bonifico entro il 31 gennaio. »",
+   "question_text": "Testo 3: Quando si può chiamare per la bicicletta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A pranzo"
+    },
+    {
+     "id": "b",
+     "text": "La mattina"
+    },
+    {
+     "id": "c",
+     "text": "Dopo le diciannove"
+    },
+    {
+     "id": "d",
+     "text": "Di notte"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'annuncio indica l'orario in cui rispondere.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello in piscina: « È obbligatorio indossare la cuffia. Vietato correre intorno alle vasche. »\nTesto 2 — Messaggio: « Francesco, la riunione di domani è alle 10 e non alle 9. Porta anche il computer. Chiara »\nTesto 3 — Annuncio: « Vendo bicicletta da città, in ottimo stato, 90 euro. Chiamare il numero 333 123456 dopo le 19. »\nTesto 4 — Avviso della scuola: « Le lezioni di lunedì 6 maggio sono sospese per un problema al riscaldamento. Si riprende martedì. »\nTesto 5 — E-mail: « Gentile socio, la quota annuale del circolo è di 40 euro. Può pagare con bonifico entro il 31 gennaio. »",
+   "question_text": "Testo 4: Perché le lezioni sono sospese?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per un esame"
+    },
+    {
+     "id": "b",
+     "text": "Per uno sciopero"
+    },
+    {
+     "id": "c",
+     "text": "Per una festa"
+    },
+    {
+     "id": "d",
+     "text": "Per un problema al riscaldamento"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'avviso dice anche quando si riprende.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello in piscina: « È obbligatorio indossare la cuffia. Vietato correre intorno alle vasche. »\nTesto 2 — Messaggio: « Francesco, la riunione di domani è alle 10 e non alle 9. Porta anche il computer. Chiara »\nTesto 3 — Annuncio: « Vendo bicicletta da città, in ottimo stato, 90 euro. Chiamare il numero 333 123456 dopo le 19. »\nTesto 4 — Avviso della scuola: « Le lezioni di lunedì 6 maggio sono sospese per un problema al riscaldamento. Si riprende martedì. »\nTesto 5 — E-mail: « Gentile socio, la quota annuale del circolo è di 40 euro. Può pagare con bonifico entro il 31 gennaio. »",
+   "question_text": "Testo 5: Entro quando bisogna pagare la quota?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entro il trentuno gennaio"
+    },
+    {
+     "id": "b",
+     "text": "Entro il quaranta febbraio"
+    },
+    {
+     "id": "c",
+     "text": "Entro dicembre"
+    },
+    {
+     "id": "d",
+     "text": "Entro marzo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'e-mail indica importo, modalità e scadenza.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il lavoro da casa",
+   "passage": "Negli ultimi anni lavorare da casa è diventato normale per molte persone. All'inizio sembrava la soluzione perfetta: niente traffico, più tempo per la famiglia, meno spese per il pranzo. Con il tempo, però, sono emersi anche alcuni problemi.\nIl primo è la difficoltà di separare il lavoro dalla vita privata. Chi lavora a casa spesso resta davanti al computer fino a sera e fa fatica a staccare. Il secondo è la solitudine: non si incontrano più i colleghi alla macchina del caffè e molte occasioni di scambio spontaneo sono sparite. Alcune persone dicono anche di sentirsi meno motivate.\nPer questo molte aziende hanno scelto una soluzione intermedia, chiamata «lavoro ibrido»: due o tre giorni in ufficio e il resto a casa. I dipendenti possono così unire i vantaggi dei due sistemi. Gli esperti consigliano comunque di creare delle regole chiare, per esempio un orario preciso di inizio e fine, e di avere uno spazio dedicato solo al lavoro, anche se piccolo.",
+   "question_text": "Di che cosa parla il testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La storia degli uffici"
+    },
+    {
+     "id": "b",
+     "text": "Vantaggi e problemi del lavoro da casa"
+    },
+    {
+     "id": "c",
+     "text": "I viaggi di lavoro"
+    },
+    {
+     "id": "d",
+     "text": "Le nuove tecnologie"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo parla di vantaggi, problemi e soluzioni.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il lavoro da casa",
+   "passage": "Negli ultimi anni lavorare da casa è diventato normale per molte persone. All'inizio sembrava la soluzione perfetta: niente traffico, più tempo per la famiglia, meno spese per il pranzo. Con il tempo, però, sono emersi anche alcuni problemi.\nIl primo è la difficoltà di separare il lavoro dalla vita privata. Chi lavora a casa spesso resta davanti al computer fino a sera e fa fatica a staccare. Il secondo è la solitudine: non si incontrano più i colleghi alla macchina del caffè e molte occasioni di scambio spontaneo sono sparite. Alcune persone dicono anche di sentirsi meno motivate.\nPer questo molte aziende hanno scelto una soluzione intermedia, chiamata «lavoro ibrido»: due o tre giorni in ufficio e il resto a casa. I dipendenti possono così unire i vantaggi dei due sistemi. Gli esperti consigliano comunque di creare delle regole chiare, per esempio un orario preciso di inizio e fine, e di avere uno spazio dedicato solo al lavoro, anche se piccolo.",
+   "question_text": "Qual era un vantaggio iniziale del lavoro da casa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Meno lavoro"
+    },
+    {
+     "id": "b",
+     "text": "Stipendi più alti"
+    },
+    {
+     "id": "c",
+     "text": "Niente traffico"
+    },
+    {
+     "id": "d",
+     "text": "Più ferie"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo cita traffico, famiglia e pranzo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il lavoro da casa",
+   "passage": "Negli ultimi anni lavorare da casa è diventato normale per molte persone. All'inizio sembrava la soluzione perfetta: niente traffico, più tempo per la famiglia, meno spese per il pranzo. Con il tempo, però, sono emersi anche alcuni problemi.\nIl primo è la difficoltà di separare il lavoro dalla vita privata. Chi lavora a casa spesso resta davanti al computer fino a sera e fa fatica a staccare. Il secondo è la solitudine: non si incontrano più i colleghi alla macchina del caffè e molte occasioni di scambio spontaneo sono sparite. Alcune persone dicono anche di sentirsi meno motivate.\nPer questo molte aziende hanno scelto una soluzione intermedia, chiamata «lavoro ibrido»: due o tre giorni in ufficio e il resto a casa. I dipendenti possono così unire i vantaggi dei due sistemi. Gli esperti consigliano comunque di creare delle regole chiare, per esempio un orario preciso di inizio e fine, e di avere uno spazio dedicato solo al lavoro, anche se piccolo.",
+   "question_text": "Qual è il primo problema?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cambiare lavoro"
+    },
+    {
+     "id": "b",
+     "text": "Trovare un computer"
+    },
+    {
+     "id": "c",
+     "text": "Pagare le bollette"
+    },
+    {
+     "id": "d",
+     "text": "Separare lavoro e vita privata"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Chi lavora a casa spesso non riesce a staccare.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il lavoro da casa",
+   "passage": "Negli ultimi anni lavorare da casa è diventato normale per molte persone. All'inizio sembrava la soluzione perfetta: niente traffico, più tempo per la famiglia, meno spese per il pranzo. Con il tempo, però, sono emersi anche alcuni problemi.\nIl primo è la difficoltà di separare il lavoro dalla vita privata. Chi lavora a casa spesso resta davanti al computer fino a sera e fa fatica a staccare. Il secondo è la solitudine: non si incontrano più i colleghi alla macchina del caffè e molte occasioni di scambio spontaneo sono sparite. Alcune persone dicono anche di sentirsi meno motivate.\nPer questo molte aziende hanno scelto una soluzione intermedia, chiamata «lavoro ibrido»: due o tre giorni in ufficio e il resto a casa. I dipendenti possono così unire i vantaggi dei due sistemi. Gli esperti consigliano comunque di creare delle regole chiare, per esempio un orario preciso di inizio e fine, e di avere uno spazio dedicato solo al lavoro, anche se piccolo.",
+   "question_text": "Che cosa significa «solitudine» nel testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Non si incontrano più i colleghi"
+    },
+    {
+     "id": "b",
+     "text": "Si vive da soli"
+    },
+    {
+     "id": "c",
+     "text": "Si lavora di notte"
+    },
+    {
+     "id": "d",
+     "text": "Non si usa il telefono"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il testo cita la macchina del caffè.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il lavoro da casa",
+   "passage": "Negli ultimi anni lavorare da casa è diventato normale per molte persone. All'inizio sembrava la soluzione perfetta: niente traffico, più tempo per la famiglia, meno spese per il pranzo. Con il tempo, però, sono emersi anche alcuni problemi.\nIl primo è la difficoltà di separare il lavoro dalla vita privata. Chi lavora a casa spesso resta davanti al computer fino a sera e fa fatica a staccare. Il secondo è la solitudine: non si incontrano più i colleghi alla macchina del caffè e molte occasioni di scambio spontaneo sono sparite. Alcune persone dicono anche di sentirsi meno motivate.\nPer questo molte aziende hanno scelto una soluzione intermedia, chiamata «lavoro ibrido»: due o tre giorni in ufficio e il resto a casa. I dipendenti possono così unire i vantaggi dei due sistemi. Gli esperti consigliano comunque di creare delle regole chiare, per esempio un orario preciso di inizio e fine, e di avere uno spazio dedicato solo al lavoro, anche se piccolo.",
+   "question_text": "Che cos'è il «lavoro ibrido»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lavoro solo in ufficio"
+    },
+    {
+     "id": "b",
+     "text": "Alcuni giorni in ufficio e altri a casa"
+    },
+    {
+     "id": "c",
+     "text": "Lavoro solo di notte"
+    },
+    {
+     "id": "d",
+     "text": "Lavoro in due aziende"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo lo definisce con un esempio preciso.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il lavoro da casa",
+   "passage": "Negli ultimi anni lavorare da casa è diventato normale per molte persone. All'inizio sembrava la soluzione perfetta: niente traffico, più tempo per la famiglia, meno spese per il pranzo. Con il tempo, però, sono emersi anche alcuni problemi.\nIl primo è la difficoltà di separare il lavoro dalla vita privata. Chi lavora a casa spesso resta davanti al computer fino a sera e fa fatica a staccare. Il secondo è la solitudine: non si incontrano più i colleghi alla macchina del caffè e molte occasioni di scambio spontaneo sono sparite. Alcune persone dicono anche di sentirsi meno motivate.\nPer questo molte aziende hanno scelto una soluzione intermedia, chiamata «lavoro ibrido»: due o tre giorni in ufficio e il resto a casa. I dipendenti possono così unire i vantaggi dei due sistemi. Gli esperti consigliano comunque di creare delle regole chiare, per esempio un orario preciso di inizio e fine, e di avere uno spazio dedicato solo al lavoro, anche se piccolo.",
+   "question_text": "Perché molte aziende scelgono il lavoro ibrido?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Perché è obbligatorio"
+    },
+    {
+     "id": "b",
+     "text": "Perché costa meno"
+    },
+    {
+     "id": "c",
+     "text": "Perché unisce i vantaggi dei due sistemi"
+    },
+    {
+     "id": "d",
+     "text": "Perché piace ai clienti"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo dice il testo nel terzo paragrafo.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il lavoro da casa",
+   "passage": "Negli ultimi anni lavorare da casa è diventato normale per molte persone. All'inizio sembrava la soluzione perfetta: niente traffico, più tempo per la famiglia, meno spese per il pranzo. Con il tempo, però, sono emersi anche alcuni problemi.\nIl primo è la difficoltà di separare il lavoro dalla vita privata. Chi lavora a casa spesso resta davanti al computer fino a sera e fa fatica a staccare. Il secondo è la solitudine: non si incontrano più i colleghi alla macchina del caffè e molte occasioni di scambio spontaneo sono sparite. Alcune persone dicono anche di sentirsi meno motivate.\nPer questo molte aziende hanno scelto una soluzione intermedia, chiamata «lavoro ibrido»: due o tre giorni in ufficio e il resto a casa. I dipendenti possono così unire i vantaggi dei due sistemi. Gli esperti consigliano comunque di creare delle regole chiare, per esempio un orario preciso di inizio e fine, e di avere uno spazio dedicato solo al lavoro, anche se piccolo.",
+   "question_text": "Che cosa consigliano gli esperti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cambiare casa"
+    },
+    {
+     "id": "b",
+     "text": "Lavorare di notte"
+    },
+    {
+     "id": "c",
+     "text": "Non usare il computer"
+    },
+    {
+     "id": "d",
+     "text": "Un orario chiaro e uno spazio dedicato al lavoro"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il testo parla di regole chiare.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il lavoro da casa",
+   "passage": "Negli ultimi anni lavorare da casa è diventato normale per molte persone. All'inizio sembrava la soluzione perfetta: niente traffico, più tempo per la famiglia, meno spese per il pranzo. Con il tempo, però, sono emersi anche alcuni problemi.\nIl primo è la difficoltà di separare il lavoro dalla vita privata. Chi lavora a casa spesso resta davanti al computer fino a sera e fa fatica a staccare. Il secondo è la solitudine: non si incontrano più i colleghi alla macchina del caffè e molte occasioni di scambio spontaneo sono sparite. Alcune persone dicono anche di sentirsi meno motivate.\nPer questo molte aziende hanno scelto una soluzione intermedia, chiamata «lavoro ibrido»: due o tre giorni in ufficio e il resto a casa. I dipendenti possono così unire i vantaggi dei due sistemi. Gli esperti consigliano comunque di creare delle regole chiare, per esempio un orario preciso di inizio e fine, e di avere uno spazio dedicato solo al lavoro, anche se piccolo.",
+   "question_text": "Che cosa suggerisce il testo sullo spazio di lavoro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Può essere piccolo, ma deve servire solo al lavoro"
+    },
+    {
+     "id": "b",
+     "text": "Deve essere molto grande"
+    },
+    {
+     "id": "c",
+     "text": "Deve essere in cucina"
+    },
+    {
+     "id": "d",
+     "text": "Non è importante"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il testo dice «anche se piccolo».",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il lavoro da casa",
+   "passage": "Negli ultimi anni lavorare da casa è diventato normale per molte persone. All'inizio sembrava la soluzione perfetta: niente traffico, più tempo per la famiglia, meno spese per il pranzo. Con il tempo, però, sono emersi anche alcuni problemi.\nIl primo è la difficoltà di separare il lavoro dalla vita privata. Chi lavora a casa spesso resta davanti al computer fino a sera e fa fatica a staccare. Il secondo è la solitudine: non si incontrano più i colleghi alla macchina del caffè e molte occasioni di scambio spontaneo sono sparite. Alcune persone dicono anche di sentirsi meno motivate.\nPer questo molte aziende hanno scelto una soluzione intermedia, chiamata «lavoro ibrido»: due o tre giorni in ufficio e il resto a casa. I dipendenti possono così unire i vantaggi dei due sistemi. Gli esperti consigliano comunque di creare delle regole chiare, per esempio un orario preciso di inizio e fine, e di avere uno spazio dedicato solo al lavoro, anche se piccolo.",
+   "question_text": "Che cosa dicono alcune persone sul lavoro da casa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Si sentono più ricche"
+    },
+    {
+     "id": "b",
+     "text": "Si sentono meno motivate"
+    },
+    {
+     "id": "c",
+     "text": "Si sentono più sane"
+    },
+    {
+     "id": "d",
+     "text": "Si sentono più veloci"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo cita la motivazione nel secondo paragrafo.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il lavoro da casa",
+   "passage": "Negli ultimi anni lavorare da casa è diventato normale per molte persone. All'inizio sembrava la soluzione perfetta: niente traffico, più tempo per la famiglia, meno spese per il pranzo. Con il tempo, però, sono emersi anche alcuni problemi.\nIl primo è la difficoltà di separare il lavoro dalla vita privata. Chi lavora a casa spesso resta davanti al computer fino a sera e fa fatica a staccare. Il secondo è la solitudine: non si incontrano più i colleghi alla macchina del caffè e molte occasioni di scambio spontaneo sono sparite. Alcune persone dicono anche di sentirsi meno motivate.\nPer questo molte aziende hanno scelto una soluzione intermedia, chiamata «lavoro ibrido»: due o tre giorni in ufficio e il resto a casa. I dipendenti possono così unire i vantaggi dei due sistemi. Gli esperti consigliano comunque di creare delle regole chiare, per esempio un orario preciso di inizio e fine, e di avere uno spazio dedicato solo al lavoro, anche se piccolo.",
+   "question_text": "Qual è lo scopo del testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Raccontare una storia"
+    },
+    {
+     "id": "b",
+     "text": "Vendere un prodotto"
+    },
+    {
+     "id": "c",
+     "text": "Informare e dare consigli"
+    },
+    {
+     "id": "d",
+     "text": "Criticare le aziende"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo descrive e propone soluzioni.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una mail a un'amica",
+   "passage": "Cara Silvia,\ncome stai? Io sto bene, anche se in questo periodo (1) ___ molto da fare. Ti scrivo perché finalmente ho (2) ___ di visitare la tua città! Se per te va bene, (3) ___ da te il primo fine settimana di giugno. Ho già controllato i treni: parto venerdì sera e (4) ___ alle dieci. Ho letto su internet che c'è una mostra molto interessante al museo cittadino e (5) ___ andarci insieme. Non so se (6) ___ tempo, ma mi farebbe molto piacere. Se hai altri impegni, non (7) ___ problema: posso andare anche da solo. Dimmi se ti va di (8) ___ una passeggiata nel centro storico e di mangiare in un ristorante tipico. Quando (9) ___ a Roma, ti porterò io nei miei posti preferiti. Aspetto la tua risposta e ti (10) ___ un grande abbraccio.",
+   "question_text": "Spazio 1",
+   "options": [
+    {
+     "id": "a",
+     "text": "vado"
+    },
+    {
+     "id": "b",
+     "text": "sono"
+    },
+    {
+     "id": "c",
+     "text": "faccio"
+    },
+    {
+     "id": "d",
+     "text": "ho"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Con molto da fare si usa il verbo avere.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una mail a un'amica",
+   "passage": "Cara Silvia,\ncome stai? Io sto bene, anche se in questo periodo (1) ___ molto da fare. Ti scrivo perché finalmente ho (2) ___ di visitare la tua città! Se per te va bene, (3) ___ da te il primo fine settimana di giugno. Ho già controllato i treni: parto venerdì sera e (4) ___ alle dieci. Ho letto su internet che c'è una mostra molto interessante al museo cittadino e (5) ___ andarci insieme. Non so se (6) ___ tempo, ma mi farebbe molto piacere. Se hai altri impegni, non (7) ___ problema: posso andare anche da solo. Dimmi se ti va di (8) ___ una passeggiata nel centro storico e di mangiare in un ristorante tipico. Quando (9) ___ a Roma, ti porterò io nei miei posti preferiti. Aspetto la tua risposta e ti (10) ___ un grande abbraccio.",
+   "question_text": "Spazio 2",
+   "options": [
+    {
+     "id": "a",
+     "text": "deciso"
+    },
+    {
+     "id": "b",
+     "text": "decide"
+    },
+    {
+     "id": "c",
+     "text": "decidere"
+    },
+    {
+     "id": "d",
+     "text": "decidendo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Con ho serve il participio passato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una mail a un'amica",
+   "passage": "Cara Silvia,\ncome stai? Io sto bene, anche se in questo periodo (1) ___ molto da fare. Ti scrivo perché finalmente ho (2) ___ di visitare la tua città! Se per te va bene, (3) ___ da te il primo fine settimana di giugno. Ho già controllato i treni: parto venerdì sera e (4) ___ alle dieci. Ho letto su internet che c'è una mostra molto interessante al museo cittadino e (5) ___ andarci insieme. Non so se (6) ___ tempo, ma mi farebbe molto piacere. Se hai altri impegni, non (7) ___ problema: posso andare anche da solo. Dimmi se ti va di (8) ___ una passeggiata nel centro storico e di mangiare in un ristorante tipico. Quando (9) ___ a Roma, ti porterò io nei miei posti preferiti. Aspetto la tua risposta e ti (10) ___ un grande abbraccio.",
+   "question_text": "Spazio 3",
+   "options": [
+    {
+     "id": "a",
+     "text": "vengo stato"
+    },
+    {
+     "id": "b",
+     "text": "verrò"
+    },
+    {
+     "id": "c",
+     "text": "veniva"
+    },
+    {
+     "id": "d",
+     "text": "sarei venuto"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Si esprime un'intenzione futura.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una mail a un'amica",
+   "passage": "Cara Silvia,\ncome stai? Io sto bene, anche se in questo periodo (1) ___ molto da fare. Ti scrivo perché finalmente ho (2) ___ di visitare la tua città! Se per te va bene, (3) ___ da te il primo fine settimana di giugno. Ho già controllato i treni: parto venerdì sera e (4) ___ alle dieci. Ho letto su internet che c'è una mostra molto interessante al museo cittadino e (5) ___ andarci insieme. Non so se (6) ___ tempo, ma mi farebbe molto piacere. Se hai altri impegni, non (7) ___ problema: posso andare anche da solo. Dimmi se ti va di (8) ___ una passeggiata nel centro storico e di mangiare in un ristorante tipico. Quando (9) ___ a Roma, ti porterò io nei miei posti preferiti. Aspetto la tua risposta e ti (10) ___ un grande abbraccio.",
+   "question_text": "Spazio 4",
+   "options": [
+    {
+     "id": "a",
+     "text": "sono arrivato"
+    },
+    {
+     "id": "b",
+     "text": "arrivavo"
+    },
+    {
+     "id": "c",
+     "text": "arrivo"
+    },
+    {
+     "id": "d",
+     "text": "arriverei stato"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Con un orario futuro programmato si usa il presente.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una mail a un'amica",
+   "passage": "Cara Silvia,\ncome stai? Io sto bene, anche se in questo periodo (1) ___ molto da fare. Ti scrivo perché finalmente ho (2) ___ di visitare la tua città! Se per te va bene, (3) ___ da te il primo fine settimana di giugno. Ho già controllato i treni: parto venerdì sera e (4) ___ alle dieci. Ho letto su internet che c'è una mostra molto interessante al museo cittadino e (5) ___ andarci insieme. Non so se (6) ___ tempo, ma mi farebbe molto piacere. Se hai altri impegni, non (7) ___ problema: posso andare anche da solo. Dimmi se ti va di (8) ___ una passeggiata nel centro storico e di mangiare in un ristorante tipico. Quando (9) ___ a Roma, ti porterò io nei miei posti preferiti. Aspetto la tua risposta e ti (10) ___ un grande abbraccio.",
+   "question_text": "Spazio 5",
+   "options": [
+    {
+     "id": "a",
+     "text": "vorrebbe"
+    },
+    {
+     "id": "b",
+     "text": "voglio stato"
+    },
+    {
+     "id": "c",
+     "text": "volevo"
+    },
+    {
+     "id": "d",
+     "text": "vorrei"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Si esprime un desiderio gentile con il condizionale.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una mail a un'amica",
+   "passage": "Cara Silvia,\ncome stai? Io sto bene, anche se in questo periodo (1) ___ molto da fare. Ti scrivo perché finalmente ho (2) ___ di visitare la tua città! Se per te va bene, (3) ___ da te il primo fine settimana di giugno. Ho già controllato i treni: parto venerdì sera e (4) ___ alle dieci. Ho letto su internet che c'è una mostra molto interessante al museo cittadino e (5) ___ andarci insieme. Non so se (6) ___ tempo, ma mi farebbe molto piacere. Se hai altri impegni, non (7) ___ problema: posso andare anche da solo. Dimmi se ti va di (8) ___ una passeggiata nel centro storico e di mangiare in un ristorante tipico. Quando (9) ___ a Roma, ti porterò io nei miei posti preferiti. Aspetto la tua risposta e ti (10) ___ un grande abbraccio.",
+   "question_text": "Spazio 6",
+   "options": [
+    {
+     "id": "a",
+     "text": "hai"
+    },
+    {
+     "id": "b",
+     "text": "sei"
+    },
+    {
+     "id": "c",
+     "text": "fai"
+    },
+    {
+     "id": "d",
+     "text": "stai"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Si dice avere tempo, quindi serve la seconda persona di avere.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una mail a un'amica",
+   "passage": "Cara Silvia,\ncome stai? Io sto bene, anche se in questo periodo (1) ___ molto da fare. Ti scrivo perché finalmente ho (2) ___ di visitare la tua città! Se per te va bene, (3) ___ da te il primo fine settimana di giugno. Ho già controllato i treni: parto venerdì sera e (4) ___ alle dieci. Ho letto su internet che c'è una mostra molto interessante al museo cittadino e (5) ___ andarci insieme. Non so se (6) ___ tempo, ma mi farebbe molto piacere. Se hai altri impegni, non (7) ___ problema: posso andare anche da solo. Dimmi se ti va di (8) ___ una passeggiata nel centro storico e di mangiare in un ristorante tipico. Quando (9) ___ a Roma, ti porterò io nei miei posti preferiti. Aspetto la tua risposta e ti (10) ___ un grande abbraccio.",
+   "question_text": "Spazio 7",
+   "options": [
+    {
+     "id": "a",
+     "text": "è stato"
+    },
+    {
+     "id": "b",
+     "text": "c'è"
+    },
+    {
+     "id": "c",
+     "text": "ha"
+    },
+    {
+     "id": "d",
+     "text": "fa"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Si dice non c'è problema.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una mail a un'amica",
+   "passage": "Cara Silvia,\ncome stai? Io sto bene, anche se in questo periodo (1) ___ molto da fare. Ti scrivo perché finalmente ho (2) ___ di visitare la tua città! Se per te va bene, (3) ___ da te il primo fine settimana di giugno. Ho già controllato i treni: parto venerdì sera e (4) ___ alle dieci. Ho letto su internet che c'è una mostra molto interessante al museo cittadino e (5) ___ andarci insieme. Non so se (6) ___ tempo, ma mi farebbe molto piacere. Se hai altri impegni, non (7) ___ problema: posso andare anche da solo. Dimmi se ti va di (8) ___ una passeggiata nel centro storico e di mangiare in un ristorante tipico. Quando (9) ___ a Roma, ti porterò io nei miei posti preferiti. Aspetto la tua risposta e ti (10) ___ un grande abbraccio.",
+   "question_text": "Spazio 8",
+   "options": [
+    {
+     "id": "a",
+     "text": "facendo"
+    },
+    {
+     "id": "b",
+     "text": "fatto"
+    },
+    {
+     "id": "c",
+     "text": "fare"
+    },
+    {
+     "id": "d",
+     "text": "faccio"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Dopo ti va di serve l'infinito.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una mail a un'amica",
+   "passage": "Cara Silvia,\ncome stai? Io sto bene, anche se in questo periodo (1) ___ molto da fare. Ti scrivo perché finalmente ho (2) ___ di visitare la tua città! Se per te va bene, (3) ___ da te il primo fine settimana di giugno. Ho già controllato i treni: parto venerdì sera e (4) ___ alle dieci. Ho letto su internet che c'è una mostra molto interessante al museo cittadino e (5) ___ andarci insieme. Non so se (6) ___ tempo, ma mi farebbe molto piacere. Se hai altri impegni, non (7) ___ problema: posso andare anche da solo. Dimmi se ti va di (8) ___ una passeggiata nel centro storico e di mangiare in un ristorante tipico. Quando (9) ___ a Roma, ti porterò io nei miei posti preferiti. Aspetto la tua risposta e ti (10) ___ un grande abbraccio.",
+   "question_text": "Spazio 9",
+   "options": [
+    {
+     "id": "a",
+     "text": "venga"
+    },
+    {
+     "id": "b",
+     "text": "vieni stato"
+    },
+    {
+     "id": "c",
+     "text": "venivi"
+    },
+    {
+     "id": "d",
+     "text": "verrai"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dopo quando si usa il futuro per un'azione che deve ancora avvenire.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una mail a un'amica",
+   "passage": "Cara Silvia,\ncome stai? Io sto bene, anche se in questo periodo (1) ___ molto da fare. Ti scrivo perché finalmente ho (2) ___ di visitare la tua città! Se per te va bene, (3) ___ da te il primo fine settimana di giugno. Ho già controllato i treni: parto venerdì sera e (4) ___ alle dieci. Ho letto su internet che c'è una mostra molto interessante al museo cittadino e (5) ___ andarci insieme. Non so se (6) ___ tempo, ma mi farebbe molto piacere. Se hai altri impegni, non (7) ___ problema: posso andare anche da solo. Dimmi se ti va di (8) ___ una passeggiata nel centro storico e di mangiare in un ristorante tipico. Quando (9) ___ a Roma, ti porterò io nei miei posti preferiti. Aspetto la tua risposta e ti (10) ___ un grande abbraccio.",
+   "question_text": "Spazio 10",
+   "options": [
+    {
+     "id": "a",
+     "text": "mando"
+    },
+    {
+     "id": "b",
+     "text": "manda"
+    },
+    {
+     "id": "c",
+     "text": "mandi"
+    },
+    {
+     "id": "d",
+     "text": "mandare"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Alla prima persona singolare serve mando.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un articolo sul teatro",
+   "passage": "Da qualche anno il teatro dell'opera di una piccola città italiana ha deciso di aprire le sue porte ai giovani. Ogni mese organizza una serata a prezzo ridotto per gli studenti: il biglietto costa solo cinque euro e prima dello spettacolo un attore racconta la trama in modo semplice. I risultati sono stati sorprendenti: all'inizio le persone sotto i venticinque anni erano poche, ma oggi riempiono quasi metà della sala. Il direttore dice che molti ragazzi, dopo la prima volta, tornano con gli amici o con i genitori. Per il futuro il teatro vuole organizzare anche laboratori con gli attori, perché pensa che il modo migliore per amare il teatro sia provarlo da vicino.",
+   "question_text": "Qual è l'iniziativa del teatro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Corsi di musica"
+    },
+    {
+     "id": "b",
+     "text": "Serate a prezzo ridotto per gli studenti"
+    },
+    {
+     "id": "c",
+     "text": "Una nuova sala"
+    },
+    {
+     "id": "d",
+     "text": "Un festival estivo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'iniziativa riguarda un biglietto a cinque euro.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un articolo sul teatro",
+   "passage": "Da qualche anno il teatro dell'opera di una piccola città italiana ha deciso di aprire le sue porte ai giovani. Ogni mese organizza una serata a prezzo ridotto per gli studenti: il biglietto costa solo cinque euro e prima dello spettacolo un attore racconta la trama in modo semplice. I risultati sono stati sorprendenti: all'inizio le persone sotto i venticinque anni erano poche, ma oggi riempiono quasi metà della sala. Il direttore dice che molti ragazzi, dopo la prima volta, tornano con gli amici o con i genitori. Per il futuro il teatro vuole organizzare anche laboratori con gli attori, perché pensa che il modo migliore per amare il teatro sia provarlo da vicino.",
+   "question_text": "Quanto costa il biglietto per gli studenti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Venticinque euro"
+    },
+    {
+     "id": "b",
+     "text": "Dieci euro"
+    },
+    {
+     "id": "c",
+     "text": "Cinque euro"
+    },
+    {
+     "id": "d",
+     "text": "Un euro"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo indica il prezzo ridotto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un articolo sul teatro",
+   "passage": "Da qualche anno il teatro dell'opera di una piccola città italiana ha deciso di aprire le sue porte ai giovani. Ogni mese organizza una serata a prezzo ridotto per gli studenti: il biglietto costa solo cinque euro e prima dello spettacolo un attore racconta la trama in modo semplice. I risultati sono stati sorprendenti: all'inizio le persone sotto i venticinque anni erano poche, ma oggi riempiono quasi metà della sala. Il direttore dice che molti ragazzi, dopo la prima volta, tornano con gli amici o con i genitori. Per il futuro il teatro vuole organizzare anche laboratori con gli attori, perché pensa che il modo migliore per amare il teatro sia provarlo da vicino.",
+   "question_text": "Che cosa fa un attore prima dello spettacolo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Presenta il direttore"
+    },
+    {
+     "id": "b",
+     "text": "Canta"
+    },
+    {
+     "id": "c",
+     "text": "Vende i biglietti"
+    },
+    {
+     "id": "d",
+     "text": "Racconta la trama in modo semplice"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Questo aiuta i ragazzi a capire lo spettacolo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un articolo sul teatro",
+   "passage": "Da qualche anno il teatro dell'opera di una piccola città italiana ha deciso di aprire le sue porte ai giovani. Ogni mese organizza una serata a prezzo ridotto per gli studenti: il biglietto costa solo cinque euro e prima dello spettacolo un attore racconta la trama in modo semplice. I risultati sono stati sorprendenti: all'inizio le persone sotto i venticinque anni erano poche, ma oggi riempiono quasi metà della sala. Il direttore dice che molti ragazzi, dopo la prima volta, tornano con gli amici o con i genitori. Per il futuro il teatro vuole organizzare anche laboratori con gli attori, perché pensa che il modo migliore per amare il teatro sia provarlo da vicino.",
+   "question_text": "Qual è il risultato dell'iniziativa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I giovani riempiono quasi metà della sala"
+    },
+    {
+     "id": "b",
+     "text": "La sala è vuota"
+    },
+    {
+     "id": "c",
+     "text": "Il teatro chiude"
+    },
+    {
+     "id": "d",
+     "text": "Il direttore si dimette"
+    }
+   ],
+   "correct": "a",
+   "explanation": "All'inizio i giovani erano pochi.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un articolo sul teatro",
+   "passage": "Da qualche anno il teatro dell'opera di una piccola città italiana ha deciso di aprire le sue porte ai giovani. Ogni mese organizza una serata a prezzo ridotto per gli studenti: il biglietto costa solo cinque euro e prima dello spettacolo un attore racconta la trama in modo semplice. I risultati sono stati sorprendenti: all'inizio le persone sotto i venticinque anni erano poche, ma oggi riempiono quasi metà della sala. Il direttore dice che molti ragazzi, dopo la prima volta, tornano con gli amici o con i genitori. Per il futuro il teatro vuole organizzare anche laboratori con gli attori, perché pensa che il modo migliore per amare il teatro sia provarlo da vicino.",
+   "question_text": "Che cosa pensa il teatro dei laboratori?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sono troppo costosi"
+    },
+    {
+     "id": "b",
+     "text": "Sono il modo migliore per far amare il teatro"
+    },
+    {
+     "id": "c",
+     "text": "Sono inutili"
+    },
+    {
+     "id": "d",
+     "text": "Sono solo per professionisti"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo spiega l'idea di provare il teatro da vicino.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Luca della palestra. Il suo abbonamento scade tra una settimana. Se vuole rinnovarlo, c'è uno sconto del dieci per cento. »\nMessaggio 2 : « Ciao Marta, ho prenotato il tavolo per le otto. Se arrivi prima, aspettami davanti al ristorante. »\nMessaggio 3 : « Attenzione, la linea metropolitana B è chiusa per lavori. Sono attivi autobus sostitutivi ogni dieci minuti. »\nMessaggio 4 : « Signor Verdi, la sua richiesta di visto è stata accettata. Può ritirare il passaporto in ambasciata da lunedì. »\nMessaggio 5 : « Ciao Pietro, sono Lia. Non riesco a trovare il tuo indirizzo. Mi mandi un messaggio con la via e il numero? »",
+   "question_text": "Messaggio 1: Che cosa offre la palestra?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Uno sconto del dieci per cento"
+    },
+    {
+     "id": "b",
+     "text": "Una lezione gratis"
+    },
+    {
+     "id": "c",
+     "text": "Un abbonamento gratuito"
+    },
+    {
+     "id": "d",
+     "text": "Un nuovo corso"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il messaggio ricorda la scadenza dell'abbonamento.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Luca della palestra. Il suo abbonamento scade tra una settimana. Se vuole rinnovarlo, c'è uno sconto del dieci per cento. »\nMessaggio 2 : « Ciao Marta, ho prenotato il tavolo per le otto. Se arrivi prima, aspettami davanti al ristorante. »\nMessaggio 3 : « Attenzione, la linea metropolitana B è chiusa per lavori. Sono attivi autobus sostitutivi ogni dieci minuti. »\nMessaggio 4 : « Signor Verdi, la sua richiesta di visto è stata accettata. Può ritirare il passaporto in ambasciata da lunedì. »\nMessaggio 5 : « Ciao Pietro, sono Lia. Non riesco a trovare il tuo indirizzo. Mi mandi un messaggio con la via e il numero? »",
+   "question_text": "Messaggio 2: A che ora è la prenotazione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alle sette"
+    },
+    {
+     "id": "b",
+     "text": "Alle otto"
+    },
+    {
+     "id": "c",
+     "text": "Alle nove"
+    },
+    {
+     "id": "d",
+     "text": "A mezzogiorno"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Marta può arrivare prima e aspettare fuori.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Luca della palestra. Il suo abbonamento scade tra una settimana. Se vuole rinnovarlo, c'è uno sconto del dieci per cento. »\nMessaggio 2 : « Ciao Marta, ho prenotato il tavolo per le otto. Se arrivi prima, aspettami davanti al ristorante. »\nMessaggio 3 : « Attenzione, la linea metropolitana B è chiusa per lavori. Sono attivi autobus sostitutivi ogni dieci minuti. »\nMessaggio 4 : « Signor Verdi, la sua richiesta di visto è stata accettata. Può ritirare il passaporto in ambasciata da lunedì. »\nMessaggio 5 : « Ciao Pietro, sono Lia. Non riesco a trovare il tuo indirizzo. Mi mandi un messaggio con la via e il numero? »",
+   "question_text": "Messaggio 3: Che cosa sostituisce la metropolitana?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Treni regionali"
+    },
+    {
+     "id": "b",
+     "text": "Taxi gratuiti"
+    },
+    {
+     "id": "c",
+     "text": "Autobus ogni dieci minuti"
+    },
+    {
+     "id": "d",
+     "text": "Biciclette"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La linea B è chiusa per lavori.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Luca della palestra. Il suo abbonamento scade tra una settimana. Se vuole rinnovarlo, c'è uno sconto del dieci per cento. »\nMessaggio 2 : « Ciao Marta, ho prenotato il tavolo per le otto. Se arrivi prima, aspettami davanti al ristorante. »\nMessaggio 3 : « Attenzione, la linea metropolitana B è chiusa per lavori. Sono attivi autobus sostitutivi ogni dieci minuti. »\nMessaggio 4 : « Signor Verdi, la sua richiesta di visto è stata accettata. Può ritirare il passaporto in ambasciata da lunedì. »\nMessaggio 5 : « Ciao Pietro, sono Lia. Non riesco a trovare il tuo indirizzo. Mi mandi un messaggio con la via e il numero? »",
+   "question_text": "Messaggio 4: Che cosa può fare il signor Verdi da lunedì?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Prenotare un volo"
+    },
+    {
+     "id": "b",
+     "text": "Presentare la domanda"
+    },
+    {
+     "id": "c",
+     "text": "Pagare la tassa"
+    },
+    {
+     "id": "d",
+     "text": "Ritirare il passaporto"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La sua richiesta di visto è stata accettata.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Luca della palestra. Il suo abbonamento scade tra una settimana. Se vuole rinnovarlo, c'è uno sconto del dieci per cento. »\nMessaggio 2 : « Ciao Marta, ho prenotato il tavolo per le otto. Se arrivi prima, aspettami davanti al ristorante. »\nMessaggio 3 : « Attenzione, la linea metropolitana B è chiusa per lavori. Sono attivi autobus sostitutivi ogni dieci minuti. »\nMessaggio 4 : « Signor Verdi, la sua richiesta di visto è stata accettata. Può ritirare il passaporto in ambasciata da lunedì. »\nMessaggio 5 : « Ciao Pietro, sono Lia. Non riesco a trovare il tuo indirizzo. Mi mandi un messaggio con la via e il numero? »",
+   "question_text": "Messaggio 5: Che cosa chiede Lia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La via e il numero civico"
+    },
+    {
+     "id": "b",
+     "text": "Un numero di telefono"
+    },
+    {
+     "id": "c",
+     "text": "Un'ora precisa"
+    },
+    {
+     "id": "d",
+     "text": "Una foto"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lia non riesce a trovare l'indirizzo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Sara: Ciao Davide, sei stato al nuovo centro commerciale? Davide: Sì, sabato scorso. È enorme, ci sono più di cento negozi. Sara: Hai comprato qualcosa? Davide: Un paio di scarpe sportive, erano in offerta. Poi sono andato al cinema, perché c'è anche una multisala. Sara: E il parcheggio? Davide: Gratuito per le prime tre ore. Però c'era tantissima gente e ho girato per mezz'ora prima di trovare un posto. Sara: Allora ci vado di mattina! Davide: Buona idea. La domenica mattina i negozi aprono alle dieci ed è più tranquillo.\nDialogo 2 — Paziente: Buongiorno dottore, ho mal di schiena da una settimana. Dottore: Ha fatto un movimento strano o ha sollevato qualcosa di pesante? Paziente: Credo di aver spostato un armadio in casa. Dottore: Capisco. Facciamo una visita. Le fa male anche quando sta seduto? Paziente: Soprattutto quando sto seduto. Per lavoro uso il computer otto ore al giorno. Dottore: Allora le consiglio di alzarsi ogni ora e di fare qualche esercizio. Le prescrivo anche una pomata e dieci sedute di fisioterapia. Paziente: Quando posso tornare a fare sport? Dottore: Tra due settimane, ma con calma.",
+   "question_text": "Dialogo 1: Che cosa ha comprato Davide?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una giacca"
+    },
+    {
+     "id": "b",
+     "text": "Scarpe sportive"
+    },
+    {
+     "id": "c",
+     "text": "Un telefono"
+    },
+    {
+     "id": "d",
+     "text": "Una borsa"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le scarpe erano in offerta.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Sara: Ciao Davide, sei stato al nuovo centro commerciale? Davide: Sì, sabato scorso. È enorme, ci sono più di cento negozi. Sara: Hai comprato qualcosa? Davide: Un paio di scarpe sportive, erano in offerta. Poi sono andato al cinema, perché c'è anche una multisala. Sara: E il parcheggio? Davide: Gratuito per le prime tre ore. Però c'era tantissima gente e ho girato per mezz'ora prima di trovare un posto. Sara: Allora ci vado di mattina! Davide: Buona idea. La domenica mattina i negozi aprono alle dieci ed è più tranquillo.\nDialogo 2 — Paziente: Buongiorno dottore, ho mal di schiena da una settimana. Dottore: Ha fatto un movimento strano o ha sollevato qualcosa di pesante? Paziente: Credo di aver spostato un armadio in casa. Dottore: Capisco. Facciamo una visita. Le fa male anche quando sta seduto? Paziente: Soprattutto quando sto seduto. Per lavoro uso il computer otto ore al giorno. Dottore: Allora le consiglio di alzarsi ogni ora e di fare qualche esercizio. Le prescrivo anche una pomata e dieci sedute di fisioterapia. Paziente: Quando posso tornare a fare sport? Dottore: Tra due settimane, ma con calma.",
+   "question_text": "Dialogo 1: Che cosa c'è oltre ai negozi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una piscina"
+    },
+    {
+     "id": "b",
+     "text": "Un teatro"
+    },
+    {
+     "id": "c",
+     "text": "Una multisala"
+    },
+    {
+     "id": "d",
+     "text": "Un museo"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Davide è andato al cinema.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Sara: Ciao Davide, sei stato al nuovo centro commerciale? Davide: Sì, sabato scorso. È enorme, ci sono più di cento negozi. Sara: Hai comprato qualcosa? Davide: Un paio di scarpe sportive, erano in offerta. Poi sono andato al cinema, perché c'è anche una multisala. Sara: E il parcheggio? Davide: Gratuito per le prime tre ore. Però c'era tantissima gente e ho girato per mezz'ora prima di trovare un posto. Sara: Allora ci vado di mattina! Davide: Buona idea. La domenica mattina i negozi aprono alle dieci ed è più tranquillo.\nDialogo 2 — Paziente: Buongiorno dottore, ho mal di schiena da una settimana. Dottore: Ha fatto un movimento strano o ha sollevato qualcosa di pesante? Paziente: Credo di aver spostato un armadio in casa. Dottore: Capisco. Facciamo una visita. Le fa male anche quando sta seduto? Paziente: Soprattutto quando sto seduto. Per lavoro uso il computer otto ore al giorno. Dottore: Allora le consiglio di alzarsi ogni ora e di fare qualche esercizio. Le prescrivo anche una pomata e dieci sedute di fisioterapia. Paziente: Quando posso tornare a fare sport? Dottore: Tra due settimane, ma con calma.",
+   "question_text": "Dialogo 1: Com'è il parcheggio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Chiuso la domenica"
+    },
+    {
+     "id": "b",
+     "text": "Sempre gratuito"
+    },
+    {
+     "id": "c",
+     "text": "A pagamento"
+    },
+    {
+     "id": "d",
+     "text": "Gratuito per tre ore"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Davide dice però che c'era molta gente.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Sara: Ciao Davide, sei stato al nuovo centro commerciale? Davide: Sì, sabato scorso. È enorme, ci sono più di cento negozi. Sara: Hai comprato qualcosa? Davide: Un paio di scarpe sportive, erano in offerta. Poi sono andato al cinema, perché c'è anche una multisala. Sara: E il parcheggio? Davide: Gratuito per le prime tre ore. Però c'era tantissima gente e ho girato per mezz'ora prima di trovare un posto. Sara: Allora ci vado di mattina! Davide: Buona idea. La domenica mattina i negozi aprono alle dieci ed è più tranquillo.\nDialogo 2 — Paziente: Buongiorno dottore, ho mal di schiena da una settimana. Dottore: Ha fatto un movimento strano o ha sollevato qualcosa di pesante? Paziente: Credo di aver spostato un armadio in casa. Dottore: Capisco. Facciamo una visita. Le fa male anche quando sta seduto? Paziente: Soprattutto quando sto seduto. Per lavoro uso il computer otto ore al giorno. Dottore: Allora le consiglio di alzarsi ogni ora e di fare qualche esercizio. Le prescrivo anche una pomata e dieci sedute di fisioterapia. Paziente: Quando posso tornare a fare sport? Dottore: Tra due settimane, ma con calma.",
+   "question_text": "Dialogo 1: Quanto ha cercato posto Davide?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mezz'ora"
+    },
+    {
+     "id": "b",
+     "text": "Dieci minuti"
+    },
+    {
+     "id": "c",
+     "text": "Un'ora"
+    },
+    {
+     "id": "d",
+     "text": "Due ore"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il parcheggio era pieno e Davide ha girato per mezz'ora prima di trovare posto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Sara: Ciao Davide, sei stato al nuovo centro commerciale? Davide: Sì, sabato scorso. È enorme, ci sono più di cento negozi. Sara: Hai comprato qualcosa? Davide: Un paio di scarpe sportive, erano in offerta. Poi sono andato al cinema, perché c'è anche una multisala. Sara: E il parcheggio? Davide: Gratuito per le prime tre ore. Però c'era tantissima gente e ho girato per mezz'ora prima di trovare un posto. Sara: Allora ci vado di mattina! Davide: Buona idea. La domenica mattina i negozi aprono alle dieci ed è più tranquillo.\nDialogo 2 — Paziente: Buongiorno dottore, ho mal di schiena da una settimana. Dottore: Ha fatto un movimento strano o ha sollevato qualcosa di pesante? Paziente: Credo di aver spostato un armadio in casa. Dottore: Capisco. Facciamo una visita. Le fa male anche quando sta seduto? Paziente: Soprattutto quando sto seduto. Per lavoro uso il computer otto ore al giorno. Dottore: Allora le consiglio di alzarsi ogni ora e di fare qualche esercizio. Le prescrivo anche una pomata e dieci sedute di fisioterapia. Paziente: Quando posso tornare a fare sport? Dottore: Tra due settimane, ma con calma.",
+   "question_text": "Dialogo 1: Quando consiglia di andare Davide?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il sabato pomeriggio"
+    },
+    {
+     "id": "b",
+     "text": "La domenica mattina"
+    },
+    {
+     "id": "c",
+     "text": "La sera"
+    },
+    {
+     "id": "d",
+     "text": "Il lunedì"
+    }
+   ],
+   "correct": "b",
+   "explanation": "I negozi aprono alle dieci ed è più tranquillo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Sara: Ciao Davide, sei stato al nuovo centro commerciale? Davide: Sì, sabato scorso. È enorme, ci sono più di cento negozi. Sara: Hai comprato qualcosa? Davide: Un paio di scarpe sportive, erano in offerta. Poi sono andato al cinema, perché c'è anche una multisala. Sara: E il parcheggio? Davide: Gratuito per le prime tre ore. Però c'era tantissima gente e ho girato per mezz'ora prima di trovare un posto. Sara: Allora ci vado di mattina! Davide: Buona idea. La domenica mattina i negozi aprono alle dieci ed è più tranquillo.\nDialogo 2 — Paziente: Buongiorno dottore, ho mal di schiena da una settimana. Dottore: Ha fatto un movimento strano o ha sollevato qualcosa di pesante? Paziente: Credo di aver spostato un armadio in casa. Dottore: Capisco. Facciamo una visita. Le fa male anche quando sta seduto? Paziente: Soprattutto quando sto seduto. Per lavoro uso il computer otto ore al giorno. Dottore: Allora le consiglio di alzarsi ogni ora e di fare qualche esercizio. Le prescrivo anche una pomata e dieci sedute di fisioterapia. Paziente: Quando posso tornare a fare sport? Dottore: Tra due settimane, ma con calma.",
+   "question_text": "Dialogo 2: Da quanto tempo il paziente ha mal di schiena?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Da un mese"
+    },
+    {
+     "id": "b",
+     "text": "Da un giorno"
+    },
+    {
+     "id": "c",
+     "text": "Da una settimana"
+    },
+    {
+     "id": "d",
+     "text": "Da un anno"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il paziente lo dice all'inizio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Sara: Ciao Davide, sei stato al nuovo centro commerciale? Davide: Sì, sabato scorso. È enorme, ci sono più di cento negozi. Sara: Hai comprato qualcosa? Davide: Un paio di scarpe sportive, erano in offerta. Poi sono andato al cinema, perché c'è anche una multisala. Sara: E il parcheggio? Davide: Gratuito per le prime tre ore. Però c'era tantissima gente e ho girato per mezz'ora prima di trovare un posto. Sara: Allora ci vado di mattina! Davide: Buona idea. La domenica mattina i negozi aprono alle dieci ed è più tranquillo.\nDialogo 2 — Paziente: Buongiorno dottore, ho mal di schiena da una settimana. Dottore: Ha fatto un movimento strano o ha sollevato qualcosa di pesante? Paziente: Credo di aver spostato un armadio in casa. Dottore: Capisco. Facciamo una visita. Le fa male anche quando sta seduto? Paziente: Soprattutto quando sto seduto. Per lavoro uso il computer otto ore al giorno. Dottore: Allora le consiglio di alzarsi ogni ora e di fare qualche esercizio. Le prescrivo anche una pomata e dieci sedute di fisioterapia. Paziente: Quando posso tornare a fare sport? Dottore: Tra due settimane, ma con calma.",
+   "question_text": "Dialogo 2: Che cosa crede di aver fatto il paziente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Caduto dalle scale"
+    },
+    {
+     "id": "b",
+     "text": "Corso troppo"
+    },
+    {
+     "id": "c",
+     "text": "Dormito male"
+    },
+    {
+     "id": "d",
+     "text": "Spostato un armadio"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il dottore chiede se ha sollevato qualcosa.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Sara: Ciao Davide, sei stato al nuovo centro commerciale? Davide: Sì, sabato scorso. È enorme, ci sono più di cento negozi. Sara: Hai comprato qualcosa? Davide: Un paio di scarpe sportive, erano in offerta. Poi sono andato al cinema, perché c'è anche una multisala. Sara: E il parcheggio? Davide: Gratuito per le prime tre ore. Però c'era tantissima gente e ho girato per mezz'ora prima di trovare un posto. Sara: Allora ci vado di mattina! Davide: Buona idea. La domenica mattina i negozi aprono alle dieci ed è più tranquillo.\nDialogo 2 — Paziente: Buongiorno dottore, ho mal di schiena da una settimana. Dottore: Ha fatto un movimento strano o ha sollevato qualcosa di pesante? Paziente: Credo di aver spostato un armadio in casa. Dottore: Capisco. Facciamo una visita. Le fa male anche quando sta seduto? Paziente: Soprattutto quando sto seduto. Per lavoro uso il computer otto ore al giorno. Dottore: Allora le consiglio di alzarsi ogni ora e di fare qualche esercizio. Le prescrivo anche una pomata e dieci sedute di fisioterapia. Paziente: Quando posso tornare a fare sport? Dottore: Tra due settimane, ma con calma.",
+   "question_text": "Dialogo 2: Quando sente più male il paziente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quando sta seduto"
+    },
+    {
+     "id": "b",
+     "text": "Quando cammina"
+    },
+    {
+     "id": "c",
+     "text": "Quando dorme"
+    },
+    {
+     "id": "d",
+     "text": "Quando guida"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Usa il computer per otto ore al giorno.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Sara: Ciao Davide, sei stato al nuovo centro commerciale? Davide: Sì, sabato scorso. È enorme, ci sono più di cento negozi. Sara: Hai comprato qualcosa? Davide: Un paio di scarpe sportive, erano in offerta. Poi sono andato al cinema, perché c'è anche una multisala. Sara: E il parcheggio? Davide: Gratuito per le prime tre ore. Però c'era tantissima gente e ho girato per mezz'ora prima di trovare un posto. Sara: Allora ci vado di mattina! Davide: Buona idea. La domenica mattina i negozi aprono alle dieci ed è più tranquillo.\nDialogo 2 — Paziente: Buongiorno dottore, ho mal di schiena da una settimana. Dottore: Ha fatto un movimento strano o ha sollevato qualcosa di pesante? Paziente: Credo di aver spostato un armadio in casa. Dottore: Capisco. Facciamo una visita. Le fa male anche quando sta seduto? Paziente: Soprattutto quando sto seduto. Per lavoro uso il computer otto ore al giorno. Dottore: Allora le consiglio di alzarsi ogni ora e di fare qualche esercizio. Le prescrivo anche una pomata e dieci sedute di fisioterapia. Paziente: Quando posso tornare a fare sport? Dottore: Tra due settimane, ma con calma.",
+   "question_text": "Dialogo 2: Che cosa prescrive il dottore?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Antibiotici"
+    },
+    {
+     "id": "b",
+     "text": "Una pomata e dieci sedute di fisioterapia"
+    },
+    {
+     "id": "c",
+     "text": "Un'operazione"
+    },
+    {
+     "id": "d",
+     "text": "Un mese di riposo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Consiglia anche di alzarsi ogni ora.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Sara: Ciao Davide, sei stato al nuovo centro commerciale? Davide: Sì, sabato scorso. È enorme, ci sono più di cento negozi. Sara: Hai comprato qualcosa? Davide: Un paio di scarpe sportive, erano in offerta. Poi sono andato al cinema, perché c'è anche una multisala. Sara: E il parcheggio? Davide: Gratuito per le prime tre ore. Però c'era tantissima gente e ho girato per mezz'ora prima di trovare un posto. Sara: Allora ci vado di mattina! Davide: Buona idea. La domenica mattina i negozi aprono alle dieci ed è più tranquillo.\nDialogo 2 — Paziente: Buongiorno dottore, ho mal di schiena da una settimana. Dottore: Ha fatto un movimento strano o ha sollevato qualcosa di pesante? Paziente: Credo di aver spostato un armadio in casa. Dottore: Capisco. Facciamo una visita. Le fa male anche quando sta seduto? Paziente: Soprattutto quando sto seduto. Per lavoro uso il computer otto ore al giorno. Dottore: Allora le consiglio di alzarsi ogni ora e di fare qualche esercizio. Le prescrivo anche una pomata e dieci sedute di fisioterapia. Paziente: Quando posso tornare a fare sport? Dottore: Tra due settimane, ma con calma.",
+   "question_text": "Dialogo 2: Quando può tornare allo sport il paziente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tra un anno"
+    },
+    {
+     "id": "b",
+     "text": "Domani"
+    },
+    {
+     "id": "c",
+     "text": "Tra due settimane"
+    },
+    {
+     "id": "d",
+     "text": "Mai"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il dottore raccomanda di farlo con calma.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una guida di un museo",
+   "passage": "Guida: Benvenuti al Museo del Cinema. Prima di cominciare la visita vi spiego il percorso. Siamo al piano terra, dove trovate la storia delle prime macchine da presa. Al primo piano c'è una grande sala con i costumi dei film più famosi del cinema italiano, mentre al secondo piano potete provare un piccolo set cinematografico e registrare una scena con gli amici. La visita dura circa due ore. Vi chiedo di non usare il flash per le fotografie, perché rovina gli oggetti più antichi. Se avete domande, potete farle in qualsiasi momento. Alla fine della visita troverete un negozio dove comprare libri, locandine e piccoli regali. Il museo è aperto dal martedì alla domenica, dalle dieci alle diciannove, e il lunedì è chiuso. Buona visita!",
+   "question_text": "Che cosa si vede al piano terra?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il negozio"
+    },
+    {
+     "id": "b",
+     "text": "I costumi dei film"
+    },
+    {
+     "id": "c",
+     "text": "Un set cinematografico"
+    },
+    {
+     "id": "d",
+     "text": "Le prime macchine da presa"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La guida lo dice all'inizio del percorso.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una guida di un museo",
+   "passage": "Guida: Benvenuti al Museo del Cinema. Prima di cominciare la visita vi spiego il percorso. Siamo al piano terra, dove trovate la storia delle prime macchine da presa. Al primo piano c'è una grande sala con i costumi dei film più famosi del cinema italiano, mentre al secondo piano potete provare un piccolo set cinematografico e registrare una scena con gli amici. La visita dura circa due ore. Vi chiedo di non usare il flash per le fotografie, perché rovina gli oggetti più antichi. Se avete domande, potete farle in qualsiasi momento. Alla fine della visita troverete un negozio dove comprare libri, locandine e piccoli regali. Il museo è aperto dal martedì alla domenica, dalle dieci alle diciannove, e il lunedì è chiuso. Buona visita!",
+   "question_text": "Che cosa si può fare al secondo piano?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Provare un set e registrare una scena"
+    },
+    {
+     "id": "b",
+     "text": "Comprare libri"
+    },
+    {
+     "id": "c",
+     "text": "Vedere costumi"
+    },
+    {
+     "id": "d",
+     "text": "Mangiare"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La guida lo dice come attività speciale.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una guida di un museo",
+   "passage": "Guida: Benvenuti al Museo del Cinema. Prima di cominciare la visita vi spiego il percorso. Siamo al piano terra, dove trovate la storia delle prime macchine da presa. Al primo piano c'è una grande sala con i costumi dei film più famosi del cinema italiano, mentre al secondo piano potete provare un piccolo set cinematografico e registrare una scena con gli amici. La visita dura circa due ore. Vi chiedo di non usare il flash per le fotografie, perché rovina gli oggetti più antichi. Se avete domande, potete farle in qualsiasi momento. Alla fine della visita troverete un negozio dove comprare libri, locandine e piccoli regali. Il museo è aperto dal martedì alla domenica, dalle dieci alle diciannove, e il lunedì è chiuso. Buona visita!",
+   "question_text": "Quanto dura la visita?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mezz'ora"
+    },
+    {
+     "id": "b",
+     "text": "Circa due ore"
+    },
+    {
+     "id": "c",
+     "text": "Un giorno"
+    },
+    {
+     "id": "d",
+     "text": "Dieci minuti"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La guida lo comunica prima di cominciare.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una guida di un museo",
+   "passage": "Guida: Benvenuti al Museo del Cinema. Prima di cominciare la visita vi spiego il percorso. Siamo al piano terra, dove trovate la storia delle prime macchine da presa. Al primo piano c'è una grande sala con i costumi dei film più famosi del cinema italiano, mentre al secondo piano potete provare un piccolo set cinematografico e registrare una scena con gli amici. La visita dura circa due ore. Vi chiedo di non usare il flash per le fotografie, perché rovina gli oggetti più antichi. Se avete domande, potete farle in qualsiasi momento. Alla fine della visita troverete un negozio dove comprare libri, locandine e piccoli regali. Il museo è aperto dal martedì alla domenica, dalle dieci alle diciannove, e il lunedì è chiuso. Buona visita!",
+   "question_text": "Perché non bisogna usare il flash?",
+   "options": [
+    {
+     "id": "a",
+     "text": "È vietato dalla legge"
+    },
+    {
+     "id": "b",
+     "text": "Disturba gli altri visitatori"
+    },
+    {
+     "id": "c",
+     "text": "Rovina gli oggetti più antichi"
+    },
+    {
+     "id": "d",
+     "text": "Costa troppo"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La guida dà questa motivazione.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una guida di un museo",
+   "passage": "Guida: Benvenuti al Museo del Cinema. Prima di cominciare la visita vi spiego il percorso. Siamo al piano terra, dove trovate la storia delle prime macchine da presa. Al primo piano c'è una grande sala con i costumi dei film più famosi del cinema italiano, mentre al secondo piano potete provare un piccolo set cinematografico e registrare una scena con gli amici. La visita dura circa due ore. Vi chiedo di non usare il flash per le fotografie, perché rovina gli oggetti più antichi. Se avete domande, potete farle in qualsiasi momento. Alla fine della visita troverete un negozio dove comprare libri, locandine e piccoli regali. Il museo è aperto dal martedì alla domenica, dalle dieci alle diciannove, e il lunedì è chiuso. Buona visita!",
+   "question_text": "Quando è chiuso il museo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il sabato"
+    },
+    {
+     "id": "b",
+     "text": "La domenica"
+    },
+    {
+     "id": "c",
+     "text": "Il martedì"
+    },
+    {
+     "id": "d",
+     "text": "Il lunedì"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il museo è aperto dal martedì alla domenica.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "writing",
+   "group": "w51",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 1. Hai appena cambiato casa. Scrivi un messaggio a un amico: di' dove abiti adesso, descrivi brevemente la casa e invitalo a trovarti. (almeno 60 parole)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Rispettare la consegna (indirizzo, descrizione, invito)",
+     "Usare un registro informale adatto a un amico",
+     "Scrivere frasi semplici e corrette",
+     "Concludere con una formula di saluto"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Ciao Giorgio,\n\nti scrivo per dirti che mi sono trasferito! Adesso abito in via Garibaldi 14, vicino al centro di Torino. La casa è piccola ma luminosa: ha due camere, una cucina abbastanza grande e un balcone da cui si vede un parco.\n\nMi piacerebbe molto che tu venissi a trovarmi, magari sabato prossimo. Possiamo mangiare una pizza e vedere una partita. Fammi sapere se sei libero!\n\nUn abbraccio,\nMatteo",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 52,
+   "category": "writing",
+   "group": "w52",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 2. Scrivi un testo di circa 100 parole sul tema: «Il ruolo dello sport nella vita di una persona». Spiega perché è importante, che sport pratichi o ti piacerebbe praticare e che cosa ti dà. (almeno 100 parole)",
+   "options": {
+    "min_words": 100,
+    "minutes": 30,
+    "rubric": [
+     "Spiegare l'importanza dello sport con esempi",
+     "Parlare della propria esperienza o dei propri desideri",
+     "Usare connettivi e un lessico adatto",
+     "Organizzare il testo in modo chiaro"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Lo sport nella mia vita\n\nLo sport è importante perché fa bene al corpo e alla mente. Quando faccio attività fisica mi sento meno stressato, dormo meglio e ho più energia per studiare. Inoltre, praticare uno sport di squadra aiuta a imparare a collaborare e a rispettare le regole.\n\nIo gioco a pallavolo da cinque anni. Ci alleniamo due volte alla settimana e la domenica facciamo spesso una partita contro un'altra squadra. Oltre al divertimento, ho conosciuto molti amici e ho imparato a non arrendermi quando perdiamo.\n\nIn futuro mi piacerebbe provare anche il nuoto, perché è uno sport completo e molto rilassante. In conclusione, secondo me lo sport dovrebbe far parte della vita di tutti, a ogni età.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

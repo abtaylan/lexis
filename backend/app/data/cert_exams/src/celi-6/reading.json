@@ -1,0 +1,392 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Silenzio, prego. Si sta svolgendo un esame. »\nTesto 2 — Messaggio: « Ciao Sofia, ti ho preso i biglietti per il teatro. Sono in tasca del tuo cappotto. A stasera! Dario »\nTesto 3 — Annuncio: « Regalo gattini di due mesi, molto affettuosi. Per informazioni chiamare la signora Lucia. »\nTesto 4 — Avviso: « La farmacia di via Verdi resterà chiusa per ferie dal 10 al 24 agosto. La farmacia di turno è in piazza Dante. »\nTesto 5 — E-mail: « Gentile studente, la lezione di domani è annullata. Il professore recupererà la lezione venerdì alle 11. »",
+   "qs": [
+    {
+     "q": "Testo 1: Che cosa bisogna fare?",
+     "o": [
+      "Fare silenzio",
+      "Spegnere la luce",
+      "Aprire le finestre",
+      "Uscire in fretta"
+     ],
+     "c": "a",
+     "e": "Il cartello indica che c'è un esame in corso.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 2: Dove sono i biglietti?",
+     "o": [
+      "Nella tasca del cappotto di Sofia",
+      "Sul tavolo",
+      "In ufficio",
+      "Nella borsa di Dario"
+     ],
+     "c": "a",
+     "e": "Dario li ha già comprati.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 3: Che cosa regala la signora Lucia?",
+     "o": [
+      "Dei gattini",
+      "Dei cani",
+      "Dei libri",
+      "Dei mobili"
+     ],
+     "c": "a",
+     "e": "L'annuncio parla di animali di due mesi.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 4: Dove si trova la farmacia di turno?",
+     "o": [
+      "In piazza Dante",
+      "In via Verdi",
+      "In piazza Roma",
+      "In via Mazzini"
+     ],
+     "c": "a",
+     "e": "La farmacia di via Verdi è chiusa per ferie.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 5: Quando sarà recuperata la lezione?",
+     "o": [
+      "Venerdì alle undici",
+      "Domani",
+      "Sabato mattina",
+      "Lunedì"
+     ],
+     "c": "a",
+     "e": "L'e-mail annuncia l'annullamento della lezione di domani.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "A2 — Lettura: Le città a misura di bambino",
+   "passage": "Negli ultimi anni molte città europee hanno cominciato a ripensare gli spazi pubblici per renderli più adatti ai bambini. L'idea è semplice: se una città è sicura e piacevole per i più piccoli, lo è anche per tutti gli altri. Per questo sono nate zone senza auto davanti alle scuole, piste ciclabili protette e piccoli parchi giochi in ogni quartiere.\nA Bologna, per esempio, in alcune strade vicino alle scuole le macchine non possono passare all'ora di entrata e di uscita. I genitori hanno notato che i bambini ora vanno a scuola a piedi o in bicicletta più spesso, e che nelle strade c'è meno traffico e meno inquinamento. Inoltre, i bambini sono più autonomi e si muovono con più sicurezza.\nNon tutti, però, sono d'accordo. Alcuni commercianti temono di perdere clienti perché le auto non possono parcheggiare vicino ai negozi. Le amministrazioni rispondono che i dati mostrano un effetto positivo: nelle zone pedonali, in genere, le vendite non diminuiscono perché più persone si fermano a camminare e a guardare le vetrine. Gli esperti consigliano di far partecipare cittadini e commercianti alle decisioni, per trovare soluzioni condivise.",
+   "qs": [
+    {
+     "q": "Qual è l'argomento del testo?",
+     "o": [
+      "Come rendere le città più adatte ai bambini",
+      "La storia di Bologna",
+      "Il commercio in Europa",
+      "Le scuole private"
+     ],
+     "c": "a",
+     "e": "Il testo parla di zone senza auto e di sicurezza.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Qual è l'idea di base?",
+     "o": [
+      "Una città sicura per i bambini è migliore per tutti",
+      "I bambini devono restare a casa",
+      "Le auto sono necessarie",
+      "Le scuole devono chiudere"
+     ],
+     "c": "a",
+     "e": "Lo dice il testo nel primo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa è nato in molte città?",
+     "o": [
+      "Zone senza auto davanti alle scuole",
+      "Nuovi centri commerciali",
+      "Più parcheggi",
+      "Più strade"
+     ],
+     "c": "a",
+     "e": "Il testo cita anche piste ciclabili protette.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa succede a Bologna all'ora di entrata e uscita?",
+     "o": [
+      "Le macchine non possono passare",
+      "Le scuole chiudono",
+      "Le strade sono piene",
+      "Si paga un biglietto"
+     ],
+     "c": "a",
+     "e": "Succede in alcune strade vicino alle scuole.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa hanno notato i genitori?",
+     "o": [
+      "I bambini vanno più spesso a scuola a piedi o in bici",
+      "I bambini sono più stanchi",
+      "Il traffico è aumentato",
+      "Le scuole sono più care"
+     ],
+     "c": "a",
+     "e": "Il testo parla anche di meno inquinamento.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché alcuni commercianti sono preoccupati?",
+     "o": [
+      "Temono di perdere clienti",
+      "Temono i furti",
+      "Temono la pioggia",
+      "Temono le tasse"
+     ],
+     "c": "a",
+     "e": "Le auto non possono parcheggiare vicino ai negozi.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa rispondono le amministrazioni?",
+     "o": [
+      "Le vendite in genere non diminuiscono",
+      "Le vendite aumentano sempre del doppio",
+      "Le vendite si fermano",
+      "I negozi chiudono"
+     ],
+     "c": "a",
+     "e": "Si basano sui dati delle zone pedonali.",
+     "t": "inference"
+    },
+    {
+     "q": "Perché le vendite non diminuiscono nelle zone pedonali?",
+     "o": [
+      "Più persone si fermano a camminare e guardare le vetrine",
+      "I prezzi sono più bassi",
+      "I negozi aprono più tardi",
+      "Ci sono più turisti"
+     ],
+     "c": "a",
+     "e": "Il testo dà questa spiegazione.",
+     "t": "inference"
+    },
+    {
+     "q": "Che consiglio danno gli esperti?",
+     "o": [
+      "Far partecipare cittadini e commercianti alle decisioni",
+      "Non cambiare le strade",
+      "Chiudere i negozi",
+      "Costruire più parcheggi"
+     ],
+     "c": "a",
+     "e": "Servono soluzioni condivise.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è il tono del testo?",
+     "o": [
+      "Informativo e equilibrato",
+      "Molto critico",
+      "Drammatico",
+      "Ironico"
+     ],
+     "c": "a",
+     "e": "Il testo presenta vantaggi e obiezioni.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "A3 — Completamento: Un invito a cena",
+   "passage": "Cari amici,\nsabato prossimo vorrei (1) ___ a cena a casa mia per festeggiare il mio compleanno. Non è una festa grande: ci (2) ___ solo i miei amici più cari. Cucinerò io, e (3) ___ preparare il mio piatto preferito, le lasagne. Se qualcuno è vegetariano, mi (4) ___ di dirmelo prima, così preparo qualcosa di diverso. La cena comincerà alle otto, ma potete (5) ___ anche prima, se volete aiutarmi in cucina. Purtroppo non ho molti posti per parcheggiare, quindi (6) ___ meglio venire con i mezzi pubblici. L'ultimo autobus (7) ___ alle undici e mezza, ma se resterete più a lungo vi (8) ___ io a casa in macchina. Vi chiedo solo di (9) ___ entro mercoledì se potete venire. Spero che nessuno (10) ___ altri impegni!",
+   "qs": [
+    {
+     "q": "Spazio 1",
+     "o": [
+      "invitarvi",
+      "invitate",
+      "invitando",
+      "inviterete"
+     ],
+     "c": "a",
+     "e": "Dopo vorrei serve l'infinito.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 2",
+     "o": [
+      "saranno",
+      "sono stati",
+      "erano",
+      "siano"
+     ],
+     "c": "a",
+     "e": "Si indica il numero dei partecipanti nel futuro.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 3",
+     "o": [
+      "vorrei",
+      "volevo stato",
+      "voglio stato",
+      "volessi"
+     ],
+     "c": "a",
+     "e": "Si esprime un desiderio educato con il condizionale.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 4",
+     "o": [
+      "raccomando",
+      "dispiace",
+      "piace",
+      "vergogno"
+     ],
+     "c": "a",
+     "e": "L'espressione mi raccomando di + infinito introduce una richiesta insistente.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 5",
+     "o": [
+      "arrivare",
+      "arrivato",
+      "arrivando",
+      "arrivate"
+     ],
+     "c": "a",
+     "e": "Dopo potete serve l'infinito.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 6",
+     "o": [
+      "è",
+      "sono",
+      "sia",
+      "stato"
+     ],
+     "c": "a",
+     "e": "Si esprime un'opinione generale con è meglio.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 7",
+     "o": [
+      "passa",
+      "passerebbe stato",
+      "passava",
+      "passato"
+     ],
+     "c": "a",
+     "e": "Si descrive un orario fisso con il presente.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 8",
+     "o": [
+      "riaccompagno",
+      "riaccompagnavo",
+      "riaccompagnato",
+      "riaccompagnando"
+     ],
+     "c": "a",
+     "e": "Si promette di accompagnare gli amici con il presente.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 9",
+     "o": [
+      "confermare",
+      "confermato",
+      "confermando",
+      "conferma"
+     ],
+     "c": "a",
+     "e": "Dopo di serve l'infinito.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 10",
+     "o": [
+      "abbia",
+      "ha",
+      "avrà",
+      "aveva"
+     ],
+     "c": "a",
+     "e": "Dopo spero che serve il congiuntivo presente.",
+     "t": "sentence_completion"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "A4 — Lettura: Un racconto breve",
+   "passage": "Ogni mattina Carlo andava al lavoro in autobus e si sedeva sempre accanto al finestrino. Guardava la città svegliarsi: i negozi che aprivano, i bambini che correvano verso la scuola, i vecchi che prendevano il caffè al bar. Un giorno notò una donna che lo salutava dall'altra parte della strada. Non la conosceva, eppure il suo viso gli sembrava familiare. Il giorno dopo la rivide e ricambiò il saluto con un sorriso. Dopo una settimana, scese dall'autobus un po' prima del solito e le andò incontro per presentarsi. Scoprì che era la nuova libraia di una piccola libreria. Da quella mattina cominciarono a parlare di libri e, dopo qualche mese, aprirono insieme un piccolo circolo di lettura per il quartiere.",
+   "qs": [
+    {
+     "q": "Di che cosa parla il racconto?",
+     "o": [
+      "Di un incontro che porta a una nuova attività",
+      "Di un viaggio lungo",
+      "Di un incidente",
+      "Di un lavoro difficile"
+     ],
+     "c": "a",
+     "e": "Dal saluto nasce un'amicizia e poi un circolo di lettura.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Come andava al lavoro Carlo?",
+     "o": [
+      "In autobus",
+      "In bicicletta",
+      "A piedi",
+      "In auto"
+     ],
+     "c": "a",
+     "e": "Si sedeva sempre vicino al finestrino.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa notò un giorno?",
+     "o": [
+      "Una donna che lo salutava",
+      "Un cane",
+      "Un incidente",
+      "Un amico"
+     ],
+     "c": "a",
+     "e": "La donna era dall'altra parte della strada.",
+     "t": "detail"
+    },
+    {
+     "q": "Chi era la donna?",
+     "o": [
+      "La nuova libraia",
+      "Una vecchia amica",
+      "Una collega",
+      "Una vicina di casa"
+     ],
+     "c": "a",
+     "e": "Carlo lo scoprì quando scese dall'autobus.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa fecero insieme dopo qualche mese?",
+     "o": [
+      "Aprirono un circolo di lettura",
+      "Aprirono una libreria",
+      "Partirono",
+      "Cambiarono lavoro"
+     ],
+     "c": "a",
+     "e": "Il circolo era rivolto al quartiere.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

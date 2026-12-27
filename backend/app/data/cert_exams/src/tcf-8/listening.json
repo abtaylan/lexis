@@ -1,0 +1,394 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « J'ai rendez-vous chez le médecin à quatorze heures. »\nPhrase 2 : « Ma sœur travaille dans une banque près de la gare. »\nPhrase 3 : « Tu peux me donner un verre d'eau, s'il te plaît ? »\nPhrase 4 : « Nous allons en Espagne pour les vacances d'été. »\nPhrase 5 : « Il est midi, nous allons déjeuner. »",
+   "qs": [
+    {
+     "q": "Phrase 1 : À quelle heure est le rendez-vous ?",
+     "o": [
+      "À quatorze heures",
+      "À douze heures",
+      "À seize heures",
+      "À neuf heures"
+     ],
+     "c": "a",
+     "e": "Le rendez-vous est chez le médecin.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 2 : Où travaille la sœur ?",
+     "o": [
+      "Dans une banque",
+      "Dans une école",
+      "Dans un hôpital",
+      "Dans un magasin"
+     ],
+     "c": "a",
+     "e": "La banque est près de la gare.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 3 : Que demande la personne ?",
+     "o": [
+      "Un verre d'eau",
+      "Un café",
+      "Un thé",
+      "Un jus"
+     ],
+     "c": "a",
+     "e": "La formule s'il te plaît montre que la demande est polie et simple.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 4 : Où vont-ils pour les vacances ?",
+     "o": [
+      "En Espagne",
+      "En Italie",
+      "En Grèce",
+      "En Portugal"
+     ],
+     "c": "a",
+     "e": "Ils partent pour les vacances d'été.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 5 : Que vont-ils faire ?",
+     "o": [
+      "Déjeuner",
+      "Dîner",
+      "Travailler",
+      "Dormir"
+     ],
+     "c": "a",
+     "e": "L'heure indiquée est midi.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as faim ? Lui : Un peu. Je prendrais bien une pizza. Elle : D'accord, je commande.\nDialogue 7 — Lui : Excusez-moi, où est la station de métro ? Elle : Continuez tout droit, puis tournez à gauche au feu rouge.\nDialogue 8 — Elle : Tu peux m'aider à déménager samedi ? Lui : Désolé, je travaille ce jour-là. Mais je suis libre dimanche.\nDialogue 9 — Lui : Tu connais ce film ? Elle : Oui, je l'ai vu la semaine dernière. Il est très drôle.\nDialogue 10 — Elle : Combien de temps dure le trajet ? Lui : Environ quarante minutes en train.",
+   "qs": [
+    {
+     "q": "Dialogue 6 : Que va commander la femme ?",
+     "o": [
+      "Une pizza",
+      "Un sandwich",
+      "Une salade",
+      "Des pâtes"
+     ],
+     "c": "a",
+     "e": "L'homme a un peu faim et propose une pizza, que la femme commande.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 7 : Que faut-il faire pour aller au métro ?",
+     "o": [
+      "Tout droit puis à gauche au feu rouge",
+      "Tourner à droite",
+      "Prendre le bus",
+      "Traverser le pont"
+     ],
+     "c": "a",
+     "e": "La réponse donne un itinéraire.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 8 : Pourquoi l'homme ne peut-il pas aider samedi ?",
+     "o": [
+      "Il travaille",
+      "Il est malade",
+      "Il voyage",
+      "Il a oublié"
+     ],
+     "c": "a",
+     "e": "Il travaille samedi mais il est libre dimanche pour aider.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 9 : Que pense la femme du film ?",
+     "o": [
+      "Il est très drôle",
+      "Il est triste",
+      "Il est long",
+      "Il est ennuyeux"
+     ],
+     "c": "a",
+     "e": "Elle l'a vu la semaine dernière.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 10 : Combien de temps dure le trajet ?",
+     "o": [
+      "Environ quarante minutes",
+      "Vingt minutes",
+      "Une heure",
+      "Deux heures"
+     ],
+     "c": "a",
+     "e": "Le trajet se fait en train.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans le train : « Mesdames et messieurs, nous arrivons en gare de Lyon Part-Dieu. Attention à la marche en descendant du train. »\nÉchange 12 — Message : « Bonjour, c'est Clara. J'ai trouvé un appartement qui pourrait vous plaire. Il est au deuxième étage, avec balcon. Rappelez-moi pour le visiter. »\nÉchange 13 — Elle : Tu as fini ton rapport ? Lui : Presque. Il me reste la conclusion, je te l'envoie demain matin sans faute.\nÉchange 14 — Client : L'ordinateur que j'ai acheté chez vous ne s'allume plus. Technicien : Apportez-le avec la facture, nous le réparerons gratuitement s'il est sous garantie.\nÉchange 15 — Guide : La cathédrale a été construite au treizième siècle. On peut monter dans la tour pour avoir une vue sur la ville.",
+   "qs": [
+    {
+     "q": "Échange 11 : Où le train arrive-t-il ?",
+     "o": [
+      "À Lyon Part-Dieu",
+      "À Paris",
+      "À Marseille",
+      "À Bordeaux"
+     ],
+     "c": "a",
+     "e": "Les voyageurs sont invités à faire attention à la marche.",
+     "t": "announcement"
+    },
+    {
+     "q": "Échange 12 : Quelle caractéristique de l'appartement est mentionnée ?",
+     "o": [
+      "Il est au deuxième étage avec balcon",
+      "Il est au rez-de-chaussée",
+      "Il est près de la mer",
+      "Il est neuf"
+     ],
+     "c": "a",
+     "e": "Clara propose de le visiter.",
+     "t": "detail"
+    },
+    {
+     "q": "Échange 13 : Que reste-t-il à faire à l'homme ?",
+     "o": [
+      "La conclusion du rapport",
+      "Le rapport entier",
+      "L'introduction",
+      "La relecture"
+     ],
+     "c": "a",
+     "e": "Il enverra le rapport demain matin.",
+     "t": "detail"
+    },
+    {
+     "q": "Échange 14 : Que doit apporter le client ?",
+     "o": [
+      "L'ordinateur et la facture",
+      "Seulement l'ordinateur",
+      "Le chargeur",
+      "La carte d'identité"
+     ],
+     "c": "a",
+     "e": "La réparation sera gratuite si la garantie est valable.",
+     "t": "detail"
+    },
+    {
+     "q": "Échange 15 : Que peut-on faire à la cathédrale ?",
+     "o": [
+      "Monter dans la tour pour voir la ville",
+      "Assister à un concert",
+      "Visiter un musée",
+      "Acheter des souvenirs"
+     ],
+     "c": "a",
+     "e": "Elle date du treizième siècle.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Le club de randonnée organise une sortie dimanche prochain dans la forêt. Le départ est à huit heures devant la mairie. N'oubliez pas de prendre un pique-nique et de bonnes chaussures. »\nInterview : Journaliste : Vous êtes traductrice depuis quinze ans. Comment votre métier a-t-il évolué ? Traductrice : Les outils de traduction automatique m'aident à gagner du temps, mais ils ne remplacent pas le travail humain, surtout pour la littérature. Journaliste : Pourquoi ? Traductrice : Parce qu'une traduction demande de comprendre les nuances, l'humour et la culture.",
+   "qs": [
+    {
+     "q": "À quelle heure part la randonnée ?",
+     "o": [
+      "À huit heures",
+      "À dix heures",
+      "À midi",
+      "À sept heures"
+     ],
+     "c": "a",
+     "e": "Le départ est devant la mairie.",
+     "t": "announcement"
+    },
+    {
+     "q": "Que faut-il apporter ?",
+     "o": [
+      "Un pique-nique et de bonnes chaussures",
+      "Un parapluie",
+      "Des vélos",
+      "De l'argent"
+     ],
+     "c": "a",
+     "e": "Le club l'indique dans l'annonce.",
+     "t": "announcement"
+    },
+    {
+     "q": "Comment la traductrice juge-t-elle les outils automatiques ?",
+     "o": [
+      "Ils font gagner du temps mais ne remplacent pas le travail humain",
+      "Ils sont inutiles",
+      "Ils sont parfaits",
+      "Ils sont dangereux"
+     ],
+     "c": "a",
+     "e": "Elle l'explique pour la littérature surtout.",
+     "t": "detail"
+    },
+    {
+     "q": "Pourquoi la traduction demande-t-elle un travail humain ?",
+     "o": [
+      "Il faut comprendre les nuances, l'humour et la culture",
+      "Il faut aller vite",
+      "Il faut connaître l'informatique",
+      "Il faut beaucoup de dictionnaires"
+     ],
+     "c": "a",
+     "e": "Elle donne trois raisons.",
+     "t": "detail"
+    },
+    {
+     "q": "Depuis combien de temps est-elle traductrice ?",
+     "o": [
+      "Quinze ans",
+      "Cinq ans",
+      "Dix ans",
+      "Vingt ans"
+     ],
+     "c": "a",
+     "e": "Le journaliste le rappelle dans sa question.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Interview d'un sociologue sur les réseaux sociaux (B2)",
+   "passage": "Journaliste : Les réseaux sociaux ont-ils changé nos relations ?\nSociologue : Profondément. Ils permettent de rester en contact avec des proches éloignés et de rencontrer des personnes partageant les mêmes centres d'intérêt. Mais ils transforment aussi la nature de nos relations, en les rendant plus fréquentes mais parfois plus superficielles.\nJournaliste : Quels sont les risques ?\nSociologue : D'abord la comparaison permanente : on voit la vie idéalisée des autres, ce qui peut affecter l'estime de soi. Ensuite la désinformation, qui se propage vite. Enfin, la dépendance, car les plateformes sont conçues pour retenir l'attention.\nJournaliste : Les jeunes sont-ils les plus touchés ?\nSociologue : Ils sont plus exposés, mais pas seuls. Les adultes aussi passent beaucoup de temps sur les réseaux, souvent sans s'en rendre compte.\nJournaliste : Que conseillez-vous ?\nSociologue : De limiter le temps d'écran, de diversifier ses sources d'information et de ne pas confondre popularité en ligne et valeur personnelle.",
+   "qs": [
+    {
+     "q": "Quel effet positif des réseaux sociaux est mentionné ?",
+     "o": [
+      "Rester en contact avec des proches éloignés",
+      "Gagner de l'argent",
+      "Éviter la solitude",
+      "Dormir mieux"
+     ],
+     "c": "a",
+     "e": "Le sociologue cite aussi les rencontres par centres d'intérêt.",
+     "t": "rhetorical_purpose"
+    },
+    {
+     "q": "Comment les relations évoluent-elles selon le sociologue ?",
+     "o": [
+      "Elles sont plus fréquentes mais parfois plus superficielles",
+      "Elles sont plus rares",
+      "Elles sont plus profondes",
+      "Elles disparaissent"
+     ],
+     "c": "a",
+     "e": "Il parle de transformation de leur nature.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel risque est lié à la comparaison permanente ?",
+     "o": [
+      "Un effet sur l'estime de soi",
+      "Un manque de temps",
+      "Une perte de mémoire",
+      "Un manque d'amis"
+     ],
+     "c": "a",
+     "e": "Les vies idéalisées influencent l'image de soi.",
+     "t": "detail"
+    },
+    {
+     "q": "Qui est le plus exposé aux risques ?",
+     "o": [
+      "Les jeunes, mais pas seulement",
+      "Les enfants seulement",
+      "Les adultes seulement",
+      "Les personnes âgées"
+     ],
+     "c": "a",
+     "e": "Les adultes passent aussi beaucoup de temps en ligne.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel conseil donne-t-il ?",
+     "o": [
+      "Limiter le temps d'écran et diversifier ses sources",
+      "Supprimer ses comptes",
+      "Publier davantage",
+      "Suivre plus de personnes"
+     ],
+     "c": "a",
+     "e": "Il recommande de ne pas confondre popularité et valeur.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Conférence sur l'urbanisme et la santé (C1)",
+   "passage": "Conférencier : Depuis plusieurs années, les urbanistes et les médecins collaborent de plus en plus étroitement. Ils constatent que la conception des villes influence directement la santé des habitants. Une ville dense, dépourvue d'espaces verts et dominée par la voiture favorise la sédentarité, la pollution et le stress, avec des conséquences sur les maladies cardiovasculaires et respiratoires. À l'inverse, des quartiers où l'on peut marcher ou pédaler en sécurité, où les services sont accessibles à pied et où la nature est présente, améliorent le bien-être physique et mental. Certaines métropoles ont adopté le concept de « ville du quart d'heure », selon lequel les besoins quotidiens doivent être accessibles en quinze minutes de marche ou de vélo. Cette approche suscite néanmoins des critiques : elle risquerait d'enfermer les habitants dans leur quartier et d'accentuer les inégalités entre quartiers favorisés et défavorisés. Le conférencier insiste donc sur la nécessité de l'accompagner de politiques de mixité sociale.",
+   "qs": [
+    {
+     "q": "Quel est le thème de la conférence ?",
+     "o": [
+      "L'influence de l'urbanisme sur la santé des habitants",
+      "Le prix des logements",
+      "L'histoire des villes",
+      "Les transports en commun"
+     ],
+     "c": "a",
+     "e": "Le conférencier relie ville et santé.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quels effets une ville dense sans espaces verts a-t-elle ?",
+     "o": [
+      "Sédentarité, pollution et stress",
+      "Plus de commerces",
+      "Plus d'activités",
+      "Moins de bruit"
+     ],
+     "c": "a",
+     "e": "Ces facteurs touchent le cœur et les poumons.",
+     "t": "detail"
+    },
+    {
+     "q": "Qu'est-ce que la « ville du quart d'heure » ?",
+     "o": [
+      "Les besoins quotidiens accessibles en quinze minutes à pied ou à vélo",
+      "Une ville sans voitures",
+      "Une ville de quinze quartiers",
+      "Une ville avec quinze parcs"
+     ],
+     "c": "a",
+     "e": "Le concept répond aux besoins de proximité.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle critique est formulée contre ce concept ?",
+     "o": [
+      "Il risque d'enfermer les habitants et d'accentuer les inégalités",
+      "Il est trop cher",
+      "Il est trop ancien",
+      "Il est trop compliqué"
+     ],
+     "c": "a",
+     "e": "Le conférencier propose des politiques de mixité sociale.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

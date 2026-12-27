@@ -1,0 +1,1501 @@
+{
+ "exam_type": "celi",
+ "lang": "it",
+ "field": null,
+ "mock_no": 1,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Avviso in biblioteca: « La biblioteca resterà chiusa lunedì 2 giugno per la Festa della Repubblica. Riapriremo martedì alle 9. »\nTesto 2 — Messaggio: « Ciao Marco, sono in ritardo. Il treno parte alle 18.40 e arriva alle 20. Mi puoi aspettare in stazione? Laura »\nTesto 3 — Cartello in un negozio: « Saldi! Tutti i cappotti a metà prezzo fino a sabato. »\nTesto 4 — Annuncio: « Affittasi stanza singola in appartamento con due studenti. Cucina e bagno in comune. 300 euro al mese, spese incluse. »\nTesto 5 — Avviso del medico: « Lo studio è aperto dal lunedì al venerdì dalle 15 alle 19. Per un appuntamento telefonare la mattina. »",
+   "question_text": "Testo 1: Quando riapre la biblioteca?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Martedì alle nove"
+    },
+    {
+     "id": "b",
+     "text": "Lunedì alle nove"
+    },
+    {
+     "id": "c",
+     "text": "Mercoledì mattina"
+    },
+    {
+     "id": "d",
+     "text": "Il due giugno sera"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'avviso dice che il lunedì è festa e la biblioteca riapre il giorno dopo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Avviso in biblioteca: « La biblioteca resterà chiusa lunedì 2 giugno per la Festa della Repubblica. Riapriremo martedì alle 9. »\nTesto 2 — Messaggio: « Ciao Marco, sono in ritardo. Il treno parte alle 18.40 e arriva alle 20. Mi puoi aspettare in stazione? Laura »\nTesto 3 — Cartello in un negozio: « Saldi! Tutti i cappotti a metà prezzo fino a sabato. »\nTesto 4 — Annuncio: « Affittasi stanza singola in appartamento con due studenti. Cucina e bagno in comune. 300 euro al mese, spese incluse. »\nTesto 5 — Avviso del medico: « Lo studio è aperto dal lunedì al venerdì dalle 15 alle 19. Per un appuntamento telefonare la mattina. »",
+   "question_text": "Testo 2: Che cosa chiede Laura a Marco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Di venirla a prendere a casa"
+    },
+    {
+     "id": "b",
+     "text": "Di aspettarla in stazione"
+    },
+    {
+     "id": "c",
+     "text": "Di comprare i biglietti"
+    },
+    {
+     "id": "d",
+     "text": "Di telefonare al capotreno"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Laura scrive che arriva in ritardo e chiede di essere aspettata.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Avviso in biblioteca: « La biblioteca resterà chiusa lunedì 2 giugno per la Festa della Repubblica. Riapriremo martedì alle 9. »\nTesto 2 — Messaggio: « Ciao Marco, sono in ritardo. Il treno parte alle 18.40 e arriva alle 20. Mi puoi aspettare in stazione? Laura »\nTesto 3 — Cartello in un negozio: « Saldi! Tutti i cappotti a metà prezzo fino a sabato. »\nTesto 4 — Annuncio: « Affittasi stanza singola in appartamento con due studenti. Cucina e bagno in comune. 300 euro al mese, spese incluse. »\nTesto 5 — Avviso del medico: « Lo studio è aperto dal lunedì al venerdì dalle 15 alle 19. Per un appuntamento telefonare la mattina. »",
+   "question_text": "Testo 3: Quanto costano i cappotti fino a sabato?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il prezzo normale"
+    },
+    {
+     "id": "b",
+     "text": "Un terzo del prezzo normale"
+    },
+    {
+     "id": "c",
+     "text": "Metà del prezzo normale"
+    },
+    {
+     "id": "d",
+     "text": "Un euro in meno"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il cartello annuncia i saldi con prezzo dimezzato.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Avviso in biblioteca: « La biblioteca resterà chiusa lunedì 2 giugno per la Festa della Repubblica. Riapriremo martedì alle 9. »\nTesto 2 — Messaggio: « Ciao Marco, sono in ritardo. Il treno parte alle 18.40 e arriva alle 20. Mi puoi aspettare in stazione? Laura »\nTesto 3 — Cartello in un negozio: « Saldi! Tutti i cappotti a metà prezzo fino a sabato. »\nTesto 4 — Annuncio: « Affittasi stanza singola in appartamento con due studenti. Cucina e bagno in comune. 300 euro al mese, spese incluse. »\nTesto 5 — Avviso del medico: « Lo studio è aperto dal lunedì al venerdì dalle 15 alle 19. Per un appuntamento telefonare la mattina. »",
+   "question_text": "Testo 4: Che cosa è compreso nei trecento euro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il bagno privato"
+    },
+    {
+     "id": "b",
+     "text": "Il cibo"
+    },
+    {
+     "id": "c",
+     "text": "I mobili nuovi"
+    },
+    {
+     "id": "d",
+     "text": "Le spese"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Nell'annuncio si legge che le spese sono incluse nell'affitto mensile.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Avviso in biblioteca: « La biblioteca resterà chiusa lunedì 2 giugno per la Festa della Repubblica. Riapriremo martedì alle 9. »\nTesto 2 — Messaggio: « Ciao Marco, sono in ritardo. Il treno parte alle 18.40 e arriva alle 20. Mi puoi aspettare in stazione? Laura »\nTesto 3 — Cartello in un negozio: « Saldi! Tutti i cappotti a metà prezzo fino a sabato. »\nTesto 4 — Annuncio: « Affittasi stanza singola in appartamento con due studenti. Cucina e bagno in comune. 300 euro al mese, spese incluse. »\nTesto 5 — Avviso del medico: « Lo studio è aperto dal lunedì al venerdì dalle 15 alle 19. Per un appuntamento telefonare la mattina. »",
+   "question_text": "Testo 5: Quando bisogna telefonare per un appuntamento?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La mattina"
+    },
+    {
+     "id": "b",
+     "text": "Il pomeriggio"
+    },
+    {
+     "id": "c",
+     "text": "La sera"
+    },
+    {
+     "id": "d",
+     "text": "Il sabato"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lo studio è aperto nel pomeriggio, quindi si telefona al mattino.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le mense scolastiche",
+   "passage": "In Italia la mensa scolastica non è solo un servizio per le famiglie: è un momento educativo. Negli ultimi anni molte scuole hanno cambiato i loro menù, riducendo la carne rossa e aumentando la quantità di frutta e verdura di stagione. In molte città i prodotti arrivano da aziende agricole vicine alla scuola, e questo permette ai bambini di conoscere da dove arriva il cibo che mangiano.\nNon mancano però i problemi. Una parte del cibo viene ancora buttata, perché ai bambini non piacciono alcune verdure o le porzioni sono troppo grandi. Per ridurre lo spreco, alcune scuole hanno organizzato laboratori di cucina e incontri con i produttori. I risultati sono incoraggianti: dopo questi incontri, i bambini mangiano più volentieri anche i piatti che prima rifiutavano.\nUn altro tema è il costo. In alcuni comuni il prezzo del pasto è molto alto e le famiglie con meno reddito faticano a pagarlo. Per questo molti comuni applicano tariffe diverse in base al reddito, e in alcuni casi il pasto è gratuito per chi ha più bisogno. Secondo gli esperti, garantire a tutti i bambini un pasto sano a scuola è una forma importante di uguaglianza.",
+   "question_text": "Qual è l'argomento principale del testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La storia delle scuole italiane"
+    },
+    {
+     "id": "b",
+     "text": "Il valore educativo e sociale della mensa scolastica"
+    },
+    {
+     "id": "c",
+     "text": "I menù dei ristoranti"
+    },
+    {
+     "id": "d",
+     "text": "Le ricette della cucina regionale"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo parla di cibo, spreco e costo nelle mense.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le mense scolastiche",
+   "passage": "In Italia la mensa scolastica non è solo un servizio per le famiglie: è un momento educativo. Negli ultimi anni molte scuole hanno cambiato i loro menù, riducendo la carne rossa e aumentando la quantità di frutta e verdura di stagione. In molte città i prodotti arrivano da aziende agricole vicine alla scuola, e questo permette ai bambini di conoscere da dove arriva il cibo che mangiano.\nNon mancano però i problemi. Una parte del cibo viene ancora buttata, perché ai bambini non piacciono alcune verdure o le porzioni sono troppo grandi. Per ridurre lo spreco, alcune scuole hanno organizzato laboratori di cucina e incontri con i produttori. I risultati sono incoraggianti: dopo questi incontri, i bambini mangiano più volentieri anche i piatti che prima rifiutavano.\nUn altro tema è il costo. In alcuni comuni il prezzo del pasto è molto alto e le famiglie con meno reddito faticano a pagarlo. Per questo molti comuni applicano tariffe diverse in base al reddito, e in alcuni casi il pasto è gratuito per chi ha più bisogno. Secondo gli esperti, garantire a tutti i bambini un pasto sano a scuola è una forma importante di uguaglianza.",
+   "question_text": "Come sono cambiati i menù delle scuole?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sono uguali a prima"
+    },
+    {
+     "id": "b",
+     "text": "C'è più carne e meno verdura"
+    },
+    {
+     "id": "c",
+     "text": "C'è meno carne rossa e più frutta e verdura di stagione"
+    },
+    {
+     "id": "d",
+     "text": "Non ci sono più primi piatti"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo lo dice all'inizio del primo paragrafo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le mense scolastiche",
+   "passage": "In Italia la mensa scolastica non è solo un servizio per le famiglie: è un momento educativo. Negli ultimi anni molte scuole hanno cambiato i loro menù, riducendo la carne rossa e aumentando la quantità di frutta e verdura di stagione. In molte città i prodotti arrivano da aziende agricole vicine alla scuola, e questo permette ai bambini di conoscere da dove arriva il cibo che mangiano.\nNon mancano però i problemi. Una parte del cibo viene ancora buttata, perché ai bambini non piacciono alcune verdure o le porzioni sono troppo grandi. Per ridurre lo spreco, alcune scuole hanno organizzato laboratori di cucina e incontri con i produttori. I risultati sono incoraggianti: dopo questi incontri, i bambini mangiano più volentieri anche i piatti che prima rifiutavano.\nUn altro tema è il costo. In alcuni comuni il prezzo del pasto è molto alto e le famiglie con meno reddito faticano a pagarlo. Per questo molti comuni applicano tariffe diverse in base al reddito, e in alcuni casi il pasto è gratuito per chi ha più bisogno. Secondo gli esperti, garantire a tutti i bambini un pasto sano a scuola è una forma importante di uguaglianza.",
+   "question_text": "Perché i prodotti locali sono utili ai bambini?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Perché si conservano più a lungo"
+    },
+    {
+     "id": "b",
+     "text": "Perché costano di meno"
+    },
+    {
+     "id": "c",
+     "text": "Perché sono più grandi"
+    },
+    {
+     "id": "d",
+     "text": "Perché imparano da dove arriva il cibo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il testo collega il cibo locale alla conoscenza dell'origine degli alimenti.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le mense scolastiche",
+   "passage": "In Italia la mensa scolastica non è solo un servizio per le famiglie: è un momento educativo. Negli ultimi anni molte scuole hanno cambiato i loro menù, riducendo la carne rossa e aumentando la quantità di frutta e verdura di stagione. In molte città i prodotti arrivano da aziende agricole vicine alla scuola, e questo permette ai bambini di conoscere da dove arriva il cibo che mangiano.\nNon mancano però i problemi. Una parte del cibo viene ancora buttata, perché ai bambini non piacciono alcune verdure o le porzioni sono troppo grandi. Per ridurre lo spreco, alcune scuole hanno organizzato laboratori di cucina e incontri con i produttori. I risultati sono incoraggianti: dopo questi incontri, i bambini mangiano più volentieri anche i piatti che prima rifiutavano.\nUn altro tema è il costo. In alcuni comuni il prezzo del pasto è molto alto e le famiglie con meno reddito faticano a pagarlo. Per questo molti comuni applicano tariffe diverse in base al reddito, e in alcuni casi il pasto è gratuito per chi ha più bisogno. Secondo gli esperti, garantire a tutti i bambini un pasto sano a scuola è una forma importante di uguaglianza.",
+   "question_text": "Perché una parte del cibo viene buttata?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ad alcuni bambini non piacciono certe verdure e le porzioni sono grandi"
+    },
+    {
+     "id": "b",
+     "text": "La cucina è chiusa"
+    },
+    {
+     "id": "c",
+     "text": "Il cibo arriva scaduto"
+    },
+    {
+     "id": "d",
+     "text": "Le scuole hanno troppi cuochi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il testo indica due cause dello spreco.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le mense scolastiche",
+   "passage": "In Italia la mensa scolastica non è solo un servizio per le famiglie: è un momento educativo. Negli ultimi anni molte scuole hanno cambiato i loro menù, riducendo la carne rossa e aumentando la quantità di frutta e verdura di stagione. In molte città i prodotti arrivano da aziende agricole vicine alla scuola, e questo permette ai bambini di conoscere da dove arriva il cibo che mangiano.\nNon mancano però i problemi. Una parte del cibo viene ancora buttata, perché ai bambini non piacciono alcune verdure o le porzioni sono troppo grandi. Per ridurre lo spreco, alcune scuole hanno organizzato laboratori di cucina e incontri con i produttori. I risultati sono incoraggianti: dopo questi incontri, i bambini mangiano più volentieri anche i piatti che prima rifiutavano.\nUn altro tema è il costo. In alcuni comuni il prezzo del pasto è molto alto e le famiglie con meno reddito faticano a pagarlo. Per questo molti comuni applicano tariffe diverse in base al reddito, e in alcuni casi il pasto è gratuito per chi ha più bisogno. Secondo gli esperti, garantire a tutti i bambini un pasto sano a scuola è una forma importante di uguaglianza.",
+   "question_text": "Che effetto hanno i laboratori di cucina?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I bambini mangiano meno"
+    },
+    {
+     "id": "b",
+     "text": "I bambini mangiano più volentieri i piatti rifiutati"
+    },
+    {
+     "id": "c",
+     "text": "I bambini cucinano a casa"
+    },
+    {
+     "id": "d",
+     "text": "I genitori pagano di più"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo parla di risultati incoraggianti dopo gli incontri.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le mense scolastiche",
+   "passage": "In Italia la mensa scolastica non è solo un servizio per le famiglie: è un momento educativo. Negli ultimi anni molte scuole hanno cambiato i loro menù, riducendo la carne rossa e aumentando la quantità di frutta e verdura di stagione. In molte città i prodotti arrivano da aziende agricole vicine alla scuola, e questo permette ai bambini di conoscere da dove arriva il cibo che mangiano.\nNon mancano però i problemi. Una parte del cibo viene ancora buttata, perché ai bambini non piacciono alcune verdure o le porzioni sono troppo grandi. Per ridurre lo spreco, alcune scuole hanno organizzato laboratori di cucina e incontri con i produttori. I risultati sono incoraggianti: dopo questi incontri, i bambini mangiano più volentieri anche i piatti che prima rifiutavano.\nUn altro tema è il costo. In alcuni comuni il prezzo del pasto è molto alto e le famiglie con meno reddito faticano a pagarlo. Per questo molti comuni applicano tariffe diverse in base al reddito, e in alcuni casi il pasto è gratuito per chi ha più bisogno. Secondo gli esperti, garantire a tutti i bambini un pasto sano a scuola è una forma importante di uguaglianza.",
+   "question_text": "Qual è il problema del costo del pasto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Non è mai gratuito"
+    },
+    {
+     "id": "b",
+     "text": "È troppo basso"
+    },
+    {
+     "id": "c",
+     "text": "Per alcune famiglie è difficile pagarlo"
+    },
+    {
+     "id": "d",
+     "text": "Dipende dall'età del bambino"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo parla di famiglie con meno reddito.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le mense scolastiche",
+   "passage": "In Italia la mensa scolastica non è solo un servizio per le famiglie: è un momento educativo. Negli ultimi anni molte scuole hanno cambiato i loro menù, riducendo la carne rossa e aumentando la quantità di frutta e verdura di stagione. In molte città i prodotti arrivano da aziende agricole vicine alla scuola, e questo permette ai bambini di conoscere da dove arriva il cibo che mangiano.\nNon mancano però i problemi. Una parte del cibo viene ancora buttata, perché ai bambini non piacciono alcune verdure o le porzioni sono troppo grandi. Per ridurre lo spreco, alcune scuole hanno organizzato laboratori di cucina e incontri con i produttori. I risultati sono incoraggianti: dopo questi incontri, i bambini mangiano più volentieri anche i piatti che prima rifiutavano.\nUn altro tema è il costo. In alcuni comuni il prezzo del pasto è molto alto e le famiglie con meno reddito faticano a pagarlo. Per questo molti comuni applicano tariffe diverse in base al reddito, e in alcuni casi il pasto è gratuito per chi ha più bisogno. Secondo gli esperti, garantire a tutti i bambini un pasto sano a scuola è una forma importante di uguaglianza.",
+   "question_text": "Che cosa fanno molti comuni per aiutare le famiglie?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Eliminano il pranzo"
+    },
+    {
+     "id": "b",
+     "text": "Chiudono le mense"
+    },
+    {
+     "id": "c",
+     "text": "Aumentano i prezzi"
+    },
+    {
+     "id": "d",
+     "text": "Applicano tariffe diverse in base al reddito"
+    }
+   ],
+   "correct": "d",
+   "explanation": "In alcuni casi il pasto è addirittura gratuito.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le mense scolastiche",
+   "passage": "In Italia la mensa scolastica non è solo un servizio per le famiglie: è un momento educativo. Negli ultimi anni molte scuole hanno cambiato i loro menù, riducendo la carne rossa e aumentando la quantità di frutta e verdura di stagione. In molte città i prodotti arrivano da aziende agricole vicine alla scuola, e questo permette ai bambini di conoscere da dove arriva il cibo che mangiano.\nNon mancano però i problemi. Una parte del cibo viene ancora buttata, perché ai bambini non piacciono alcune verdure o le porzioni sono troppo grandi. Per ridurre lo spreco, alcune scuole hanno organizzato laboratori di cucina e incontri con i produttori. I risultati sono incoraggianti: dopo questi incontri, i bambini mangiano più volentieri anche i piatti che prima rifiutavano.\nUn altro tema è il costo. In alcuni comuni il prezzo del pasto è molto alto e le famiglie con meno reddito faticano a pagarlo. Per questo molti comuni applicano tariffe diverse in base al reddito, e in alcuni casi il pasto è gratuito per chi ha più bisogno. Secondo gli esperti, garantire a tutti i bambini un pasto sano a scuola è una forma importante di uguaglianza.",
+   "question_text": "Che cosa pensano gli esperti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un pasto sano per tutti è una forma di uguaglianza"
+    },
+    {
+     "id": "b",
+     "text": "La mensa è inutile"
+    },
+    {
+     "id": "c",
+     "text": "I bambini devono mangiare a casa"
+    },
+    {
+     "id": "d",
+     "text": "La carne è necessaria ogni giorno"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lo dicono nell'ultima frase del testo.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le mense scolastiche",
+   "passage": "In Italia la mensa scolastica non è solo un servizio per le famiglie: è un momento educativo. Negli ultimi anni molte scuole hanno cambiato i loro menù, riducendo la carne rossa e aumentando la quantità di frutta e verdura di stagione. In molte città i prodotti arrivano da aziende agricole vicine alla scuola, e questo permette ai bambini di conoscere da dove arriva il cibo che mangiano.\nNon mancano però i problemi. Una parte del cibo viene ancora buttata, perché ai bambini non piacciono alcune verdure o le porzioni sono troppo grandi. Per ridurre lo spreco, alcune scuole hanno organizzato laboratori di cucina e incontri con i produttori. I risultati sono incoraggianti: dopo questi incontri, i bambini mangiano più volentieri anche i piatti che prima rifiutavano.\nUn altro tema è il costo. In alcuni comuni il prezzo del pasto è molto alto e le famiglie con meno reddito faticano a pagarlo. Per questo molti comuni applicano tariffe diverse in base al reddito, e in alcuni casi il pasto è gratuito per chi ha più bisogno. Secondo gli esperti, garantire a tutti i bambini un pasto sano a scuola è una forma importante di uguaglianza.",
+   "question_text": "Quale parola sostituisce meglio «faticano»?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sono stanchi"
+    },
+    {
+     "id": "b",
+     "text": "Hanno difficoltà"
+    },
+    {
+     "id": "c",
+     "text": "Corrono"
+    },
+    {
+     "id": "d",
+     "text": "Si riposano"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Nel contesto significa che pagare è difficile per queste famiglie.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le mense scolastiche",
+   "passage": "In Italia la mensa scolastica non è solo un servizio per le famiglie: è un momento educativo. Negli ultimi anni molte scuole hanno cambiato i loro menù, riducendo la carne rossa e aumentando la quantità di frutta e verdura di stagione. In molte città i prodotti arrivano da aziende agricole vicine alla scuola, e questo permette ai bambini di conoscere da dove arriva il cibo che mangiano.\nNon mancano però i problemi. Una parte del cibo viene ancora buttata, perché ai bambini non piacciono alcune verdure o le porzioni sono troppo grandi. Per ridurre lo spreco, alcune scuole hanno organizzato laboratori di cucina e incontri con i produttori. I risultati sono incoraggianti: dopo questi incontri, i bambini mangiano più volentieri anche i piatti che prima rifiutavano.\nUn altro tema è il costo. In alcuni comuni il prezzo del pasto è molto alto e le famiglie con meno reddito faticano a pagarlo. Per questo molti comuni applicano tariffe diverse in base al reddito, e in alcuni casi il pasto è gratuito per chi ha più bisogno. Secondo gli esperti, garantire a tutti i bambini un pasto sano a scuola è una forma importante di uguaglianza.",
+   "question_text": "Qual è il tono generale del testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ironico"
+    },
+    {
+     "id": "b",
+     "text": "Molto critico"
+    },
+    {
+     "id": "c",
+     "text": "Informativo, con speranza per il futuro"
+    },
+    {
+     "id": "d",
+     "text": "Drammatico"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo descrive problemi ma anche risultati positivi.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una gita in montagna",
+   "passage": "Domenica scorsa io e i miei amici (1) ___ in montagna. Siamo partiti presto la mattina, (2) ___ il tempo era bellissimo e non volevamo perdere la giornata. Il sentiero (3) ___ saliva tra i boschi era abbastanza facile, anche se dopo due ore eravamo già stanchi. Verso mezzogiorno (4) ___ in un piccolo rifugio, dove abbiamo mangiato polenta e formaggio. Il gestore ci ha raccontato che d'inverno, quando c'è molta neve, il rifugio (5) ___ chiuso per quasi tre mesi. Dopo pranzo abbiamo (6) ___ fino alla cima, da dove la vista era stupenda. Purtroppo, mentre scendevamo, (7) ___ a piovere e siamo arrivati alla macchina tutti bagnati. Se avessimo (8) ___ le giacche impermeabili, non avremmo avuto problemi. Tuttavia, la giornata è stata così bella che (9) ___ già di organizzare un'altra gita il mese prossimo. Chi (10) ___ ancora venire con noi?",
+   "question_text": "Spazio 1",
+   "options": [
+    {
+     "id": "a",
+     "text": "andati siamo"
+    },
+    {
+     "id": "b",
+     "text": "abbiamo andato"
+    },
+    {
+     "id": "c",
+     "text": "andiamo stati"
+    },
+    {
+     "id": "d",
+     "text": "siamo andati"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il verbo andare usa l'ausiliare essere al passato prossimo.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una gita in montagna",
+   "passage": "Domenica scorsa io e i miei amici (1) ___ in montagna. Siamo partiti presto la mattina, (2) ___ il tempo era bellissimo e non volevamo perdere la giornata. Il sentiero (3) ___ saliva tra i boschi era abbastanza facile, anche se dopo due ore eravamo già stanchi. Verso mezzogiorno (4) ___ in un piccolo rifugio, dove abbiamo mangiato polenta e formaggio. Il gestore ci ha raccontato che d'inverno, quando c'è molta neve, il rifugio (5) ___ chiuso per quasi tre mesi. Dopo pranzo abbiamo (6) ___ fino alla cima, da dove la vista era stupenda. Purtroppo, mentre scendevamo, (7) ___ a piovere e siamo arrivati alla macchina tutti bagnati. Se avessimo (8) ___ le giacche impermeabili, non avremmo avuto problemi. Tuttavia, la giornata è stata così bella che (9) ___ già di organizzare un'altra gita il mese prossimo. Chi (10) ___ ancora venire con noi?",
+   "question_text": "Spazio 2",
+   "options": [
+    {
+     "id": "a",
+     "text": "perché"
+    },
+    {
+     "id": "b",
+     "text": "ma"
+    },
+    {
+     "id": "c",
+     "text": "quindi"
+    },
+    {
+     "id": "d",
+     "text": "oppure"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Si spiega il motivo della partenza, quindi serve perché.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una gita in montagna",
+   "passage": "Domenica scorsa io e i miei amici (1) ___ in montagna. Siamo partiti presto la mattina, (2) ___ il tempo era bellissimo e non volevamo perdere la giornata. Il sentiero (3) ___ saliva tra i boschi era abbastanza facile, anche se dopo due ore eravamo già stanchi. Verso mezzogiorno (4) ___ in un piccolo rifugio, dove abbiamo mangiato polenta e formaggio. Il gestore ci ha raccontato che d'inverno, quando c'è molta neve, il rifugio (5) ___ chiuso per quasi tre mesi. Dopo pranzo abbiamo (6) ___ fino alla cima, da dove la vista era stupenda. Purtroppo, mentre scendevamo, (7) ___ a piovere e siamo arrivati alla macchina tutti bagnati. Se avessimo (8) ___ le giacche impermeabili, non avremmo avuto problemi. Tuttavia, la giornata è stata così bella che (9) ___ già di organizzare un'altra gita il mese prossimo. Chi (10) ___ ancora venire con noi?",
+   "question_text": "Spazio 3",
+   "options": [
+    {
+     "id": "a",
+     "text": "chi"
+    },
+    {
+     "id": "b",
+     "text": "che"
+    },
+    {
+     "id": "c",
+     "text": "cui"
+    },
+    {
+     "id": "d",
+     "text": "dove"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il pronome relativo soggetto riferito a sentiero è che.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una gita in montagna",
+   "passage": "Domenica scorsa io e i miei amici (1) ___ in montagna. Siamo partiti presto la mattina, (2) ___ il tempo era bellissimo e non volevamo perdere la giornata. Il sentiero (3) ___ saliva tra i boschi era abbastanza facile, anche se dopo due ore eravamo già stanchi. Verso mezzogiorno (4) ___ in un piccolo rifugio, dove abbiamo mangiato polenta e formaggio. Il gestore ci ha raccontato che d'inverno, quando c'è molta neve, il rifugio (5) ___ chiuso per quasi tre mesi. Dopo pranzo abbiamo (6) ___ fino alla cima, da dove la vista era stupenda. Purtroppo, mentre scendevamo, (7) ___ a piovere e siamo arrivati alla macchina tutti bagnati. Se avessimo (8) ___ le giacche impermeabili, non avremmo avuto problemi. Tuttavia, la giornata è stata così bella che (9) ___ già di organizzare un'altra gita il mese prossimo. Chi (10) ___ ancora venire con noi?",
+   "question_text": "Spazio 4",
+   "options": [
+    {
+     "id": "a",
+     "text": "arrivammo noi"
+    },
+    {
+     "id": "b",
+     "text": "abbiamo arrivato"
+    },
+    {
+     "id": "c",
+     "text": "siamo arrivati"
+    },
+    {
+     "id": "d",
+     "text": "siamo arrivato"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il verbo arrivare vuole essere e il participio concorda con il soggetto plurale.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una gita in montagna",
+   "passage": "Domenica scorsa io e i miei amici (1) ___ in montagna. Siamo partiti presto la mattina, (2) ___ il tempo era bellissimo e non volevamo perdere la giornata. Il sentiero (3) ___ saliva tra i boschi era abbastanza facile, anche se dopo due ore eravamo già stanchi. Verso mezzogiorno (4) ___ in un piccolo rifugio, dove abbiamo mangiato polenta e formaggio. Il gestore ci ha raccontato che d'inverno, quando c'è molta neve, il rifugio (5) ___ chiuso per quasi tre mesi. Dopo pranzo abbiamo (6) ___ fino alla cima, da dove la vista era stupenda. Purtroppo, mentre scendevamo, (7) ___ a piovere e siamo arrivati alla macchina tutti bagnati. Se avessimo (8) ___ le giacche impermeabili, non avremmo avuto problemi. Tuttavia, la giornata è stata così bella che (9) ___ già di organizzare un'altra gita il mese prossimo. Chi (10) ___ ancora venire con noi?",
+   "question_text": "Spazio 5",
+   "options": [
+    {
+     "id": "a",
+     "text": "stia"
+    },
+    {
+     "id": "b",
+     "text": "rimane stato"
+    },
+    {
+     "id": "c",
+     "text": "restato"
+    },
+    {
+     "id": "d",
+     "text": "resta"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Per un fatto abituale serve il presente indicativo di restare.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una gita in montagna",
+   "passage": "Domenica scorsa io e i miei amici (1) ___ in montagna. Siamo partiti presto la mattina, (2) ___ il tempo era bellissimo e non volevamo perdere la giornata. Il sentiero (3) ___ saliva tra i boschi era abbastanza facile, anche se dopo due ore eravamo già stanchi. Verso mezzogiorno (4) ___ in un piccolo rifugio, dove abbiamo mangiato polenta e formaggio. Il gestore ci ha raccontato che d'inverno, quando c'è molta neve, il rifugio (5) ___ chiuso per quasi tre mesi. Dopo pranzo abbiamo (6) ___ fino alla cima, da dove la vista era stupenda. Purtroppo, mentre scendevamo, (7) ___ a piovere e siamo arrivati alla macchina tutti bagnati. Se avessimo (8) ___ le giacche impermeabili, non avremmo avuto problemi. Tuttavia, la giornata è stata così bella che (9) ___ già di organizzare un'altra gita il mese prossimo. Chi (10) ___ ancora venire con noi?",
+   "question_text": "Spazio 6",
+   "options": [
+    {
+     "id": "a",
+     "text": "camminato"
+    },
+    {
+     "id": "b",
+     "text": "camminando stato"
+    },
+    {
+     "id": "c",
+     "text": "camminare"
+    },
+    {
+     "id": "d",
+     "text": "cammino"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Con abbiamo serve il participio passato camminato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una gita in montagna",
+   "passage": "Domenica scorsa io e i miei amici (1) ___ in montagna. Siamo partiti presto la mattina, (2) ___ il tempo era bellissimo e non volevamo perdere la giornata. Il sentiero (3) ___ saliva tra i boschi era abbastanza facile, anche se dopo due ore eravamo già stanchi. Verso mezzogiorno (4) ___ in un piccolo rifugio, dove abbiamo mangiato polenta e formaggio. Il gestore ci ha raccontato che d'inverno, quando c'è molta neve, il rifugio (5) ___ chiuso per quasi tre mesi. Dopo pranzo abbiamo (6) ___ fino alla cima, da dove la vista era stupenda. Purtroppo, mentre scendevamo, (7) ___ a piovere e siamo arrivati alla macchina tutti bagnati. Se avessimo (8) ___ le giacche impermeabili, non avremmo avuto problemi. Tuttavia, la giornata è stata così bella che (9) ___ già di organizzare un'altra gita il mese prossimo. Chi (10) ___ ancora venire con noi?",
+   "question_text": "Spazio 7",
+   "options": [
+    {
+     "id": "a",
+     "text": "è cominciato di"
+    },
+    {
+     "id": "b",
+     "text": "ha cominciato"
+    },
+    {
+     "id": "c",
+     "text": "cominciava di"
+    },
+    {
+     "id": "d",
+     "text": "cominciare"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Per un evento puntuale e improvviso si usa il passato prossimo.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una gita in montagna",
+   "passage": "Domenica scorsa io e i miei amici (1) ___ in montagna. Siamo partiti presto la mattina, (2) ___ il tempo era bellissimo e non volevamo perdere la giornata. Il sentiero (3) ___ saliva tra i boschi era abbastanza facile, anche se dopo due ore eravamo già stanchi. Verso mezzogiorno (4) ___ in un piccolo rifugio, dove abbiamo mangiato polenta e formaggio. Il gestore ci ha raccontato che d'inverno, quando c'è molta neve, il rifugio (5) ___ chiuso per quasi tre mesi. Dopo pranzo abbiamo (6) ___ fino alla cima, da dove la vista era stupenda. Purtroppo, mentre scendevamo, (7) ___ a piovere e siamo arrivati alla macchina tutti bagnati. Se avessimo (8) ___ le giacche impermeabili, non avremmo avuto problemi. Tuttavia, la giornata è stata così bella che (9) ___ già di organizzare un'altra gita il mese prossimo. Chi (10) ___ ancora venire con noi?",
+   "question_text": "Spazio 8",
+   "options": [
+    {
+     "id": "a",
+     "text": "portando"
+    },
+    {
+     "id": "b",
+     "text": "portare"
+    },
+    {
+     "id": "c",
+     "text": "portato"
+    },
+    {
+     "id": "d",
+     "text": "porto"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Nel periodo ipotetico del passato serve avessimo più participio.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una gita in montagna",
+   "passage": "Domenica scorsa io e i miei amici (1) ___ in montagna. Siamo partiti presto la mattina, (2) ___ il tempo era bellissimo e non volevamo perdere la giornata. Il sentiero (3) ___ saliva tra i boschi era abbastanza facile, anche se dopo due ore eravamo già stanchi. Verso mezzogiorno (4) ___ in un piccolo rifugio, dove abbiamo mangiato polenta e formaggio. Il gestore ci ha raccontato che d'inverno, quando c'è molta neve, il rifugio (5) ___ chiuso per quasi tre mesi. Dopo pranzo abbiamo (6) ___ fino alla cima, da dove la vista era stupenda. Purtroppo, mentre scendevamo, (7) ___ a piovere e siamo arrivati alla macchina tutti bagnati. Se avessimo (8) ___ le giacche impermeabili, non avremmo avuto problemi. Tuttavia, la giornata è stata così bella che (9) ___ già di organizzare un'altra gita il mese prossimo. Chi (10) ___ ancora venire con noi?",
+   "question_text": "Spazio 9",
+   "options": [
+    {
+     "id": "a",
+     "text": "deciderei"
+    },
+    {
+     "id": "b",
+     "text": "decidiamo stato"
+    },
+    {
+     "id": "c",
+     "text": "decido"
+    },
+    {
+     "id": "d",
+     "text": "abbiamo deciso"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il passato prossimo di decidere con abbiamo indica azione conclusa.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una gita in montagna",
+   "passage": "Domenica scorsa io e i miei amici (1) ___ in montagna. Siamo partiti presto la mattina, (2) ___ il tempo era bellissimo e non volevamo perdere la giornata. Il sentiero (3) ___ saliva tra i boschi era abbastanza facile, anche se dopo due ore eravamo già stanchi. Verso mezzogiorno (4) ___ in un piccolo rifugio, dove abbiamo mangiato polenta e formaggio. Il gestore ci ha raccontato che d'inverno, quando c'è molta neve, il rifugio (5) ___ chiuso per quasi tre mesi. Dopo pranzo abbiamo (6) ___ fino alla cima, da dove la vista era stupenda. Purtroppo, mentre scendevamo, (7) ___ a piovere e siamo arrivati alla macchina tutti bagnati. Se avessimo (8) ___ le giacche impermeabili, non avremmo avuto problemi. Tuttavia, la giornata è stata così bella che (9) ___ già di organizzare un'altra gita il mese prossimo. Chi (10) ___ ancora venire con noi?",
+   "question_text": "Spazio 10",
+   "options": [
+    {
+     "id": "a",
+     "text": "vuole"
+    },
+    {
+     "id": "b",
+     "text": "volere"
+    },
+    {
+     "id": "c",
+     "text": "volendo"
+    },
+    {
+     "id": "d",
+     "text": "volesse stato"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Nella domanda diretta serve la terza persona singolare del presente.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Lettera al direttore",
+   "passage": "Gentile direttore,\nLe scrivo perché abito da vent'anni in un quartiere che negli ultimi tempi è molto cambiato. Una volta c'erano il fornaio, il macellaio e la piccola libreria dove i ragazzi compravano i libri di scuola. Oggi quasi tutti i negozi hanno chiuso e al loro posto ci sono locali che aprono la sera e restano aperti fino a notte fonda. Capisco che anche questi locali offrono lavoro, ma la sera è diventato impossibile dormire.\nHo parlato con i miei vicini e quasi tutti hanno lo stesso problema. Abbiamo mandato una lettera al comune, ma finora nessuno ci ha risposto. Non chiediamo di chiudere i locali: chiediamo soltanto che la musica si fermi a mezzanotte e che i clienti non facciano rumore per strada. Credo che si possa trovare un equilibrio tra la vita notturna e il diritto al riposo.\nDistinti saluti,\nGiulia Ferri",
+   "question_text": "Perché scrive Giulia Ferri?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per aprire un locale"
+    },
+    {
+     "id": "b",
+     "text": "Per lamentarsi del rumore notturno nel quartiere"
+    },
+    {
+     "id": "c",
+     "text": "Per chiedere più negozi"
+    },
+    {
+     "id": "d",
+     "text": "Per cercare lavoro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La lettera descrive il problema di chi non riesce a dormire.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Lettera al direttore",
+   "passage": "Gentile direttore,\nLe scrivo perché abito da vent'anni in un quartiere che negli ultimi tempi è molto cambiato. Una volta c'erano il fornaio, il macellaio e la piccola libreria dove i ragazzi compravano i libri di scuola. Oggi quasi tutti i negozi hanno chiuso e al loro posto ci sono locali che aprono la sera e restano aperti fino a notte fonda. Capisco che anche questi locali offrono lavoro, ma la sera è diventato impossibile dormire.\nHo parlato con i miei vicini e quasi tutti hanno lo stesso problema. Abbiamo mandato una lettera al comune, ma finora nessuno ci ha risposto. Non chiediamo di chiudere i locali: chiediamo soltanto che la musica si fermi a mezzanotte e che i clienti non facciano rumore per strada. Credo che si possa trovare un equilibrio tra la vita notturna e il diritto al riposo.\nDistinti saluti,\nGiulia Ferri",
+   "question_text": "Che cosa c'era nel quartiere vent'anni fa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Grandi supermercati"
+    },
+    {
+     "id": "b",
+     "text": "Soltanto locali notturni"
+    },
+    {
+     "id": "c",
+     "text": "Piccoli negozi come fornaio, macellaio e libreria"
+    },
+    {
+     "id": "d",
+     "text": "Uffici del comune"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La prima parte della lettera descrive il passato.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Lettera al direttore",
+   "passage": "Gentile direttore,\nLe scrivo perché abito da vent'anni in un quartiere che negli ultimi tempi è molto cambiato. Una volta c'erano il fornaio, il macellaio e la piccola libreria dove i ragazzi compravano i libri di scuola. Oggi quasi tutti i negozi hanno chiuso e al loro posto ci sono locali che aprono la sera e restano aperti fino a notte fonda. Capisco che anche questi locali offrono lavoro, ma la sera è diventato impossibile dormire.\nHo parlato con i miei vicini e quasi tutti hanno lo stesso problema. Abbiamo mandato una lettera al comune, ma finora nessuno ci ha risposto. Non chiediamo di chiudere i locali: chiediamo soltanto che la musica si fermi a mezzanotte e che i clienti non facciano rumore per strada. Credo che si possa trovare un equilibrio tra la vita notturna e il diritto al riposo.\nDistinti saluti,\nGiulia Ferri",
+   "question_text": "Che cosa ha fatto il gruppo di vicini?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ha chiamato la polizia ogni sera"
+    },
+    {
+     "id": "b",
+     "text": "Ha chiuso i locali"
+    },
+    {
+     "id": "c",
+     "text": "Ha cambiato quartiere"
+    },
+    {
+     "id": "d",
+     "text": "Ha scritto una lettera al comune"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La risposta del comune non è ancora arrivata.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Lettera al direttore",
+   "passage": "Gentile direttore,\nLe scrivo perché abito da vent'anni in un quartiere che negli ultimi tempi è molto cambiato. Una volta c'erano il fornaio, il macellaio e la piccola libreria dove i ragazzi compravano i libri di scuola. Oggi quasi tutti i negozi hanno chiuso e al loro posto ci sono locali che aprono la sera e restano aperti fino a notte fonda. Capisco che anche questi locali offrono lavoro, ma la sera è diventato impossibile dormire.\nHo parlato con i miei vicini e quasi tutti hanno lo stesso problema. Abbiamo mandato una lettera al comune, ma finora nessuno ci ha risposto. Non chiediamo di chiudere i locali: chiediamo soltanto che la musica si fermi a mezzanotte e che i clienti non facciano rumore per strada. Credo che si possa trovare un equilibrio tra la vita notturna e il diritto al riposo.\nDistinti saluti,\nGiulia Ferri",
+   "question_text": "Che cosa chiede Giulia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Di fermare la musica a mezzanotte"
+    },
+    {
+     "id": "b",
+     "text": "Di chiudere tutti i locali"
+    },
+    {
+     "id": "c",
+     "text": "Di aprire più negozi"
+    },
+    {
+     "id": "d",
+     "text": "Di ridurre le tasse"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Chiede di fermare la musica e il rumore in strada.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Lettera al direttore",
+   "passage": "Gentile direttore,\nLe scrivo perché abito da vent'anni in un quartiere che negli ultimi tempi è molto cambiato. Una volta c'erano il fornaio, il macellaio e la piccola libreria dove i ragazzi compravano i libri di scuola. Oggi quasi tutti i negozi hanno chiuso e al loro posto ci sono locali che aprono la sera e restano aperti fino a notte fonda. Capisco che anche questi locali offrono lavoro, ma la sera è diventato impossibile dormire.\nHo parlato con i miei vicini e quasi tutti hanno lo stesso problema. Abbiamo mandato una lettera al comune, ma finora nessuno ci ha risposto. Non chiediamo di chiudere i locali: chiediamo soltanto che la musica si fermi a mezzanotte e che i clienti non facciano rumore per strada. Credo che si possa trovare un equilibrio tra la vita notturna e il diritto al riposo.\nDistinti saluti,\nGiulia Ferri",
+   "question_text": "Qual è la sua posizione sui locali?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Li considera inutili"
+    },
+    {
+     "id": "b",
+     "text": "Non vuole chiuderli ma cerca un equilibrio"
+    },
+    {
+     "id": "c",
+     "text": "Li considera ottimi"
+    },
+    {
+     "id": "d",
+     "text": "Vuole lavorarci"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La frase finale parla di equilibrio tra vita notturna e riposo.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Anna dell'agenzia di viaggi. Il suo biglietto per Napoli è pronto. Può passare a ritirarlo entro venerdì. »\nMessaggio 2 : « Ciao Paolo, la cena di stasera è spostata alle otto e mezza. Il ristorante è lo stesso, quello vicino al teatro. »\nMessaggio 3 : « Attenzione, il treno regionale per Bologna viene soppresso. I viaggiatori possono prendere il treno delle diciotto e dieci. »\nMessaggio 4 : « Signora Rossi, la sua auto è pronta. Il meccanico ha cambiato le gomme e l'olio. Il totale è di centoventi euro. »\nMessaggio 5 : « Ciao, sono Sara. Domani non vengo in ufficio perché ho la febbre. Ti mando i documenti via mail. »",
+   "question_text": "Messaggio 1: Entro quando bisogna ritirare il biglietto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entro venerdì"
+    },
+    {
+     "id": "b",
+     "text": "Entro lunedì"
+    },
+    {
+     "id": "c",
+     "text": "Entro domani sera"
+    },
+    {
+     "id": "d",
+     "text": "Entro la fine del mese"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Anna chiede di passare in agenzia entro un giorno preciso.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Anna dell'agenzia di viaggi. Il suo biglietto per Napoli è pronto. Può passare a ritirarlo entro venerdì. »\nMessaggio 2 : « Ciao Paolo, la cena di stasera è spostata alle otto e mezza. Il ristorante è lo stesso, quello vicino al teatro. »\nMessaggio 3 : « Attenzione, il treno regionale per Bologna viene soppresso. I viaggiatori possono prendere il treno delle diciotto e dieci. »\nMessaggio 4 : « Signora Rossi, la sua auto è pronta. Il meccanico ha cambiato le gomme e l'olio. Il totale è di centoventi euro. »\nMessaggio 5 : « Ciao, sono Sara. Domani non vengo in ufficio perché ho la febbre. Ti mando i documenti via mail. »",
+   "question_text": "Messaggio 2: Che cosa cambia nel programma di Paolo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il ristorante"
+    },
+    {
+     "id": "b",
+     "text": "L'orario della cena"
+    },
+    {
+     "id": "c",
+     "text": "Il giorno della cena"
+    },
+    {
+     "id": "d",
+     "text": "Il numero degli invitati"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La cena è spostata alle otto e mezza.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Anna dell'agenzia di viaggi. Il suo biglietto per Napoli è pronto. Può passare a ritirarlo entro venerdì. »\nMessaggio 2 : « Ciao Paolo, la cena di stasera è spostata alle otto e mezza. Il ristorante è lo stesso, quello vicino al teatro. »\nMessaggio 3 : « Attenzione, il treno regionale per Bologna viene soppresso. I viaggiatori possono prendere il treno delle diciotto e dieci. »\nMessaggio 4 : « Signora Rossi, la sua auto è pronta. Il meccanico ha cambiato le gomme e l'olio. Il totale è di centoventi euro. »\nMessaggio 5 : « Ciao, sono Sara. Domani non vengo in ufficio perché ho la febbre. Ti mando i documenti via mail. »",
+   "question_text": "Messaggio 3: Che cosa devono fare i viaggiatori per Bologna?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Prendere un autobus"
+    },
+    {
+     "id": "b",
+     "text": "Aspettare il regionale"
+    },
+    {
+     "id": "c",
+     "text": "Prendere il treno delle diciotto e dieci"
+    },
+    {
+     "id": "d",
+     "text": "Chiedere il rimborso"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il treno regionale è soppresso e c'è un'alternativa.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Anna dell'agenzia di viaggi. Il suo biglietto per Napoli è pronto. Può passare a ritirarlo entro venerdì. »\nMessaggio 2 : « Ciao Paolo, la cena di stasera è spostata alle otto e mezza. Il ristorante è lo stesso, quello vicino al teatro. »\nMessaggio 3 : « Attenzione, il treno regionale per Bologna viene soppresso. I viaggiatori possono prendere il treno delle diciotto e dieci. »\nMessaggio 4 : « Signora Rossi, la sua auto è pronta. Il meccanico ha cambiato le gomme e l'olio. Il totale è di centoventi euro. »\nMessaggio 5 : « Ciao, sono Sara. Domani non vengo in ufficio perché ho la febbre. Ti mando i documenti via mail. »",
+   "question_text": "Messaggio 4: Quanto deve pagare la signora Rossi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ottanta euro"
+    },
+    {
+     "id": "b",
+     "text": "Duecento euro"
+    },
+    {
+     "id": "c",
+     "text": "Dodici euro"
+    },
+    {
+     "id": "d",
+     "text": "Centoventi euro"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il meccanico indica il totale dopo il cambio di gomme e olio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Anna dell'agenzia di viaggi. Il suo biglietto per Napoli è pronto. Può passare a ritirarlo entro venerdì. »\nMessaggio 2 : « Ciao Paolo, la cena di stasera è spostata alle otto e mezza. Il ristorante è lo stesso, quello vicino al teatro. »\nMessaggio 3 : « Attenzione, il treno regionale per Bologna viene soppresso. I viaggiatori possono prendere il treno delle diciotto e dieci. »\nMessaggio 4 : « Signora Rossi, la sua auto è pronta. Il meccanico ha cambiato le gomme e l'olio. Il totale è di centoventi euro. »\nMessaggio 5 : « Ciao, sono Sara. Domani non vengo in ufficio perché ho la febbre. Ti mando i documenti via mail. »",
+   "question_text": "Messaggio 5: Perché Sara non va in ufficio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Perché ha la febbre"
+    },
+    {
+     "id": "b",
+     "text": "Perché è in ferie"
+    },
+    {
+     "id": "c",
+     "text": "Perché ha un esame"
+    },
+    {
+     "id": "d",
+     "text": "Perché c'è sciopero"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Sara manderà i documenti via mail.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Luca: Allora Marta, hai deciso dove andare in vacanza? Marta: Sì, finalmente! Vado in Sicilia con mia sorella, dal dieci al ventiquattro agosto. Luca: Che bello! Fate un tour o state in un posto solo? Marta: Staremo una settimana a Siracusa e poi andremo a Palermo. Abbiamo già prenotato un piccolo albergo vicino al mare. Luca: E come viaggiate? Marta: In aereo fino a Catania, poi affittiamo una macchina. Luca: Bravissime. Io invece resto a casa, devo lavorare tutto agosto. Marta: Che peccato! Magari ti mando qualche foto.\nDialogo 2 — Cliente: Buongiorno, vorrei cambiare questo telefono. Si è rotto lo schermo dopo una settimana. Commesso: Mi dispiace. Ha lo scontrino? Cliente: Sì, eccolo. Commesso: Allora vediamo. La garanzia copre i difetti di fabbricazione, ma non le cadute. Cliente: Ma io non l'ho fatto cadere! Lo schermo ha cominciato a rigarsi da solo. Commesso: In questo caso posso sostituirlo. Deve compilare questo modulo e aspettare tre giorni. Cliente: Va bene, grazie. Posso avere un telefono di cortesia nel frattempo? Commesso: Purtroppo no, ma posso farle uno sconto sugli accessori.",
+   "question_text": "Dialogo 1: Dove va Marta in vacanza?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In Sardegna"
+    },
+    {
+     "id": "b",
+     "text": "In Sicilia"
+    },
+    {
+     "id": "c",
+     "text": "In Toscana"
+    },
+    {
+     "id": "d",
+     "text": "In Calabria"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Marta lo dice rispondendo alla prima domanda di Luca.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Luca: Allora Marta, hai deciso dove andare in vacanza? Marta: Sì, finalmente! Vado in Sicilia con mia sorella, dal dieci al ventiquattro agosto. Luca: Che bello! Fate un tour o state in un posto solo? Marta: Staremo una settimana a Siracusa e poi andremo a Palermo. Abbiamo già prenotato un piccolo albergo vicino al mare. Luca: E come viaggiate? Marta: In aereo fino a Catania, poi affittiamo una macchina. Luca: Bravissime. Io invece resto a casa, devo lavorare tutto agosto. Marta: Che peccato! Magari ti mando qualche foto.\nDialogo 2 — Cliente: Buongiorno, vorrei cambiare questo telefono. Si è rotto lo schermo dopo una settimana. Commesso: Mi dispiace. Ha lo scontrino? Cliente: Sì, eccolo. Commesso: Allora vediamo. La garanzia copre i difetti di fabbricazione, ma non le cadute. Cliente: Ma io non l'ho fatto cadere! Lo schermo ha cominciato a rigarsi da solo. Commesso: In questo caso posso sostituirlo. Deve compilare questo modulo e aspettare tre giorni. Cliente: Va bene, grazie. Posso avere un telefono di cortesia nel frattempo? Commesso: Purtroppo no, ma posso farle uno sconto sugli accessori.",
+   "question_text": "Dialogo 1: Con chi va in vacanza?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con un'amica"
+    },
+    {
+     "id": "b",
+     "text": "Con Luca"
+    },
+    {
+     "id": "c",
+     "text": "Con sua sorella"
+    },
+    {
+     "id": "d",
+     "text": "Da sola"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Marta lo dice subito dopo il luogo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Luca: Allora Marta, hai deciso dove andare in vacanza? Marta: Sì, finalmente! Vado in Sicilia con mia sorella, dal dieci al ventiquattro agosto. Luca: Che bello! Fate un tour o state in un posto solo? Marta: Staremo una settimana a Siracusa e poi andremo a Palermo. Abbiamo già prenotato un piccolo albergo vicino al mare. Luca: E come viaggiate? Marta: In aereo fino a Catania, poi affittiamo una macchina. Luca: Bravissime. Io invece resto a casa, devo lavorare tutto agosto. Marta: Che peccato! Magari ti mando qualche foto.\nDialogo 2 — Cliente: Buongiorno, vorrei cambiare questo telefono. Si è rotto lo schermo dopo una settimana. Commesso: Mi dispiace. Ha lo scontrino? Cliente: Sì, eccolo. Commesso: Allora vediamo. La garanzia copre i difetti di fabbricazione, ma non le cadute. Cliente: Ma io non l'ho fatto cadere! Lo schermo ha cominciato a rigarsi da solo. Commesso: In questo caso posso sostituirlo. Deve compilare questo modulo e aspettare tre giorni. Cliente: Va bene, grazie. Posso avere un telefono di cortesia nel frattempo? Commesso: Purtroppo no, ma posso farle uno sconto sugli accessori.",
+   "question_text": "Dialogo 1: Quanto resteranno a Siracusa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un giorno"
+    },
+    {
+     "id": "b",
+     "text": "Due settimane"
+    },
+    {
+     "id": "c",
+     "text": "Tre giorni"
+    },
+    {
+     "id": "d",
+     "text": "Una settimana"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dopo la settimana a Siracusa andranno a Palermo, ma il soggiorno a Siracusa dura sette giorni.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Luca: Allora Marta, hai deciso dove andare in vacanza? Marta: Sì, finalmente! Vado in Sicilia con mia sorella, dal dieci al ventiquattro agosto. Luca: Che bello! Fate un tour o state in un posto solo? Marta: Staremo una settimana a Siracusa e poi andremo a Palermo. Abbiamo già prenotato un piccolo albergo vicino al mare. Luca: E come viaggiate? Marta: In aereo fino a Catania, poi affittiamo una macchina. Luca: Bravissime. Io invece resto a casa, devo lavorare tutto agosto. Marta: Che peccato! Magari ti mando qualche foto.\nDialogo 2 — Cliente: Buongiorno, vorrei cambiare questo telefono. Si è rotto lo schermo dopo una settimana. Commesso: Mi dispiace. Ha lo scontrino? Cliente: Sì, eccolo. Commesso: Allora vediamo. La garanzia copre i difetti di fabbricazione, ma non le cadute. Cliente: Ma io non l'ho fatto cadere! Lo schermo ha cominciato a rigarsi da solo. Commesso: In questo caso posso sostituirlo. Deve compilare questo modulo e aspettare tre giorni. Cliente: Va bene, grazie. Posso avere un telefono di cortesia nel frattempo? Commesso: Purtroppo no, ma posso farle uno sconto sugli accessori.",
+   "question_text": "Dialogo 1: Come arriveranno in Sicilia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In aereo"
+    },
+    {
+     "id": "b",
+     "text": "In nave"
+    },
+    {
+     "id": "c",
+     "text": "In treno"
+    },
+    {
+     "id": "d",
+     "text": "In macchina"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Poi affitteranno una macchina a Catania.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Luca: Allora Marta, hai deciso dove andare in vacanza? Marta: Sì, finalmente! Vado in Sicilia con mia sorella, dal dieci al ventiquattro agosto. Luca: Che bello! Fate un tour o state in un posto solo? Marta: Staremo una settimana a Siracusa e poi andremo a Palermo. Abbiamo già prenotato un piccolo albergo vicino al mare. Luca: E come viaggiate? Marta: In aereo fino a Catania, poi affittiamo una macchina. Luca: Bravissime. Io invece resto a casa, devo lavorare tutto agosto. Marta: Che peccato! Magari ti mando qualche foto.\nDialogo 2 — Cliente: Buongiorno, vorrei cambiare questo telefono. Si è rotto lo schermo dopo una settimana. Commesso: Mi dispiace. Ha lo scontrino? Cliente: Sì, eccolo. Commesso: Allora vediamo. La garanzia copre i difetti di fabbricazione, ma non le cadute. Cliente: Ma io non l'ho fatto cadere! Lo schermo ha cominciato a rigarsi da solo. Commesso: In questo caso posso sostituirlo. Deve compilare questo modulo e aspettare tre giorni. Cliente: Va bene, grazie. Posso avere un telefono di cortesia nel frattempo? Commesso: Purtroppo no, ma posso farle uno sconto sugli accessori.",
+   "question_text": "Dialogo 1: Perché Luca non va in vacanza?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Non ha soldi"
+    },
+    {
+     "id": "b",
+     "text": "Deve lavorare tutto agosto"
+    },
+    {
+     "id": "c",
+     "text": "È malato"
+    },
+    {
+     "id": "d",
+     "text": "Non vuole partire"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Luca lo dice alla fine del dialogo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Luca: Allora Marta, hai deciso dove andare in vacanza? Marta: Sì, finalmente! Vado in Sicilia con mia sorella, dal dieci al ventiquattro agosto. Luca: Che bello! Fate un tour o state in un posto solo? Marta: Staremo una settimana a Siracusa e poi andremo a Palermo. Abbiamo già prenotato un piccolo albergo vicino al mare. Luca: E come viaggiate? Marta: In aereo fino a Catania, poi affittiamo una macchina. Luca: Bravissime. Io invece resto a casa, devo lavorare tutto agosto. Marta: Che peccato! Magari ti mando qualche foto.\nDialogo 2 — Cliente: Buongiorno, vorrei cambiare questo telefono. Si è rotto lo schermo dopo una settimana. Commesso: Mi dispiace. Ha lo scontrino? Cliente: Sì, eccolo. Commesso: Allora vediamo. La garanzia copre i difetti di fabbricazione, ma non le cadute. Cliente: Ma io non l'ho fatto cadere! Lo schermo ha cominciato a rigarsi da solo. Commesso: In questo caso posso sostituirlo. Deve compilare questo modulo e aspettare tre giorni. Cliente: Va bene, grazie. Posso avere un telefono di cortesia nel frattempo? Commesso: Purtroppo no, ma posso farle uno sconto sugli accessori.",
+   "question_text": "Dialogo 2: Qual è il problema del cliente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ha perso il telefono"
+    },
+    {
+     "id": "b",
+     "text": "Il telefono non si accende"
+    },
+    {
+     "id": "c",
+     "text": "Lo schermo del telefono si è rovinato"
+    },
+    {
+     "id": "d",
+     "text": "La batteria è scarica"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il cliente dice che lo schermo si è rigato.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Luca: Allora Marta, hai deciso dove andare in vacanza? Marta: Sì, finalmente! Vado in Sicilia con mia sorella, dal dieci al ventiquattro agosto. Luca: Che bello! Fate un tour o state in un posto solo? Marta: Staremo una settimana a Siracusa e poi andremo a Palermo. Abbiamo già prenotato un piccolo albergo vicino al mare. Luca: E come viaggiate? Marta: In aereo fino a Catania, poi affittiamo una macchina. Luca: Bravissime. Io invece resto a casa, devo lavorare tutto agosto. Marta: Che peccato! Magari ti mando qualche foto.\nDialogo 2 — Cliente: Buongiorno, vorrei cambiare questo telefono. Si è rotto lo schermo dopo una settimana. Commesso: Mi dispiace. Ha lo scontrino? Cliente: Sì, eccolo. Commesso: Allora vediamo. La garanzia copre i difetti di fabbricazione, ma non le cadute. Cliente: Ma io non l'ho fatto cadere! Lo schermo ha cominciato a rigarsi da solo. Commesso: In questo caso posso sostituirlo. Deve compilare questo modulo e aspettare tre giorni. Cliente: Va bene, grazie. Posso avere un telefono di cortesia nel frattempo? Commesso: Purtroppo no, ma posso farle uno sconto sugli accessori.",
+   "question_text": "Dialogo 2: Che cosa copre la garanzia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I graffi per distrazione"
+    },
+    {
+     "id": "b",
+     "text": "Le cadute"
+    },
+    {
+     "id": "c",
+     "text": "Il furto"
+    },
+    {
+     "id": "d",
+     "text": "I difetti di fabbricazione"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il commesso spiega i limiti della garanzia.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Luca: Allora Marta, hai deciso dove andare in vacanza? Marta: Sì, finalmente! Vado in Sicilia con mia sorella, dal dieci al ventiquattro agosto. Luca: Che bello! Fate un tour o state in un posto solo? Marta: Staremo una settimana a Siracusa e poi andremo a Palermo. Abbiamo già prenotato un piccolo albergo vicino al mare. Luca: E come viaggiate? Marta: In aereo fino a Catania, poi affittiamo una macchina. Luca: Bravissime. Io invece resto a casa, devo lavorare tutto agosto. Marta: Che peccato! Magari ti mando qualche foto.\nDialogo 2 — Cliente: Buongiorno, vorrei cambiare questo telefono. Si è rotto lo schermo dopo una settimana. Commesso: Mi dispiace. Ha lo scontrino? Cliente: Sì, eccolo. Commesso: Allora vediamo. La garanzia copre i difetti di fabbricazione, ma non le cadute. Cliente: Ma io non l'ho fatto cadere! Lo schermo ha cominciato a rigarsi da solo. Commesso: In questo caso posso sostituirlo. Deve compilare questo modulo e aspettare tre giorni. Cliente: Va bene, grazie. Posso avere un telefono di cortesia nel frattempo? Commesso: Purtroppo no, ma posso farle uno sconto sugli accessori.",
+   "question_text": "Dialogo 2: Che cosa deve fare il cliente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Compilare un modulo e aspettare tre giorni"
+    },
+    {
+     "id": "b",
+     "text": "Pagare subito"
+    },
+    {
+     "id": "c",
+     "text": "Tornare domani"
+    },
+    {
+     "id": "d",
+     "text": "Chiamare il produttore"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il telefono verrà sostituito.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Luca: Allora Marta, hai deciso dove andare in vacanza? Marta: Sì, finalmente! Vado in Sicilia con mia sorella, dal dieci al ventiquattro agosto. Luca: Che bello! Fate un tour o state in un posto solo? Marta: Staremo una settimana a Siracusa e poi andremo a Palermo. Abbiamo già prenotato un piccolo albergo vicino al mare. Luca: E come viaggiate? Marta: In aereo fino a Catania, poi affittiamo una macchina. Luca: Bravissime. Io invece resto a casa, devo lavorare tutto agosto. Marta: Che peccato! Magari ti mando qualche foto.\nDialogo 2 — Cliente: Buongiorno, vorrei cambiare questo telefono. Si è rotto lo schermo dopo una settimana. Commesso: Mi dispiace. Ha lo scontrino? Cliente: Sì, eccolo. Commesso: Allora vediamo. La garanzia copre i difetti di fabbricazione, ma non le cadute. Cliente: Ma io non l'ho fatto cadere! Lo schermo ha cominciato a rigarsi da solo. Commesso: In questo caso posso sostituirlo. Deve compilare questo modulo e aspettare tre giorni. Cliente: Va bene, grazie. Posso avere un telefono di cortesia nel frattempo? Commesso: Purtroppo no, ma posso farle uno sconto sugli accessori.",
+   "question_text": "Dialogo 2: Che cosa chiede il cliente alla fine?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un rimborso"
+    },
+    {
+     "id": "b",
+     "text": "Un telefono di cortesia"
+    },
+    {
+     "id": "c",
+     "text": "Un altro negozio"
+    },
+    {
+     "id": "d",
+     "text": "Un nuovo scontrino"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Chiede uno strumento da usare mentre aspetta.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Luca: Allora Marta, hai deciso dove andare in vacanza? Marta: Sì, finalmente! Vado in Sicilia con mia sorella, dal dieci al ventiquattro agosto. Luca: Che bello! Fate un tour o state in un posto solo? Marta: Staremo una settimana a Siracusa e poi andremo a Palermo. Abbiamo già prenotato un piccolo albergo vicino al mare. Luca: E come viaggiate? Marta: In aereo fino a Catania, poi affittiamo una macchina. Luca: Bravissime. Io invece resto a casa, devo lavorare tutto agosto. Marta: Che peccato! Magari ti mando qualche foto.\nDialogo 2 — Cliente: Buongiorno, vorrei cambiare questo telefono. Si è rotto lo schermo dopo una settimana. Commesso: Mi dispiace. Ha lo scontrino? Cliente: Sì, eccolo. Commesso: Allora vediamo. La garanzia copre i difetti di fabbricazione, ma non le cadute. Cliente: Ma io non l'ho fatto cadere! Lo schermo ha cominciato a rigarsi da solo. Commesso: In questo caso posso sostituirlo. Deve compilare questo modulo e aspettare tre giorni. Cliente: Va bene, grazie. Posso avere un telefono di cortesia nel frattempo? Commesso: Purtroppo no, ma posso farle uno sconto sugli accessori.",
+   "question_text": "Dialogo 2: Che cosa offre il commesso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un buono regalo"
+    },
+    {
+     "id": "b",
+     "text": "Un telefono nuovo gratis"
+    },
+    {
+     "id": "c",
+     "text": "Uno sconto sugli accessori"
+    },
+    {
+     "id": "d",
+     "text": "Una riparazione immediata"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Non può dare un telefono di cortesia.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un'intervista a una guida turistica",
+   "passage": "Presentatore: Oggi parliamo con Elena, guida turistica a Firenze da quindici anni. Elena, come è cambiato il suo lavoro? Elena: Molto. Quando ho cominciato, i turisti venivano soprattutto d'estate e visitavano i musei più famosi. Oggi arrivano durante tutto l'anno e cercano esperienze diverse: corsi di cucina, visite nelle botteghe degli artigiani, passeggiate nelle colline intorno alla città. Presentatore: Qual è il problema principale? Elena: Il turismo di massa. Nelle strade del centro ci sono troppe persone, soprattutto in primavera, e molti residenti hanno lasciato le loro case perché gli affitti sono troppo alti. Presentatore: Che cosa si può fare? Elena: Consiglio ai turisti di visitare Firenze fuori stagione e di scoprire anche i quartieri meno conosciuti. Poi è importante rispettare la città: non sedersi sui monumenti, non lasciare rifiuti. Presentatore: Qual è la cosa che le piace di più del suo lavoro? Elena: Vedere negli occhi dei visitatori la sorpresa quando entrano per la prima volta in un luogo che io conosco bene.",
+   "question_text": "Da quanti anni Elena fa la guida?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Da un anno"
+    },
+    {
+     "id": "b",
+     "text": "Da cinque anni"
+    },
+    {
+     "id": "c",
+     "text": "Da venti anni"
+    },
+    {
+     "id": "d",
+     "text": "Da quindici anni"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il presentatore lo dice nell'introduzione.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un'intervista a una guida turistica",
+   "passage": "Presentatore: Oggi parliamo con Elena, guida turistica a Firenze da quindici anni. Elena, come è cambiato il suo lavoro? Elena: Molto. Quando ho cominciato, i turisti venivano soprattutto d'estate e visitavano i musei più famosi. Oggi arrivano durante tutto l'anno e cercano esperienze diverse: corsi di cucina, visite nelle botteghe degli artigiani, passeggiate nelle colline intorno alla città. Presentatore: Qual è il problema principale? Elena: Il turismo di massa. Nelle strade del centro ci sono troppe persone, soprattutto in primavera, e molti residenti hanno lasciato le loro case perché gli affitti sono troppo alti. Presentatore: Che cosa si può fare? Elena: Consiglio ai turisti di visitare Firenze fuori stagione e di scoprire anche i quartieri meno conosciuti. Poi è importante rispettare la città: non sedersi sui monumenti, non lasciare rifiuti. Presentatore: Qual è la cosa che le piace di più del suo lavoro? Elena: Vedere negli occhi dei visitatori la sorpresa quando entrano per la prima volta in un luogo che io conosco bene.",
+   "question_text": "Come è cambiato il lavoro di Elena?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I turisti arrivano tutto l'anno e cercano esperienze diverse"
+    },
+    {
+     "id": "b",
+     "text": "I turisti sono meno numerosi"
+    },
+    {
+     "id": "c",
+     "text": "Non ci sono più musei"
+    },
+    {
+     "id": "d",
+     "text": "Si visita solo d'inverno"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elena cita corsi di cucina e botteghe artigiane.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un'intervista a una guida turistica",
+   "passage": "Presentatore: Oggi parliamo con Elena, guida turistica a Firenze da quindici anni. Elena, come è cambiato il suo lavoro? Elena: Molto. Quando ho cominciato, i turisti venivano soprattutto d'estate e visitavano i musei più famosi. Oggi arrivano durante tutto l'anno e cercano esperienze diverse: corsi di cucina, visite nelle botteghe degli artigiani, passeggiate nelle colline intorno alla città. Presentatore: Qual è il problema principale? Elena: Il turismo di massa. Nelle strade del centro ci sono troppe persone, soprattutto in primavera, e molti residenti hanno lasciato le loro case perché gli affitti sono troppo alti. Presentatore: Che cosa si può fare? Elena: Consiglio ai turisti di visitare Firenze fuori stagione e di scoprire anche i quartieri meno conosciuti. Poi è importante rispettare la città: non sedersi sui monumenti, non lasciare rifiuti. Presentatore: Qual è la cosa che le piace di più del suo lavoro? Elena: Vedere negli occhi dei visitatori la sorpresa quando entrano per la prima volta in un luogo che io conosco bene.",
+   "question_text": "Quale problema principale indica Elena?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La mancanza di musei"
+    },
+    {
+     "id": "b",
+     "text": "Il turismo di massa"
+    },
+    {
+     "id": "c",
+     "text": "Il clima"
+    },
+    {
+     "id": "d",
+     "text": "I trasporti"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Parla di troppe persone nel centro storico.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un'intervista a una guida turistica",
+   "passage": "Presentatore: Oggi parliamo con Elena, guida turistica a Firenze da quindici anni. Elena, come è cambiato il suo lavoro? Elena: Molto. Quando ho cominciato, i turisti venivano soprattutto d'estate e visitavano i musei più famosi. Oggi arrivano durante tutto l'anno e cercano esperienze diverse: corsi di cucina, visite nelle botteghe degli artigiani, passeggiate nelle colline intorno alla città. Presentatore: Qual è il problema principale? Elena: Il turismo di massa. Nelle strade del centro ci sono troppe persone, soprattutto in primavera, e molti residenti hanno lasciato le loro case perché gli affitti sono troppo alti. Presentatore: Che cosa si può fare? Elena: Consiglio ai turisti di visitare Firenze fuori stagione e di scoprire anche i quartieri meno conosciuti. Poi è importante rispettare la città: non sedersi sui monumenti, non lasciare rifiuti. Presentatore: Qual è la cosa che le piace di più del suo lavoro? Elena: Vedere negli occhi dei visitatori la sorpresa quando entrano per la prima volta in un luogo che io conosco bene.",
+   "question_text": "Che consiglio dà ai turisti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Evitare i musei"
+    },
+    {
+     "id": "b",
+     "text": "Venire solo d'estate"
+    },
+    {
+     "id": "c",
+     "text": "Visitare Firenze fuori stagione e scoprire quartieri meno noti"
+    },
+    {
+     "id": "d",
+     "text": "Comprare più souvenir"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Aggiunge anche di rispettare la città.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un'intervista a una guida turistica",
+   "passage": "Presentatore: Oggi parliamo con Elena, guida turistica a Firenze da quindici anni. Elena, come è cambiato il suo lavoro? Elena: Molto. Quando ho cominciato, i turisti venivano soprattutto d'estate e visitavano i musei più famosi. Oggi arrivano durante tutto l'anno e cercano esperienze diverse: corsi di cucina, visite nelle botteghe degli artigiani, passeggiate nelle colline intorno alla città. Presentatore: Qual è il problema principale? Elena: Il turismo di massa. Nelle strade del centro ci sono troppe persone, soprattutto in primavera, e molti residenti hanno lasciato le loro case perché gli affitti sono troppo alti. Presentatore: Che cosa si può fare? Elena: Consiglio ai turisti di visitare Firenze fuori stagione e di scoprire anche i quartieri meno conosciuti. Poi è importante rispettare la città: non sedersi sui monumenti, non lasciare rifiuti. Presentatore: Qual è la cosa che le piace di più del suo lavoro? Elena: Vedere negli occhi dei visitatori la sorpresa quando entrano per la prima volta in un luogo che io conosco bene.",
+   "question_text": "Che cosa piace di più a Elena del suo lavoro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le vacanze"
+    },
+    {
+     "id": "b",
+     "text": "Il guadagno"
+    },
+    {
+     "id": "c",
+     "text": "Gli orari"
+    },
+    {
+     "id": "d",
+     "text": "La sorpresa dei visitatori nel vedere un luogo nuovo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La risposta finale riguarda il momento dell'ingresso in un luogo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "writing",
+   "group": "w51",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 1. Un tuo amico italiano ti ha invitato a una festa di compleanno sabato sera. Scrivigli un'e-mail: ringrazia per l'invito, di' se puoi venire e se vuoi portare qualcosa. (almeno 60 parole)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Rispettare la consegna (ringraziare, rispondere all'invito, offrire di portare qualcosa)",
+     "Usare un registro adatto a un amico",
+     "Scrivere frasi semplici e corrette",
+     "Usare saluti e chiusura adatti a un'e-mail"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Ciao Davide,\n\ngrazie mille per l'invito alla tua festa di sabato! Sono molto contento che ti sia ricordato di me. Purtroppo il pomeriggio devo lavorare fino alle sei, ma posso arrivare a casa tua verso le nove, se per te va bene.\n\nVuoi che porti qualcosa? Posso preparare un dolce oppure comprare le bibite. Dimmi tu che cosa preferisci. Non vedo l'ora di vederti e di conoscere anche gli altri tuoi amici.\n\nA sabato!\nUn abbraccio,\nKarim",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 52,
+   "category": "writing",
+   "group": "w52",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 2. Racconta in un testo di circa 100 parole una giornata importante della tua vita (per esempio il primo giorno di scuola, un viaggio o un incontro). Spiega che cosa è successo e perché è stata importante per te. (almeno 100 parole)",
+   "options": {
+    "min_words": 100,
+    "minutes": 30,
+    "rubric": [
+     "Raccontare gli eventi in modo chiaro usando i tempi del passato",
+     "Spiegare perché la giornata è stata importante",
+     "Usare connettivi (prima, poi, dopo, infine, perché)",
+     "Organizzare il testo in modo ordinato e coerente"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Una giornata che non dimenticherò\n\nIl giorno più importante della mia vita è stato quando sono arrivato in Italia per studiare. Era settembre e faceva ancora caldo. Prima sono atterrato a Roma, poi ho preso il treno per Perugia, dove avrei vissuto per i due anni successivi. Durante il viaggio ero molto emozionato e un po' preoccupato, perché non conoscevo nessuno e il mio italiano era ancora poco.\n\nAppena sono arrivato, una ragazza dell'università mi ha accolto e mi ha accompagnato al mio appartamento. Nel pomeriggio ho fatto una passeggiata nel centro storico e ho mangiato la mia prima pizza italiana.\n\nQuesta giornata è stata importante perché ha cambiato la mia vita: ho cominciato a parlare una nuova lingua e a conoscere persone di culture diverse. Oggi, a distanza di anni, ripenso a quel giorno con molta gratitudine.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

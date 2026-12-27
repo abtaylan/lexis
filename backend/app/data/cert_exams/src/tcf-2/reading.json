@@ -1,0 +1,394 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Panneau sur une porte : « Pharmacie fermée pour congés du 1er au 15 août. Pharmacie de garde : 12 rue des Lilas. »\nDocument 2 — Message : « Maman, j'ai oublié mes clés. Je suis chez mamie jusqu'à 18 h. Appelle-moi si tu rentres avant. Julie »\nDocument 3 — Affiche : « Grande vente de livres d'occasion à la médiathèque, samedi de 10 h à 17 h. Tous les livres à 2 euros. »\nDocument 4 — Courriel : « Bonjour, votre rendez-vous chez le dentiste est confirmé le mardi 12 à 14 h 30. Merci d'arriver dix minutes avant. »\nDocument 5 — Annonce : « Recherche colocataire pour grand appartement près du métro. Chambre meublée, 380 euros par mois, charges comprises. »",
+   "qs": [
+    {
+     "q": "Document 1 : Où peut-on aller pendant les congés de la pharmacie ?",
+     "o": [
+      "À la pharmacie de garde, rue des Lilas",
+      "À la médiathèque",
+      "Chez le médecin",
+      "À l'hôpital"
+     ],
+     "c": "a",
+     "e": "Le panneau donne l'adresse d'une pharmacie de garde.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 2 : Pourquoi Julie écrit-elle à sa mère ?",
+     "o": [
+      "Elle a oublié ses clés et est chez sa grand-mère",
+      "Elle est malade",
+      "Elle est en retard à l'école",
+      "Elle a perdu son téléphone"
+     ],
+     "c": "a",
+     "e": "Julie précise qu'elle est chez mamie jusqu'à dix-huit heures.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 3 : Combien coûte chaque livre ?",
+     "o": [
+      "Deux euros",
+      "Dix euros",
+      "Un euro",
+      "Cinq euros"
+     ],
+     "c": "a",
+     "e": "L'affiche annonce tous les livres à deux euros.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 4 : Que demande-t-on au patient ?",
+     "o": [
+      "Arriver dix minutes avant le rendez-vous",
+      "Venir avec un ami",
+      "Payer à l'avance",
+      "Apporter des radios"
+     ],
+     "c": "a",
+     "e": "Le courriel donne cette consigne explicite.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 5 : Qu'est-ce qui est compris dans le loyer ?",
+     "o": [
+      "Les charges",
+      "Les repas",
+      "Le ménage",
+      "Internet seulement"
+     ],
+     "c": "a",
+     "e": "Le loyer est de trois cent quatre-vingts euros, charges comprises.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Annonce de la mairie : « Les inscriptions à la piscine municipale pour l'année prochaine auront lieu le samedi 7 septembre à la mairie, de 9 h à 12 h. Apportez un justificatif de domicile. »\nDocument 7 — Courriel : « Suite à votre réclamation, nous vous remboursons la somme de 45 euros. Le virement sera effectué sous dix jours. »\nDocument 8 — Message d'un ami : « Je ne peux pas t'accompagner à la randonnée dimanche, il y a un risque d'orage. On peut la reporter à la semaine prochaine ? »\nDocument 9 — Règlement d'une résidence : « Les poubelles doivent être sorties le soir avant vingt heures. Le tri sélectif est obligatoire. »\nDocument 10 — Offre d'emploi : « Restaurant cherche serveur ou serveuse pour l'été. Expérience souhaitée mais non obligatoire. Contrat de deux mois. »",
+   "qs": [
+    {
+     "q": "Document 6 : Que faut-il apporter pour s'inscrire ?",
+     "o": [
+      "Un justificatif de domicile",
+      "Un maillot de bain",
+      "Une photo",
+      "Un certificat médical"
+     ],
+     "c": "a",
+     "e": "L'annonce précise qu'il faut apporter un justificatif de domicile.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 7 : Quand le virement sera-t-il effectué ?",
+     "o": [
+      "Sous dix jours",
+      "Demain",
+      "Dans un mois",
+      "Aujourd'hui"
+     ],
+     "c": "a",
+     "e": "Le courriel donne un délai de dix jours.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 8 : Pourquoi l'ami ne peut-il pas venir dimanche ?",
+     "o": [
+      "Il craint un orage",
+      "Il travaille",
+      "Il est malade",
+      "Il est en voyage"
+     ],
+     "c": "a",
+     "e": "Il propose de reporter la randonnée.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 9 : Que doivent faire les habitants avec les poubelles ?",
+     "o": [
+      "Les sortir le soir avant vingt heures",
+      "Les sortir le matin",
+      "Les laisser dans l'escalier",
+      "Les vider chaque semaine"
+     ],
+     "c": "a",
+     "e": "Le règlement donne l'horaire et le tri obligatoire.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 10 : Quelle condition est demandée pour l'emploi ?",
+     "o": [
+      "Une expérience souhaitée mais non obligatoire",
+      "Un diplôme de cuisine",
+      "Dix ans d'expérience",
+      "Parler trois langues"
+     ],
+     "c": "a",
+     "e": "L'offre précise que l'expérience n'est pas obligatoire.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Texte 1 : Les jeux de société reviennent (B1)",
+   "passage": "Depuis quelques années, les jeux de société connaissent un grand succès en France. Les cafés spécialisés se multiplient dans les grandes villes : on y vient entre amis, on commande une boisson et on choisit un jeu parmi plusieurs centaines. Les éditeurs sortent chaque année des milliers de nouveautés, dont beaucoup sont créées par des auteurs français.\nSelon les spécialistes, cette popularité s'explique par le besoin de se retrouver en vrai après de longues heures passées devant des écrans. Les parties permettent de rire ensemble, de discuter et de coopérer. De plus, les jeux sont adaptés à tous les âges, ce qui permet de réunir plusieurs générations autour d'une table.\nCertains jeux sont aussi utilisés à l'école pour faire travailler les mathématiques ou le vocabulaire de façon plus amusante. Les enseignants constatent que les élèves y participent avec plaisir.",
+   "qs": [
+    {
+     "q": "Quel est le sujet du texte ?",
+     "o": [
+      "Le succès des jeux de société",
+      "Les jeux vidéo",
+      "Les écoles de commerce",
+      "Les cafés en ligne"
+     ],
+     "c": "a",
+     "e": "Le texte décrit un retour de popularité.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Que peut-on faire dans un café spécialisé ?",
+     "o": [
+      "Choisir un jeu parmi plusieurs centaines en buvant une boisson",
+      "Seulement acheter des jeux",
+      "Regarder des films",
+      "Travailler sur ordinateur"
+     ],
+     "c": "a",
+     "e": "Le texte décrit cette pratique des cafés spécialisés.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Comment les spécialistes expliquent-ils ce succès ?",
+     "o": [
+      "Par le besoin de se retrouver en vrai après les écrans",
+      "Par la baisse des prix",
+      "Par la publicité",
+      "Par un manque de loisirs"
+     ],
+     "c": "a",
+     "e": "Ils parlent de rire, discuter et coopérer.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel avantage des jeux est cité ?",
+     "o": [
+      "Ils réunissent plusieurs générations",
+      "Ils sont gratuits",
+      "Ils sont courts",
+      "Ils sont silencieux"
+     ],
+     "c": "a",
+     "e": "Ils sont adaptés à tous les âges.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Comment certains jeux sont-ils utilisés à l'école ?",
+     "o": [
+      "Pour travailler les mathématiques ou le vocabulaire de façon amusante",
+      "Pour punir les élèves",
+      "Pour remplacer les enseignants",
+      "Pour passer des examens"
+     ],
+     "c": "a",
+     "e": "Les élèves y participent avec plaisir.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Texte 2 : Le recyclage des vêtements (B2)",
+   "passage": "Chaque année, les Français achètent en moyenne une quarantaine de vêtements neufs, dont une partie ne sera presque jamais portée. Cette surconsommation, encouragée par la mode rapide, a un coût écologique élevé : l'industrie textile est l'une des plus polluantes au monde, en raison de la consommation d'eau et des produits chimiques utilisés.\nPour limiter cet impact, des initiatives se développent. Des bornes de collecte permettent de déposer les vêtements usagés, qui sont ensuite triés : les mieux conservés sont revendus en friperie, d'autres sont transformés en chiffons ou en isolants pour le bâtiment. Toutefois, seule une petite part des textiles collectés est réellement recyclée en nouveaux vêtements, car les mélanges de fibres sont difficiles à séparer.\nLes experts estiment donc que le recyclage ne suffira pas. Ils appellent à acheter moins, mieux, et à réparer plus. Certaines marques proposent désormais des services de retouche gratuits, une manière de prolonger la vie des vêtements.",
+   "qs": [
+    {
+     "q": "Quelle idée défend le texte ?",
+     "o": [
+      "Le recyclage seul ne suffit pas, il faut consommer moins",
+      "Le recyclage résout tout",
+      "La mode rapide est écologique",
+      "Les Français achètent peu"
+     ],
+     "c": "a",
+     "e": "La conclusion appelle à acheter moins et réparer plus.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Pourquoi l'industrie textile est-elle polluante ?",
+     "o": [
+      "À cause de la consommation d'eau et des produits chimiques",
+      "À cause du transport",
+      "À cause des boutiques",
+      "À cause de la publicité"
+     ],
+     "c": "a",
+     "e": "Le texte donne ces deux raisons.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que deviennent les vêtements les mieux conservés ?",
+     "o": [
+      "Ils sont revendus en friperie",
+      "Ils sont brûlés",
+      "Ils sont jetés",
+      "Ils sont exportés"
+     ],
+     "c": "a",
+     "e": "Les autres deviennent chiffons ou isolants.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi peu de textiles sont-ils recyclés en nouveaux vêtements ?",
+     "o": [
+      "Les mélanges de fibres sont difficiles à séparer",
+      "Personne ne les collecte",
+      "Ils sont trop chers",
+      "C'est interdit"
+     ],
+     "c": "a",
+     "e": "Le texte explique cette difficulté technique.",
+     "t": "inference"
+    },
+    {
+     "q": "Que proposent certaines marques ?",
+     "o": [
+      "Des services de retouche gratuits",
+      "Des vêtements gratuits",
+      "Des cours de couture",
+      "Des abonnements"
+     ],
+     "c": "a",
+     "e": "C'est une manière de prolonger la vie des vêtements.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Texte 3 : La traduction automatique (B2–C1)",
+   "passage": "Les progrès de la traduction automatique ont été spectaculaires. En quelques secondes, un outil peut traduire un article entier avec une qualité souvent acceptable, ce qui facilite l'accès à l'information et les échanges internationaux. Pour les voyageurs, les étudiants ou les petites entreprises, ces outils sont devenus indispensables.\nPourtant, les traducteurs professionnels restent sceptiques sur l'idée d'un remplacement complet. Les machines excellent dans les textes techniques et répétitifs, mais elles peinent avec l'humour, les jeux de mots, les références culturelles ou les nuances de ton. Une phrase correcte du point de vue grammatical peut ainsi être maladroite, voire trompeuse, dans son contexte.\nLe métier évolue donc plutôt qu'il ne disparaît : de nombreux traducteurs se spécialisent dans la révision de textes produits par des machines, ou dans des domaines où la précision est cruciale, comme le droit ou la médecine. Le risque principal, selon eux, est que les utilisateurs accordent une confiance excessive à des résultats qu'ils ne peuvent pas vérifier.",
+   "qs": [
+    {
+     "q": "Quelle est l'idée centrale du texte ?",
+     "o": [
+      "La traduction automatique progresse mais ne remplace pas totalement l'humain",
+      "Les traducteurs vont disparaître",
+      "Les machines sont parfaites",
+      "La traduction est inutile"
+     ],
+     "c": "a",
+     "e": "Le texte nuance l'enthousiasme.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Pour qui ces outils sont-ils devenus indispensables ?",
+     "o": [
+      "Voyageurs, étudiants et petites entreprises",
+      "Seulement les traducteurs",
+      "Seulement les juristes",
+      "Seulement les enfants"
+     ],
+     "c": "a",
+     "e": "Le texte cite ces trois publics.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Avec quoi les machines ont-elles des difficultés ?",
+     "o": [
+      "L'humour, les jeux de mots et les références culturelles",
+      "Les chiffres",
+      "Les listes",
+      "Les titres"
+     ],
+     "c": "a",
+     "e": "Elles excellent dans les textes techniques.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que montre l'exemple d'une phrase grammaticalement correcte mais maladroite ?",
+     "o": [
+      "Que le contexte peut rendre une traduction trompeuse",
+      "Que la grammaire est inutile",
+      "Que les traducteurs se trompent",
+      "Que les machines sont fiables"
+     ],
+     "c": "a",
+     "e": "La correction grammaticale ne suffit pas.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel est le risque principal selon les traducteurs ?",
+     "o": [
+      "Une confiance excessive dans des résultats non vérifiables",
+      "Le manque de logiciels",
+      "Le prix des outils",
+      "La lenteur des machines"
+     ],
+     "c": "a",
+     "e": "Les utilisateurs ne peuvent pas contrôler la qualité.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r6",
+   "title": "Texte 4 : Peut-on mesurer le bonheur ? (C1–C2)",
+   "passage": "Depuis quelques décennies, des économistes proposent de compléter le produit intérieur brut par des indicateurs de bien-être. L'idée est simple : la richesse produite ne dit rien de la qualité de vie réelle. Un pays peut croître tout en voyant augmenter les inégalités, le stress ou la pollution. Plusieurs gouvernements ont ainsi commencé à publier des enquêtes de satisfaction, des mesures de santé mentale ou de confiance sociale.\nLes sceptiques répondent que le bonheur est trop subjectif pour être mesuré avec rigueur : deux personnes placées dans des circonstances identiques peuvent déclarer des niveaux de satisfaction très différents, en fonction de leurs attentes ou de leur culture. De plus, ces indicateurs pourraient être utilisés de manière politique, pour justifier des choix discutables.\nLes défenseurs de la démarche reconnaissent ces limites, mais soulignent que mesurer imparfaitement vaut mieux que ne rien mesurer. Ce qui compte, disent-ils, c'est moins le chiffre lui-même que le débat public qu'il suscite sur les priorités collectives.",
+   "qs": [
+    {
+     "q": "Quelle est l'idée de départ des économistes ?",
+     "o": [
+      "Le PIB ne reflète pas la qualité de vie réelle",
+      "Le PIB est parfait",
+      "Le bonheur est facile à mesurer",
+      "Les inégalités ont disparu"
+     ],
+     "c": "a",
+     "e": "Ils proposent des indicateurs complémentaires.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Pourquoi les sceptiques doutent-ils de cette mesure ?",
+     "o": [
+      "Le bonheur est trop subjectif pour être mesuré avec rigueur",
+      "Les enquêtes sont trop chères",
+      "Les gouvernements refusent",
+      "Les chiffres sont trop précis"
+     ],
+     "c": "a",
+     "e": "Les attentes et la culture varient.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel risque est évoqué à propos de ces indicateurs ?",
+     "o": [
+      "Une utilisation politique pour justifier des choix discutables",
+      "Un manque de données",
+      "Une baisse du PIB",
+      "Une hausse des impôts"
+     ],
+     "c": "a",
+     "e": "Les sceptiques s'en inquiètent.",
+     "t": "inference"
+    },
+    {
+     "q": "Que soulignent les défenseurs de la démarche ?",
+     "o": [
+      "Que le débat public suscité compte plus que le chiffre",
+      "Que les chiffres sont exacts",
+      "Que le PIB doit disparaître",
+      "Que le bonheur est universel"
+     ],
+     "c": "a",
+     "e": "Ils acceptent les limites tout en défendant l'usage.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

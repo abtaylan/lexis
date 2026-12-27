@@ -1,0 +1,2276 @@
+{
+ "exam_type": "tcf",
+ "lang": "fr",
+ "field": null,
+ "mock_no": 1,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Boulangerie Martin. Ouvert du mardi au samedi, de 7 h à 19 h. Fermé le dimanche et le lundi. »\nDocument 2 — Message : « Salut Léa ! Je suis en retard, j'arrive à 19 h 30 au restaurant. Commande-moi une salade, s'il te plaît. Paul »\nDocument 3 — Panneau dans un parc : « Les chiens doivent être tenus en laisse. Merci de ne pas marcher sur les pelouses. »\nDocument 4 — Annonce : « À louer : petit appartement de 30 m², deuxième étage, sans ascenseur, 450 euros par mois. Libre au 1er mars. »\nDocument 5 — Courriel : « Bonjour, votre colis est arrivé au bureau de poste. Vous pouvez le retirer avec une pièce d'identité avant le 15 mai. »",
+   "question_text": "Document 1 : Quand la boulangerie est-elle fermée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le dimanche et le lundi"
+    },
+    {
+     "id": "b",
+     "text": "Le samedi"
+    },
+    {
+     "id": "c",
+     "text": "Le mardi"
+    },
+    {
+     "id": "d",
+     "text": "Le soir"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La boulangerie ouvre du mardi au samedi, donc elle ferme le dimanche et le lundi.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Boulangerie Martin. Ouvert du mardi au samedi, de 7 h à 19 h. Fermé le dimanche et le lundi. »\nDocument 2 — Message : « Salut Léa ! Je suis en retard, j'arrive à 19 h 30 au restaurant. Commande-moi une salade, s'il te plaît. Paul »\nDocument 3 — Panneau dans un parc : « Les chiens doivent être tenus en laisse. Merci de ne pas marcher sur les pelouses. »\nDocument 4 — Annonce : « À louer : petit appartement de 30 m², deuxième étage, sans ascenseur, 450 euros par mois. Libre au 1er mars. »\nDocument 5 — Courriel : « Bonjour, votre colis est arrivé au bureau de poste. Vous pouvez le retirer avec une pièce d'identité avant le 15 mai. »",
+   "question_text": "Document 2 : Que demande Paul à Léa ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De l'attendre dehors"
+    },
+    {
+     "id": "b",
+     "text": "De commander une salade pour lui"
+    },
+    {
+     "id": "c",
+     "text": "D'annuler la réservation"
+    },
+    {
+     "id": "d",
+     "text": "De venir à 19 h 30"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Paul est en retard et demande à Léa de commander une salade pour lui.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Boulangerie Martin. Ouvert du mardi au samedi, de 7 h à 19 h. Fermé le dimanche et le lundi. »\nDocument 2 — Message : « Salut Léa ! Je suis en retard, j'arrive à 19 h 30 au restaurant. Commande-moi une salade, s'il te plaît. Paul »\nDocument 3 — Panneau dans un parc : « Les chiens doivent être tenus en laisse. Merci de ne pas marcher sur les pelouses. »\nDocument 4 — Annonce : « À louer : petit appartement de 30 m², deuxième étage, sans ascenseur, 450 euros par mois. Libre au 1er mars. »\nDocument 5 — Courriel : « Bonjour, votre colis est arrivé au bureau de poste. Vous pouvez le retirer avec une pièce d'identité avant le 15 mai. »",
+   "question_text": "Document 3 : Que doivent faire les propriétaires de chiens ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ne pas entrer dans le parc"
+    },
+    {
+     "id": "b",
+     "text": "Laisser le chien courir"
+    },
+    {
+     "id": "c",
+     "text": "Tenir leur chien en laisse"
+    },
+    {
+     "id": "d",
+     "text": "Nettoyer les pelouses"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le panneau demande de tenir les chiens en laisse.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Boulangerie Martin. Ouvert du mardi au samedi, de 7 h à 19 h. Fermé le dimanche et le lundi. »\nDocument 2 — Message : « Salut Léa ! Je suis en retard, j'arrive à 19 h 30 au restaurant. Commande-moi une salade, s'il te plaît. Paul »\nDocument 3 — Panneau dans un parc : « Les chiens doivent être tenus en laisse. Merci de ne pas marcher sur les pelouses. »\nDocument 4 — Annonce : « À louer : petit appartement de 30 m², deuxième étage, sans ascenseur, 450 euros par mois. Libre au 1er mars. »\nDocument 5 — Courriel : « Bonjour, votre colis est arrivé au bureau de poste. Vous pouvez le retirer avec une pièce d'identité avant le 15 mai. »",
+   "question_text": "Document 4 : Quelle information est donnée sur l'appartement ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il a un ascenseur"
+    },
+    {
+     "id": "b",
+     "text": "Il est déjà loué"
+    },
+    {
+     "id": "c",
+     "text": "Il coûte 30 euros"
+    },
+    {
+     "id": "d",
+     "text": "Il est au deuxième étage sans ascenseur"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'annonce précise : deuxième étage, sans ascenseur.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Boulangerie Martin. Ouvert du mardi au samedi, de 7 h à 19 h. Fermé le dimanche et le lundi. »\nDocument 2 — Message : « Salut Léa ! Je suis en retard, j'arrive à 19 h 30 au restaurant. Commande-moi une salade, s'il te plaît. Paul »\nDocument 3 — Panneau dans un parc : « Les chiens doivent être tenus en laisse. Merci de ne pas marcher sur les pelouses. »\nDocument 4 — Annonce : « À louer : petit appartement de 30 m², deuxième étage, sans ascenseur, 450 euros par mois. Libre au 1er mars. »\nDocument 5 — Courriel : « Bonjour, votre colis est arrivé au bureau de poste. Vous pouvez le retirer avec une pièce d'identité avant le 15 mai. »",
+   "question_text": "Document 5 : Que doit faire la personne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Retirer son colis avant le 15 mai avec une pièce d'identité"
+    },
+    {
+     "id": "b",
+     "text": "Envoyer un colis"
+    },
+    {
+     "id": "c",
+     "text": "Appeler la poste"
+    },
+    {
+     "id": "d",
+     "text": "Payer un timbre"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le courriel donne une date limite et une condition.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Annonce de la mairie : « Le marché du jeudi est déplacé place de l'Église pendant les travaux de la rue Victor-Hugo, jusqu'à fin juin. »\nDocument 7 — Courriel d'un collègue : « Je ne pourrai pas venir à la réunion de demain matin car j'ai un rendez-vous chez le médecin. Peux-tu m'envoyer le compte rendu ? »\nDocument 8 — Petite annonce : « Cours de guitare pour débutants à domicile. Premier cours gratuit. Tarif : 25 euros de l'heure. Contactez Samir au 06 12 34 56 78. »\nDocument 9 — Règlement de la bibliothèque : « Chaque adhérent peut emprunter six livres pour trois semaines. Le prêt peut être renouvelé une fois, sauf si le livre est réservé. »\nDocument 10 — Message de l'école : « En raison de la grève des transports, le car scolaire ne circulera pas lundi. Les parents sont invités à conduire leurs enfants à l'école. »",
+   "question_text": "Document 6 : Pourquoi le marché change-t-il de place ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À cause d'un manque de vendeurs"
+    },
+    {
+     "id": "b",
+     "text": "À cause de travaux dans une rue"
+    },
+    {
+     "id": "c",
+     "text": "À cause de la météo"
+    },
+    {
+     "id": "d",
+     "text": "À cause d'une fête"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Les travaux de la rue Victor-Hugo l'expliquent.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Annonce de la mairie : « Le marché du jeudi est déplacé place de l'Église pendant les travaux de la rue Victor-Hugo, jusqu'à fin juin. »\nDocument 7 — Courriel d'un collègue : « Je ne pourrai pas venir à la réunion de demain matin car j'ai un rendez-vous chez le médecin. Peux-tu m'envoyer le compte rendu ? »\nDocument 8 — Petite annonce : « Cours de guitare pour débutants à domicile. Premier cours gratuit. Tarif : 25 euros de l'heure. Contactez Samir au 06 12 34 56 78. »\nDocument 9 — Règlement de la bibliothèque : « Chaque adhérent peut emprunter six livres pour trois semaines. Le prêt peut être renouvelé une fois, sauf si le livre est réservé. »\nDocument 10 — Message de l'école : « En raison de la grève des transports, le car scolaire ne circulera pas lundi. Les parents sont invités à conduire leurs enfants à l'école. »",
+   "question_text": "Document 7 : Pourquoi le collègue ne viendra-t-il pas ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il est en vacances"
+    },
+    {
+     "id": "b",
+     "text": "Il est malade depuis hier"
+    },
+    {
+     "id": "c",
+     "text": "Il a un rendez-vous médical"
+    },
+    {
+     "id": "d",
+     "text": "Il change de travail"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il va chez le médecin demain matin.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Annonce de la mairie : « Le marché du jeudi est déplacé place de l'Église pendant les travaux de la rue Victor-Hugo, jusqu'à fin juin. »\nDocument 7 — Courriel d'un collègue : « Je ne pourrai pas venir à la réunion de demain matin car j'ai un rendez-vous chez le médecin. Peux-tu m'envoyer le compte rendu ? »\nDocument 8 — Petite annonce : « Cours de guitare pour débutants à domicile. Premier cours gratuit. Tarif : 25 euros de l'heure. Contactez Samir au 06 12 34 56 78. »\nDocument 9 — Règlement de la bibliothèque : « Chaque adhérent peut emprunter six livres pour trois semaines. Le prêt peut être renouvelé une fois, sauf si le livre est réservé. »\nDocument 10 — Message de l'école : « En raison de la grève des transports, le car scolaire ne circulera pas lundi. Les parents sont invités à conduire leurs enfants à l'école. »",
+   "question_text": "Document 8 : Qu'est-ce qui est gratuit ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tous les cours"
+    },
+    {
+     "id": "b",
+     "text": "Le matériel"
+    },
+    {
+     "id": "c",
+     "text": "Le renouvellement"
+    },
+    {
+     "id": "d",
+     "text": "Le premier cours"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le premier cours de guitare est offert.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Annonce de la mairie : « Le marché du jeudi est déplacé place de l'Église pendant les travaux de la rue Victor-Hugo, jusqu'à fin juin. »\nDocument 7 — Courriel d'un collègue : « Je ne pourrai pas venir à la réunion de demain matin car j'ai un rendez-vous chez le médecin. Peux-tu m'envoyer le compte rendu ? »\nDocument 8 — Petite annonce : « Cours de guitare pour débutants à domicile. Premier cours gratuit. Tarif : 25 euros de l'heure. Contactez Samir au 06 12 34 56 78. »\nDocument 9 — Règlement de la bibliothèque : « Chaque adhérent peut emprunter six livres pour trois semaines. Le prêt peut être renouvelé une fois, sauf si le livre est réservé. »\nDocument 10 — Message de l'école : « En raison de la grève des transports, le car scolaire ne circulera pas lundi. Les parents sont invités à conduire leurs enfants à l'école. »",
+   "question_text": "Document 9 : Quand le prêt ne peut-il pas être renouvelé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quand le livre est réservé"
+    },
+    {
+     "id": "b",
+     "text": "Quand le livre est neuf"
+    },
+    {
+     "id": "c",
+     "text": "Quand le livre est rendu"
+    },
+    {
+     "id": "d",
+     "text": "Quand l'adhérent habite loin"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le règlement donne cette exception au renouvellement.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Annonce de la mairie : « Le marché du jeudi est déplacé place de l'Église pendant les travaux de la rue Victor-Hugo, jusqu'à fin juin. »\nDocument 7 — Courriel d'un collègue : « Je ne pourrai pas venir à la réunion de demain matin car j'ai un rendez-vous chez le médecin. Peux-tu m'envoyer le compte rendu ? »\nDocument 8 — Petite annonce : « Cours de guitare pour débutants à domicile. Premier cours gratuit. Tarif : 25 euros de l'heure. Contactez Samir au 06 12 34 56 78. »\nDocument 9 — Règlement de la bibliothèque : « Chaque adhérent peut emprunter six livres pour trois semaines. Le prêt peut être renouvelé une fois, sauf si le livre est réservé. »\nDocument 10 — Message de l'école : « En raison de la grève des transports, le car scolaire ne circulera pas lundi. Les parents sont invités à conduire leurs enfants à l'école. »",
+   "question_text": "Document 10 : Que demande l'école aux parents lundi ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De rester à la maison"
+    },
+    {
+     "id": "b",
+     "text": "D'accompagner leurs enfants à l'école"
+    },
+    {
+     "id": "c",
+     "text": "De prendre le car"
+    },
+    {
+     "id": "d",
+     "text": "De prévenir la mairie"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le car ne circule pas à cause de la grève.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le vélo en ville (B1)",
+   "passage": "Depuis quelques années, de nombreuses villes françaises encouragent l'usage du vélo. Elles créent des pistes cyclables, installent des parkings à vélos et proposent des aides pour l'achat de vélos électriques. À Strasbourg, par exemple, plus de 16 % des déplacements se font déjà à vélo.\nLes avantages sont nombreux : le vélo ne pollue pas, il est bon pour la santé et il permet souvent d'arriver plus vite qu'en voiture aux heures de pointe. Cependant, certains cyclistes se plaignent du manque de sécurité. Dans les rues étroites, ils doivent partager l'espace avec les voitures et les bus. Les vols de vélos sont aussi un problème fréquent.\nPour y répondre, plusieurs municipalités ont créé des garages sécurisés près des gares et lancent des campagnes de sensibilisation. Elles rappellent aux automobilistes de laisser un mètre de distance quand ils dépassent un cycliste.",
+   "question_text": "Quel est le sujet principal du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La pollution des villes"
+    },
+    {
+     "id": "b",
+     "text": "Les accidents de voiture"
+    },
+    {
+     "id": "c",
+     "text": "Le développement du vélo en ville"
+    },
+    {
+     "id": "d",
+     "text": "Les transports en commun"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte présente les mesures pour le vélo et leurs limites.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le vélo en ville (B1)",
+   "passage": "Depuis quelques années, de nombreuses villes françaises encouragent l'usage du vélo. Elles créent des pistes cyclables, installent des parkings à vélos et proposent des aides pour l'achat de vélos électriques. À Strasbourg, par exemple, plus de 16 % des déplacements se font déjà à vélo.\nLes avantages sont nombreux : le vélo ne pollue pas, il est bon pour la santé et il permet souvent d'arriver plus vite qu'en voiture aux heures de pointe. Cependant, certains cyclistes se plaignent du manque de sécurité. Dans les rues étroites, ils doivent partager l'espace avec les voitures et les bus. Les vols de vélos sont aussi un problème fréquent.\nPour y répondre, plusieurs municipalités ont créé des garages sécurisés près des gares et lancent des campagnes de sensibilisation. Elles rappellent aux automobilistes de laisser un mètre de distance quand ils dépassent un cycliste.",
+   "question_text": "Quelle proportion des déplacements se fait à vélo à Strasbourg ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Plus de 16 %"
+    },
+    {
+     "id": "b",
+     "text": "Moins de 5 %"
+    },
+    {
+     "id": "c",
+     "text": "La moitié"
+    },
+    {
+     "id": "d",
+     "text": "Tous"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le texte donne ce chiffre comme exemple.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le vélo en ville (B1)",
+   "passage": "Depuis quelques années, de nombreuses villes françaises encouragent l'usage du vélo. Elles créent des pistes cyclables, installent des parkings à vélos et proposent des aides pour l'achat de vélos électriques. À Strasbourg, par exemple, plus de 16 % des déplacements se font déjà à vélo.\nLes avantages sont nombreux : le vélo ne pollue pas, il est bon pour la santé et il permet souvent d'arriver plus vite qu'en voiture aux heures de pointe. Cependant, certains cyclistes se plaignent du manque de sécurité. Dans les rues étroites, ils doivent partager l'espace avec les voitures et les bus. Les vols de vélos sont aussi un problème fréquent.\nPour y répondre, plusieurs municipalités ont créé des garages sécurisés près des gares et lancent des campagnes de sensibilisation. Elles rappellent aux automobilistes de laisser un mètre de distance quand ils dépassent un cycliste.",
+   "question_text": "De quoi se plaignent certains cyclistes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Du prix des vélos"
+    },
+    {
+     "id": "b",
+     "text": "De la météo"
+    },
+    {
+     "id": "c",
+     "text": "Du manque de pistes"
+    },
+    {
+     "id": "d",
+     "text": "Du manque de sécurité"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ils partagent l'espace avec les voitures et les bus.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le vélo en ville (B1)",
+   "passage": "Depuis quelques années, de nombreuses villes françaises encouragent l'usage du vélo. Elles créent des pistes cyclables, installent des parkings à vélos et proposent des aides pour l'achat de vélos électriques. À Strasbourg, par exemple, plus de 16 % des déplacements se font déjà à vélo.\nLes avantages sont nombreux : le vélo ne pollue pas, il est bon pour la santé et il permet souvent d'arriver plus vite qu'en voiture aux heures de pointe. Cependant, certains cyclistes se plaignent du manque de sécurité. Dans les rues étroites, ils doivent partager l'espace avec les voitures et les bus. Les vols de vélos sont aussi un problème fréquent.\nPour y répondre, plusieurs municipalités ont créé des garages sécurisés près des gares et lancent des campagnes de sensibilisation. Elles rappellent aux automobilistes de laisser un mètre de distance quand ils dépassent un cycliste.",
+   "question_text": "Que font certaines municipalités contre les vols ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elles créent des garages sécurisés près des gares"
+    },
+    {
+     "id": "b",
+     "text": "Elles interdisent les vélos"
+    },
+    {
+     "id": "c",
+     "text": "Elles vendent des antivols"
+    },
+    {
+     "id": "d",
+     "text": "Elles ferment les rues"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Les garages sécurisés répondent au problème des vols.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Le vélo en ville (B1)",
+   "passage": "Depuis quelques années, de nombreuses villes françaises encouragent l'usage du vélo. Elles créent des pistes cyclables, installent des parkings à vélos et proposent des aides pour l'achat de vélos électriques. À Strasbourg, par exemple, plus de 16 % des déplacements se font déjà à vélo.\nLes avantages sont nombreux : le vélo ne pollue pas, il est bon pour la santé et il permet souvent d'arriver plus vite qu'en voiture aux heures de pointe. Cependant, certains cyclistes se plaignent du manque de sécurité. Dans les rues étroites, ils doivent partager l'espace avec les voitures et les bus. Les vols de vélos sont aussi un problème fréquent.\nPour y répondre, plusieurs municipalités ont créé des garages sécurisés près des gares et lancent des campagnes de sensibilisation. Elles rappellent aux automobilistes de laisser un mètre de distance quand ils dépassent un cycliste.",
+   "question_text": "Quelle distance les automobilistes doivent-ils laisser en dépassant un cycliste ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dix mètres"
+    },
+    {
+     "id": "b",
+     "text": "Un mètre"
+    },
+    {
+     "id": "c",
+     "text": "Cinq mètres"
+    },
+    {
+     "id": "d",
+     "text": "Aucune"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Les campagnes le rappellent aux automobilistes.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Les travailleurs de nuit (B2)",
+   "passage": "Plus de trois millions de Français travaillent régulièrement la nuit : infirmiers, chauffeurs, boulangers, agents de sécurité. Or, de nombreuses études montrent que ce rythme n'est pas sans conséquences. Le décalage entre l'horloge biologique et l'activité provoque une fatigue chronique et augmente le risque de troubles du sommeil, de maladies cardiovasculaires et de dépression.\nPour limiter ces effets, la loi encadre strictement le travail de nuit : il doit rester exceptionnel et être justifié par la nature de l'activité. Les salariés bénéficient d'une surveillance médicale renforcée, de repos compensateurs et, souvent, d'une majoration de salaire. Mais cette compensation financière est parfois critiquée, car elle peut inciter les travailleurs à accepter ce rythme malgré les risques.\nCertaines entreprises testent des solutions, comme des rotations plus courtes ou des pauses de sieste pendant la nuit. Les résultats sont encourageants, bien que les syndicats jugent ces mesures encore insuffisantes. Pour eux, la vraie priorité serait de réduire le nombre de postes de nuit qui ne sont pas indispensables.",
+   "question_text": "Quel est le thème du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les salaires en France"
+    },
+    {
+     "id": "b",
+     "text": "Les métiers d'avenir"
+    },
+    {
+     "id": "c",
+     "text": "Les conséquences du travail de nuit et son encadrement"
+    },
+    {
+     "id": "d",
+     "text": "Les syndicats"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte parle des risques et des mesures de protection.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Les travailleurs de nuit (B2)",
+   "passage": "Plus de trois millions de Français travaillent régulièrement la nuit : infirmiers, chauffeurs, boulangers, agents de sécurité. Or, de nombreuses études montrent que ce rythme n'est pas sans conséquences. Le décalage entre l'horloge biologique et l'activité provoque une fatigue chronique et augmente le risque de troubles du sommeil, de maladies cardiovasculaires et de dépression.\nPour limiter ces effets, la loi encadre strictement le travail de nuit : il doit rester exceptionnel et être justifié par la nature de l'activité. Les salariés bénéficient d'une surveillance médicale renforcée, de repos compensateurs et, souvent, d'une majoration de salaire. Mais cette compensation financière est parfois critiquée, car elle peut inciter les travailleurs à accepter ce rythme malgré les risques.\nCertaines entreprises testent des solutions, comme des rotations plus courtes ou des pauses de sieste pendant la nuit. Les résultats sont encourageants, bien que les syndicats jugent ces mesures encore insuffisantes. Pour eux, la vraie priorité serait de réduire le nombre de postes de nuit qui ne sont pas indispensables.",
+   "question_text": "Quel effet le décalage avec l'horloge biologique provoque-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aucun effet"
+    },
+    {
+     "id": "b",
+     "text": "Une meilleure concentration"
+    },
+    {
+     "id": "c",
+     "text": "Plus de motivation"
+    },
+    {
+     "id": "d",
+     "text": "Une fatigue chronique et des risques pour la santé"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Les études montrent des conséquences graves.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Les travailleurs de nuit (B2)",
+   "passage": "Plus de trois millions de Français travaillent régulièrement la nuit : infirmiers, chauffeurs, boulangers, agents de sécurité. Or, de nombreuses études montrent que ce rythme n'est pas sans conséquences. Le décalage entre l'horloge biologique et l'activité provoque une fatigue chronique et augmente le risque de troubles du sommeil, de maladies cardiovasculaires et de dépression.\nPour limiter ces effets, la loi encadre strictement le travail de nuit : il doit rester exceptionnel et être justifié par la nature de l'activité. Les salariés bénéficient d'une surveillance médicale renforcée, de repos compensateurs et, souvent, d'une majoration de salaire. Mais cette compensation financière est parfois critiquée, car elle peut inciter les travailleurs à accepter ce rythme malgré les risques.\nCertaines entreprises testent des solutions, comme des rotations plus courtes ou des pauses de sieste pendant la nuit. Les résultats sont encourageants, bien que les syndicats jugent ces mesures encore insuffisantes. Pour eux, la vraie priorité serait de réduire le nombre de postes de nuit qui ne sont pas indispensables.",
+   "question_text": "Que dit la loi sur le travail de nuit ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il doit rester exceptionnel et justifié"
+    },
+    {
+     "id": "b",
+     "text": "Il est libre"
+    },
+    {
+     "id": "c",
+     "text": "Il est interdit"
+    },
+    {
+     "id": "d",
+     "text": "Il est obligatoire"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La loi l'encadre strictement.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Les travailleurs de nuit (B2)",
+   "passage": "Plus de trois millions de Français travaillent régulièrement la nuit : infirmiers, chauffeurs, boulangers, agents de sécurité. Or, de nombreuses études montrent que ce rythme n'est pas sans conséquences. Le décalage entre l'horloge biologique et l'activité provoque une fatigue chronique et augmente le risque de troubles du sommeil, de maladies cardiovasculaires et de dépression.\nPour limiter ces effets, la loi encadre strictement le travail de nuit : il doit rester exceptionnel et être justifié par la nature de l'activité. Les salariés bénéficient d'une surveillance médicale renforcée, de repos compensateurs et, souvent, d'une majoration de salaire. Mais cette compensation financière est parfois critiquée, car elle peut inciter les travailleurs à accepter ce rythme malgré les risques.\nCertaines entreprises testent des solutions, comme des rotations plus courtes ou des pauses de sieste pendant la nuit. Les résultats sont encourageants, bien que les syndicats jugent ces mesures encore insuffisantes. Pour eux, la vraie priorité serait de réduire le nombre de postes de nuit qui ne sont pas indispensables.",
+   "question_text": "Pourquoi la majoration de salaire est-elle critiquée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle est trop faible"
+    },
+    {
+     "id": "b",
+     "text": "Elle peut inciter les travailleurs à accepter malgré les risques"
+    },
+    {
+     "id": "c",
+     "text": "Elle est illégale"
+    },
+    {
+     "id": "d",
+     "text": "Elle est impopulaire"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le texte souligne l'effet pervers de la compensation.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Les travailleurs de nuit (B2)",
+   "passage": "Plus de trois millions de Français travaillent régulièrement la nuit : infirmiers, chauffeurs, boulangers, agents de sécurité. Or, de nombreuses études montrent que ce rythme n'est pas sans conséquences. Le décalage entre l'horloge biologique et l'activité provoque une fatigue chronique et augmente le risque de troubles du sommeil, de maladies cardiovasculaires et de dépression.\nPour limiter ces effets, la loi encadre strictement le travail de nuit : il doit rester exceptionnel et être justifié par la nature de l'activité. Les salariés bénéficient d'une surveillance médicale renforcée, de repos compensateurs et, souvent, d'une majoration de salaire. Mais cette compensation financière est parfois critiquée, car elle peut inciter les travailleurs à accepter ce rythme malgré les risques.\nCertaines entreprises testent des solutions, comme des rotations plus courtes ou des pauses de sieste pendant la nuit. Les résultats sont encourageants, bien que les syndicats jugent ces mesures encore insuffisantes. Pour eux, la vraie priorité serait de réduire le nombre de postes de nuit qui ne sont pas indispensables.",
+   "question_text": "Quelle est la priorité des syndicats ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Supprimer les pauses"
+    },
+    {
+     "id": "b",
+     "text": "Augmenter les salaires de nuit"
+    },
+    {
+     "id": "c",
+     "text": "Réduire le nombre de postes de nuit non indispensables"
+    },
+    {
+     "id": "d",
+     "text": "Allonger les rotations"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ils jugent les mesures insuffisantes.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'architecture et le climat (B2–C1)",
+   "passage": "Face au réchauffement climatique, les architectes redécouvrent des savoir-faire anciens. Les maisons traditionnelles du sud de la France, avec leurs murs épais, leurs petites fenêtres et leurs volets, restaient fraîches l'été sans aucune climatisation. Aujourd'hui, plutôt que de multiplier les équipements énergivores, de nombreux concepteurs s'en inspirent.\nCette approche, dite « bioclimatique », consiste à tirer parti de l'environnement : orienter le bâtiment pour capter la lumière en hiver et se protéger du soleil en été, utiliser des matériaux comme le bois ou la terre crue, qui régulent naturellement l'humidité, et favoriser la ventilation naturelle. Elle ne s'oppose pas à la technologie mais en limite le recours.\nLes obstacles sont toutefois réels. La construction bioclimatique demande une étude précise du terrain et exige parfois un budget initial plus élevé, même si les économies d'énergie compensent le surcoût à long terme. Elle se heurte aussi à des normes parfois conçues pour des techniques conventionnelles, ce qui complique les autorisations. Enfin, les habitants doivent apprendre à utiliser leur logement, par exemple en ouvrant les fenêtres au bon moment, ce qui suppose un changement d'habitudes.",
+   "question_text": "De quoi parle principalement le texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De la construction de gratte-ciel"
+    },
+    {
+     "id": "b",
+     "text": "De la climatisation"
+    },
+    {
+     "id": "c",
+     "text": "Des prix de l'immobilier"
+    },
+    {
+     "id": "d",
+     "text": "De l'architecture inspirée du climat et des savoir-faire anciens"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'approche bioclimatique est le fil conducteur.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'architecture et le climat (B2–C1)",
+   "passage": "Face au réchauffement climatique, les architectes redécouvrent des savoir-faire anciens. Les maisons traditionnelles du sud de la France, avec leurs murs épais, leurs petites fenêtres et leurs volets, restaient fraîches l'été sans aucune climatisation. Aujourd'hui, plutôt que de multiplier les équipements énergivores, de nombreux concepteurs s'en inspirent.\nCette approche, dite « bioclimatique », consiste à tirer parti de l'environnement : orienter le bâtiment pour capter la lumière en hiver et se protéger du soleil en été, utiliser des matériaux comme le bois ou la terre crue, qui régulent naturellement l'humidité, et favoriser la ventilation naturelle. Elle ne s'oppose pas à la technologie mais en limite le recours.\nLes obstacles sont toutefois réels. La construction bioclimatique demande une étude précise du terrain et exige parfois un budget initial plus élevé, même si les économies d'énergie compensent le surcoût à long terme. Elle se heurte aussi à des normes parfois conçues pour des techniques conventionnelles, ce qui complique les autorisations. Enfin, les habitants doivent apprendre à utiliser leur logement, par exemple en ouvrant les fenêtres au bon moment, ce qui suppose un changement d'habitudes.",
+   "question_text": "Pourquoi les maisons traditionnelles du sud restaient-elles fraîches ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Grâce à leurs murs épais et leurs petites fenêtres"
+    },
+    {
+     "id": "b",
+     "text": "Grâce à la climatisation"
+    },
+    {
+     "id": "c",
+     "text": "Grâce à leur grande taille"
+    },
+    {
+     "id": "d",
+     "text": "Grâce à leur toit rouge"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le texte cite murs, fenêtres et volets.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'architecture et le climat (B2–C1)",
+   "passage": "Face au réchauffement climatique, les architectes redécouvrent des savoir-faire anciens. Les maisons traditionnelles du sud de la France, avec leurs murs épais, leurs petites fenêtres et leurs volets, restaient fraîches l'été sans aucune climatisation. Aujourd'hui, plutôt que de multiplier les équipements énergivores, de nombreux concepteurs s'en inspirent.\nCette approche, dite « bioclimatique », consiste à tirer parti de l'environnement : orienter le bâtiment pour capter la lumière en hiver et se protéger du soleil en été, utiliser des matériaux comme le bois ou la terre crue, qui régulent naturellement l'humidité, et favoriser la ventilation naturelle. Elle ne s'oppose pas à la technologie mais en limite le recours.\nLes obstacles sont toutefois réels. La construction bioclimatique demande une étude précise du terrain et exige parfois un budget initial plus élevé, même si les économies d'énergie compensent le surcoût à long terme. Elle se heurte aussi à des normes parfois conçues pour des techniques conventionnelles, ce qui complique les autorisations. Enfin, les habitants doivent apprendre à utiliser leur logement, par exemple en ouvrant les fenêtres au bon moment, ce qui suppose un changement d'habitudes.",
+   "question_text": "Que permettent le bois et la terre crue ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De construire plus vite"
+    },
+    {
+     "id": "b",
+     "text": "De réguler naturellement l'humidité"
+    },
+    {
+     "id": "c",
+     "text": "D'isoler du bruit"
+    },
+    {
+     "id": "d",
+     "text": "De réduire le prix"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ce sont des matériaux naturels aux propriétés utiles.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'architecture et le climat (B2–C1)",
+   "passage": "Face au réchauffement climatique, les architectes redécouvrent des savoir-faire anciens. Les maisons traditionnelles du sud de la France, avec leurs murs épais, leurs petites fenêtres et leurs volets, restaient fraîches l'été sans aucune climatisation. Aujourd'hui, plutôt que de multiplier les équipements énergivores, de nombreux concepteurs s'en inspirent.\nCette approche, dite « bioclimatique », consiste à tirer parti de l'environnement : orienter le bâtiment pour capter la lumière en hiver et se protéger du soleil en été, utiliser des matériaux comme le bois ou la terre crue, qui régulent naturellement l'humidité, et favoriser la ventilation naturelle. Elle ne s'oppose pas à la technologie mais en limite le recours.\nLes obstacles sont toutefois réels. La construction bioclimatique demande une étude précise du terrain et exige parfois un budget initial plus élevé, même si les économies d'énergie compensent le surcoût à long terme. Elle se heurte aussi à des normes parfois conçues pour des techniques conventionnelles, ce qui complique les autorisations. Enfin, les habitants doivent apprendre à utiliser leur logement, par exemple en ouvrant les fenêtres au bon moment, ce qui suppose un changement d'habitudes.",
+   "question_text": "Quelle relation l'approche bioclimatique a-t-elle avec la technologie ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle la rejette complètement"
+    },
+    {
+     "id": "b",
+     "text": "Elle l'impose"
+    },
+    {
+     "id": "c",
+     "text": "Elle en limite le recours sans s'y opposer"
+    },
+    {
+     "id": "d",
+     "text": "Elle l'ignore"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte dit qu'elle ne s'oppose pas à la technologie.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : L'architecture et le climat (B2–C1)",
+   "passage": "Face au réchauffement climatique, les architectes redécouvrent des savoir-faire anciens. Les maisons traditionnelles du sud de la France, avec leurs murs épais, leurs petites fenêtres et leurs volets, restaient fraîches l'été sans aucune climatisation. Aujourd'hui, plutôt que de multiplier les équipements énergivores, de nombreux concepteurs s'en inspirent.\nCette approche, dite « bioclimatique », consiste à tirer parti de l'environnement : orienter le bâtiment pour capter la lumière en hiver et se protéger du soleil en été, utiliser des matériaux comme le bois ou la terre crue, qui régulent naturellement l'humidité, et favoriser la ventilation naturelle. Elle ne s'oppose pas à la technologie mais en limite le recours.\nLes obstacles sont toutefois réels. La construction bioclimatique demande une étude précise du terrain et exige parfois un budget initial plus élevé, même si les économies d'énergie compensent le surcoût à long terme. Elle se heurte aussi à des normes parfois conçues pour des techniques conventionnelles, ce qui complique les autorisations. Enfin, les habitants doivent apprendre à utiliser leur logement, par exemple en ouvrant les fenêtres au bon moment, ce qui suppose un changement d'habitudes.",
+   "question_text": "Quel changement demande-t-elle aux habitants ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Acheter des meubles"
+    },
+    {
+     "id": "b",
+     "text": "Quitter la ville"
+    },
+    {
+     "id": "c",
+     "text": "Payer plus d'impôts"
+    },
+    {
+     "id": "d",
+     "text": "Apprendre à utiliser leur logement, par exemple ouvrir les fenêtres au bon moment"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Les habitudes doivent évoluer.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Éloge de la lenteur (C1–C2)",
+   "passage": "À l'heure où tout s'accélère, la lenteur apparaît comme une forme de résistance. Elle ne se confond pas avec la paresse : elle suppose, au contraire, un choix délibéré de prendre le temps nécessaire pour chaque chose. Les partisans du mouvement « slow » défendent ainsi une alimentation moins industrielle, des déplacements moins pressés et un travail moins fragmenté par les notifications.\nLes critiques objectent que cette philosophie relève d'un certain privilège : seuls ceux qui maîtrisent leur emploi du temps peuvent s'offrir le luxe de ralentir. Pour une caissière ou un livreur soumis à des cadences, la lenteur n'a rien d'une option. L'argument est sérieux, et les défenseurs de la lenteur eux-mêmes admettent qu'une transformation individuelle ne suffit pas : il faudrait repenser l'organisation collective du travail.\nReste que la lenteur ne s'oppose pas à l'efficacité. Plusieurs études suggèrent qu'un rythme moins frénétique améliore la qualité du travail et réduit les erreurs. Il ne s'agit donc pas de tout ralentir, mais de choisir ce qui mérite du temps.",
+   "question_text": "Quelle est la thèse défendue par les partisans du mouvement « slow » ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il faut choisir de prendre le temps nécessaire"
+    },
+    {
+     "id": "b",
+     "text": "Il faut supprimer la technologie"
+    },
+    {
+     "id": "c",
+     "text": "Il faut cesser de travailler"
+    },
+    {
+     "id": "d",
+     "text": "Il faut aller plus vite"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La lenteur est présentée comme un choix délibéré.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Éloge de la lenteur (C1–C2)",
+   "passage": "À l'heure où tout s'accélère, la lenteur apparaît comme une forme de résistance. Elle ne se confond pas avec la paresse : elle suppose, au contraire, un choix délibéré de prendre le temps nécessaire pour chaque chose. Les partisans du mouvement « slow » défendent ainsi une alimentation moins industrielle, des déplacements moins pressés et un travail moins fragmenté par les notifications.\nLes critiques objectent que cette philosophie relève d'un certain privilège : seuls ceux qui maîtrisent leur emploi du temps peuvent s'offrir le luxe de ralentir. Pour une caissière ou un livreur soumis à des cadences, la lenteur n'a rien d'une option. L'argument est sérieux, et les défenseurs de la lenteur eux-mêmes admettent qu'une transformation individuelle ne suffit pas : il faudrait repenser l'organisation collective du travail.\nReste que la lenteur ne s'oppose pas à l'efficacité. Plusieurs études suggèrent qu'un rythme moins frénétique améliore la qualité du travail et réduit les erreurs. Il ne s'agit donc pas de tout ralentir, mais de choisir ce qui mérite du temps.",
+   "question_text": "Quelle critique est adressée au mouvement ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il est trop rapide"
+    },
+    {
+     "id": "b",
+     "text": "Il relève d'un privilège pour ceux qui maîtrisent leur emploi du temps"
+    },
+    {
+     "id": "c",
+     "text": "Il est illégal"
+    },
+    {
+     "id": "d",
+     "text": "Il est trop cher"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Les critiques parlent d'un luxe de ralentir.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Éloge de la lenteur (C1–C2)",
+   "passage": "À l'heure où tout s'accélère, la lenteur apparaît comme une forme de résistance. Elle ne se confond pas avec la paresse : elle suppose, au contraire, un choix délibéré de prendre le temps nécessaire pour chaque chose. Les partisans du mouvement « slow » défendent ainsi une alimentation moins industrielle, des déplacements moins pressés et un travail moins fragmenté par les notifications.\nLes critiques objectent que cette philosophie relève d'un certain privilège : seuls ceux qui maîtrisent leur emploi du temps peuvent s'offrir le luxe de ralentir. Pour une caissière ou un livreur soumis à des cadences, la lenteur n'a rien d'une option. L'argument est sérieux, et les défenseurs de la lenteur eux-mêmes admettent qu'une transformation individuelle ne suffit pas : il faudrait repenser l'organisation collective du travail.\nReste que la lenteur ne s'oppose pas à l'efficacité. Plusieurs études suggèrent qu'un rythme moins frénétique améliore la qualité du travail et réduit les erreurs. Il ne s'agit donc pas de tout ralentir, mais de choisir ce qui mérite du temps.",
+   "question_text": "Que montre l'exemple de la caissière ou du livreur ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils aiment la lenteur"
+    },
+    {
+     "id": "b",
+     "text": "Ils travaillent peu"
+    },
+    {
+     "id": "c",
+     "text": "La lenteur n'est pas une option pour tous"
+    },
+    {
+     "id": "d",
+     "text": "Ils sont plus efficaces"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ils sont soumis à des cadences.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Éloge de la lenteur (C1–C2)",
+   "passage": "À l'heure où tout s'accélère, la lenteur apparaît comme une forme de résistance. Elle ne se confond pas avec la paresse : elle suppose, au contraire, un choix délibéré de prendre le temps nécessaire pour chaque chose. Les partisans du mouvement « slow » défendent ainsi une alimentation moins industrielle, des déplacements moins pressés et un travail moins fragmenté par les notifications.\nLes critiques objectent que cette philosophie relève d'un certain privilège : seuls ceux qui maîtrisent leur emploi du temps peuvent s'offrir le luxe de ralentir. Pour une caissière ou un livreur soumis à des cadences, la lenteur n'a rien d'une option. L'argument est sérieux, et les défenseurs de la lenteur eux-mêmes admettent qu'une transformation individuelle ne suffit pas : il faudrait repenser l'organisation collective du travail.\nReste que la lenteur ne s'oppose pas à l'efficacité. Plusieurs études suggèrent qu'un rythme moins frénétique améliore la qualité du travail et réduit les erreurs. Il ne s'agit donc pas de tout ralentir, mais de choisir ce qui mérite du temps.",
+   "question_text": "Que reconnaissent les défenseurs de la lenteur ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que le mouvement est inutile"
+    },
+    {
+     "id": "b",
+     "text": "Que le travail est facile"
+    },
+    {
+     "id": "c",
+     "text": "Que les critiques ont tort"
+    },
+    {
+     "id": "d",
+     "text": "Qu'une transformation individuelle ne suffit pas"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il faudrait repenser l'organisation collective du travail.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 30,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je voudrais un café et un croissant, s'il vous plaît. »\nPhrase 2 : « Le train pour Lyon part à huit heures quinze, quai numéro trois. »\nPhrase 3 : « Demain, il va faire beau et chaud sur tout le sud de la France. »\nPhrase 4 : « Excusez-moi, où est la gare, s'il vous plaît ? »\nPhrase 5 : « Mon frère habite à Marseille, mais il travaille à Nice. »",
+   "question_text": "Phrase 1 : Où la personne se trouve-t-elle probablement ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dans un café"
+    },
+    {
+     "id": "b",
+     "text": "À la gare"
+    },
+    {
+     "id": "c",
+     "text": "Dans une école"
+    },
+    {
+     "id": "d",
+     "text": "À la banque"
+    }
+   ],
+   "correct": "a",
+   "explanation": "On commande à boire et à manger.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je voudrais un café et un croissant, s'il vous plaît. »\nPhrase 2 : « Le train pour Lyon part à huit heures quinze, quai numéro trois. »\nPhrase 3 : « Demain, il va faire beau et chaud sur tout le sud de la France. »\nPhrase 4 : « Excusez-moi, où est la gare, s'il vous plaît ? »\nPhrase 5 : « Mon frère habite à Marseille, mais il travaille à Nice. »",
+   "question_text": "Phrase 2 : À quelle heure part le train ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À huit heures"
+    },
+    {
+     "id": "b",
+     "text": "À huit heures quinze"
+    },
+    {
+     "id": "c",
+     "text": "À trois heures"
+    },
+    {
+     "id": "d",
+     "text": "À quinze heures"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le train part à huit heures quinze du quai trois.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je voudrais un café et un croissant, s'il vous plaît. »\nPhrase 2 : « Le train pour Lyon part à huit heures quinze, quai numéro trois. »\nPhrase 3 : « Demain, il va faire beau et chaud sur tout le sud de la France. »\nPhrase 4 : « Excusez-moi, où est la gare, s'il vous plaît ? »\nPhrase 5 : « Mon frère habite à Marseille, mais il travaille à Nice. »",
+   "question_text": "Phrase 3 : Quel temps fera-t-il demain dans le sud ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il pleuvra"
+    },
+    {
+     "id": "b",
+     "text": "Il fera beau et chaud"
+    },
+    {
+     "id": "c",
+     "text": "Il neigera"
+    },
+    {
+     "id": "d",
+     "text": "Il y aura du vent"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La météo annonce du beau temps.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je voudrais un café et un croissant, s'il vous plaît. »\nPhrase 2 : « Le train pour Lyon part à huit heures quinze, quai numéro trois. »\nPhrase 3 : « Demain, il va faire beau et chaud sur tout le sud de la France. »\nPhrase 4 : « Excusez-moi, où est la gare, s'il vous plaît ? »\nPhrase 5 : « Mon frère habite à Marseille, mais il travaille à Nice. »",
+   "question_text": "Phrase 4 : Que cherche la personne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un hôtel"
+    },
+    {
+     "id": "b",
+     "text": "Un café"
+    },
+    {
+     "id": "c",
+     "text": "La gare"
+    },
+    {
+     "id": "d",
+     "text": "Une pharmacie"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Elle demande où est la gare.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je voudrais un café et un croissant, s'il vous plaît. »\nPhrase 2 : « Le train pour Lyon part à huit heures quinze, quai numéro trois. »\nPhrase 3 : « Demain, il va faire beau et chaud sur tout le sud de la France. »\nPhrase 4 : « Excusez-moi, où est la gare, s'il vous plaît ? »\nPhrase 5 : « Mon frère habite à Marseille, mais il travaille à Nice. »",
+   "question_text": "Phrase 5 : Où travaille le frère ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À Marseille"
+    },
+    {
+     "id": "b",
+     "text": "À Paris"
+    },
+    {
+     "id": "c",
+     "text": "À Lyon"
+    },
+    {
+     "id": "d",
+     "text": "À Nice"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il habite à Marseille mais travaille à Nice.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu viens au cinéma samedi ? Lui : Samedi, je ne peux pas, je dois aider mon père à déménager. Dimanche, peut-être ?\nDialogue 7 — Client : Bonjour, je cherche un cadeau pour ma mère. Vendeuse : Un foulard, peut-être ? Il y en a de très jolis en promotion.\nDialogue 8 — Elle : Tu as payé le loyer ? Lui : Pas encore, je le ferai demain, quand j'aurai reçu mon salaire.\nDialogue 9 — Médecin : Vous avez de la fièvre depuis quand ? Patient : Depuis trois jours, et j'ai mal à la gorge.\nDialogue 10 — Elle : On mange chinois ce soir ? Lui : Non, j'ai mangé chinois hier. J'ai plutôt envie d'une pizza.",
+   "question_text": "Dialogue 6 : Pourquoi l'homme ne peut-il pas venir samedi ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il aide son père à déménager"
+    },
+    {
+     "id": "b",
+     "text": "Il travaille"
+    },
+    {
+     "id": "c",
+     "text": "Il est malade"
+    },
+    {
+     "id": "d",
+     "text": "Il va au cinéma"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il propose dimanche car samedi il doit aider son père.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu viens au cinéma samedi ? Lui : Samedi, je ne peux pas, je dois aider mon père à déménager. Dimanche, peut-être ?\nDialogue 7 — Client : Bonjour, je cherche un cadeau pour ma mère. Vendeuse : Un foulard, peut-être ? Il y en a de très jolis en promotion.\nDialogue 8 — Elle : Tu as payé le loyer ? Lui : Pas encore, je le ferai demain, quand j'aurai reçu mon salaire.\nDialogue 9 — Médecin : Vous avez de la fièvre depuis quand ? Patient : Depuis trois jours, et j'ai mal à la gorge.\nDialogue 10 — Elle : On mange chinois ce soir ? Lui : Non, j'ai mangé chinois hier. J'ai plutôt envie d'une pizza.",
+   "question_text": "Dialogue 7 : Que propose la vendeuse ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un livre"
+    },
+    {
+     "id": "b",
+     "text": "Un foulard en promotion"
+    },
+    {
+     "id": "c",
+     "text": "Un parfum"
+    },
+    {
+     "id": "d",
+     "text": "Une montre"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elle suggère un foulard pour la mère.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu viens au cinéma samedi ? Lui : Samedi, je ne peux pas, je dois aider mon père à déménager. Dimanche, peut-être ?\nDialogue 7 — Client : Bonjour, je cherche un cadeau pour ma mère. Vendeuse : Un foulard, peut-être ? Il y en a de très jolis en promotion.\nDialogue 8 — Elle : Tu as payé le loyer ? Lui : Pas encore, je le ferai demain, quand j'aurai reçu mon salaire.\nDialogue 9 — Médecin : Vous avez de la fièvre depuis quand ? Patient : Depuis trois jours, et j'ai mal à la gorge.\nDialogue 10 — Elle : On mange chinois ce soir ? Lui : Non, j'ai mangé chinois hier. J'ai plutôt envie d'une pizza.",
+   "question_text": "Dialogue 8 : Quand l'homme paiera-t-il le loyer ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aujourd'hui"
+    },
+    {
+     "id": "b",
+     "text": "La semaine prochaine"
+    },
+    {
+     "id": "c",
+     "text": "Demain, après avoir reçu son salaire"
+    },
+    {
+     "id": "d",
+     "text": "Jamais"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il n'a pas encore payé le loyer et attend de recevoir son salaire.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu viens au cinéma samedi ? Lui : Samedi, je ne peux pas, je dois aider mon père à déménager. Dimanche, peut-être ?\nDialogue 7 — Client : Bonjour, je cherche un cadeau pour ma mère. Vendeuse : Un foulard, peut-être ? Il y en a de très jolis en promotion.\nDialogue 8 — Elle : Tu as payé le loyer ? Lui : Pas encore, je le ferai demain, quand j'aurai reçu mon salaire.\nDialogue 9 — Médecin : Vous avez de la fièvre depuis quand ? Patient : Depuis trois jours, et j'ai mal à la gorge.\nDialogue 10 — Elle : On mange chinois ce soir ? Lui : Non, j'ai mangé chinois hier. J'ai plutôt envie d'une pizza.",
+   "question_text": "Dialogue 9 : Depuis quand le patient a-t-il de la fièvre ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Depuis hier"
+    },
+    {
+     "id": "b",
+     "text": "Depuis une semaine"
+    },
+    {
+     "id": "c",
+     "text": "Depuis trois jours"
+    },
+    {
+     "id": "d",
+     "text": "Depuis ce matin"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il se plaint aussi d'un mal de gorge.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu viens au cinéma samedi ? Lui : Samedi, je ne peux pas, je dois aider mon père à déménager. Dimanche, peut-être ?\nDialogue 7 — Client : Bonjour, je cherche un cadeau pour ma mère. Vendeuse : Un foulard, peut-être ? Il y en a de très jolis en promotion.\nDialogue 8 — Elle : Tu as payé le loyer ? Lui : Pas encore, je le ferai demain, quand j'aurai reçu mon salaire.\nDialogue 9 — Médecin : Vous avez de la fièvre depuis quand ? Patient : Depuis trois jours, et j'ai mal à la gorge.\nDialogue 10 — Elle : On mange chinois ce soir ? Lui : Non, j'ai mangé chinois hier. J'ai plutôt envie d'une pizza.",
+   "question_text": "Dialogue 10 : Que veut manger l'homme ce soir ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rien"
+    },
+    {
+     "id": "b",
+     "text": "Chinois"
+    },
+    {
+     "id": "c",
+     "text": "Un hamburger"
+    },
+    {
+     "id": "d",
+     "text": "Une pizza"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il a déjà mangé chinois hier.",
+   "topic_tag": "opinion"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un supermarché : « Nous informons notre aimable clientèle que le rayon boulangerie fermera dans dix minutes. Merci de passer en caisse. »\nÉchange 12 — Message sur répondeur : « Bonjour, c'est la clinique vétérinaire. Votre chat est prêt, vous pouvez venir le chercher jusqu'à dix-huit heures. »\nÉchange 13 — Elle : J'hésite à prendre la voiture ou le train pour aller à Bordeaux. Lui : Le train est plus cher mais tu éviteras les embouteillages du week-end.\nÉchange 14 — Collègue A : La réunion est reportée à jeudi. Collègue B : Encore ! C'est la deuxième fois ce mois-ci. On perd un temps fou.\nÉchange 15 — Guide : Le château a été construit au quatorzième siècle, puis agrandi sous Louis XIV. Il est ouvert aux visiteurs depuis cinquante ans.",
+   "question_text": "Échange 11 : Que doivent faire les clients ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Passer en caisse"
+    },
+    {
+     "id": "b",
+     "text": "Aller à la boulangerie"
+    },
+    {
+     "id": "c",
+     "text": "Sortir du magasin"
+    },
+    {
+     "id": "d",
+     "text": "Attendre"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le rayon ferme dans dix minutes.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un supermarché : « Nous informons notre aimable clientèle que le rayon boulangerie fermera dans dix minutes. Merci de passer en caisse. »\nÉchange 12 — Message sur répondeur : « Bonjour, c'est la clinique vétérinaire. Votre chat est prêt, vous pouvez venir le chercher jusqu'à dix-huit heures. »\nÉchange 13 — Elle : J'hésite à prendre la voiture ou le train pour aller à Bordeaux. Lui : Le train est plus cher mais tu éviteras les embouteillages du week-end.\nÉchange 14 — Collègue A : La réunion est reportée à jeudi. Collègue B : Encore ! C'est la deuxième fois ce mois-ci. On perd un temps fou.\nÉchange 15 — Guide : Le château a été construit au quatorzième siècle, puis agrandi sous Louis XIV. Il est ouvert aux visiteurs depuis cinquante ans.",
+   "question_text": "Échange 12 : Jusqu'à quelle heure peut-on récupérer le chat ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jusqu'à dix-huit heures"
+    },
+    {
+     "id": "b",
+     "text": "Jusqu'à midi"
+    },
+    {
+     "id": "c",
+     "text": "Jusqu'à vingt heures"
+    },
+    {
+     "id": "d",
+     "text": "Jusqu'à quinze heures"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La clinique donne un horaire limite.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un supermarché : « Nous informons notre aimable clientèle que le rayon boulangerie fermera dans dix minutes. Merci de passer en caisse. »\nÉchange 12 — Message sur répondeur : « Bonjour, c'est la clinique vétérinaire. Votre chat est prêt, vous pouvez venir le chercher jusqu'à dix-huit heures. »\nÉchange 13 — Elle : J'hésite à prendre la voiture ou le train pour aller à Bordeaux. Lui : Le train est plus cher mais tu éviteras les embouteillages du week-end.\nÉchange 14 — Collègue A : La réunion est reportée à jeudi. Collègue B : Encore ! C'est la deuxième fois ce mois-ci. On perd un temps fou.\nÉchange 15 — Guide : Le château a été construit au quatorzième siècle, puis agrandi sous Louis XIV. Il est ouvert aux visiteurs depuis cinquante ans.",
+   "question_text": "Échange 13 : Quel avantage du train est mentionné ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il est moins cher"
+    },
+    {
+     "id": "b",
+     "text": "On évite les embouteillages"
+    },
+    {
+     "id": "c",
+     "text": "Il est plus rapide"
+    },
+    {
+     "id": "d",
+     "text": "Il est plus confortable"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le train est plus cher mais évite le trafic.",
+   "topic_tag": "opinion"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un supermarché : « Nous informons notre aimable clientèle que le rayon boulangerie fermera dans dix minutes. Merci de passer en caisse. »\nÉchange 12 — Message sur répondeur : « Bonjour, c'est la clinique vétérinaire. Votre chat est prêt, vous pouvez venir le chercher jusqu'à dix-huit heures. »\nÉchange 13 — Elle : J'hésite à prendre la voiture ou le train pour aller à Bordeaux. Lui : Le train est plus cher mais tu éviteras les embouteillages du week-end.\nÉchange 14 — Collègue A : La réunion est reportée à jeudi. Collègue B : Encore ! C'est la deuxième fois ce mois-ci. On perd un temps fou.\nÉchange 15 — Guide : Le château a été construit au quatorzième siècle, puis agrandi sous Louis XIV. Il est ouvert aux visiteurs depuis cinquante ans.",
+   "question_text": "Échange 14 : Quelle est l'attitude du collègue B ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il est content"
+    },
+    {
+     "id": "b",
+     "text": "Il est indifférent"
+    },
+    {
+     "id": "c",
+     "text": "Il est agacé"
+    },
+    {
+     "id": "d",
+     "text": "Il est surpris par le sujet"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il se plaint de perdre du temps.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un supermarché : « Nous informons notre aimable clientèle que le rayon boulangerie fermera dans dix minutes. Merci de passer en caisse. »\nÉchange 12 — Message sur répondeur : « Bonjour, c'est la clinique vétérinaire. Votre chat est prêt, vous pouvez venir le chercher jusqu'à dix-huit heures. »\nÉchange 13 — Elle : J'hésite à prendre la voiture ou le train pour aller à Bordeaux. Lui : Le train est plus cher mais tu éviteras les embouteillages du week-end.\nÉchange 14 — Collègue A : La réunion est reportée à jeudi. Collègue B : Encore ! C'est la deuxième fois ce mois-ci. On perd un temps fou.\nÉchange 15 — Guide : Le château a été construit au quatorzième siècle, puis agrandi sous Louis XIV. Il est ouvert aux visiteurs depuis cinquante ans.",
+   "question_text": "Échange 15 : Depuis combien de temps le château est-il ouvert aux visiteurs ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Depuis dix ans"
+    },
+    {
+     "id": "b",
+     "text": "Depuis cent ans"
+    },
+    {
+     "id": "c",
+     "text": "Depuis cinquante ans"
+    },
+    {
+     "id": "d",
+     "text": "Depuis le quatorzième siècle"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le quatorzième siècle est la date de construction.",
+   "topic_tag": "numbers_dates"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce de la radio : « Ce soir, concert gratuit sur la place du marché à vingt et une heures. En cas de pluie, le concert aura lieu à la salle des fêtes. Attention : le parking du centre sera fermé, nous vous conseillons de venir à pied ou en tramway. »\nInterview : Journaliste : Vous êtes maraîchère. Pourquoi vendre aux particuliers ? Maraîchère : Parce que je rencontre mes clients, je connais leurs goûts et je peux ajuster mes cultures. C'est plus de travail, mais c'est aussi plus de plaisir. Journaliste : Vos prix sont plus élevés ? Maraîchère : Un peu, mais mes légumes sont de saison et ramassés le matin même.",
+   "question_text": "Où le concert aura-t-il lieu s'il pleut ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Au tramway"
+    },
+    {
+     "id": "b",
+     "text": "Sur la place du marché"
+    },
+    {
+     "id": "c",
+     "text": "Au parking"
+    },
+    {
+     "id": "d",
+     "text": "À la salle des fêtes"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'annonce prévoit un lieu de repli.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce de la radio : « Ce soir, concert gratuit sur la place du marché à vingt et une heures. En cas de pluie, le concert aura lieu à la salle des fêtes. Attention : le parking du centre sera fermé, nous vous conseillons de venir à pied ou en tramway. »\nInterview : Journaliste : Vous êtes maraîchère. Pourquoi vendre aux particuliers ? Maraîchère : Parce que je rencontre mes clients, je connais leurs goûts et je peux ajuster mes cultures. C'est plus de travail, mais c'est aussi plus de plaisir. Journaliste : Vos prix sont plus élevés ? Maraîchère : Un peu, mais mes légumes sont de saison et ramassés le matin même.",
+   "question_text": "Pourquoi conseille-t-on de venir à pied ou en tramway ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le parking du centre sera fermé"
+    },
+    {
+     "id": "b",
+     "text": "Le tramway est gratuit"
+    },
+    {
+     "id": "c",
+     "text": "Il fait beau"
+    },
+    {
+     "id": "d",
+     "text": "La place est loin"
+    }
+   ],
+   "correct": "a",
+   "explanation": "C'est une contrainte de circulation.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce de la radio : « Ce soir, concert gratuit sur la place du marché à vingt et une heures. En cas de pluie, le concert aura lieu à la salle des fêtes. Attention : le parking du centre sera fermé, nous vous conseillons de venir à pied ou en tramway. »\nInterview : Journaliste : Vous êtes maraîchère. Pourquoi vendre aux particuliers ? Maraîchère : Parce que je rencontre mes clients, je connais leurs goûts et je peux ajuster mes cultures. C'est plus de travail, mais c'est aussi plus de plaisir. Journaliste : Vos prix sont plus élevés ? Maraîchère : Un peu, mais mes légumes sont de saison et ramassés le matin même.",
+   "question_text": "Pourquoi la maraîchère vend-elle aux particuliers ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pour gagner plus d'argent"
+    },
+    {
+     "id": "b",
+     "text": "Pour connaître ses clients et ajuster ses cultures"
+    },
+    {
+     "id": "c",
+     "text": "Pour travailler moins"
+    },
+    {
+     "id": "d",
+     "text": "Pour voyager"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elle y trouve aussi du plaisir.",
+   "topic_tag": "opinion"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce de la radio : « Ce soir, concert gratuit sur la place du marché à vingt et une heures. En cas de pluie, le concert aura lieu à la salle des fêtes. Attention : le parking du centre sera fermé, nous vous conseillons de venir à pied ou en tramway. »\nInterview : Journaliste : Vous êtes maraîchère. Pourquoi vendre aux particuliers ? Maraîchère : Parce que je rencontre mes clients, je connais leurs goûts et je peux ajuster mes cultures. C'est plus de travail, mais c'est aussi plus de plaisir. Journaliste : Vos prix sont plus élevés ? Maraîchère : Un peu, mais mes légumes sont de saison et ramassés le matin même.",
+   "question_text": "Que dit-elle de ses prix ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils sont identiques"
+    },
+    {
+     "id": "b",
+     "text": "Ils sont plus bas"
+    },
+    {
+     "id": "c",
+     "text": "Ils sont un peu plus élevés mais les légumes sont de saison et frais"
+    },
+    {
+     "id": "d",
+     "text": "Ils sont fixés par l'État"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Elle justifie la différence par la fraîcheur.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce de la radio : « Ce soir, concert gratuit sur la place du marché à vingt et une heures. En cas de pluie, le concert aura lieu à la salle des fêtes. Attention : le parking du centre sera fermé, nous vous conseillons de venir à pied ou en tramway. »\nInterview : Journaliste : Vous êtes maraîchère. Pourquoi vendre aux particuliers ? Maraîchère : Parce que je rencontre mes clients, je connais leurs goûts et je peux ajuster mes cultures. C'est plus de travail, mais c'est aussi plus de plaisir. Journaliste : Vos prix sont plus élevés ? Maraîchère : Un peu, mais mes légumes sont de saison et ramassés le matin même.",
+   "question_text": "Quel inconvénient mentionne-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le manque de clients"
+    },
+    {
+     "id": "b",
+     "text": "Le froid"
+    },
+    {
+     "id": "c",
+     "text": "Le coût des graines"
+    },
+    {
+     "id": "d",
+     "text": "Plus de travail"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Elle précise que c'est aussi plus de plaisir.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une urbaniste (B2)",
+   "passage": "Journaliste : Vous défendez l'idée de la « ville du quart d'heure ». De quoi s'agit-il ?\nUrbaniste : L'idée est que chaque habitant puisse accéder en quinze minutes à pied ou à vélo à l'essentiel de ses besoins : commerces, école, médecin, espaces verts. Cela réduit les déplacements en voiture, donc la pollution et le bruit, et renforce la vie de quartier.\nJournaliste : Est-ce applicable partout ?\nUrbaniste : Pas de la même façon. Dans les grandes villes denses, c'est relativement facile. Dans les zones rurales, il faut repenser les services, par exemple avec des commerces ambulants ou des maisons de santé partagées.\nJournaliste : Quelles sont les critiques ?\nUrbaniste : On nous reproche de risquer l'enfermement des habitants dans leur quartier, ce qui n'est pas du tout l'objectif : l'idée est d'offrir un choix, pas de l'imposer. Et certains craignent que les quartiers rénovés deviennent trop chers, ce qui est un risque réel que l'on doit encadrer par des politiques de logement.\nJournaliste : Un exemple concret ?\nUrbaniste : À Paris, des rues sont devenues piétonnes devant les écoles. Les parents disent que l'air y est meilleur et que les enfants peuvent jouer en sécurité.",
+   "question_text": "Quel est l'objectif de la « ville du quart d'heure » ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Permettre d'accéder à l'essentiel en quinze minutes à pied ou à vélo"
+    },
+    {
+     "id": "b",
+     "text": "Fermer les quartiers"
+    },
+    {
+     "id": "c",
+     "text": "Interdire les voitures partout"
+    },
+    {
+     "id": "d",
+     "text": "Construire plus de routes"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Cela réduit pollution et bruit.",
+   "topic_tag": "rhetorical_purpose"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une urbaniste (B2)",
+   "passage": "Journaliste : Vous défendez l'idée de la « ville du quart d'heure ». De quoi s'agit-il ?\nUrbaniste : L'idée est que chaque habitant puisse accéder en quinze minutes à pied ou à vélo à l'essentiel de ses besoins : commerces, école, médecin, espaces verts. Cela réduit les déplacements en voiture, donc la pollution et le bruit, et renforce la vie de quartier.\nJournaliste : Est-ce applicable partout ?\nUrbaniste : Pas de la même façon. Dans les grandes villes denses, c'est relativement facile. Dans les zones rurales, il faut repenser les services, par exemple avec des commerces ambulants ou des maisons de santé partagées.\nJournaliste : Quelles sont les critiques ?\nUrbaniste : On nous reproche de risquer l'enfermement des habitants dans leur quartier, ce qui n'est pas du tout l'objectif : l'idée est d'offrir un choix, pas de l'imposer. Et certains craignent que les quartiers rénovés deviennent trop chers, ce qui est un risque réel que l'on doit encadrer par des politiques de logement.\nJournaliste : Un exemple concret ?\nUrbaniste : À Paris, des rues sont devenues piétonnes devant les écoles. Les parents disent que l'air y est meilleur et que les enfants peuvent jouer en sécurité.",
+   "question_text": "Comment l'idée s'applique-t-elle en zone rurale ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle s'applique sans changement"
+    },
+    {
+     "id": "b",
+     "text": "Il faut repenser les services avec des commerces ambulants ou des maisons de santé partagées"
+    },
+    {
+     "id": "c",
+     "text": "Elle est impossible"
+    },
+    {
+     "id": "d",
+     "text": "Elle impose de déménager"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'urbaniste parle d'adaptation.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une urbaniste (B2)",
+   "passage": "Journaliste : Vous défendez l'idée de la « ville du quart d'heure ». De quoi s'agit-il ?\nUrbaniste : L'idée est que chaque habitant puisse accéder en quinze minutes à pied ou à vélo à l'essentiel de ses besoins : commerces, école, médecin, espaces verts. Cela réduit les déplacements en voiture, donc la pollution et le bruit, et renforce la vie de quartier.\nJournaliste : Est-ce applicable partout ?\nUrbaniste : Pas de la même façon. Dans les grandes villes denses, c'est relativement facile. Dans les zones rurales, il faut repenser les services, par exemple avec des commerces ambulants ou des maisons de santé partagées.\nJournaliste : Quelles sont les critiques ?\nUrbaniste : On nous reproche de risquer l'enfermement des habitants dans leur quartier, ce qui n'est pas du tout l'objectif : l'idée est d'offrir un choix, pas de l'imposer. Et certains craignent que les quartiers rénovés deviennent trop chers, ce qui est un risque réel que l'on doit encadrer par des politiques de logement.\nJournaliste : Un exemple concret ?\nUrbaniste : À Paris, des rues sont devenues piétonnes devant les écoles. Les parents disent que l'air y est meilleur et que les enfants peuvent jouer en sécurité.",
+   "question_text": "Quelle critique l'urbaniste rejette-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le risque de hausse des prix"
+    },
+    {
+     "id": "b",
+     "text": "Le manque d'espaces verts"
+    },
+    {
+     "id": "c",
+     "text": "Le risque d'enfermer les habitants dans leur quartier"
+    },
+    {
+     "id": "d",
+     "text": "Le manque d'écoles"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'idée est d'offrir un choix, pas de l'imposer.",
+   "topic_tag": "opinion"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une urbaniste (B2)",
+   "passage": "Journaliste : Vous défendez l'idée de la « ville du quart d'heure ». De quoi s'agit-il ?\nUrbaniste : L'idée est que chaque habitant puisse accéder en quinze minutes à pied ou à vélo à l'essentiel de ses besoins : commerces, école, médecin, espaces verts. Cela réduit les déplacements en voiture, donc la pollution et le bruit, et renforce la vie de quartier.\nJournaliste : Est-ce applicable partout ?\nUrbaniste : Pas de la même façon. Dans les grandes villes denses, c'est relativement facile. Dans les zones rurales, il faut repenser les services, par exemple avec des commerces ambulants ou des maisons de santé partagées.\nJournaliste : Quelles sont les critiques ?\nUrbaniste : On nous reproche de risquer l'enfermement des habitants dans leur quartier, ce qui n'est pas du tout l'objectif : l'idée est d'offrir un choix, pas de l'imposer. Et certains craignent que les quartiers rénovés deviennent trop chers, ce qui est un risque réel que l'on doit encadrer par des politiques de logement.\nJournaliste : Un exemple concret ?\nUrbaniste : À Paris, des rues sont devenues piétonnes devant les écoles. Les parents disent que l'air y est meilleur et que les enfants peuvent jouer en sécurité.",
+   "question_text": "Quel risque reconnaît-elle comme réel ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La pollution"
+    },
+    {
+     "id": "b",
+     "text": "Le manque de bus"
+    },
+    {
+     "id": "c",
+     "text": "Le bruit"
+    },
+    {
+     "id": "d",
+     "text": "L'augmentation du prix des quartiers rénovés"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il faut l'encadrer par des politiques de logement.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'une urbaniste (B2)",
+   "passage": "Journaliste : Vous défendez l'idée de la « ville du quart d'heure ». De quoi s'agit-il ?\nUrbaniste : L'idée est que chaque habitant puisse accéder en quinze minutes à pied ou à vélo à l'essentiel de ses besoins : commerces, école, médecin, espaces verts. Cela réduit les déplacements en voiture, donc la pollution et le bruit, et renforce la vie de quartier.\nJournaliste : Est-ce applicable partout ?\nUrbaniste : Pas de la même façon. Dans les grandes villes denses, c'est relativement facile. Dans les zones rurales, il faut repenser les services, par exemple avec des commerces ambulants ou des maisons de santé partagées.\nJournaliste : Quelles sont les critiques ?\nUrbaniste : On nous reproche de risquer l'enfermement des habitants dans leur quartier, ce qui n'est pas du tout l'objectif : l'idée est d'offrir un choix, pas de l'imposer. Et certains craignent que les quartiers rénovés deviennent trop chers, ce qui est un risque réel que l'on doit encadrer par des politiques de logement.\nJournaliste : Un exemple concret ?\nUrbaniste : À Paris, des rues sont devenues piétonnes devant les écoles. Les parents disent que l'air y est meilleur et que les enfants peuvent jouer en sécurité.",
+   "question_text": "Que constatent les parents à Paris selon elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un air meilleur et un jeu plus sûr pour les enfants"
+    },
+    {
+     "id": "b",
+     "text": "Moins de commerces"
+    },
+    {
+     "id": "c",
+     "text": "Plus de bruit"
+    },
+    {
+     "id": "d",
+     "text": "Plus de voitures"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Des rues sont devenues piétonnes devant les écoles.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la mémoire (C1)",
+   "passage": "Conférencier : On croit souvent que la mémoire fonctionne comme un enregistreur fidèle. Or les recherches montrent qu'elle est reconstructive : chaque fois que nous évoquons un souvenir, nous le recréons, et ce faisant, nous pouvons le modifier. C'est pourquoi des témoins honnêtes peuvent donner des versions différentes d'un même événement. Les émotions jouent un rôle ambivalent : elles renforcent la mémoire des événements marquants, mais elles peuvent aussi déformer les détails. Quant au sommeil, il est essentiel à la consolidation des souvenirs : une nuit blanche réduit nettement la capacité à retenir ce qu'on a appris la veille. Pour mieux mémoriser, mieux vaut espacer les révisions que les concentrer sur une seule journée, car la répétition étalée dans le temps ancre durablement l'information. Enfin, contrairement à une idée répandue, on n'utilise pas seulement dix pour cent de son cerveau : l'ensemble du cerveau est actif, mais pas au même moment.",
+   "question_text": "Quelle est la thèse principale du conférencier ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La mémoire est parfaite"
+    },
+    {
+     "id": "b",
+     "text": "La mémoire est reconstructive et non un enregistrement fidèle"
+    },
+    {
+     "id": "c",
+     "text": "La mémoire diminue avec l'âge"
+    },
+    {
+     "id": "d",
+     "text": "La mémoire est inutile"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il explique qu'un souvenir peut être modifié à chaque évocation.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la mémoire (C1)",
+   "passage": "Conférencier : On croit souvent que la mémoire fonctionne comme un enregistreur fidèle. Or les recherches montrent qu'elle est reconstructive : chaque fois que nous évoquons un souvenir, nous le recréons, et ce faisant, nous pouvons le modifier. C'est pourquoi des témoins honnêtes peuvent donner des versions différentes d'un même événement. Les émotions jouent un rôle ambivalent : elles renforcent la mémoire des événements marquants, mais elles peuvent aussi déformer les détails. Quant au sommeil, il est essentiel à la consolidation des souvenirs : une nuit blanche réduit nettement la capacité à retenir ce qu'on a appris la veille. Pour mieux mémoriser, mieux vaut espacer les révisions que les concentrer sur une seule journée, car la répétition étalée dans le temps ancre durablement l'information. Enfin, contrairement à une idée répandue, on n'utilise pas seulement dix pour cent de son cerveau : l'ensemble du cerveau est actif, mais pas au même moment.",
+   "question_text": "Pourquoi des témoins honnêtes donnent-ils des versions différentes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils mentent"
+    },
+    {
+     "id": "b",
+     "text": "Ils sont fatigués"
+    },
+    {
+     "id": "c",
+     "text": "Chaque souvenir est recréé et peut être modifié"
+    },
+    {
+     "id": "d",
+     "text": "Ils sont mal informés"
+    }
+   ],
+   "correct": "c",
+   "explanation": "C'est la conséquence de la mémoire reconstructive.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la mémoire (C1)",
+   "passage": "Conférencier : On croit souvent que la mémoire fonctionne comme un enregistreur fidèle. Or les recherches montrent qu'elle est reconstructive : chaque fois que nous évoquons un souvenir, nous le recréons, et ce faisant, nous pouvons le modifier. C'est pourquoi des témoins honnêtes peuvent donner des versions différentes d'un même événement. Les émotions jouent un rôle ambivalent : elles renforcent la mémoire des événements marquants, mais elles peuvent aussi déformer les détails. Quant au sommeil, il est essentiel à la consolidation des souvenirs : une nuit blanche réduit nettement la capacité à retenir ce qu'on a appris la veille. Pour mieux mémoriser, mieux vaut espacer les révisions que les concentrer sur une seule journée, car la répétition étalée dans le temps ancre durablement l'information. Enfin, contrairement à une idée répandue, on n'utilise pas seulement dix pour cent de son cerveau : l'ensemble du cerveau est actif, mais pas au même moment.",
+   "question_text": "Quel est le rôle du sommeil ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il efface les souvenirs"
+    },
+    {
+     "id": "b",
+     "text": "Il ralentit l'apprentissage"
+    },
+    {
+     "id": "c",
+     "text": "Il est sans effet"
+    },
+    {
+     "id": "d",
+     "text": "Il est essentiel à la consolidation des souvenirs"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Une nuit blanche réduit la capacité à retenir.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la mémoire (C1)",
+   "passage": "Conférencier : On croit souvent que la mémoire fonctionne comme un enregistreur fidèle. Or les recherches montrent qu'elle est reconstructive : chaque fois que nous évoquons un souvenir, nous le recréons, et ce faisant, nous pouvons le modifier. C'est pourquoi des témoins honnêtes peuvent donner des versions différentes d'un même événement. Les émotions jouent un rôle ambivalent : elles renforcent la mémoire des événements marquants, mais elles peuvent aussi déformer les détails. Quant au sommeil, il est essentiel à la consolidation des souvenirs : une nuit blanche réduit nettement la capacité à retenir ce qu'on a appris la veille. Pour mieux mémoriser, mieux vaut espacer les révisions que les concentrer sur une seule journée, car la répétition étalée dans le temps ancre durablement l'information. Enfin, contrairement à une idée répandue, on n'utilise pas seulement dix pour cent de son cerveau : l'ensemble du cerveau est actif, mais pas au même moment.",
+   "question_text": "Quelle méthode améliore la mémorisation ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Espacer les révisions dans le temps"
+    },
+    {
+     "id": "b",
+     "text": "Tout réviser en une journée"
+    },
+    {
+     "id": "c",
+     "text": "Réviser sans pause"
+    },
+    {
+     "id": "d",
+     "text": "Ne pas réviser"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La répétition étalée ancre durablement l'information.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Hier soir, nous ___ au cinéma.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sommes allés"
+    },
+    {
+     "id": "b",
+     "text": "allons"
+    },
+    {
+     "id": "c",
+     "text": "irons"
+    },
+    {
+     "id": "d",
+     "text": "allions"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le passé composé de « aller » se forme avec l'auxiliaire être : « nous sommes allés ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 60,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il faut que tu ___ ton travail avant midi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "finis"
+    },
+    {
+     "id": "b",
+     "text": "finisses"
+    },
+    {
+     "id": "c",
+     "text": "finiras"
+    },
+    {
+     "id": "d",
+     "text": "finir"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Après « il faut que », on emploie le subjonctif : « que tu finisses ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 61,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "C'est la ville ___ j'ai grandi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "que"
+    },
+    {
+     "id": "b",
+     "text": "dont"
+    },
+    {
+     "id": "c",
+     "text": "où"
+    },
+    {
+     "id": "d",
+     "text": "qui"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le pronom relatif « où » reprend un lieu : la ville où j'ai grandi.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 62,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Si j'avais plus de temps, je ___ plus souvent.",
+   "options": [
+    {
+     "id": "a",
+     "text": "voyage"
+    },
+    {
+     "id": "b",
+     "text": "voyagerai"
+    },
+    {
+     "id": "c",
+     "text": "voyageais"
+    },
+    {
+     "id": "d",
+     "text": "voyagerais"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Après « si + imparfait », on emploie le conditionnel présent.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 63,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je n'ai pas encore vu ___ film dont tu parles.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ce"
+    },
+    {
+     "id": "b",
+     "text": "cet"
+    },
+    {
+     "id": "c",
+     "text": "cette"
+    },
+    {
+     "id": "d",
+     "text": "le"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le mot « film » est masculin et commence par une consonne : « ce film ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 64,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle m'a demandé ___ je venais.",
+   "options": [
+    {
+     "id": "a",
+     "text": "que"
+    },
+    {
+     "id": "b",
+     "text": "d'où"
+    },
+    {
+     "id": "c",
+     "text": "ce que"
+    },
+    {
+     "id": "d",
+     "text": "quoi"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Pour une question indirecte sur l'origine, on emploie « d'où ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 65,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Les enfants ___ ont fini leurs devoirs peuvent sortir.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dont"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "qui"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le pronom « qui » est sujet du verbe « ont fini ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 66,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Bien qu'il ___ fatigué, il a continué à travailler.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sera"
+    },
+    {
+     "id": "b",
+     "text": "est"
+    },
+    {
+     "id": "c",
+     "text": "était"
+    },
+    {
+     "id": "d",
+     "text": "soit"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La conjonction « bien que » est suivie du subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 67,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Nous avons rencontré les voisins ___ vous avez parlé.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dont"
+    },
+    {
+     "id": "b",
+     "text": "desquels"
+    },
+    {
+     "id": "c",
+     "text": "auxquels"
+    },
+    {
+     "id": "d",
+     "text": "lesquels"
+    }
+   ],
+   "correct": "a",
+   "explanation": "On dit « parler de » : le pronom relatif est « dont ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 68,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il ___ plu toute la nuit, la route est inondée.",
+   "options": [
+    {
+     "id": "a",
+     "text": "est"
+    },
+    {
+     "id": "b",
+     "text": "a"
+    },
+    {
+     "id": "c",
+     "text": "avait"
+    },
+    {
+     "id": "d",
+     "text": "aura"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Il a plu » est le passé composé qui explique la situation actuelle.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 69,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je préfère ce livre ___ celui que tu m'as prêté.",
+   "options": [
+    {
+     "id": "a",
+     "text": "de"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "à"
+    },
+    {
+     "id": "d",
+     "text": "par"
+    }
+   ],
+   "correct": "c",
+   "explanation": "On dit « préférer A à B ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 70,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle est partie sans ___ au revoir.",
+   "options": [
+    {
+     "id": "a",
+     "text": "disant"
+    },
+    {
+     "id": "b",
+     "text": "dit"
+    },
+    {
+     "id": "c",
+     "text": "dira"
+    },
+    {
+     "id": "d",
+     "text": "dire"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Après « sans », on utilise l'infinitif : « sans dire au revoir ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 71,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Ce roman, ___ l'auteur est très connu, vient d'être traduit.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dont"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "qui"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« L'auteur de ce roman » devient « dont l'auteur ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 72,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Après ___ mangé, ils sont partis se promener.",
+   "options": [
+    {
+     "id": "a",
+     "text": "être"
+    },
+    {
+     "id": "b",
+     "text": "avoir"
+    },
+    {
+     "id": "c",
+     "text": "ayant"
+    },
+    {
+     "id": "d",
+     "text": "eu"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Après + infinitif passé : « après avoir mangé ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 73,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il m'a dit qu'il ___ le lendemain.",
+   "options": [
+    {
+     "id": "a",
+     "text": "viendra"
+    },
+    {
+     "id": "b",
+     "text": "vient"
+    },
+    {
+     "id": "c",
+     "text": "viendrait"
+    },
+    {
+     "id": "d",
+     "text": "est venu"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Au discours indirect au passé, le futur devient conditionnel : « viendrait ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 74,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Plus on étudie, ___ on comprend.",
+   "options": [
+    {
+     "id": "a",
+     "text": "plus bon"
+    },
+    {
+     "id": "b",
+     "text": "meilleur"
+    },
+    {
+     "id": "c",
+     "text": "bien"
+    },
+    {
+     "id": "d",
+     "text": "mieux"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Avec « plus… », on emploie « mieux », comparatif de « bien ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 75,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je ne trouve pas mes clés : je les ai sûrement ___ au bureau.",
+   "options": [
+    {
+     "id": "a",
+     "text": "laissées"
+    },
+    {
+     "id": "b",
+     "text": "laissé"
+    },
+    {
+     "id": "c",
+     "text": "laisser"
+    },
+    {
+     "id": "d",
+     "text": "laissés"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Avec « avoir » et un COD féminin pluriel placé avant, on accorde : « laissées ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 76,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle travaille ___ trois heures sans s'arrêter.",
+   "options": [
+    {
+     "id": "a",
+     "text": "depuis"
+    },
+    {
+     "id": "b",
+     "text": "pendant"
+    },
+    {
+     "id": "c",
+     "text": "il y a"
+    },
+    {
+     "id": "d",
+     "text": "dans"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Pendant trois heures » indique une durée terminée ou en cours sans point de départ.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 1. Vous avez changé d'appartement. Vous écrivez un message à un ami pour lui annoncer votre déménagement, lui décrire votre nouveau logement et l'inviter à une fête. (60 mots minimum)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Respecter la consigne et le registre amical",
+     "Annoncer le déménagement et décrire le logement",
+     "Inviter l'ami en donnant une date et un lieu",
+     "Écrire des phrases simples et correctes"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Salut Karim,\n\nJe t'écris pour te dire que j'ai déménagé ! J'habite maintenant dans un appartement lumineux au troisième étage, près du parc. Il a deux chambres, un grand salon et une petite cuisine. Je suis très content car le quartier est calme et les transports sont proches.\n\nJe fais une fête pour l'occasion samedi prochain, à partir de dix-neuf heures. Tu peux venir avec ta sœur si tu veux. J'espère que tu seras libre !\n\nÀ bientôt,\nSamir",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 2. Vous écrivez un article pour le journal de votre quartier. Vous racontez une sortie ou un événement auquel vous avez participé récemment et vous donnez votre opinion. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 20,
+    "rubric": [
+     "Respecter la consigne (article de journal)",
+     "Raconter l'événement avec des détails clairs",
+     "Donner son opinion avec une justification",
+     "Utiliser des connecteurs et un vocabulaire varié"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Une belle journée au marché de Noël\n\nSamedi dernier, j'ai visité le marché de Noël de notre quartier, organisé par l'association des commerçants. Dès l'entrée, l'odeur du vin chaud et des marrons grillés m'a mis de bonne humeur. Il y avait une vingtaine de stands : des décorations, des jouets en bois, des fromages et même un petit atelier où les enfants fabriquaient des bougies.\n\nJ'ai passé deux heures à me promener avec ma famille. Mon fils a adoré le manège, et moi, j'ai acheté plusieurs cadeaux faits à la main. Un chanteur a aussi animé la soirée avec des chansons traditionnelles.\n\nÀ mon avis, ce marché est une excellente initiative, car il permet de rencontrer ses voisins et de soutenir les artisans locaux. Je regrette seulement qu'il n'y ait pas plus de places de parking. J'y retournerai l'année prochaine, c'est certain.",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 79,
+   "category": "writing",
+   "group": "w79",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 3. Document 1 : « Les jeunes passent trop de temps devant les écrans, cela nuit à leur santé. » Document 2 : « Les écrans permettent aux jeunes d'apprendre, de communiquer et de créer. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Présenter correctement les deux points de vue",
+     "Donner une opinion personnelle argumentée",
+     "Structurer le texte avec une introduction, un développement et une conclusion",
+     "Utiliser des connecteurs logiques et un lexique varié"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Les écrans : danger ou opportunité ?\n\nLes deux documents présentent des opinions opposées sur l'usage des écrans par les jeunes. Selon le premier, ils passent trop de temps devant leurs appareils, ce qui nuit à leur santé : on pense à la fatigue, au manque de sommeil ou à la sédentarité. Le second, au contraire, insiste sur les avantages : les écrans permettent d'apprendre, de communiquer avec des amis éloignés et de créer des vidéos ou de la musique.\n\nPour ma part, je pense que les deux arguments sont justes, car tout dépend de l'usage. Un jeune qui regarde des vidéos pendant des heures sans bouger n'est pas dans la même situation que celui qui utilise son ordinateur pour suivre un cours ou apprendre une langue.\n\nJe crois donc qu'il faut fixer des limites de temps et encourager des activités variées, comme le sport ou la lecture. De cette façon, les écrans resteront un outil utile et non une habitude dangereuse.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

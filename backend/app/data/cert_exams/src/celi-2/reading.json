@@ -1,0 +1,392 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Il parcheggio è riservato ai clienti del supermercato. Massimo due ore. »\nTesto 2 — Messaggio: « Giulia, ho lasciato le chiavi dalla portinaia. La cena è nel forno. Ci vediamo stasera. Matteo »\nTesto 3 — Annuncio: « Cercasi babysitter per due bambini, il mercoledì pomeriggio. Dieci euro all'ora. Telefonare dopo le 18. »\nTesto 4 — Avviso del comune: « Da lunedì 3 settembre il mercato si sposterà in via Roma. Resterà aperto dalle 8 alle 13. »\nTesto 5 — E-mail: « Gentile cliente, il suo pacco è arrivato al punto di ritiro. Ha sette giorni di tempo per ritirarlo. »",
+   "qs": [
+    {
+     "q": "Testo 1: Per quanto tempo si può lasciare l'auto?",
+     "o": [
+      "Per due ore al massimo",
+      "Per tutto il giorno",
+      "Per mezz'ora",
+      "Per una notte"
+     ],
+     "c": "a",
+     "e": "Il cartello indica un limite di tempo per i clienti.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 2: Dove sono le chiavi?",
+     "o": [
+      "Dalla portinaia",
+      "Nel forno",
+      "In ufficio",
+      "Sotto lo zerbino"
+     ],
+     "c": "a",
+     "e": "Matteo scrive che ha lasciato le chiavi alla portinaia.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 3: Quando deve lavorare la babysitter?",
+     "o": [
+      "Il mercoledì pomeriggio",
+      "Il martedì mattina",
+      "Ogni sera",
+      "Il sabato"
+     ],
+     "c": "a",
+     "e": "L'annuncio indica il giorno e il momento della giornata.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 4: Dove sarà il mercato da settembre?",
+     "o": [
+      "In via Roma",
+      "In piazza",
+      "Davanti al comune",
+      "In un parcheggio"
+     ],
+     "c": "a",
+     "e": "L'avviso comunica lo spostamento del mercato.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 5: Quanto tempo ha il cliente per ritirare il pacco?",
+     "o": [
+      "Sette giorni",
+      "Tre giorni",
+      "Un mese",
+      "Un giorno"
+     ],
+     "c": "a",
+     "e": "L'e-mail indica il tempo di giacenza del pacco.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "A2 — Lettura: Imparare le lingue da adulti",
+   "passage": "Molte persone pensano che imparare una lingua straniera sia più facile da bambini. In parte è vero: i bambini hanno una pronuncia migliore e non hanno paura di sbagliare. Tuttavia, gli adulti hanno altri vantaggi. Sanno già come funziona la grammatica nella loro lingua, hanno più esperienza e possono usare strategie di studio più efficaci.\nSecondo gli insegnanti, il segreto per imparare bene è la regolarità. Studiare quindici minuti ogni giorno è più utile che studiare tre ore una volta alla settimana. Inoltre è importante usare la lingua nella vita reale: parlare con persone madrelingua, guardare film con i sottotitoli, leggere articoli su argomenti che interessano.\nMolti adulti, però, rinunciano dopo pochi mesi perché pensano di non fare progressi. Gli esperti consigliano di fissare obiettivi piccoli e concreti, come capire una canzone o ordinare un pasto in un ristorante. Ogni piccolo successo aumenta la motivazione e aiuta a continuare. Infine, non bisogna avere paura degli errori: sbagliare fa parte del processo di apprendimento.",
+   "qs": [
+    {
+     "q": "Di che cosa parla il testo?",
+     "o": [
+      "Di come gli adulti possono imparare le lingue",
+      "Di come insegnare ai bambini",
+      "Della storia delle lingue",
+      "Dei viaggi all'estero"
+     ],
+     "c": "a",
+     "e": "Il testo confronta bambini e adulti e dà consigli.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Qual è un vantaggio dei bambini?",
+     "o": [
+      "Hanno una pronuncia migliore",
+      "Studiano più ore",
+      "Conoscono la grammatica",
+      "Hanno più libri"
+     ],
+     "c": "a",
+     "e": "Il testo lo dice nel primo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Qual è un vantaggio degli adulti?",
+     "o": [
+      "Conoscono già la grammatica della loro lingua",
+      "Non fanno mai errori",
+      "Hanno più tempo",
+      "Parlano più lingue"
+     ],
+     "c": "a",
+     "e": "Gli adulti usano strategie di studio più efficaci.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa è più utile secondo gli insegnanti?",
+     "o": [
+      "Studiare un po' ogni giorno",
+      "Studiare solo il weekend",
+      "Studiare la notte",
+      "Studiare solo la grammatica"
+     ],
+     "c": "a",
+     "e": "Il testo parla di regolarità e quindici minuti al giorno.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa si può fare per usare la lingua nella vita reale?",
+     "o": [
+      "Guardare film con i sottotitoli",
+      "Leggere solo grammatiche",
+      "Evitare i madrelingua",
+      "Studiare da soli"
+     ],
+     "c": "a",
+     "e": "Il testo cita film, articoli e conversazioni.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché molti adulti smettono di studiare?",
+     "o": [
+      "Pensano di non fare progressi",
+      "Sono troppo stanchi",
+      "Non trovano libri",
+      "Trovano la lingua facile"
+     ],
+     "c": "a",
+     "e": "Il testo parla di rinuncia dopo pochi mesi.",
+     "t": "inference"
+    },
+    {
+     "q": "Che consiglio danno gli esperti?",
+     "o": [
+      "Fissare obiettivi piccoli e concreti",
+      "Studiare solo la sera",
+      "Cambiare insegnante",
+      "Leggere i classici"
+     ],
+     "c": "a",
+     "e": "Un esempio è capire una canzone o ordinare al ristorante.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa aumenta la motivazione?",
+     "o": [
+      "Ogni piccolo successo",
+      "Gli esami difficili",
+      "Le vacanze",
+      "I voti alti"
+     ],
+     "c": "a",
+     "e": "Il testo lo afferma verso la fine.",
+     "t": "inference"
+    },
+    {
+     "q": "Che idea esprime l'ultima frase?",
+     "o": [
+      "Gli errori sono parte dell'apprendimento",
+      "Gli errori vanno evitati",
+      "Gli errori sono gravi",
+      "Gli errori sono rari"
+     ],
+     "c": "a",
+     "e": "Il testo invita a non temere di sbagliare.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è il tono del testo?",
+     "o": [
+      "Incoraggiante",
+      "Ironico",
+      "Molto critico",
+      "Ufficiale"
+     ],
+     "c": "a",
+     "e": "Il testo cerca di motivare chi studia.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "A3 — Completamento: Una serata al cinema",
+   "passage": "Ieri sera ho invitato Paola (1) ___ cinema. Il film cominciava alle nove, ma noi (2) ___ al cinema alle otto e mezza per prendere i biglietti. Davanti alla cassa c'era già una lunga fila e abbiamo dovuto (3) ___ quasi venti minuti. Quando siamo entrati, la sala (4) ___ quasi piena e abbiamo trovato due posti in fondo. Il film, (5) ___ avevo letto molte recensioni positive, mi è piaciuto abbastanza. La storia è semplice, ma gli attori (6) ___ davvero bravi. Paola invece ha detto che le (7) ___ un po' troppo lungo. Dopo il film siamo andati a mangiare qualcosa in una pizzeria vicina. Abbiamo parlato (8) ___ vacanze e abbiamo deciso di partire insieme (9) ___ estate. Torneremo al cinema la settimana (10) ___, perché esce un nuovo film di un regista che ci piace.",
+   "qs": [
+    {
+     "q": "Spazio 1",
+     "o": [
+      "al",
+      "nel",
+      "sul",
+      "dal"
+     ],
+     "c": "a",
+     "e": "Si dice invitare qualcuno al cinema.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 2",
+     "o": [
+      "siamo arrivati",
+      "abbiamo arrivato",
+      "arrivammo",
+      "arriviamo"
+     ],
+     "c": "a",
+     "e": "Arrivare usa essere e il passato prossimo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 3",
+     "o": [
+      "aspettare",
+      "aspettato",
+      "aspettando",
+      "aspetto"
+     ],
+     "c": "a",
+     "e": "Dopo il verbo dovere serve l'infinito.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 4",
+     "o": [
+      "era",
+      "è stata",
+      "sarebbe",
+      "sia"
+     ],
+     "c": "a",
+     "e": "Si descrive uno stato nel passato, quindi imperfetto.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 5",
+     "o": [
+      "di cui",
+      "che",
+      "dove",
+      "chi"
+     ],
+     "c": "a",
+     "e": "Si dice leggere recensioni di un film, quindi di cui.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 6",
+     "o": [
+      "erano",
+      "sono stati",
+      "sarebbero",
+      "siano"
+     ],
+     "c": "a",
+     "e": "Descrizione nel passato: imperfetto, concordato con attori.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 7",
+     "o": [
+      "è sembrato",
+      "sembra stato",
+      "sembrerebbe stato",
+      "sembrato"
+     ],
+     "c": "a",
+     "e": "Il passato prossimo di sembrare vuole essere.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 8",
+     "o": [
+      "delle",
+      "nelle",
+      "alle",
+      "sulle"
+     ],
+     "c": "a",
+     "e": "Si parla di qualcosa, quindi di più articolo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 9",
+     "o": [
+      "quest'",
+      "questa",
+      "queste",
+      "questo"
+     ],
+     "c": "a",
+     "e": "Estate è femminile e inizia con vocale, quindi quest'.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 10",
+     "o": [
+      "prossima",
+      "prossimo",
+      "prossime",
+      "prossimi"
+     ],
+     "c": "a",
+     "e": "Settimana è femminile singolare.",
+     "t": "sentence_completion"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "A4 — Lettura: Un annuncio di lavoro",
+   "passage": "La pasticceria «Dolce Vita» di Bologna cerca un/una commesso/a per il fine settimana. Il lavoro consiste nell'accogliere i clienti, preparare i pacchetti regalo e occuparsi della cassa. Non è necessaria un'esperienza precedente, ma è richiesto un buon livello di italiano e una grande disponibilità a lavorare il sabato e la domenica. L'orario è dalle 8 alle 14. La paga è di nove euro all'ora e dopo tre mesi, se il lavoro è soddisfacente, è possibile un contratto più lungo. Per candidarsi, inviare il curriculum all'indirizzo lavoro@dolcevita.example entro il 20 ottobre. I candidati selezionati saranno contattati telefonicamente per un colloquio.",
+   "qs": [
+    {
+     "q": "Che cosa cerca la pasticceria?",
+     "o": [
+      "Una persona per lavorare nel fine settimana",
+      "Un cuoco a tempo pieno",
+      "Un fornitore",
+      "Un affittuario"
+     ],
+     "c": "a",
+     "e": "L'annuncio parla di un commesso o una commessa per sabato e domenica.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quali sono i compiti del lavoro?",
+     "o": [
+      "Accogliere i clienti, preparare pacchetti e usare la cassa",
+      "Cucinare i dolci",
+      "Guidare un furgone",
+      "Pulire il negozio"
+     ],
+     "c": "a",
+     "e": "L'annuncio elenca tre compiti.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa è richiesto ai candidati?",
+     "o": [
+      "Un buon italiano e disponibilità nel weekend",
+      "Un diploma di cuoco",
+      "Molti anni di esperienza",
+      "Patente di guida"
+     ],
+     "c": "a",
+     "e": "Non è necessaria esperienza precedente.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando può cambiare il contratto?",
+     "o": [
+      "Dopo tre mesi, se il lavoro è soddisfacente",
+      "Subito",
+      "Dopo un anno",
+      "Mai"
+     ],
+     "c": "a",
+     "e": "L'annuncio prevede un contratto più lungo a certe condizioni.",
+     "t": "detail"
+    },
+    {
+     "q": "Come si risponde all'annuncio?",
+     "o": [
+      "Mandando il curriculum entro il 20 ottobre",
+      "Telefonando in negozio",
+      "Andando di persona",
+      "Scrivendo una lettera"
+     ],
+     "c": "a",
+     "e": "I candidati selezionati saranno poi contattati.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

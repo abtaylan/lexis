@@ -1,0 +1,265 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Rita, sono Gino. Ho trovato il tuo ombrello in macchina. Te lo porto domani in ufficio. »\nMessaggio 2 : « Gentili ospiti, la colazione è servita dalle sette alle dieci nella sala al piano terra. Buon appetito! »\nMessaggio 3 : « Pronto, sono Teresa. Il mio treno è in ritardo di mezz'ora, arrivo alle sei e mezza. Aspettatemi pure al bar. »\nMessaggio 4 : « Buongiorno, la sua auto è stata revisionata. Può ritirarla da domani alle nove. Il costo è di sessanta euro. »\nMessaggio 5 : « Ciao ragazzi, la partita di sabato è rimandata a domenica per la pioggia. Appuntamento alle dieci al campo. »",
+   "qs": [
+    {
+     "q": "Messaggio 1: Dove ha trovato Gino l'ombrello?",
+     "o": [
+      "In macchina",
+      "In ufficio",
+      "A casa",
+      "Al bar"
+     ],
+     "c": "a",
+     "e": "Gino lo porterà domani a Rita.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 2: Quando è servita la colazione?",
+     "o": [
+      "Dalle sette alle dieci",
+      "Dalle otto alle undici",
+      "Dalle sei alle otto",
+      "Dalle nove alle dodici"
+     ],
+     "c": "a",
+     "e": "La sala è al piano terra.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 3: A che ora arriva Teresa?",
+     "o": [
+      "Alle sei e mezza",
+      "Alle sei",
+      "Alle sette",
+      "Alle cinque"
+     ],
+     "c": "a",
+     "e": "Il treno ha mezz'ora di ritardo.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 4: Quanto costa la revisione?",
+     "o": [
+      "Sessanta euro",
+      "Sei euro",
+      "Centosessanta euro",
+      "Quaranta euro"
+     ],
+     "c": "a",
+     "e": "L'auto si può ritirare da domani alle nove.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 5: Perché la partita è rimandata?",
+     "o": [
+      "Per la pioggia",
+      "Per il caldo",
+      "Per uno sciopero",
+      "Per un lutto"
+     ],
+     "c": "a",
+     "e": "Si giocherà domenica alle dieci al campo.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Paola: Pronto, Franco? Come stai? Franco: Bene, grazie. Sto preparando la valigia: domani parto per la Spagna. Paola: Che bello! Per quanto tempo? Franco: Per una settimana. Vado a Valencia per un corso di spagnolo. Paola: Ma dormi in albergo? Franco: No, starò in casa di una famiglia spagnola, così parlo tutto il giorno. Paola: Ottima idea. Hai già studiato un po' di spagnolo? Franco: Sì, ho fatto un corso base di due mesi, ma non so ancora parlare bene. Paola: Vedrai che imparerai molto. Mandami una cartolina!\nDialogo 2 — Cliente: Buonasera, ho prenotato un tavolo per quattro persone a nome Bellini. Cameriere: Un momento, controllo. Sì, ecco, per le otto e mezza. Prego, da questa parte. Cliente: Possiamo sederci vicino alla finestra? Cameriere: Certo, il tavolo vicino alla finestra è libero. Cliente: Una delle mie amiche è vegetariana. Che cosa può mangiare? Cameriere: Abbiamo diversi piatti: la pasta ai funghi, la zuppa di verdure e le melanzane alla parmigiana. Cliente: Perfetto, grazie. Cameriere: Vi porto subito il menù e una bottiglia d'acqua.",
+   "qs": [
+    {
+     "q": "Dialogo 1: Dove va Franco?",
+     "o": [
+      "In Spagna",
+      "In Francia",
+      "In Italia",
+      "In Germania"
+     ],
+     "c": "a",
+     "e": "Parte domani per una settimana.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Perché va a Valencia?",
+     "o": [
+      "Per un corso di spagnolo",
+      "Per lavoro",
+      "Per una vacanza",
+      "Per visitare amici"
+     ],
+     "c": "a",
+     "e": "Lo dice rispondendo a Paola.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Dove dormirà Franco?",
+     "o": [
+      "In casa di una famiglia spagnola",
+      "In albergo",
+      "In ostello",
+      "In campeggio"
+     ],
+     "c": "a",
+     "e": "Così parlerà tutto il giorno.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Quanto dura il corso base che ha fatto?",
+     "o": [
+      "Due mesi",
+      "Un anno",
+      "Una settimana",
+      "Sei mesi"
+     ],
+     "c": "a",
+     "e": "Franco ammette di non parlare ancora bene.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Che cosa chiede Paola?",
+     "o": [
+      "Una cartolina",
+      "Un regalo",
+      "Una telefonata",
+      "Una foto"
+     ],
+     "c": "a",
+     "e": "Lo chiede alla fine della conversazione.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: A nome di chi è la prenotazione?",
+     "o": [
+      "Bellini",
+      "Rossi",
+      "Verdi",
+      "Bianchi"
+     ],
+     "c": "a",
+     "e": "La prenotazione è per quattro persone.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: A che ora è prenotato il tavolo?",
+     "o": [
+      "Alle otto e mezza",
+      "Alle otto",
+      "Alle nove",
+      "Alle sette"
+     ],
+     "c": "a",
+     "e": "Il cameriere controlla l'elenco.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Dove vuole sedersi il cliente?",
+     "o": [
+      "Vicino alla finestra",
+      "In giardino",
+      "Vicino alla porta",
+      "In fondo"
+     ],
+     "c": "a",
+     "e": "Il tavolo richiesto è libero.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che cosa può mangiare l'amica vegetariana?",
+     "o": [
+      "La pasta ai funghi",
+      "La carne",
+      "Il pesce",
+      "Il pollo"
+     ],
+     "c": "a",
+     "e": "Il cameriere elenca diversi piatti senza carne.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che cosa porta subito il cameriere?",
+     "o": [
+      "Il menù e una bottiglia d'acqua",
+      "Il conto",
+      "Il vino",
+      "Il dolce"
+     ],
+     "c": "a",
+     "e": "Lo dice alla fine del dialogo.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "C3 — Monologo: Una presentazione",
+   "passage": "Relatore: Buongiorno a tutti. Oggi vi presento il nostro nuovo progetto di riciclo dei vestiti usati. Come funziona? È molto semplice. Nel nostro quartiere abbiamo installato dieci contenitori gialli, dove potete lasciare vestiti, scarpe e borse che non usate più. Ogni settimana i nostri volontari raccolgono il contenuto e lo portano in un centro di selezione. Gli abiti in buono stato vengono regalati a famiglie in difficoltà; quelli rovinati si trasformano in nuovi tessuti. L'anno scorso abbiamo raccolto cinque tonnellate di vestiti. Se volete partecipare come volontari, potete iscrivervi sul nostro sito oppure venire il sabato mattina alla sede di via Mazzini, dove organizziamo un incontro informativo.",
+   "qs": [
+    {
+     "q": "Di che progetto parla il relatore?",
+     "o": [
+      "Del riciclo dei vestiti usati",
+      "Della raccolta di libri",
+      "Dei rifiuti plastici",
+      "Del cibo"
+     ],
+     "c": "a",
+     "e": "Il progetto riguarda abiti, scarpe e borse.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanti contenitori ci sono nel quartiere?",
+     "o": [
+      "Dieci",
+      "Cinque",
+      "Venti",
+      "Quindici"
+     ],
+     "c": "a",
+     "e": "I contenitori gialli sono installati nel quartiere per raccogliere i vestiti usati.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa succede agli abiti in buono stato?",
+     "o": [
+      "Vengono regalati a famiglie in difficoltà",
+      "Vengono venduti",
+      "Vengono buttati",
+      "Vengono bruciati"
+     ],
+     "c": "a",
+     "e": "Quelli rovinati diventano nuovi tessuti.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanti vestiti hanno raccolto l'anno scorso?",
+     "o": [
+      "Cinque tonnellate",
+      "Una tonnellata",
+      "Dieci tonnellate",
+      "Cento chili"
+     ],
+     "c": "a",
+     "e": "Lo dice il relatore verso la fine.",
+     "t": "detail"
+    },
+    {
+     "q": "Come ci si può iscrivere come volontari?",
+     "o": [
+      "Sul sito o alla sede in via Mazzini il sabato mattina",
+      "Per telefono",
+      "Per lettera",
+      "Solo di persona il lunedì"
+     ],
+     "c": "a",
+     "e": "Si organizza un incontro informativo.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

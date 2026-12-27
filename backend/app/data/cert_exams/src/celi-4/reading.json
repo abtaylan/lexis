@@ -1,0 +1,392 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Ingresso vietato ai cani. Si prega di lasciarli all'esterno. »\nTesto 2 — Messaggio: « Anna, sono in ritardo di dieci minuti. Comincia pure a prendere il caffè. Ci vediamo al bar. Elena »\nTesto 3 — Annuncio: « Offro lezioni di chitarra per principianti. Prima lezione gratuita. Telefonare ad Andrea al 345 678901. »\nTesto 4 — Avviso sul treno: « Prossima fermata: Verona Porta Nuova. Il treno prosegue per Milano Centrale. »\nTesto 5 — E-mail: « Gentile cliente, il suo ordine sarà consegnato lunedì tra le 9 e le 13. Sarà necessaria la sua firma. »",
+   "qs": [
+    {
+     "q": "Testo 1: Che cosa è vietato?",
+     "o": [
+      "Entrare con i cani",
+      "Fumare",
+      "Mangiare",
+      "Telefonare"
+     ],
+     "c": "a",
+     "e": "Il cartello dice di lasciare i cani fuori.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 2: Dove si incontrano Anna ed Elena?",
+     "o": [
+      "Al bar",
+      "A casa di Anna",
+      "In ufficio",
+      "Alla stazione"
+     ],
+     "c": "a",
+     "e": "Elena avverte che arriva in ritardo di dieci minuti.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 3: Che cosa è gratis?",
+     "o": [
+      "La prima lezione",
+      "Tutto il corso",
+      "La chitarra",
+      "Il materiale"
+     ],
+     "c": "a",
+     "e": "Andrea offre lezioni a principianti.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 4: Dove va il treno dopo Verona?",
+     "o": [
+      "A Milano Centrale",
+      "A Roma",
+      "A Bologna",
+      "A Venezia"
+     ],
+     "c": "a",
+     "e": "L'avviso indica la fermata e la destinazione finale.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 5: Che cosa è necessario alla consegna?",
+     "o": [
+      "La firma del cliente",
+      "Un documento d'identità",
+      "Il pagamento",
+      "Una fotografia"
+     ],
+     "c": "a",
+     "e": "L'e-mail indica anche l'orario di consegna.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "A2 — Lettura: Il valore delle biblioteche",
+   "passage": "Per molti anni le biblioteche pubbliche sono state viste come luoghi silenziosi e un po' vecchi, dove si andava solo per studiare o per prendere libri in prestito. Oggi non è più così. In molte città italiane le biblioteche sono diventate veri centri culturali: organizzano incontri con gli scrittori, laboratori per bambini, corsi di informatica per anziani e concerti.\nUn esempio è la biblioteca di una città del Nord, che ha creato uno spazio dedicato ai ragazzi con computer, giochi da tavolo e una piccola sala per le prove musicali. Il responsabile racconta che dopo questa novità il numero dei giovani iscritti è raddoppiato. «Molti ragazzi cercano un posto dove stare insieme senza spendere soldi», spiega. «La biblioteca può essere questo posto.»\nNaturalmente non mancano le difficoltà: i fondi sono limitati e il personale è spesso poco numeroso. Per questo molte biblioteche si appoggiano a volontari, che aiutano nell'organizzazione degli eventi. Secondo gli esperti, investire nelle biblioteche significa investire nella comunità, perché sono luoghi accessibili a tutti, di qualsiasi età e condizione sociale.",
+   "qs": [
+    {
+     "q": "Qual è l'idea principale del testo?",
+     "o": [
+      "Le biblioteche sono diventate centri culturali per tutti",
+      "Le biblioteche stanno chiudendo",
+      "I libri costano troppo",
+      "Gli scrittori non vendono"
+     ],
+     "c": "a",
+     "e": "Il testo mostra come sono cambiate le biblioteche.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Come erano viste le biblioteche in passato?",
+     "o": [
+      "Come luoghi silenziosi e un po' vecchi",
+      "Come luoghi di festa",
+      "Come centri sportivi",
+      "Come uffici"
+     ],
+     "c": "a",
+     "e": "Il testo lo dice all'inizio.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa organizzano oggi molte biblioteche?",
+     "o": [
+      "Incontri con scrittori e corsi di informatica",
+      "Mercati",
+      "Gare sportive",
+      "Viaggi"
+     ],
+     "c": "a",
+     "e": "Il primo paragrafo elenca varie attività.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa ha creato la biblioteca del Nord?",
+     "o": [
+      "Uno spazio per i ragazzi con giochi e computer",
+      "Un ristorante",
+      "Una palestra",
+      "Un negozio"
+     ],
+     "c": "a",
+     "e": "Il responsabile descrive il nuovo spazio.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa è successo dopo la novità?",
+     "o": [
+      "Il numero dei giovani iscritti è raddoppiato",
+      "I giovani sono diminuiti",
+      "Il personale è aumentato",
+      "Il prezzo dei libri è sceso"
+     ],
+     "c": "a",
+     "e": "Il responsabile lo racconta come un successo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché i ragazzi vanno in biblioteca?",
+     "o": [
+      "Cercano un posto dove stare insieme senza spendere",
+      "Vogliono studiare da soli",
+      "Vogliono lavorare",
+      "Vogliono mangiare"
+     ],
+     "c": "a",
+     "e": "Lo spiega il responsabile con una citazione.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è una difficoltà delle biblioteche?",
+     "o": [
+      "I fondi sono limitati",
+      "Non ci sono libri",
+      "Non ci sono visitatori",
+      "Sono troppo grandi"
+     ],
+     "c": "a",
+     "e": "Il testo cita anche poco personale.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Chi aiuta le biblioteche a organizzare gli eventi?",
+     "o": [
+      "I volontari",
+      "Gli studenti stranieri",
+      "I politici",
+      "Le aziende"
+     ],
+     "c": "a",
+     "e": "Il testo lo dice nel terzo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché gli esperti dicono che investire nelle biblioteche è importante?",
+     "o": [
+      "Sono luoghi accessibili a tutti",
+      "Fanno guadagnare molto",
+      "Sono moderni",
+      "Sono vicini alle scuole"
+     ],
+     "c": "a",
+     "e": "Il testo conclude con questa idea.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è il tono del testo?",
+     "o": [
+      "Positivo, con qualche riserva",
+      "Molto critico",
+      "Ironico",
+      "Tragico"
+     ],
+     "c": "a",
+     "e": "Il testo racconta successi ma anche difficoltà.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto il mio primo colloquio di lavoro in un'azienda di Milano. Mi sono svegliato molto presto perché (1) ___ nervoso e non volevo arrivare in ritardo. Ho indossato un completo e (2) ___ di casa alle sette e mezza. Quando sono arrivato, la segretaria mi (3) ___ di aspettare in una piccola sala. Dopo dieci minuti è (4) ___ il direttore, un uomo gentile che mi ha stretto la mano. Mi ha (5) ___ molte domande sulla mia esperienza e sui miei studi. Io ho risposto con calma e ho raccontato che l'anno scorso (6) ___ un tirocinio in un'altra azienda. Alla fine il direttore mi ha spiegato che il lavoro (7) ___ un po' di viaggi in Italia e all'estero. Mi ha detto che (8) ___ la risposta entro una settimana. Sono uscito molto contento: spero che (9) ___ scelto proprio me! Se mi (10) ___ il lavoro, offrirò una cena a tutti i miei amici.",
+   "qs": [
+    {
+     "q": "Spazio 1",
+     "o": [
+      "ero",
+      "sono stato",
+      "sarei",
+      "sia"
+     ],
+     "c": "a",
+     "e": "Si descrive uno stato d'animo nel passato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 2",
+     "o": [
+      "sono uscito",
+      "ho uscito",
+      "uscivo stato",
+      "uscendo"
+     ],
+     "c": "a",
+     "e": "Uscire usa essere nel passato prossimo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 3",
+     "o": [
+      "ha chiesto",
+      "è chiesto",
+      "chiede stato",
+      "chiedeva stata"
+     ],
+     "c": "a",
+     "e": "Il passato prossimo di chiedere vuole avere.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 4",
+     "o": [
+      "arrivato",
+      "arrivando",
+      "arrivare",
+      "arrivi"
+     ],
+     "c": "a",
+     "e": "Con è serve il participio passato concordato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 5",
+     "o": [
+      "fatto",
+      "fare",
+      "facendo",
+      "faccio"
+     ],
+     "c": "a",
+     "e": "Fare domande: ha fatto domande, participio fatto.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 6",
+     "o": [
+      "ho fatto",
+      "facevo stato",
+      "farò",
+      "farei"
+     ],
+     "c": "a",
+     "e": "L'azione è conclusa nel passato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 7",
+     "o": [
+      "richiedeva",
+      "richiederebbe stato",
+      "ha richiedendo",
+      "richiedere"
+     ],
+     "c": "a",
+     "e": "Si descrive una caratteristica del lavoro.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 8",
+     "o": [
+      "mi avrebbero dato",
+      "mi darò",
+      "mi dessero stato",
+      "mi davano ieri"
+     ],
+     "c": "a",
+     "e": "Nel discorso indiretto passato, il futuro diventa condizionale passato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 9",
+     "o": [
+      "abbiano",
+      "hanno",
+      "avevano",
+      "avranno"
+     ],
+     "c": "a",
+     "e": "Dopo spero che serve il congiuntivo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 10",
+     "o": [
+      "danno",
+      "dessero",
+      "davano",
+      "daranno stato"
+     ],
+     "c": "a",
+     "e": "Dopo se si usa il presente indicativo nel periodo ipotetico possibile.",
+     "t": "sentence_completion"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "A4 — Lettura: Una recensione",
+   "passage": "Sono stato la settimana scorsa nell'agriturismo «La Quercia», in Toscana, e voglio raccontare la mia esperienza. La struttura è circondata da vigneti e oliveti e dalle camere si vedono le colline. Il proprietario, il signor Bruno, ci ha accolti con un bicchiere di vino e ci ha mostrato tutta la fattoria. Le camere sono semplici ma pulite e molto accoglienti. Il vero punto di forza è la cucina: la signora Rosa prepara ogni giorno piatti diversi con prodotti dell'orto e delle fattorie vicine. L'unico problema è la strada per arrivare, stretta e senza indicazioni, per cui è meglio utilizzare un navigatore. Consiglio questo posto a chi cerca tranquillità e buon cibo, non a chi vuole una vita notturna vivace.",
+   "qs": [
+    {
+     "q": "Che cos'è il testo?",
+     "o": [
+      "La recensione di un agriturismo",
+      "Un annuncio di lavoro",
+      "Una guida turistica",
+      "Una lettera ufficiale"
+     ],
+     "c": "a",
+     "e": "L'autore racconta la propria esperienza.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Che cosa si vede dalle camere?",
+     "o": [
+      "Le colline",
+      "Il mare",
+      "Il centro storico",
+      "Una piscina"
+     ],
+     "c": "a",
+     "e": "Il testo descrive il paesaggio intorno alla struttura.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è il punto di forza?",
+     "o": [
+      "La cucina",
+      "Il prezzo",
+      "La posizione",
+      "La piscina"
+     ],
+     "c": "a",
+     "e": "La signora Rosa prepara piatti diversi ogni giorno.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è il problema?",
+     "o": [
+      "La strada stretta e senza indicazioni",
+      "Il rumore",
+      "Le camere sporche",
+      "Il personale scortese"
+     ],
+     "c": "a",
+     "e": "Per questo si consiglia un navigatore.",
+     "t": "detail"
+    },
+    {
+     "q": "A chi consiglia l'agriturismo l'autore?",
+     "o": [
+      "A chi cerca tranquillità e buon cibo",
+      "A chi cerca la vita notturna",
+      "A chi viaggia in aereo",
+      "Alle famiglie con neonati"
+     ],
+     "c": "a",
+     "e": "Lo dice nell'ultima frase.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

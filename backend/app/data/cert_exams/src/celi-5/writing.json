@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Prova 1. Vuoi iscriverti a un corso di nuoto. Scrivi un'e-mail alla piscina comunale: di' che cosa vuoi, chiedi informazioni su orari e prezzi e di' quando puoi cominciare. (almeno 60 parole)",
+   "data": null,
+   "min_words": 60,
+   "minutes": 15,
+   "rubric": [
+    "Rispettare la consegna (richiesta, domande, disponibilità)",
+    "Usare un registro formale",
+    "Scrivere frasi corrette",
+    "Usare formule di apertura e chiusura"
+   ],
+   "model": "Gentili signori,\n\nvorrei iscrivermi a un corso di nuoto per adulti principianti. Non so nuotare molto bene e vorrei imparare le basi.\n\nPotreste indicarmi gli orari dei corsi serali e il prezzo mensile? Vorrei anche sapere se è necessario portare un certificato medico. Posso cominciare dal mese prossimo, perché adesso sono impegnato con il lavoro.\n\nRingrazio per l'attenzione e resto in attesa di una vostra risposta.\n\nCordiali saluti,\nIvan Petrov"
+  },
+  {
+   "prompt": "Prova 2. Scrivi un testo di circa 100 parole sul tema: «Le nuove tecnologie nella vita quotidiana». Racconta come usi il telefono o il computer ogni giorno e dai la tua opinione su vantaggi e svantaggi. (almeno 100 parole)",
+   "data": null,
+   "min_words": 100,
+   "minutes": 30,
+   "rubric": [
+    "Descrivere l'uso quotidiano delle tecnologie con esempi",
+    "Esprimere vantaggi e svantaggi",
+    "Dare un'opinione personale motivata",
+    "Organizzare il testo in modo coerente con connettivi"
+   ],
+   "model": "La tecnologia ogni giorno\n\nOgni giorno uso il telefono per tantissime cose: leggo le notizie, parlo con la mia famiglia che vive lontano, cerco la strada con le mappe e studio con alcune applicazioni di lingue. Al lavoro, invece, uso il computer per scrivere e-mail e preparare documenti.\n\nI vantaggi sono evidenti: la tecnologia fa risparmiare tempo e permette di restare in contatto con tutti. Tuttavia ci sono anche degli svantaggi. A volte passo troppo tempo davanti allo schermo e dimentico di fare una passeggiata o di incontrare gli amici di persona.\n\nSecondo me bisogna usare la tecnologia con equilibrio: come uno strumento utile, ma senza farsi controllare da essa. Ho deciso, per esempio, di spegnere il telefono durante i pasti."
+  }
+ ]
+}

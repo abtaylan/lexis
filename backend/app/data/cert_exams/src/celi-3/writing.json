@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Prova 1. Hai appena cambiato casa. Scrivi un messaggio a un amico: di' dove abiti adesso, descrivi brevemente la casa e invitalo a trovarti. (almeno 60 parole)",
+   "data": null,
+   "min_words": 60,
+   "minutes": 15,
+   "rubric": [
+    "Rispettare la consegna (indirizzo, descrizione, invito)",
+    "Usare un registro informale adatto a un amico",
+    "Scrivere frasi semplici e corrette",
+    "Concludere con una formula di saluto"
+   ],
+   "model": "Ciao Giorgio,\n\nti scrivo per dirti che mi sono trasferito! Adesso abito in via Garibaldi 14, vicino al centro di Torino. La casa è piccola ma luminosa: ha due camere, una cucina abbastanza grande e un balcone da cui si vede un parco.\n\nMi piacerebbe molto che tu venissi a trovarmi, magari sabato prossimo. Possiamo mangiare una pizza e vedere una partita. Fammi sapere se sei libero!\n\nUn abbraccio,\nMatteo"
+  },
+  {
+   "prompt": "Prova 2. Scrivi un testo di circa 100 parole sul tema: «Il ruolo dello sport nella vita di una persona». Spiega perché è importante, che sport pratichi o ti piacerebbe praticare e che cosa ti dà. (almeno 100 parole)",
+   "data": null,
+   "min_words": 100,
+   "minutes": 30,
+   "rubric": [
+    "Spiegare l'importanza dello sport con esempi",
+    "Parlare della propria esperienza o dei propri desideri",
+    "Usare connettivi e un lessico adatto",
+    "Organizzare il testo in modo chiaro"
+   ],
+   "model": "Lo sport nella mia vita\n\nLo sport è importante perché fa bene al corpo e alla mente. Quando faccio attività fisica mi sento meno stressato, dormo meglio e ho più energia per studiare. Inoltre, praticare uno sport di squadra aiuta a imparare a collaborare e a rispettare le regole.\n\nIo gioco a pallavolo da cinque anni. Ci alleniamo due volte alla settimana e la domenica facciamo spesso una partita contro un'altra squadra. Oltre al divertimento, ho conosciuto molti amici e ho imparato a non arrendermi quando perdiamo.\n\nIn futuro mi piacerebbe provare anche il nuoto, perché è uno sport completo e molto rilassante. In conclusione, secondo me lo sport dovrebbe far parte della vita di tutti, a ogni età."
+  }
+ ]
+}

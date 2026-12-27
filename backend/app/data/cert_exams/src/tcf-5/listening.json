@@ -1,0 +1,394 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Il y a trois chambres dans cet appartement. »\nPhrase 2 : « Mon père est médecin et ma mère est professeure. »\nPhrase 3 : « Je voudrais deux billets pour le concert de samedi. »\nPhrase 4 : « Le bus numéro cinq passe toutes les dix minutes. »\nPhrase 5 : « Il fait très chaud aujourd'hui, trente-cinq degrés. »",
+   "qs": [
+    {
+     "q": "Phrase 1 : Combien y a-t-il de chambres ?",
+     "o": [
+      "Trois",
+      "Deux",
+      "Quatre",
+      "Cinq"
+     ],
+     "c": "a",
+     "e": "La phrase décrit un appartement.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 2 : Quel est le métier du père ?",
+     "o": [
+      "Médecin",
+      "Professeur",
+      "Avocat",
+      "Ingénieur"
+     ],
+     "c": "a",
+     "e": "Le père est médecin, tandis que la mère est professeure.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 3 : Que veut acheter la personne ?",
+     "o": [
+      "Deux billets pour un concert",
+      "Deux livres",
+      "Deux places de cinéma",
+      "Deux cartes"
+     ],
+     "c": "a",
+     "e": "Le concert aura lieu samedi.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 4 : À quelle fréquence passe le bus numéro cinq ?",
+     "o": [
+      "Toutes les dix minutes",
+      "Toutes les heures",
+      "Tous les jours",
+      "Tous les vingt minutes"
+     ],
+     "c": "a",
+     "e": "Le numéro du bus est donné.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 5 : Quelle est la température ?",
+     "o": [
+      "Trente-cinq degrés",
+      "Quinze degrés",
+      "Vingt degrés",
+      "Cinq degrés"
+     ],
+     "c": "a",
+     "e": "Il fait très chaud aujourd'hui.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu veux aller à la plage ? Lui : Pas aujourd'hui, il y a des nuages. On ira demain s'il fait beau.\nDialogue 7 — Lui : Je ne trouve pas mon passeport. Elle : Regarde dans ton sac à dos, tu l'as mis à côté de ton billet.\nDialogue 8 — Cliente : Bonjour, je voudrais envoyer ce colis à Londres. Employé : Ça fera douze euros, il arrivera dans trois jours.\nDialogue 9 — Elle : Je suis fatiguée, j'ai mal dormi. Lui : Il faut te coucher plus tôt ce soir.\nDialogue 10 — Lui : Tu viens à ma fête jeudi ? Elle : Avec plaisir ! J'apporterai un gâteau.",
+   "qs": [
+    {
+     "q": "Dialogue 6 : Pourquoi ne vont-ils pas à la plage aujourd'hui ?",
+     "o": [
+      "Il y a des nuages",
+      "Il pleut",
+      "Il fait trop froid",
+      "La plage est fermée"
+     ],
+     "c": "a",
+     "e": "Ils iront demain s'il fait beau.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 7 : Où se trouve le passeport ?",
+     "o": [
+      "Dans le sac à dos",
+      "Dans la voiture",
+      "Dans la valise",
+      "Sur la table"
+     ],
+     "c": "a",
+     "e": "Le passeport est dans le sac à dos, à côté du billet.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 8 : Combien coûte l'envoi du colis ?",
+     "o": [
+      "Douze euros",
+      "Trois euros",
+      "Vingt euros",
+      "Quinze euros"
+     ],
+     "c": "a",
+     "e": "Le colis arrivera dans trois jours.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 9 : Quel conseil l'homme donne-t-il ?",
+     "o": [
+      "Se coucher plus tôt ce soir",
+      "Boire du café",
+      "Prendre un médicament",
+      "Rester au lit demain"
+     ],
+     "c": "a",
+     "e": "La femme a mal dormi, donc il lui conseille de se coucher tôt.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 10 : Que va apporter la femme à la fête ?",
+     "o": [
+      "Un gâteau",
+      "Des fleurs",
+      "Des boissons",
+      "Un cadeau"
+     ],
+     "c": "a",
+     "e": "Elle accepte l'invitation avec plaisir.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce au supermarché : « Promotion exceptionnelle sur les fruits et légumes frais jusqu'à dix-huit heures. Profitez-en ! »\nÉchange 12 — Message : « Salut, c'est Hugo. Je t'appelle pour te dire que le match de foot est reporté à dimanche à cause de la pluie. »\nÉchange 13 — Elle : Tu as lu le dernier roman de Marie ? Lui : Oui, mais je l'ai trouvé trop long. J'ai préféré le précédent.\nÉchange 14 — Employée : Vous pouvez changer de chambre si celle-ci ne vous convient pas. Client : Non, c'est parfait, elle est calme et lumineuse.\nÉchange 15 — Guide : Cette fontaine date du dix-huitième siècle. Les habitants disent qu'en jetant une pièce, on est sûr de revenir.",
+   "qs": [
+    {
+     "q": "Échange 11 : Jusqu'à quelle heure dure la promotion ?",
+     "o": [
+      "Jusqu'à dix-huit heures",
+      "Jusqu'à midi",
+      "Jusqu'à vingt heures",
+      "Toute la semaine"
+     ],
+     "c": "a",
+     "e": "Elle concerne les fruits et légumes frais.",
+     "t": "announcement"
+    },
+    {
+     "q": "Échange 12 : Pourquoi le match est-il reporté ?",
+     "o": [
+      "À cause de la pluie",
+      "À cause d'un manque de joueurs",
+      "À cause d'une grève",
+      "À cause d'un accident"
+     ],
+     "c": "a",
+     "e": "Il est reporté à dimanche.",
+     "t": "detail"
+    },
+    {
+     "q": "Échange 13 : Qu'a pensé l'homme du dernier roman ?",
+     "o": [
+      "Il l'a trouvé trop long",
+      "Il l'a adoré",
+      "Il ne l'a pas lu",
+      "Il l'a trouvé trop court"
+     ],
+     "c": "a",
+     "e": "Il préfère le roman précédent.",
+     "t": "opinion"
+    },
+    {
+     "q": "Échange 14 : Que répond le client ?",
+     "o": [
+      "Il garde sa chambre car elle est calme et lumineuse",
+      "Il change de chambre",
+      "Il se plaint du bruit",
+      "Il part"
+     ],
+     "c": "a",
+     "e": "Il est satisfait de sa chambre calme et lumineuse.",
+     "t": "detail"
+    },
+    {
+     "q": "Échange 15 : Que dit la légende de la fontaine ?",
+     "o": [
+      "En jetant une pièce, on est sûr de revenir",
+      "La fontaine porte malheur",
+      "La fontaine guérit",
+      "La fontaine est magique"
+     ],
+     "c": "a",
+     "e": "Les habitants le racontent aux touristes.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Les élèves de la classe de troisième sont invités à se rendre à la cafétéria pour la distribution des bulletins. Les parents peuvent récupérer le bulletin de leur enfant de quinze heures à dix-sept heures. »\nInterview : Journaliste : Vous êtes boulanger depuis vingt ans. Qu'est-ce qui a changé ? Boulanger : Les clients sont plus exigeants sur la qualité et veulent savoir d'où vient la farine. Mais il y a de moins en moins de jeunes qui veulent faire ce métier à cause des horaires de nuit. Journaliste : Que faites-vous pour attirer des apprentis ? Boulanger : Je leur propose des horaires un peu plus souples et je leur apprends aussi la gestion d'une boutique.",
+   "qs": [
+    {
+     "q": "À quelle heure les parents peuvent-ils récupérer les bulletins ?",
+     "o": [
+      "De quinze heures à dix-sept heures",
+      "De huit heures à midi",
+      "De dix-sept heures à dix-neuf heures",
+      "Toute la journée"
+     ],
+     "c": "a",
+     "e": "Les élèves sont invités à la cafétéria.",
+     "t": "announcement"
+    },
+    {
+     "q": "Quelle classe est concernée ?",
+     "o": [
+      "La classe de troisième",
+      "La classe de sixième",
+      "La classe de seconde",
+      "Toutes les classes"
+     ],
+     "c": "a",
+     "e": "L'annonce précise le niveau.",
+     "t": "announcement"
+    },
+    {
+     "q": "Que veulent les clients selon le boulanger ?",
+     "o": [
+      "Savoir d'où vient la farine",
+      "Des prix bas",
+      "Des gâteaux",
+      "Des horaires plus longs"
+     ],
+     "c": "a",
+     "e": "Ils sont plus exigeants sur la qualité.",
+     "t": "detail"
+    },
+    {
+     "q": "Pourquoi peu de jeunes choisissent-ils ce métier ?",
+     "o": [
+      "À cause des horaires de nuit",
+      "À cause des salaires",
+      "À cause du diplôme",
+      "À cause des clients"
+     ],
+     "c": "a",
+     "e": "Le boulanger le constate depuis vingt ans.",
+     "t": "detail"
+    },
+    {
+     "q": "Que propose-t-il aux apprentis ?",
+     "o": [
+      "Des horaires plus souples et une formation à la gestion d'une boutique",
+      "Un salaire double",
+      "Des vacances",
+      "Un appartement"
+     ],
+     "c": "a",
+     "e": "Il cherche à attirer des jeunes.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Interview d'un spécialiste de l'urbanisme sur les parcs (B2)",
+   "passage": "Journaliste : Vous avez dirigé la création d'un nouveau parc au centre de la ville. Pourquoi est-ce important ?\nSpécialiste : Les espaces verts améliorent la qualité de vie des habitants. Ils réduisent la température en été de plusieurs degrés, absorbent le bruit et la pollution et offrent un lieu de rencontre et de détente.\nJournaliste : Comment avez-vous choisi l'emplacement ?\nSpécialiste : Nous avons transformé une ancienne friche industrielle. Cela évitait de détruire des bâtiments et permettait de redonner vie à un quartier abandonné.\nJournaliste : Y a-t-il eu des oppositions ?\nSpécialiste : Certains riverains craignaient du bruit et de l'insécurité. Nous avons organisé des réunions pour répondre à leurs inquiétudes et nous avons adapté les horaires d'ouverture.\nJournaliste : Quels résultats observe-t-on ?\nSpécialiste : Le parc accueille environ deux mille visiteurs par jour en été. Les commerces voisins constatent une hausse de leur chiffre d'affaires et le quartier est plus animé.\nJournaliste : Un conseil pour d'autres villes ?\nSpécialiste : Associer les habitants au projet dès le départ. Un parc réussi est celui que les gens s'approprient.",
+   "qs": [
+    {
+     "q": "Pourquoi les espaces verts sont-ils importants ?",
+     "o": [
+      "Ils améliorent la qualité de vie en réduisant chaleur, bruit et pollution",
+      "Ils augmentent les loyers",
+      "Ils attirent les touristes seulement",
+      "Ils sont décoratifs"
+     ],
+     "c": "a",
+     "e": "Le spécialiste énumère plusieurs bénéfices.",
+     "t": "rhetorical_purpose"
+    },
+    {
+     "q": "Où le parc a-t-il été créé ?",
+     "o": [
+      "Sur une ancienne friche industrielle",
+      "Sur un champ",
+      "Sur un parking",
+      "Sur une place"
+     ],
+     "c": "a",
+     "e": "Cela évitait de détruire des bâtiments.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle crainte exprimaient certains riverains ?",
+     "o": [
+      "Du bruit et de l'insécurité",
+      "Du prix",
+      "De la pollution",
+      "De la fermeture"
+     ],
+     "c": "a",
+     "e": "Des réunions ont été organisées.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel effet sur les commerces voisins ?",
+     "o": [
+      "Leur chiffre d'affaires a augmenté",
+      "Ils ont fermé",
+      "Ils ont déménagé",
+      "Ils ont baissé leurs prix"
+     ],
+     "c": "a",
+     "e": "Le quartier est plus animé.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel conseil donne-t-il aux autres villes ?",
+     "o": [
+      "Associer les habitants au projet dès le départ",
+      "Construire vite",
+      "Éviter les réunions",
+      "Fermer les parcs la nuit"
+     ],
+     "c": "a",
+     "e": "Un parc réussi est celui que les gens s'approprient.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Conférence sur la mobilité électrique (C1)",
+   "passage": "Conférencier : La voiture électrique est souvent présentée comme la solution à la pollution automobile. Il est vrai qu'elle n'émet pas de gaz d'échappement et qu'elle réduit la pollution de l'air dans les villes. Mais son bilan environnemental global dépend de plusieurs facteurs : la production des batteries, qui exige des métaux dont l'extraction a un coût écologique et social, et l'origine de l'électricité utilisée pour la recharger. Dans un pays où l'électricité est largement décarbonée, comme la France, l'avantage est net ; il l'est beaucoup moins là où l'on utilise surtout du charbon. Par ailleurs, la voiture électrique ne résout ni les embouteillages, ni l'occupation de l'espace public. C'est pourquoi de nombreux experts recommandent de la combiner avec une réduction du nombre de véhicules, grâce aux transports collectifs, au vélo et à l'autopartage.",
+   "qs": [
+    {
+     "q": "Quelle est la position du conférencier ?",
+     "o": [
+      "La voiture électrique est utile mais ne suffit pas à elle seule",
+      "Elle est parfaite",
+      "Elle est inutile",
+      "Elle est dangereuse"
+     ],
+     "c": "a",
+     "e": "Il nuance son bilan environnemental.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quel avantage de la voiture électrique est reconnu ?",
+     "o": [
+      "Elle réduit la pollution de l'air en ville",
+      "Elle est gratuite",
+      "Elle est silencieuse",
+      "Elle est plus rapide"
+     ],
+     "c": "a",
+     "e": "Elle n'émet pas de gaz d'échappement.",
+     "t": "detail"
+    },
+    {
+     "q": "De quoi dépend le bilan environnemental ?",
+     "o": [
+      "De la production des batteries et de l'origine de l'électricité",
+      "De la couleur du véhicule",
+      "De la vitesse",
+      "De la marque"
+     ],
+     "c": "a",
+     "e": "Le conférencier cite deux facteurs.",
+     "t": "detail"
+    },
+    {
+     "q": "Que recommandent de nombreux experts ?",
+     "o": [
+      "Combiner la voiture électrique avec une réduction du nombre de véhicules",
+      "Acheter plus de voitures",
+      "Interdire les vélos",
+      "Augmenter les routes"
+     ],
+     "c": "a",
+     "e": "Ils citent transports collectifs, vélo et autopartage.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

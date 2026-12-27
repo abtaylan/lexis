@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Prova 1. Un tuo amico italiano ti ha invitato a una festa di compleanno sabato sera. Scrivigli un'e-mail: ringrazia per l'invito, di' se puoi venire e se vuoi portare qualcosa. (almeno 60 parole)",
+   "data": null,
+   "min_words": 60,
+   "minutes": 15,
+   "rubric": [
+    "Rispettare la consegna (ringraziare, rispondere all'invito, offrire di portare qualcosa)",
+    "Usare un registro adatto a un amico",
+    "Scrivere frasi semplici e corrette",
+    "Usare saluti e chiusura adatti a un'e-mail"
+   ],
+   "model": "Ciao Davide,\n\ngrazie mille per l'invito alla tua festa di sabato! Sono molto contento che ti sia ricordato di me. Purtroppo il pomeriggio devo lavorare fino alle sei, ma posso arrivare a casa tua verso le nove, se per te va bene.\n\nVuoi che porti qualcosa? Posso preparare un dolce oppure comprare le bibite. Dimmi tu che cosa preferisci. Non vedo l'ora di vederti e di conoscere anche gli altri tuoi amici.\n\nA sabato!\nUn abbraccio,\nKarim"
+  },
+  {
+   "prompt": "Prova 2. Racconta in un testo di circa 100 parole una giornata importante della tua vita (per esempio il primo giorno di scuola, un viaggio o un incontro). Spiega che cosa è successo e perché è stata importante per te. (almeno 100 parole)",
+   "data": null,
+   "min_words": 100,
+   "minutes": 30,
+   "rubric": [
+    "Raccontare gli eventi in modo chiaro usando i tempi del passato",
+    "Spiegare perché la giornata è stata importante",
+    "Usare connettivi (prima, poi, dopo, infine, perché)",
+    "Organizzare il testo in modo ordinato e coerente"
+   ],
+   "model": "Una giornata che non dimenticherò\n\nIl giorno più importante della mia vita è stato quando sono arrivato in Italia per studiare. Era settembre e faceva ancora caldo. Prima sono atterrato a Roma, poi ho preso il treno per Perugia, dove avrei vissuto per i due anni successivi. Durante il viaggio ero molto emozionato e un po' preoccupato, perché non conoscevo nessuno e il mio italiano era ancora poco.\n\nAppena sono arrivato, una ragazza dell'università mi ha accolto e mi ha accompagnato al mio appartamento. Nel pomeriggio ho fatto una passeggiata nel centro storico e ho mangiato la mia prima pizza italiana.\n\nQuesta giornata è stata importante perché ha cambiato la mia vita: ho cominciato a parlare una nuova lingua e a conoscere persone di culture diverse. Oggi, a distanza di anni, ripenso a quel giorno con molta gratitudine."
+  }
+ ]
+}

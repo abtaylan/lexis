@@ -1,0 +1,1501 @@
+{
+ "exam_type": "celi",
+ "lang": "it",
+ "field": null,
+ "mock_no": 5,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Uscita di emergenza. Non lasciare oggetti davanti alla porta. »\nTesto 2 — Messaggio: « Papà, il mio treno è in ritardo. Arrivo alle 21.15. Puoi venirmi a prendere in stazione? Giorgia »\nTesto 3 — Annuncio: « Cercasi coinquilino per camera doppia in centro. 250 euro al mese. Non si accettano animali. »\nTesto 4 — Avviso: « Il museo sarà chiuso il 25 dicembre e il 1° gennaio. Negli altri giorni è aperto dalle 9 alle 18. »\nTesto 5 — E-mail: « Gentile utente, la sua password è stata cambiata. Se non è stato lei, ci contatti subito. »",
+   "question_text": "Testo 1: Che cosa non bisogna fare?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lasciare oggetti davanti alla porta"
+    },
+    {
+     "id": "b",
+     "text": "Entrare"
+    },
+    {
+     "id": "c",
+     "text": "Usare l'ascensore"
+    },
+    {
+     "id": "d",
+     "text": "Parlare ad alta voce"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il cartello indica una porta di emergenza.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Uscita di emergenza. Non lasciare oggetti davanti alla porta. »\nTesto 2 — Messaggio: « Papà, il mio treno è in ritardo. Arrivo alle 21.15. Puoi venirmi a prendere in stazione? Giorgia »\nTesto 3 — Annuncio: « Cercasi coinquilino per camera doppia in centro. 250 euro al mese. Non si accettano animali. »\nTesto 4 — Avviso: « Il museo sarà chiuso il 25 dicembre e il 1° gennaio. Negli altri giorni è aperto dalle 9 alle 18. »\nTesto 5 — E-mail: « Gentile utente, la sua password è stata cambiata. Se non è stato lei, ci contatti subito. »",
+   "question_text": "Testo 2: Che cosa chiede Giorgia al padre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Di comprarle un biglietto"
+    },
+    {
+     "id": "b",
+     "text": "Di andarla a prendere in stazione"
+    },
+    {
+     "id": "c",
+     "text": "Di telefonare al capotreno"
+    },
+    {
+     "id": "d",
+     "text": "Di aspettarla a casa"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il treno arriva in ritardo, alle nove e un quarto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Uscita di emergenza. Non lasciare oggetti davanti alla porta. »\nTesto 2 — Messaggio: « Papà, il mio treno è in ritardo. Arrivo alle 21.15. Puoi venirmi a prendere in stazione? Giorgia »\nTesto 3 — Annuncio: « Cercasi coinquilino per camera doppia in centro. 250 euro al mese. Non si accettano animali. »\nTesto 4 — Avviso: « Il museo sarà chiuso il 25 dicembre e il 1° gennaio. Negli altri giorni è aperto dalle 9 alle 18. »\nTesto 5 — E-mail: « Gentile utente, la sua password è stata cambiata. Se non è stato lei, ci contatti subito. »",
+   "question_text": "Testo 3: Che cosa non è permesso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Invitare amici"
+    },
+    {
+     "id": "b",
+     "text": "Fumare in camera"
+    },
+    {
+     "id": "c",
+     "text": "Avere animali"
+    },
+    {
+     "id": "d",
+     "text": "Cucinare"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'annuncio specifica una condizione per il coinquilino.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Uscita di emergenza. Non lasciare oggetti davanti alla porta. »\nTesto 2 — Messaggio: « Papà, il mio treno è in ritardo. Arrivo alle 21.15. Puoi venirmi a prendere in stazione? Giorgia »\nTesto 3 — Annuncio: « Cercasi coinquilino per camera doppia in centro. 250 euro al mese. Non si accettano animali. »\nTesto 4 — Avviso: « Il museo sarà chiuso il 25 dicembre e il 1° gennaio. Negli altri giorni è aperto dalle 9 alle 18. »\nTesto 5 — E-mail: « Gentile utente, la sua password è stata cambiata. Se non è stato lei, ci contatti subito. »",
+   "question_text": "Testo 4: Quando il museo è chiuso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ad agosto"
+    },
+    {
+     "id": "b",
+     "text": "Tutti i lunedì"
+    },
+    {
+     "id": "c",
+     "text": "Ogni domenica"
+    },
+    {
+     "id": "d",
+     "text": "Il 25 dicembre e il 1° gennaio"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Negli altri giorni apre alle nove.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Uscita di emergenza. Non lasciare oggetti davanti alla porta. »\nTesto 2 — Messaggio: « Papà, il mio treno è in ritardo. Arrivo alle 21.15. Puoi venirmi a prendere in stazione? Giorgia »\nTesto 3 — Annuncio: « Cercasi coinquilino per camera doppia in centro. 250 euro al mese. Non si accettano animali. »\nTesto 4 — Avviso: « Il museo sarà chiuso il 25 dicembre e il 1° gennaio. Negli altri giorni è aperto dalle 9 alle 18. »\nTesto 5 — E-mail: « Gentile utente, la sua password è stata cambiata. Se non è stato lei, ci contatti subito. »",
+   "question_text": "Testo 5: Che cosa deve fare l'utente se non ha cambiato la password?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Contattare subito il servizio"
+    },
+    {
+     "id": "b",
+     "text": "Cambiarla di nuovo"
+    },
+    {
+     "id": "c",
+     "text": "Ignorare il messaggio"
+    },
+    {
+     "id": "d",
+     "text": "Cancellare l'account"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'e-mail segnala un possibile problema di sicurezza.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Mangiare meno carne",
+   "passage": "Negli ultimi anni sempre più italiani riducono il consumo di carne. Alcuni lo fanno per motivi di salute, perché i medici consigliano di mangiare più verdure, legumi e cereali. Altri sono preoccupati per l'ambiente, perché gli allevamenti producono una grande quantità di gas dannosi per il clima. Altri ancora scelgono di non mangiare carne per rispetto degli animali.\nNon tutti però devono diventare vegetariani. Gli esperti suggeriscono di cominciare con piccoli cambiamenti, per esempio dedicando uno o due giorni alla settimana a pasti senza carne. In questo modo è più facile abituarsi e non si ha l'impressione di rinunciare a qualcosa. Molti ristoranti hanno già inserito nel menù piatti vegetariani e vegani: oggi è possibile trovarli anche nelle trattorie più tradizionali.\nResta però un aspetto importante: l'alimentazione deve restare equilibrata. Chi elimina la carne deve fare attenzione a ottenere proteine e vitamine da altre fonti, come legumi, uova, formaggi o frutta secca. Prima di cambiare completamente la propria dieta, è meglio parlarne con un medico o con un nutrizionista.",
+   "question_text": "Qual è l'argomento del testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La storia della cucina italiana"
+    },
+    {
+     "id": "b",
+     "text": "La diminuzione del consumo di carne in Italia"
+    },
+    {
+     "id": "c",
+     "text": "I ristoranti di lusso"
+    },
+    {
+     "id": "d",
+     "text": "Le ricette vegetariane"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo spiega ragioni e consigli.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Mangiare meno carne",
+   "passage": "Negli ultimi anni sempre più italiani riducono il consumo di carne. Alcuni lo fanno per motivi di salute, perché i medici consigliano di mangiare più verdure, legumi e cereali. Altri sono preoccupati per l'ambiente, perché gli allevamenti producono una grande quantità di gas dannosi per il clima. Altri ancora scelgono di non mangiare carne per rispetto degli animali.\nNon tutti però devono diventare vegetariani. Gli esperti suggeriscono di cominciare con piccoli cambiamenti, per esempio dedicando uno o due giorni alla settimana a pasti senza carne. In questo modo è più facile abituarsi e non si ha l'impressione di rinunciare a qualcosa. Molti ristoranti hanno già inserito nel menù piatti vegetariani e vegani: oggi è possibile trovarli anche nelle trattorie più tradizionali.\nResta però un aspetto importante: l'alimentazione deve restare equilibrata. Chi elimina la carne deve fare attenzione a ottenere proteine e vitamine da altre fonti, come legumi, uova, formaggi o frutta secca. Prima di cambiare completamente la propria dieta, è meglio parlarne con un medico o con un nutrizionista.",
+   "question_text": "Perché alcuni mangiano meno carne per motivi di salute?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Non piace il gusto"
+    },
+    {
+     "id": "b",
+     "text": "Costa troppo"
+    },
+    {
+     "id": "c",
+     "text": "I medici consigliano più verdure, legumi e cereali"
+    },
+    {
+     "id": "d",
+     "text": "Fa venire sonno"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo lo dice nel primo paragrafo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Mangiare meno carne",
+   "passage": "Negli ultimi anni sempre più italiani riducono il consumo di carne. Alcuni lo fanno per motivi di salute, perché i medici consigliano di mangiare più verdure, legumi e cereali. Altri sono preoccupati per l'ambiente, perché gli allevamenti producono una grande quantità di gas dannosi per il clima. Altri ancora scelgono di non mangiare carne per rispetto degli animali.\nNon tutti però devono diventare vegetariani. Gli esperti suggeriscono di cominciare con piccoli cambiamenti, per esempio dedicando uno o due giorni alla settimana a pasti senza carne. In questo modo è più facile abituarsi e non si ha l'impressione di rinunciare a qualcosa. Molti ristoranti hanno già inserito nel menù piatti vegetariani e vegani: oggi è possibile trovarli anche nelle trattorie più tradizionali.\nResta però un aspetto importante: l'alimentazione deve restare equilibrata. Chi elimina la carne deve fare attenzione a ottenere proteine e vitamine da altre fonti, come legumi, uova, formaggi o frutta secca. Prima di cambiare completamente la propria dieta, è meglio parlarne con un medico o con un nutrizionista.",
+   "question_text": "Perché alcune persone sono preoccupate per l'ambiente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I campi sono pochi"
+    },
+    {
+     "id": "b",
+     "text": "Gli animali sono pochi"
+    },
+    {
+     "id": "c",
+     "text": "La carne è troppo cara"
+    },
+    {
+     "id": "d",
+     "text": "Gli allevamenti producono gas dannosi per il clima"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il testo collega consumo di carne e clima.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Mangiare meno carne",
+   "passage": "Negli ultimi anni sempre più italiani riducono il consumo di carne. Alcuni lo fanno per motivi di salute, perché i medici consigliano di mangiare più verdure, legumi e cereali. Altri sono preoccupati per l'ambiente, perché gli allevamenti producono una grande quantità di gas dannosi per il clima. Altri ancora scelgono di non mangiare carne per rispetto degli animali.\nNon tutti però devono diventare vegetariani. Gli esperti suggeriscono di cominciare con piccoli cambiamenti, per esempio dedicando uno o due giorni alla settimana a pasti senza carne. In questo modo è più facile abituarsi e non si ha l'impressione di rinunciare a qualcosa. Molti ristoranti hanno già inserito nel menù piatti vegetariani e vegani: oggi è possibile trovarli anche nelle trattorie più tradizionali.\nResta però un aspetto importante: l'alimentazione deve restare equilibrata. Chi elimina la carne deve fare attenzione a ottenere proteine e vitamine da altre fonti, come legumi, uova, formaggi o frutta secca. Prima di cambiare completamente la propria dieta, è meglio parlarne con un medico o con un nutrizionista.",
+   "question_text": "Che cosa suggeriscono gli esperti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cominciare con uno o due giorni senza carne"
+    },
+    {
+     "id": "b",
+     "text": "Eliminare subito la carne"
+    },
+    {
+     "id": "c",
+     "text": "Mangiare solo verdura"
+    },
+    {
+     "id": "d",
+     "text": "Non cambiare niente"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il testo parla di piccoli cambiamenti.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Mangiare meno carne",
+   "passage": "Negli ultimi anni sempre più italiani riducono il consumo di carne. Alcuni lo fanno per motivi di salute, perché i medici consigliano di mangiare più verdure, legumi e cereali. Altri sono preoccupati per l'ambiente, perché gli allevamenti producono una grande quantità di gas dannosi per il clima. Altri ancora scelgono di non mangiare carne per rispetto degli animali.\nNon tutti però devono diventare vegetariani. Gli esperti suggeriscono di cominciare con piccoli cambiamenti, per esempio dedicando uno o due giorni alla settimana a pasti senza carne. In questo modo è più facile abituarsi e non si ha l'impressione di rinunciare a qualcosa. Molti ristoranti hanno già inserito nel menù piatti vegetariani e vegani: oggi è possibile trovarli anche nelle trattorie più tradizionali.\nResta però un aspetto importante: l'alimentazione deve restare equilibrata. Chi elimina la carne deve fare attenzione a ottenere proteine e vitamine da altre fonti, come legumi, uova, formaggi o frutta secca. Prima di cambiare completamente la propria dieta, è meglio parlarne con un medico o con un nutrizionista.",
+   "question_text": "Perché i piccoli cambiamenti sono utili?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Costano meno"
+    },
+    {
+     "id": "b",
+     "text": "È più facile abituarsi"
+    },
+    {
+     "id": "c",
+     "text": "Sono obbligatori"
+    },
+    {
+     "id": "d",
+     "text": "Sono più veloci"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo dice che non si ha l'impressione di rinunciare.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Mangiare meno carne",
+   "passage": "Negli ultimi anni sempre più italiani riducono il consumo di carne. Alcuni lo fanno per motivi di salute, perché i medici consigliano di mangiare più verdure, legumi e cereali. Altri sono preoccupati per l'ambiente, perché gli allevamenti producono una grande quantità di gas dannosi per il clima. Altri ancora scelgono di non mangiare carne per rispetto degli animali.\nNon tutti però devono diventare vegetariani. Gli esperti suggeriscono di cominciare con piccoli cambiamenti, per esempio dedicando uno o due giorni alla settimana a pasti senza carne. In questo modo è più facile abituarsi e non si ha l'impressione di rinunciare a qualcosa. Molti ristoranti hanno già inserito nel menù piatti vegetariani e vegani: oggi è possibile trovarli anche nelle trattorie più tradizionali.\nResta però un aspetto importante: l'alimentazione deve restare equilibrata. Chi elimina la carne deve fare attenzione a ottenere proteine e vitamine da altre fonti, come legumi, uova, formaggi o frutta secca. Prima di cambiare completamente la propria dieta, è meglio parlarne con un medico o con un nutrizionista.",
+   "question_text": "Che cosa offrono oggi molti ristoranti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Solo pesce"
+    },
+    {
+     "id": "b",
+     "text": "Solo carne"
+    },
+    {
+     "id": "c",
+     "text": "Piatti vegetariani e vegani"
+    },
+    {
+     "id": "d",
+     "text": "Solo pizza"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo lo dice anche delle trattorie tradizionali.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Mangiare meno carne",
+   "passage": "Negli ultimi anni sempre più italiani riducono il consumo di carne. Alcuni lo fanno per motivi di salute, perché i medici consigliano di mangiare più verdure, legumi e cereali. Altri sono preoccupati per l'ambiente, perché gli allevamenti producono una grande quantità di gas dannosi per il clima. Altri ancora scelgono di non mangiare carne per rispetto degli animali.\nNon tutti però devono diventare vegetariani. Gli esperti suggeriscono di cominciare con piccoli cambiamenti, per esempio dedicando uno o due giorni alla settimana a pasti senza carne. In questo modo è più facile abituarsi e non si ha l'impressione di rinunciare a qualcosa. Molti ristoranti hanno già inserito nel menù piatti vegetariani e vegani: oggi è possibile trovarli anche nelle trattorie più tradizionali.\nResta però un aspetto importante: l'alimentazione deve restare equilibrata. Chi elimina la carne deve fare attenzione a ottenere proteine e vitamine da altre fonti, come legumi, uova, formaggi o frutta secca. Prima di cambiare completamente la propria dieta, è meglio parlarne con un medico o con un nutrizionista.",
+   "question_text": "Che cosa deve fare chi elimina la carne?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bere più acqua"
+    },
+    {
+     "id": "b",
+     "text": "Mangiare più dolci"
+    },
+    {
+     "id": "c",
+     "text": "Saltare i pasti"
+    },
+    {
+     "id": "d",
+     "text": "Ottenere proteine e vitamine da altre fonti"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il testo cita legumi, uova, formaggi e frutta secca.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Mangiare meno carne",
+   "passage": "Negli ultimi anni sempre più italiani riducono il consumo di carne. Alcuni lo fanno per motivi di salute, perché i medici consigliano di mangiare più verdure, legumi e cereali. Altri sono preoccupati per l'ambiente, perché gli allevamenti producono una grande quantità di gas dannosi per il clima. Altri ancora scelgono di non mangiare carne per rispetto degli animali.\nNon tutti però devono diventare vegetariani. Gli esperti suggeriscono di cominciare con piccoli cambiamenti, per esempio dedicando uno o due giorni alla settimana a pasti senza carne. In questo modo è più facile abituarsi e non si ha l'impressione di rinunciare a qualcosa. Molti ristoranti hanno già inserito nel menù piatti vegetariani e vegani: oggi è possibile trovarli anche nelle trattorie più tradizionali.\nResta però un aspetto importante: l'alimentazione deve restare equilibrata. Chi elimina la carne deve fare attenzione a ottenere proteine e vitamine da altre fonti, come legumi, uova, formaggi o frutta secca. Prima di cambiare completamente la propria dieta, è meglio parlarne con un medico o con un nutrizionista.",
+   "question_text": "Che consiglio dà il testo prima di cambiare dieta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Parlare con un medico o un nutrizionista"
+    },
+    {
+     "id": "b",
+     "text": "Leggere un libro"
+    },
+    {
+     "id": "c",
+     "text": "Chiedere agli amici"
+    },
+    {
+     "id": "d",
+     "text": "Provare per un mese"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lo dice l'ultima frase del testo, che rimanda a un medico o a un nutrizionista.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Mangiare meno carne",
+   "passage": "Negli ultimi anni sempre più italiani riducono il consumo di carne. Alcuni lo fanno per motivi di salute, perché i medici consigliano di mangiare più verdure, legumi e cereali. Altri sono preoccupati per l'ambiente, perché gli allevamenti producono una grande quantità di gas dannosi per il clima. Altri ancora scelgono di non mangiare carne per rispetto degli animali.\nNon tutti però devono diventare vegetariani. Gli esperti suggeriscono di cominciare con piccoli cambiamenti, per esempio dedicando uno o due giorni alla settimana a pasti senza carne. In questo modo è più facile abituarsi e non si ha l'impressione di rinunciare a qualcosa. Molti ristoranti hanno già inserito nel menù piatti vegetariani e vegani: oggi è possibile trovarli anche nelle trattorie più tradizionali.\nResta però un aspetto importante: l'alimentazione deve restare equilibrata. Chi elimina la carne deve fare attenzione a ottenere proteine e vitamine da altre fonti, come legumi, uova, formaggi o frutta secca. Prima di cambiare completamente la propria dieta, è meglio parlarne con un medico o con un nutrizionista.",
+   "question_text": "Qual è lo scopo del testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vendere prodotti"
+    },
+    {
+     "id": "b",
+     "text": "Informare e dare consigli"
+    },
+    {
+     "id": "c",
+     "text": "Criticare i vegetariani"
+    },
+    {
+     "id": "d",
+     "text": "Raccontare una storia"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il tono è informativo e prudente.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Mangiare meno carne",
+   "passage": "Negli ultimi anni sempre più italiani riducono il consumo di carne. Alcuni lo fanno per motivi di salute, perché i medici consigliano di mangiare più verdure, legumi e cereali. Altri sono preoccupati per l'ambiente, perché gli allevamenti producono una grande quantità di gas dannosi per il clima. Altri ancora scelgono di non mangiare carne per rispetto degli animali.\nNon tutti però devono diventare vegetariani. Gli esperti suggeriscono di cominciare con piccoli cambiamenti, per esempio dedicando uno o due giorni alla settimana a pasti senza carne. In questo modo è più facile abituarsi e non si ha l'impressione di rinunciare a qualcosa. Molti ristoranti hanno già inserito nel menù piatti vegetariani e vegani: oggi è possibile trovarli anche nelle trattorie più tradizionali.\nResta però un aspetto importante: l'alimentazione deve restare equilibrata. Chi elimina la carne deve fare attenzione a ottenere proteine e vitamine da altre fonti, come legumi, uova, formaggi o frutta secca. Prima di cambiare completamente la propria dieta, è meglio parlarne con un medico o con un nutrizionista.",
+   "question_text": "Che cosa significa «rinunciare» nel testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ricordare"
+    },
+    {
+     "id": "b",
+     "text": "Comprare di più"
+    },
+    {
+     "id": "c",
+     "text": "Smettere di avere qualcosa"
+    },
+    {
+     "id": "d",
+     "text": "Preparare"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Nel contesto indica il timore di perdere un'abitudine.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un trasloco",
+   "passage": "Il mese scorso (1) ___ da un piccolo appartamento in periferia a una casa più grande vicino al mare. Per il trasloco ho chiesto aiuto ai miei amici, che (2) ___ molto disponibili. Abbiamo cominciato di mattina presto e (3) ___ tutte le scatole in tre ore. La parte più difficile è stata portare il divano, che (4) ___ troppo grande per la porta. Alla fine abbiamo dovuto smontarlo. Quando abbiamo finito, eravamo tutti stanchi e (5) ___ fame, così ho ordinato delle pizze. Nel pomeriggio ho cominciato a sistemare la cucina. Ho (6) ___ i piatti negli armadietti e ho appeso le tende alle finestre. Se (7) ___ più tempo, avrei dipinto anche le pareti, ma lo farò il prossimo mese. Mi piace molto il nuovo quartiere perché c'è un mercato (8) ___ vendono prodotti freschi. Spero che i miei amici (9) ___ presto a trovarmi. Quando avrò finito di sistemare tutto, (10) ___ una grande festa.",
+   "question_text": "Spazio 1",
+   "options": [
+    {
+     "id": "a",
+     "text": "mi trasferirei"
+    },
+    {
+     "id": "b",
+     "text": "ho trasferito"
+    },
+    {
+     "id": "c",
+     "text": "trasferivo"
+    },
+    {
+     "id": "d",
+     "text": "mi sono trasferito"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il verbo riflessivo usa essere nel passato prossimo.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un trasloco",
+   "passage": "Il mese scorso (1) ___ da un piccolo appartamento in periferia a una casa più grande vicino al mare. Per il trasloco ho chiesto aiuto ai miei amici, che (2) ___ molto disponibili. Abbiamo cominciato di mattina presto e (3) ___ tutte le scatole in tre ore. La parte più difficile è stata portare il divano, che (4) ___ troppo grande per la porta. Alla fine abbiamo dovuto smontarlo. Quando abbiamo finito, eravamo tutti stanchi e (5) ___ fame, così ho ordinato delle pizze. Nel pomeriggio ho cominciato a sistemare la cucina. Ho (6) ___ i piatti negli armadietti e ho appeso le tende alle finestre. Se (7) ___ più tempo, avrei dipinto anche le pareti, ma lo farò il prossimo mese. Mi piace molto il nuovo quartiere perché c'è un mercato (8) ___ vendono prodotti freschi. Spero che i miei amici (9) ___ presto a trovarmi. Quando avrò finito di sistemare tutto, (10) ___ una grande festa.",
+   "question_text": "Spazio 2",
+   "options": [
+    {
+     "id": "a",
+     "text": "sono stati"
+    },
+    {
+     "id": "b",
+     "text": "hanno stato"
+    },
+    {
+     "id": "c",
+     "text": "erano stati"
+    },
+    {
+     "id": "d",
+     "text": "siano"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il passato prossimo di essere concorda con amici.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un trasloco",
+   "passage": "Il mese scorso (1) ___ da un piccolo appartamento in periferia a una casa più grande vicino al mare. Per il trasloco ho chiesto aiuto ai miei amici, che (2) ___ molto disponibili. Abbiamo cominciato di mattina presto e (3) ___ tutte le scatole in tre ore. La parte più difficile è stata portare il divano, che (4) ___ troppo grande per la porta. Alla fine abbiamo dovuto smontarlo. Quando abbiamo finito, eravamo tutti stanchi e (5) ___ fame, così ho ordinato delle pizze. Nel pomeriggio ho cominciato a sistemare la cucina. Ho (6) ___ i piatti negli armadietti e ho appeso le tende alle finestre. Se (7) ___ più tempo, avrei dipinto anche le pareti, ma lo farò il prossimo mese. Mi piace molto il nuovo quartiere perché c'è un mercato (8) ___ vendono prodotti freschi. Spero che i miei amici (9) ___ presto a trovarmi. Quando avrò finito di sistemare tutto, (10) ___ una grande festa.",
+   "question_text": "Spazio 3",
+   "options": [
+    {
+     "id": "a",
+     "text": "siamo portati"
+    },
+    {
+     "id": "b",
+     "text": "abbiamo portato"
+    },
+    {
+     "id": "c",
+     "text": "portiamo stato"
+    },
+    {
+     "id": "d",
+     "text": "portavamo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Portare usa avere nel passato prossimo.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un trasloco",
+   "passage": "Il mese scorso (1) ___ da un piccolo appartamento in periferia a una casa più grande vicino al mare. Per il trasloco ho chiesto aiuto ai miei amici, che (2) ___ molto disponibili. Abbiamo cominciato di mattina presto e (3) ___ tutte le scatole in tre ore. La parte più difficile è stata portare il divano, che (4) ___ troppo grande per la porta. Alla fine abbiamo dovuto smontarlo. Quando abbiamo finito, eravamo tutti stanchi e (5) ___ fame, così ho ordinato delle pizze. Nel pomeriggio ho cominciato a sistemare la cucina. Ho (6) ___ i piatti negli armadietti e ho appeso le tende alle finestre. Se (7) ___ più tempo, avrei dipinto anche le pareti, ma lo farò il prossimo mese. Mi piace molto il nuovo quartiere perché c'è un mercato (8) ___ vendono prodotti freschi. Spero che i miei amici (9) ___ presto a trovarmi. Quando avrò finito di sistemare tutto, (10) ___ una grande festa.",
+   "question_text": "Spazio 4",
+   "options": [
+    {
+     "id": "a",
+     "text": "sarebbe"
+    },
+    {
+     "id": "b",
+     "text": "è stato"
+    },
+    {
+     "id": "c",
+     "text": "era"
+    },
+    {
+     "id": "d",
+     "text": "sia"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Si descrive una caratteristica nel passato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un trasloco",
+   "passage": "Il mese scorso (1) ___ da un piccolo appartamento in periferia a una casa più grande vicino al mare. Per il trasloco ho chiesto aiuto ai miei amici, che (2) ___ molto disponibili. Abbiamo cominciato di mattina presto e (3) ___ tutte le scatole in tre ore. La parte più difficile è stata portare il divano, che (4) ___ troppo grande per la porta. Alla fine abbiamo dovuto smontarlo. Quando abbiamo finito, eravamo tutti stanchi e (5) ___ fame, così ho ordinato delle pizze. Nel pomeriggio ho cominciato a sistemare la cucina. Ho (6) ___ i piatti negli armadietti e ho appeso le tende alle finestre. Se (7) ___ più tempo, avrei dipinto anche le pareti, ma lo farò il prossimo mese. Mi piace molto il nuovo quartiere perché c'è un mercato (8) ___ vendono prodotti freschi. Spero che i miei amici (9) ___ presto a trovarmi. Quando avrò finito di sistemare tutto, (10) ___ una grande festa.",
+   "question_text": "Spazio 5",
+   "options": [
+    {
+     "id": "a",
+     "text": "stavamo"
+    },
+    {
+     "id": "b",
+     "text": "eravamo"
+    },
+    {
+     "id": "c",
+     "text": "facevamo"
+    },
+    {
+     "id": "d",
+     "text": "avevamo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Si dice avere fame, quindi serve l'imperfetto di avere alla prima persona plurale.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un trasloco",
+   "passage": "Il mese scorso (1) ___ da un piccolo appartamento in periferia a una casa più grande vicino al mare. Per il trasloco ho chiesto aiuto ai miei amici, che (2) ___ molto disponibili. Abbiamo cominciato di mattina presto e (3) ___ tutte le scatole in tre ore. La parte più difficile è stata portare il divano, che (4) ___ troppo grande per la porta. Alla fine abbiamo dovuto smontarlo. Quando abbiamo finito, eravamo tutti stanchi e (5) ___ fame, così ho ordinato delle pizze. Nel pomeriggio ho cominciato a sistemare la cucina. Ho (6) ___ i piatti negli armadietti e ho appeso le tende alle finestre. Se (7) ___ più tempo, avrei dipinto anche le pareti, ma lo farò il prossimo mese. Mi piace molto il nuovo quartiere perché c'è un mercato (8) ___ vendono prodotti freschi. Spero che i miei amici (9) ___ presto a trovarmi. Quando avrò finito di sistemare tutto, (10) ___ una grande festa.",
+   "question_text": "Spazio 6",
+   "options": [
+    {
+     "id": "a",
+     "text": "messo"
+    },
+    {
+     "id": "b",
+     "text": "mettere"
+    },
+    {
+     "id": "c",
+     "text": "mettendo"
+    },
+    {
+     "id": "d",
+     "text": "metto"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Con ho serve il participio passato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un trasloco",
+   "passage": "Il mese scorso (1) ___ da un piccolo appartamento in periferia a una casa più grande vicino al mare. Per il trasloco ho chiesto aiuto ai miei amici, che (2) ___ molto disponibili. Abbiamo cominciato di mattina presto e (3) ___ tutte le scatole in tre ore. La parte più difficile è stata portare il divano, che (4) ___ troppo grande per la porta. Alla fine abbiamo dovuto smontarlo. Quando abbiamo finito, eravamo tutti stanchi e (5) ___ fame, così ho ordinato delle pizze. Nel pomeriggio ho cominciato a sistemare la cucina. Ho (6) ___ i piatti negli armadietti e ho appeso le tende alle finestre. Se (7) ___ più tempo, avrei dipinto anche le pareti, ma lo farò il prossimo mese. Mi piace molto il nuovo quartiere perché c'è un mercato (8) ___ vendono prodotti freschi. Spero che i miei amici (9) ___ presto a trovarmi. Quando avrò finito di sistemare tutto, (10) ___ una grande festa.",
+   "question_text": "Spazio 7",
+   "options": [
+    {
+     "id": "a",
+     "text": "ho avuto"
+    },
+    {
+     "id": "b",
+     "text": "avessi avuto"
+    },
+    {
+     "id": "c",
+     "text": "avrei"
+    },
+    {
+     "id": "d",
+     "text": "avevo stato"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Nel periodo ipotetico dell'irrealtà serve il congiuntivo trapassato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un trasloco",
+   "passage": "Il mese scorso (1) ___ da un piccolo appartamento in periferia a una casa più grande vicino al mare. Per il trasloco ho chiesto aiuto ai miei amici, che (2) ___ molto disponibili. Abbiamo cominciato di mattina presto e (3) ___ tutte le scatole in tre ore. La parte più difficile è stata portare il divano, che (4) ___ troppo grande per la porta. Alla fine abbiamo dovuto smontarlo. Quando abbiamo finito, eravamo tutti stanchi e (5) ___ fame, così ho ordinato delle pizze. Nel pomeriggio ho cominciato a sistemare la cucina. Ho (6) ___ i piatti negli armadietti e ho appeso le tende alle finestre. Se (7) ___ più tempo, avrei dipinto anche le pareti, ma lo farò il prossimo mese. Mi piace molto il nuovo quartiere perché c'è un mercato (8) ___ vendono prodotti freschi. Spero che i miei amici (9) ___ presto a trovarmi. Quando avrò finito di sistemare tutto, (10) ___ una grande festa.",
+   "question_text": "Spazio 8",
+   "options": [
+    {
+     "id": "a",
+     "text": "cui"
+    },
+    {
+     "id": "b",
+     "text": "che"
+    },
+    {
+     "id": "c",
+     "text": "dove"
+    },
+    {
+     "id": "d",
+     "text": "chi"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il luogo in cui si vende si indica con dove.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un trasloco",
+   "passage": "Il mese scorso (1) ___ da un piccolo appartamento in periferia a una casa più grande vicino al mare. Per il trasloco ho chiesto aiuto ai miei amici, che (2) ___ molto disponibili. Abbiamo cominciato di mattina presto e (3) ___ tutte le scatole in tre ore. La parte più difficile è stata portare il divano, che (4) ___ troppo grande per la porta. Alla fine abbiamo dovuto smontarlo. Quando abbiamo finito, eravamo tutti stanchi e (5) ___ fame, così ho ordinato delle pizze. Nel pomeriggio ho cominciato a sistemare la cucina. Ho (6) ___ i piatti negli armadietti e ho appeso le tende alle finestre. Se (7) ___ più tempo, avrei dipinto anche le pareti, ma lo farò il prossimo mese. Mi piace molto il nuovo quartiere perché c'è un mercato (8) ___ vendono prodotti freschi. Spero che i miei amici (9) ___ presto a trovarmi. Quando avrò finito di sistemare tutto, (10) ___ una grande festa.",
+   "question_text": "Spazio 9",
+   "options": [
+    {
+     "id": "a",
+     "text": "venivano"
+    },
+    {
+     "id": "b",
+     "text": "vengono"
+    },
+    {
+     "id": "c",
+     "text": "verranno stato"
+    },
+    {
+     "id": "d",
+     "text": "vengano"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dopo spero che si usa il congiuntivo.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un trasloco",
+   "passage": "Il mese scorso (1) ___ da un piccolo appartamento in periferia a una casa più grande vicino al mare. Per il trasloco ho chiesto aiuto ai miei amici, che (2) ___ molto disponibili. Abbiamo cominciato di mattina presto e (3) ___ tutte le scatole in tre ore. La parte più difficile è stata portare il divano, che (4) ___ troppo grande per la porta. Alla fine abbiamo dovuto smontarlo. Quando abbiamo finito, eravamo tutti stanchi e (5) ___ fame, così ho ordinato delle pizze. Nel pomeriggio ho cominciato a sistemare la cucina. Ho (6) ___ i piatti negli armadietti e ho appeso le tende alle finestre. Se (7) ___ più tempo, avrei dipinto anche le pareti, ma lo farò il prossimo mese. Mi piace molto il nuovo quartiere perché c'è un mercato (8) ___ vendono prodotti freschi. Spero che i miei amici (9) ___ presto a trovarmi. Quando avrò finito di sistemare tutto, (10) ___ una grande festa.",
+   "question_text": "Spazio 10",
+   "options": [
+    {
+     "id": "a",
+     "text": "farò"
+    },
+    {
+     "id": "b",
+     "text": "faccio stato"
+    },
+    {
+     "id": "c",
+     "text": "facevo"
+    },
+    {
+     "id": "d",
+     "text": "farei stato"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Dopo quando avrò finito si usa il futuro semplice.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una lettera formale",
+   "passage": "Egregio Direttore,\nsono una studentessa straniera iscritta al secondo anno di Lettere e Le scrivo per chiedere informazioni sulla biblioteca universitaria. Ho notato che durante il periodo degli esami la biblioteca chiude alle sei di sera e per questo molti studenti non riescono a studiare dopo le lezioni. Le chiedo se sia possibile prolungare l'orario fino alle dieci almeno nelle due settimane che precedono la sessione d'esame. Capisco che questo comporterebbe dei costi, ma credo che molti studenti sarebbero disposti a collaborare, ad esempio organizzando un servizio di volontariato. Rimango a disposizione per qualsiasi chiarimento e La ringrazio fin d'ora per l'attenzione.\nDistinti saluti,\nAmira Haddad",
+   "question_text": "Perché scrive Amira?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per iscriversi a un corso"
+    },
+    {
+     "id": "b",
+     "text": "Per chiedere di prolungare l'orario della biblioteca"
+    },
+    {
+     "id": "c",
+     "text": "Per cercare un libro"
+    },
+    {
+     "id": "d",
+     "text": "Per lamentarsi di un esame"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La lettera contiene una richiesta precisa.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una lettera formale",
+   "passage": "Egregio Direttore,\nsono una studentessa straniera iscritta al secondo anno di Lettere e Le scrivo per chiedere informazioni sulla biblioteca universitaria. Ho notato che durante il periodo degli esami la biblioteca chiude alle sei di sera e per questo molti studenti non riescono a studiare dopo le lezioni. Le chiedo se sia possibile prolungare l'orario fino alle dieci almeno nelle due settimane che precedono la sessione d'esame. Capisco che questo comporterebbe dei costi, ma credo che molti studenti sarebbero disposti a collaborare, ad esempio organizzando un servizio di volontariato. Rimango a disposizione per qualsiasi chiarimento e La ringrazio fin d'ora per l'attenzione.\nDistinti saluti,\nAmira Haddad",
+   "question_text": "Che cosa studia Amira?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ingegneria"
+    },
+    {
+     "id": "b",
+     "text": "Medicina"
+    },
+    {
+     "id": "c",
+     "text": "Lettere"
+    },
+    {
+     "id": "d",
+     "text": "Economia"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Amira dice di essere iscritta al secondo anno di Lettere.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una lettera formale",
+   "passage": "Egregio Direttore,\nsono una studentessa straniera iscritta al secondo anno di Lettere e Le scrivo per chiedere informazioni sulla biblioteca universitaria. Ho notato che durante il periodo degli esami la biblioteca chiude alle sei di sera e per questo molti studenti non riescono a studiare dopo le lezioni. Le chiedo se sia possibile prolungare l'orario fino alle dieci almeno nelle due settimane che precedono la sessione d'esame. Capisco che questo comporterebbe dei costi, ma credo che molti studenti sarebbero disposti a collaborare, ad esempio organizzando un servizio di volontariato. Rimango a disposizione per qualsiasi chiarimento e La ringrazio fin d'ora per l'attenzione.\nDistinti saluti,\nAmira Haddad",
+   "question_text": "Quando chiude oggi la biblioteca durante gli esami?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A mezzanotte"
+    },
+    {
+     "id": "b",
+     "text": "Alle dieci"
+    },
+    {
+     "id": "c",
+     "text": "A mezzogiorno"
+    },
+    {
+     "id": "d",
+     "text": "Alle sei di sera"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Per questo molti studenti non riescono a studiare dopo le lezioni.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una lettera formale",
+   "passage": "Egregio Direttore,\nsono una studentessa straniera iscritta al secondo anno di Lettere e Le scrivo per chiedere informazioni sulla biblioteca universitaria. Ho notato che durante il periodo degli esami la biblioteca chiude alle sei di sera e per questo molti studenti non riescono a studiare dopo le lezioni. Le chiedo se sia possibile prolungare l'orario fino alle dieci almeno nelle due settimane che precedono la sessione d'esame. Capisco che questo comporterebbe dei costi, ma credo che molti studenti sarebbero disposti a collaborare, ad esempio organizzando un servizio di volontariato. Rimango a disposizione per qualsiasi chiarimento e La ringrazio fin d'ora per l'attenzione.\nDistinti saluti,\nAmira Haddad",
+   "question_text": "Che cosa propone Amira per ridurre i costi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un servizio di volontariato"
+    },
+    {
+     "id": "b",
+     "text": "Un aumento delle tasse"
+    },
+    {
+     "id": "c",
+     "text": "Una raccolta di soldi"
+    },
+    {
+     "id": "d",
+     "text": "Un nuovo edificio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Pensa che molti studenti collaborerebbero.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una lettera formale",
+   "passage": "Egregio Direttore,\nsono una studentessa straniera iscritta al secondo anno di Lettere e Le scrivo per chiedere informazioni sulla biblioteca universitaria. Ho notato che durante il periodo degli esami la biblioteca chiude alle sei di sera e per questo molti studenti non riescono a studiare dopo le lezioni. Le chiedo se sia possibile prolungare l'orario fino alle dieci almeno nelle due settimane che precedono la sessione d'esame. Capisco che questo comporterebbe dei costi, ma credo che molti studenti sarebbero disposti a collaborare, ad esempio organizzando un servizio di volontariato. Rimango a disposizione per qualsiasi chiarimento e La ringrazio fin d'ora per l'attenzione.\nDistinti saluti,\nAmira Haddad",
+   "question_text": "Che tono ha la lettera?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Informale"
+    },
+    {
+     "id": "b",
+     "text": "Formale e cortese"
+    },
+    {
+     "id": "c",
+     "text": "Arrabbiato"
+    },
+    {
+     "id": "d",
+     "text": "Ironico"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Amira usa formule di cortesia e un linguaggio rispettoso.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono l'infermiera dello studio del dottor Neri. Il suo appuntamento è spostato da martedì a giovedì alle quindici. »\nMessaggio 2 : « Ciao Luca, mi sono dimenticato di dirti che domani il corso di inglese comincia alle otto e non alle nove. »\nMessaggio 3 : « Gentili passeggeri, a causa dello sciopero, i treni regionali circoleranno solo dalle dieci alle quindici. »\nMessaggio 4 : « Buonasera, sono Rita. Ho trovato un portafoglio in via Mazzini. Se è tuo, chiamami al numero che ti scrivo. »\nMessaggio 5 : « Signora Neri, la riparazione del frigorifero costa novanta euro. Se è d'accordo, domani posso sistemarlo. »",
+   "question_text": "Messaggio 1: Quando è il nuovo appuntamento?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Giovedì alle quindici"
+    },
+    {
+     "id": "b",
+     "text": "Martedì alle quindici"
+    },
+    {
+     "id": "c",
+     "text": "Giovedì alle nove"
+    },
+    {
+     "id": "d",
+     "text": "Lunedì"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'infermiera comunica un cambio di giorno.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono l'infermiera dello studio del dottor Neri. Il suo appuntamento è spostato da martedì a giovedì alle quindici. »\nMessaggio 2 : « Ciao Luca, mi sono dimenticato di dirti che domani il corso di inglese comincia alle otto e non alle nove. »\nMessaggio 3 : « Gentili passeggeri, a causa dello sciopero, i treni regionali circoleranno solo dalle dieci alle quindici. »\nMessaggio 4 : « Buonasera, sono Rita. Ho trovato un portafoglio in via Mazzini. Se è tuo, chiamami al numero che ti scrivo. »\nMessaggio 5 : « Signora Neri, la riparazione del frigorifero costa novanta euro. Se è d'accordo, domani posso sistemarlo. »",
+   "question_text": "Messaggio 2: Che cosa cambia nel corso di inglese?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'aula"
+    },
+    {
+     "id": "b",
+     "text": "L'orario di inizio"
+    },
+    {
+     "id": "c",
+     "text": "L'insegnante"
+    },
+    {
+     "id": "d",
+     "text": "Il costo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il corso comincia un'ora prima.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono l'infermiera dello studio del dottor Neri. Il suo appuntamento è spostato da martedì a giovedì alle quindici. »\nMessaggio 2 : « Ciao Luca, mi sono dimenticato di dirti che domani il corso di inglese comincia alle otto e non alle nove. »\nMessaggio 3 : « Gentili passeggeri, a causa dello sciopero, i treni regionali circoleranno solo dalle dieci alle quindici. »\nMessaggio 4 : « Buonasera, sono Rita. Ho trovato un portafoglio in via Mazzini. Se è tuo, chiamami al numero che ti scrivo. »\nMessaggio 5 : « Signora Neri, la riparazione del frigorifero costa novanta euro. Se è d'accordo, domani posso sistemarlo. »",
+   "question_text": "Messaggio 3: Perché i treni circolano poco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per lavori"
+    },
+    {
+     "id": "b",
+     "text": "Per la neve"
+    },
+    {
+     "id": "c",
+     "text": "Per uno sciopero"
+    },
+    {
+     "id": "d",
+     "text": "Per una festa"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il messaggio indica anche l'orario in cui i treni circolano.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono l'infermiera dello studio del dottor Neri. Il suo appuntamento è spostato da martedì a giovedì alle quindici. »\nMessaggio 2 : « Ciao Luca, mi sono dimenticato di dirti che domani il corso di inglese comincia alle otto e non alle nove. »\nMessaggio 3 : « Gentili passeggeri, a causa dello sciopero, i treni regionali circoleranno solo dalle dieci alle quindici. »\nMessaggio 4 : « Buonasera, sono Rita. Ho trovato un portafoglio in via Mazzini. Se è tuo, chiamami al numero che ti scrivo. »\nMessaggio 5 : « Signora Neri, la riparazione del frigorifero costa novanta euro. Se è d'accordo, domani posso sistemarlo. »",
+   "question_text": "Messaggio 4: Che cosa ha trovato Rita?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le chiavi"
+    },
+    {
+     "id": "b",
+     "text": "Una borsa"
+    },
+    {
+     "id": "c",
+     "text": "Un telefono"
+    },
+    {
+     "id": "d",
+     "text": "Un portafoglio"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Rita l'ha trovato in via Mazzini.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono l'infermiera dello studio del dottor Neri. Il suo appuntamento è spostato da martedì a giovedì alle quindici. »\nMessaggio 2 : « Ciao Luca, mi sono dimenticato di dirti che domani il corso di inglese comincia alle otto e non alle nove. »\nMessaggio 3 : « Gentili passeggeri, a causa dello sciopero, i treni regionali circoleranno solo dalle dieci alle quindici. »\nMessaggio 4 : « Buonasera, sono Rita. Ho trovato un portafoglio in via Mazzini. Se è tuo, chiamami al numero che ti scrivo. »\nMessaggio 5 : « Signora Neri, la riparazione del frigorifero costa novanta euro. Se è d'accordo, domani posso sistemarlo. »",
+   "question_text": "Messaggio 5: Quanto costa la riparazione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Novanta euro"
+    },
+    {
+     "id": "b",
+     "text": "Cinquanta euro"
+    },
+    {
+     "id": "c",
+     "text": "Centocinquanta euro"
+    },
+    {
+     "id": "d",
+     "text": "Nove euro"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il tecnico propone di intervenire il giorno dopo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Marco: Ciao Elena, domani sera sei libera? Elena: Perché? Marco: Vorrei invitarti a vedere la partita a casa mia. Gioca la nazionale. Elena: Mi piacerebbe, ma non mi piace molto il calcio. Marco: Possiamo mangiare una pizza e guardare la partita insieme ad altri amici. Elena: In questo caso va bene. A che ora comincia? Marco: Alle nove, ma i miei amici arrivano alle otto. Elena: Porto io le bibite. Marco: Grazie! Mi raccomando, vieni con una sciarpa azzurra. Elena: Va bene, ne ho una vecchia in casa.\nDialogo 2 — Viaggiatore: Buongiorno, vorrei un biglietto per Firenze, per favore. Bigliettaia: Andata e ritorno o solo andata? Viaggiatore: Andata e ritorno, partenza domani e ritorno domenica. Bigliettaia: Abbiamo un treno alle 9.10 che arriva alle 11.30. Costa 38 euro in seconda classe. Viaggiatore: Non c'è un treno più veloce? Bigliettaia: Sì, l'Alta Velocità alle 9.30 arriva alle 10.45 ma costa 55 euro. Viaggiatore: Preferisco risparmiare, prendo quello delle 9.10. Bigliettaia: Perfetto. Il binario è il quattro, e il treno parte tra venti minuti. Viaggiatore: Grazie mille, arrivederci.",
+   "question_text": "Dialogo 1: Che cosa propone Marco a Elena?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Di andare allo stadio"
+    },
+    {
+     "id": "b",
+     "text": "Di vedere la partita a casa sua"
+    },
+    {
+     "id": "c",
+     "text": "Di cenare fuori"
+    },
+    {
+     "id": "d",
+     "text": "Di fare una gita"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Marco spiega che gioca la nazionale.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Marco: Ciao Elena, domani sera sei libera? Elena: Perché? Marco: Vorrei invitarti a vedere la partita a casa mia. Gioca la nazionale. Elena: Mi piacerebbe, ma non mi piace molto il calcio. Marco: Possiamo mangiare una pizza e guardare la partita insieme ad altri amici. Elena: In questo caso va bene. A che ora comincia? Marco: Alle nove, ma i miei amici arrivano alle otto. Elena: Porto io le bibite. Marco: Grazie! Mi raccomando, vieni con una sciarpa azzurra. Elena: Va bene, ne ho una vecchia in casa.\nDialogo 2 — Viaggiatore: Buongiorno, vorrei un biglietto per Firenze, per favore. Bigliettaia: Andata e ritorno o solo andata? Viaggiatore: Andata e ritorno, partenza domani e ritorno domenica. Bigliettaia: Abbiamo un treno alle 9.10 che arriva alle 11.30. Costa 38 euro in seconda classe. Viaggiatore: Non c'è un treno più veloce? Bigliettaia: Sì, l'Alta Velocità alle 9.30 arriva alle 10.45 ma costa 55 euro. Viaggiatore: Preferisco risparmiare, prendo quello delle 9.10. Bigliettaia: Perfetto. Il binario è il quattro, e il treno parte tra venti minuti. Viaggiatore: Grazie mille, arrivederci.",
+   "question_text": "Dialogo 1: Perché Elena è un po' incerta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "È malata"
+    },
+    {
+     "id": "b",
+     "text": "È occupata"
+    },
+    {
+     "id": "c",
+     "text": "Non le piace molto il calcio"
+    },
+    {
+     "id": "d",
+     "text": "Non conosce Marco"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Poi accetta perché ci sarà anche una pizza.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Marco: Ciao Elena, domani sera sei libera? Elena: Perché? Marco: Vorrei invitarti a vedere la partita a casa mia. Gioca la nazionale. Elena: Mi piacerebbe, ma non mi piace molto il calcio. Marco: Possiamo mangiare una pizza e guardare la partita insieme ad altri amici. Elena: In questo caso va bene. A che ora comincia? Marco: Alle nove, ma i miei amici arrivano alle otto. Elena: Porto io le bibite. Marco: Grazie! Mi raccomando, vieni con una sciarpa azzurra. Elena: Va bene, ne ho una vecchia in casa.\nDialogo 2 — Viaggiatore: Buongiorno, vorrei un biglietto per Firenze, per favore. Bigliettaia: Andata e ritorno o solo andata? Viaggiatore: Andata e ritorno, partenza domani e ritorno domenica. Bigliettaia: Abbiamo un treno alle 9.10 che arriva alle 11.30. Costa 38 euro in seconda classe. Viaggiatore: Non c'è un treno più veloce? Bigliettaia: Sì, l'Alta Velocità alle 9.30 arriva alle 10.45 ma costa 55 euro. Viaggiatore: Preferisco risparmiare, prendo quello delle 9.10. Bigliettaia: Perfetto. Il binario è il quattro, e il treno parte tra venti minuti. Viaggiatore: Grazie mille, arrivederci.",
+   "question_text": "Dialogo 1: A che ora comincia la partita?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alle sette"
+    },
+    {
+     "id": "b",
+     "text": "Alle otto"
+    },
+    {
+     "id": "c",
+     "text": "Alle dieci"
+    },
+    {
+     "id": "d",
+     "text": "Alle nove"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Gli amici di Marco arrivano alle otto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Marco: Ciao Elena, domani sera sei libera? Elena: Perché? Marco: Vorrei invitarti a vedere la partita a casa mia. Gioca la nazionale. Elena: Mi piacerebbe, ma non mi piace molto il calcio. Marco: Possiamo mangiare una pizza e guardare la partita insieme ad altri amici. Elena: In questo caso va bene. A che ora comincia? Marco: Alle nove, ma i miei amici arrivano alle otto. Elena: Porto io le bibite. Marco: Grazie! Mi raccomando, vieni con una sciarpa azzurra. Elena: Va bene, ne ho una vecchia in casa.\nDialogo 2 — Viaggiatore: Buongiorno, vorrei un biglietto per Firenze, per favore. Bigliettaia: Andata e ritorno o solo andata? Viaggiatore: Andata e ritorno, partenza domani e ritorno domenica. Bigliettaia: Abbiamo un treno alle 9.10 che arriva alle 11.30. Costa 38 euro in seconda classe. Viaggiatore: Non c'è un treno più veloce? Bigliettaia: Sì, l'Alta Velocità alle 9.30 arriva alle 10.45 ma costa 55 euro. Viaggiatore: Preferisco risparmiare, prendo quello delle 9.10. Bigliettaia: Perfetto. Il binario è il quattro, e il treno parte tra venti minuti. Viaggiatore: Grazie mille, arrivederci.",
+   "question_text": "Dialogo 1: Che cosa porta Elena?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le bibite"
+    },
+    {
+     "id": "b",
+     "text": "La pizza"
+    },
+    {
+     "id": "c",
+     "text": "I dolci"
+    },
+    {
+     "id": "d",
+     "text": "Una radio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elena offre di portare le bibite alla serata a casa di Marco.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Marco: Ciao Elena, domani sera sei libera? Elena: Perché? Marco: Vorrei invitarti a vedere la partita a casa mia. Gioca la nazionale. Elena: Mi piacerebbe, ma non mi piace molto il calcio. Marco: Possiamo mangiare una pizza e guardare la partita insieme ad altri amici. Elena: In questo caso va bene. A che ora comincia? Marco: Alle nove, ma i miei amici arrivano alle otto. Elena: Porto io le bibite. Marco: Grazie! Mi raccomando, vieni con una sciarpa azzurra. Elena: Va bene, ne ho una vecchia in casa.\nDialogo 2 — Viaggiatore: Buongiorno, vorrei un biglietto per Firenze, per favore. Bigliettaia: Andata e ritorno o solo andata? Viaggiatore: Andata e ritorno, partenza domani e ritorno domenica. Bigliettaia: Abbiamo un treno alle 9.10 che arriva alle 11.30. Costa 38 euro in seconda classe. Viaggiatore: Non c'è un treno più veloce? Bigliettaia: Sì, l'Alta Velocità alle 9.30 arriva alle 10.45 ma costa 55 euro. Viaggiatore: Preferisco risparmiare, prendo quello delle 9.10. Bigliettaia: Perfetto. Il binario è il quattro, e il treno parte tra venti minuti. Viaggiatore: Grazie mille, arrivederci.",
+   "question_text": "Dialogo 1: Che cosa chiede Marco a Elena di portare?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una maglietta"
+    },
+    {
+     "id": "b",
+     "text": "Una sciarpa azzurra"
+    },
+    {
+     "id": "c",
+     "text": "Un cappello"
+    },
+    {
+     "id": "d",
+     "text": "Una bandiera"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Marco la raccomanda alla fine.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Marco: Ciao Elena, domani sera sei libera? Elena: Perché? Marco: Vorrei invitarti a vedere la partita a casa mia. Gioca la nazionale. Elena: Mi piacerebbe, ma non mi piace molto il calcio. Marco: Possiamo mangiare una pizza e guardare la partita insieme ad altri amici. Elena: In questo caso va bene. A che ora comincia? Marco: Alle nove, ma i miei amici arrivano alle otto. Elena: Porto io le bibite. Marco: Grazie! Mi raccomando, vieni con una sciarpa azzurra. Elena: Va bene, ne ho una vecchia in casa.\nDialogo 2 — Viaggiatore: Buongiorno, vorrei un biglietto per Firenze, per favore. Bigliettaia: Andata e ritorno o solo andata? Viaggiatore: Andata e ritorno, partenza domani e ritorno domenica. Bigliettaia: Abbiamo un treno alle 9.10 che arriva alle 11.30. Costa 38 euro in seconda classe. Viaggiatore: Non c'è un treno più veloce? Bigliettaia: Sì, l'Alta Velocità alle 9.30 arriva alle 10.45 ma costa 55 euro. Viaggiatore: Preferisco risparmiare, prendo quello delle 9.10. Bigliettaia: Perfetto. Il binario è il quattro, e il treno parte tra venti minuti. Viaggiatore: Grazie mille, arrivederci.",
+   "question_text": "Dialogo 2: Che biglietto vuole il viaggiatore?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un abbonamento"
+    },
+    {
+     "id": "b",
+     "text": "Solo andata"
+    },
+    {
+     "id": "c",
+     "text": "Andata e ritorno"
+    },
+    {
+     "id": "d",
+     "text": "Un biglietto di prima classe"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Parte domani e torna domenica.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Marco: Ciao Elena, domani sera sei libera? Elena: Perché? Marco: Vorrei invitarti a vedere la partita a casa mia. Gioca la nazionale. Elena: Mi piacerebbe, ma non mi piace molto il calcio. Marco: Possiamo mangiare una pizza e guardare la partita insieme ad altri amici. Elena: In questo caso va bene. A che ora comincia? Marco: Alle nove, ma i miei amici arrivano alle otto. Elena: Porto io le bibite. Marco: Grazie! Mi raccomando, vieni con una sciarpa azzurra. Elena: Va bene, ne ho una vecchia in casa.\nDialogo 2 — Viaggiatore: Buongiorno, vorrei un biglietto per Firenze, per favore. Bigliettaia: Andata e ritorno o solo andata? Viaggiatore: Andata e ritorno, partenza domani e ritorno domenica. Bigliettaia: Abbiamo un treno alle 9.10 che arriva alle 11.30. Costa 38 euro in seconda classe. Viaggiatore: Non c'è un treno più veloce? Bigliettaia: Sì, l'Alta Velocità alle 9.30 arriva alle 10.45 ma costa 55 euro. Viaggiatore: Preferisco risparmiare, prendo quello delle 9.10. Bigliettaia: Perfetto. Il binario è il quattro, e il treno parte tra venti minuti. Viaggiatore: Grazie mille, arrivederci.",
+   "question_text": "Dialogo 2: Quanto costa il treno delle 9.10?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cento euro"
+    },
+    {
+     "id": "b",
+     "text": "Cinquantacinque euro"
+    },
+    {
+     "id": "c",
+     "text": "Venti euro"
+    },
+    {
+     "id": "d",
+     "text": "Trentotto euro"
+    }
+   ],
+   "correct": "d",
+   "explanation": "È un biglietto di seconda classe.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Marco: Ciao Elena, domani sera sei libera? Elena: Perché? Marco: Vorrei invitarti a vedere la partita a casa mia. Gioca la nazionale. Elena: Mi piacerebbe, ma non mi piace molto il calcio. Marco: Possiamo mangiare una pizza e guardare la partita insieme ad altri amici. Elena: In questo caso va bene. A che ora comincia? Marco: Alle nove, ma i miei amici arrivano alle otto. Elena: Porto io le bibite. Marco: Grazie! Mi raccomando, vieni con una sciarpa azzurra. Elena: Va bene, ne ho una vecchia in casa.\nDialogo 2 — Viaggiatore: Buongiorno, vorrei un biglietto per Firenze, per favore. Bigliettaia: Andata e ritorno o solo andata? Viaggiatore: Andata e ritorno, partenza domani e ritorno domenica. Bigliettaia: Abbiamo un treno alle 9.10 che arriva alle 11.30. Costa 38 euro in seconda classe. Viaggiatore: Non c'è un treno più veloce? Bigliettaia: Sì, l'Alta Velocità alle 9.30 arriva alle 10.45 ma costa 55 euro. Viaggiatore: Preferisco risparmiare, prendo quello delle 9.10. Bigliettaia: Perfetto. Il binario è il quattro, e il treno parte tra venti minuti. Viaggiatore: Grazie mille, arrivederci.",
+   "question_text": "Dialogo 2: A che ora arriva l'Alta Velocità?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alle dieci e quarantacinque"
+    },
+    {
+     "id": "b",
+     "text": "Alle undici e mezza"
+    },
+    {
+     "id": "c",
+     "text": "Alle nove e dieci"
+    },
+    {
+     "id": "d",
+     "text": "Alle dodici"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il treno parte alle nove e mezza e arriva alle dieci e quarantacinque.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Marco: Ciao Elena, domani sera sei libera? Elena: Perché? Marco: Vorrei invitarti a vedere la partita a casa mia. Gioca la nazionale. Elena: Mi piacerebbe, ma non mi piace molto il calcio. Marco: Possiamo mangiare una pizza e guardare la partita insieme ad altri amici. Elena: In questo caso va bene. A che ora comincia? Marco: Alle nove, ma i miei amici arrivano alle otto. Elena: Porto io le bibite. Marco: Grazie! Mi raccomando, vieni con una sciarpa azzurra. Elena: Va bene, ne ho una vecchia in casa.\nDialogo 2 — Viaggiatore: Buongiorno, vorrei un biglietto per Firenze, per favore. Bigliettaia: Andata e ritorno o solo andata? Viaggiatore: Andata e ritorno, partenza domani e ritorno domenica. Bigliettaia: Abbiamo un treno alle 9.10 che arriva alle 11.30. Costa 38 euro in seconda classe. Viaggiatore: Non c'è un treno più veloce? Bigliettaia: Sì, l'Alta Velocità alle 9.30 arriva alle 10.45 ma costa 55 euro. Viaggiatore: Preferisco risparmiare, prendo quello delle 9.10. Bigliettaia: Perfetto. Il binario è il quattro, e il treno parte tra venti minuti. Viaggiatore: Grazie mille, arrivederci.",
+   "question_text": "Dialogo 2: Perché il viaggiatore sceglie il treno delle 9.10?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Perché è più veloce"
+    },
+    {
+     "id": "b",
+     "text": "Per risparmiare"
+    },
+    {
+     "id": "c",
+     "text": "Perché è l'unico"
+    },
+    {
+     "id": "d",
+     "text": "Perché è più comodo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Lo dice chiaramente dopo il prezzo dell'altro treno.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Marco: Ciao Elena, domani sera sei libera? Elena: Perché? Marco: Vorrei invitarti a vedere la partita a casa mia. Gioca la nazionale. Elena: Mi piacerebbe, ma non mi piace molto il calcio. Marco: Possiamo mangiare una pizza e guardare la partita insieme ad altri amici. Elena: In questo caso va bene. A che ora comincia? Marco: Alle nove, ma i miei amici arrivano alle otto. Elena: Porto io le bibite. Marco: Grazie! Mi raccomando, vieni con una sciarpa azzurra. Elena: Va bene, ne ho una vecchia in casa.\nDialogo 2 — Viaggiatore: Buongiorno, vorrei un biglietto per Firenze, per favore. Bigliettaia: Andata e ritorno o solo andata? Viaggiatore: Andata e ritorno, partenza domani e ritorno domenica. Bigliettaia: Abbiamo un treno alle 9.10 che arriva alle 11.30. Costa 38 euro in seconda classe. Viaggiatore: Non c'è un treno più veloce? Bigliettaia: Sì, l'Alta Velocità alle 9.30 arriva alle 10.45 ma costa 55 euro. Viaggiatore: Preferisco risparmiare, prendo quello delle 9.10. Bigliettaia: Perfetto. Il binario è il quattro, e il treno parte tra venti minuti. Viaggiatore: Grazie mille, arrivederci.",
+   "question_text": "Dialogo 2: Da quale binario parte il treno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dal binario dieci"
+    },
+    {
+     "id": "b",
+     "text": "Dal binario due"
+    },
+    {
+     "id": "c",
+     "text": "Dal binario quattro"
+    },
+    {
+     "id": "d",
+     "text": "Dal binario uno"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La bigliettaia lo indica alla fine.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un annuncio radiofonico",
+   "passage": "Speaker: Buongiorno ascoltatori, ecco gli eventi del fine settimana nella nostra città. Sabato sera alle ventuno, in piazza del Duomo, ci sarà un concerto gratuito della banda cittadina, con musiche di compositori italiani. Domenica mattina, dalle nove alle tredici, si svolgerà il mercato dell'antiquariato lungo il fiume: potrete trovare mobili, libri antichi e oggetti d'arte. Per i bambini, domenica pomeriggio, alle quindici, il teatro comunale organizza uno spettacolo di burattini, con biglietto a cinque euro. In caso di pioggia, il concerto di sabato sarà rinviato a lunedì sera, mentre il mercato resterà aperto solo se il tempo lo permetterà. Per informazioni potete consultare il sito del comune o telefonare allo sportello turistico, aperto dal lunedì al sabato.",
+   "question_text": "Quando comincia il concerto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sabato alle quindici"
+    },
+    {
+     "id": "b",
+     "text": "Domenica mattina"
+    },
+    {
+     "id": "c",
+     "text": "Lunedì sera"
+    },
+    {
+     "id": "d",
+     "text": "Sabato sera alle ventuno"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Si tiene in piazza del Duomo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un annuncio radiofonico",
+   "passage": "Speaker: Buongiorno ascoltatori, ecco gli eventi del fine settimana nella nostra città. Sabato sera alle ventuno, in piazza del Duomo, ci sarà un concerto gratuito della banda cittadina, con musiche di compositori italiani. Domenica mattina, dalle nove alle tredici, si svolgerà il mercato dell'antiquariato lungo il fiume: potrete trovare mobili, libri antichi e oggetti d'arte. Per i bambini, domenica pomeriggio, alle quindici, il teatro comunale organizza uno spettacolo di burattini, con biglietto a cinque euro. In caso di pioggia, il concerto di sabato sarà rinviato a lunedì sera, mentre il mercato resterà aperto solo se il tempo lo permetterà. Per informazioni potete consultare il sito del comune o telefonare allo sportello turistico, aperto dal lunedì al sabato.",
+   "question_text": "Che cosa si vende al mercato?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mobili, libri antichi e oggetti d'arte"
+    },
+    {
+     "id": "b",
+     "text": "Frutta e verdura"
+    },
+    {
+     "id": "c",
+     "text": "Vestiti"
+    },
+    {
+     "id": "d",
+     "text": "Biciclette"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il mercato è dell'antiquariato.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un annuncio radiofonico",
+   "passage": "Speaker: Buongiorno ascoltatori, ecco gli eventi del fine settimana nella nostra città. Sabato sera alle ventuno, in piazza del Duomo, ci sarà un concerto gratuito della banda cittadina, con musiche di compositori italiani. Domenica mattina, dalle nove alle tredici, si svolgerà il mercato dell'antiquariato lungo il fiume: potrete trovare mobili, libri antichi e oggetti d'arte. Per i bambini, domenica pomeriggio, alle quindici, il teatro comunale organizza uno spettacolo di burattini, con biglietto a cinque euro. In caso di pioggia, il concerto di sabato sarà rinviato a lunedì sera, mentre il mercato resterà aperto solo se il tempo lo permetterà. Per informazioni potete consultare il sito del comune o telefonare allo sportello turistico, aperto dal lunedì al sabato.",
+   "question_text": "Quanto costa lo spettacolo per i bambini?",
+   "options": [
+    {
+     "id": "a",
+     "text": "È gratuito"
+    },
+    {
+     "id": "b",
+     "text": "Cinque euro"
+    },
+    {
+     "id": "c",
+     "text": "Dieci euro"
+    },
+    {
+     "id": "d",
+     "text": "Venti euro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Si svolge domenica pomeriggio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un annuncio radiofonico",
+   "passage": "Speaker: Buongiorno ascoltatori, ecco gli eventi del fine settimana nella nostra città. Sabato sera alle ventuno, in piazza del Duomo, ci sarà un concerto gratuito della banda cittadina, con musiche di compositori italiani. Domenica mattina, dalle nove alle tredici, si svolgerà il mercato dell'antiquariato lungo il fiume: potrete trovare mobili, libri antichi e oggetti d'arte. Per i bambini, domenica pomeriggio, alle quindici, il teatro comunale organizza uno spettacolo di burattini, con biglietto a cinque euro. In caso di pioggia, il concerto di sabato sarà rinviato a lunedì sera, mentre il mercato resterà aperto solo se il tempo lo permetterà. Per informazioni potete consultare il sito del comune o telefonare allo sportello turistico, aperto dal lunedì al sabato.",
+   "question_text": "Che cosa succede al concerto se piove?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Si fa in teatro"
+    },
+    {
+     "id": "b",
+     "text": "È annullato"
+    },
+    {
+     "id": "c",
+     "text": "È rinviato a lunedì sera"
+    },
+    {
+     "id": "d",
+     "text": "Si fa domenica"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo speaker spiega il piano in caso di pioggia.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un annuncio radiofonico",
+   "passage": "Speaker: Buongiorno ascoltatori, ecco gli eventi del fine settimana nella nostra città. Sabato sera alle ventuno, in piazza del Duomo, ci sarà un concerto gratuito della banda cittadina, con musiche di compositori italiani. Domenica mattina, dalle nove alle tredici, si svolgerà il mercato dell'antiquariato lungo il fiume: potrete trovare mobili, libri antichi e oggetti d'arte. Per i bambini, domenica pomeriggio, alle quindici, il teatro comunale organizza uno spettacolo di burattini, con biglietto a cinque euro. In caso di pioggia, il concerto di sabato sarà rinviato a lunedì sera, mentre il mercato resterà aperto solo se il tempo lo permetterà. Per informazioni potete consultare il sito del comune o telefonare allo sportello turistico, aperto dal lunedì al sabato.",
+   "question_text": "Come si possono avere informazioni?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dai giornali"
+    },
+    {
+     "id": "b",
+     "text": "Solo al telefono"
+    },
+    {
+     "id": "c",
+     "text": "Solo di persona"
+    },
+    {
+     "id": "d",
+     "text": "Dal sito del comune o dallo sportello turistico"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Lo sportello è aperto dal lunedì al sabato.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "writing",
+   "group": "w51",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 1. Vuoi iscriverti a un corso di nuoto. Scrivi un'e-mail alla piscina comunale: di' che cosa vuoi, chiedi informazioni su orari e prezzi e di' quando puoi cominciare. (almeno 60 parole)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Rispettare la consegna (richiesta, domande, disponibilità)",
+     "Usare un registro formale",
+     "Scrivere frasi corrette",
+     "Usare formule di apertura e chiusura"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Gentili signori,\n\nvorrei iscrivermi a un corso di nuoto per adulti principianti. Non so nuotare molto bene e vorrei imparare le basi.\n\nPotreste indicarmi gli orari dei corsi serali e il prezzo mensile? Vorrei anche sapere se è necessario portare un certificato medico. Posso cominciare dal mese prossimo, perché adesso sono impegnato con il lavoro.\n\nRingrazio per l'attenzione e resto in attesa di una vostra risposta.\n\nCordiali saluti,\nIvan Petrov",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 52,
+   "category": "writing",
+   "group": "w52",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 2. Scrivi un testo di circa 100 parole sul tema: «Le nuove tecnologie nella vita quotidiana». Racconta come usi il telefono o il computer ogni giorno e dai la tua opinione su vantaggi e svantaggi. (almeno 100 parole)",
+   "options": {
+    "min_words": 100,
+    "minutes": 30,
+    "rubric": [
+     "Descrivere l'uso quotidiano delle tecnologie con esempi",
+     "Esprimere vantaggi e svantaggi",
+     "Dare un'opinione personale motivata",
+     "Organizzare il testo in modo coerente con connettivi"
+    ]
+   },
+   "correct": "w",
+   "explanation": "La tecnologia ogni giorno\n\nOgni giorno uso il telefono per tantissime cose: leggo le notizie, parlo con la mia famiglia che vive lontano, cerco la strada con le mappe e studio con alcune applicazioni di lingue. Al lavoro, invece, uso il computer per scrivere e-mail e preparare documenti.\n\nI vantaggi sono evidenti: la tecnologia fa risparmiare tempo e permette di restare in contatto con tutti. Tuttavia ci sono anche degli svantaggi. A volte passo troppo tempo davanti allo schermo e dimentico di fare una passeggiata o di incontrare gli amici di persona.\n\nSecondo me bisogna usare la tecnologia con equilibrio: come uno strumento utile, ma senza farsi controllare da essa. Ho deciso, per esempio, di spegnere il telefono durante i pasti.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+=== l1 | Prova 1 — Intervista a una ricercatrice
+Intervistatore: Dottoressa Bianchi, di che cosa si occupa il suo laboratorio? Ricercatrice: Studiamo come la plastica si degrada nel mare. Abbiamo scoperto che alcuni batteri riescono a decomporla molto più in fretta del previsto. Intervistatore: Quanto tempo ci mette di solito la plastica a degradarsi? Ricercatrice: Una bottiglia può impiegare anche quattrocento anni. Con i nuovi batteri, il processo potrebbe ridursi a pochi decenni. Intervistatore: È una soluzione definitiva? Ricercatrice: Assolutamente no. È una scoperta promettente, ma il vero problema resta la quantità di plastica che produciamo. Intervistatore: Che cosa possiamo fare noi cittadini? Ricercatrice: Ridurre gli imballaggi, evitare le bottigliette e fare bene la raccolta differenziata. Intervistatore: Quando saranno pronti i primi test su larga scala? Ricercatrice: Se i finanziamenti arrivano, tra circa tre anni.
+---
+Q|detail|a|Di che cosa si occupa il laboratorio?|Della degradazione della plastica in mare|Dell'energia solare|Dei rifiuti urbani|Dei pesci|La ricercatrice lo dice nella prima risposta.
+Q|detail|a|Che cosa hanno scoperto?|Alcuni batteri decompongono la plastica più in fretta|Un nuovo materiale|Un nuovo mare|Un metodo di pesca|La scoperta riguarda i batteri.
+Q|detail|a|Quanto può impiegare una bottiglia a degradarsi?|Circa quattrocento anni|Dieci anni|Due secoli|Cinquanta anni|Con i batteri si ridurrebbe a pochi decenni.
+Q|inference|a|La scoperta è una soluzione definitiva?|No, il problema resta la produzione di plastica|Sì, risolve tutto|Sì, ma costa troppo|Non si sa|La ricercatrice la definisce solo promettente.
+Q|detail|a|Che cosa possono fare i cittadini?|Ridurre gli imballaggi e fare la raccolta differenziata|Pagare di più|Pulire il mare|Costruire impianti|Sono i consigli indicati dall'esperta.
+Q|detail|a|Tra quanto saranno pronti i test su larga scala?|Circa tre anni|Un mese|Dieci anni|Sei mesi|Dipende dall'arrivo dei finanziamenti.
+Q|inference|a|Da che cosa dipendono i test?|Dai finanziamenti|Dal meteo|Dalle leggi|Dai batteri|Lo dice la ricercatrice nell'ultima risposta.
+Q|inference|a|Qual è l'atteggiamento della ricercatrice?|Cauto e realistico|Troppo ottimista|Pessimista|Indifferente|Presenta i limiti della scoperta.
+=== l2 | Prova 2 — Un messaggio di un'agenzia viaggi
+Speaker: Buongiorno, siete in linea con l'agenzia Orizzonti. Gentile cliente, la informiamo che il viaggio in Giappone previsto per il 15 ottobre ha subito alcune modifiche. Il volo da Roma partirà alle 10.40 invece che alle 13.15, con scalo a Dubai di circa due ore. L'arrivo a Tokyo è confermato per le otto del mattino del giorno seguente. Per quanto riguarda l'albergo, a Kyoto sarà sostituito con una struttura della stessa categoria, a pochi minuti dalla stazione. L'escursione al monte Fuji non subirà variazioni, ma ricordiamo che in caso di maltempo potrà essere annullata e rimborsata. Per confermare le nuove condizioni, la preghiamo di richiamarci entro venerdì allo 06 987654, dal lunedì al venerdì dalle nove alle diciotto. Le ricordiamo di portare il passaporto con almeno sei mesi di validità.
+---
+Q|detail|a|Di che viaggio si parla?|Un viaggio in Giappone|Un viaggio in Cina|Un viaggio a Dubai|Un viaggio in Spagna|La partenza è il quindici ottobre.
+Q|detail|a|A che ora parte il volo?|Alle 10.40|Alle 13.15|Alle 8.00|Alle 18.00|È un cambio rispetto all'orario previsto.
+Q|detail|a|Dove c'è lo scalo?|A Dubai|A Roma|A Tokyo|A Kyoto|Lo scalo dura circa due ore.
+Q|detail|a|Quando arriva il volo a Tokyo?|Alle otto del giorno dopo|Alle dieci della stessa sera|A mezzanotte|Alle sei|L'arrivo a Tokyo è confermato per le otto del mattino del giorno seguente.
+Q|detail|a|Che cosa cambia a Kyoto?|L'albergo|L'escursione|Il volo|Il passaporto|Sarà sostituito con una struttura della stessa categoria.
+Q|detail|a|Che cosa succede in caso di maltempo?|L'escursione può essere annullata e rimborsata|Si cambia data|Si va in albergo|Si paga di più|La condizione riguarda l'escursione al monte Fuji in caso di cattivo tempo.
+Q|detail|a|Entro quando bisogna richiamare?|Entro venerdì|Entro lunedì|Entro mercoledì|Entro sabato|È necessario per confermare le nuove condizioni.
+Q|detail|a|Che requisito ha il passaporto?|Almeno sei mesi di validità|Un anno di validità|Nessun requisito|Tre mesi di validità|Il messaggio lo ricorda alla fine.
+=== l3 | Prova 3 — Una conversazione in ufficio
+Giulia: Marco, hai visto la nuova organizzazione degli spazi? Marco: Sì, hanno abolito gli uffici singoli e adesso siamo tutti in un unico open space. Giulia: A me piace, si comunica più facilmente. Marco: A me no, c'è troppo rumore e non riesco a concentrarmi. Giulia: Hai provato a usare le cuffie? Marco: Sì, ma dopo qualche ora mi fanno male le orecchie. Giulia: Allora potresti proporre al direttore di creare una stanza silenziosa per chi ha bisogno di lavorare in pace. Marco: Buona idea, ma ho paura che mi dicano di no per ragioni di costi. Giulia: Non penso, perché la stanza di archivio al secondo piano è quasi vuota. Basterebbe spostare due armadi. Marco: Hai ragione, ne parlerò lunedì durante la riunione. Giulia: Se vuoi, ti accompagno e confermo che ne ha bisogno anche qualcun altro.
+---
+Q|detail|a|Quale cambiamento è avvenuto in ufficio?|Gli uffici singoli sono stati sostituiti da un open space|Si è cambiato edificio|Sono arrivati nuovi dipendenti|Si lavora da casa|Marco e Giulia parlano della nuova organizzazione.
+Q|detail|a|Che cosa pensa Giulia dell'open space?|Le piace perché si comunica meglio|Lo odia|È indifferente|Lo trova costoso|Lo dice subito dopo la domanda.
+Q|detail|a|Qual è il problema di Marco?|C'è troppo rumore e non riesce a concentrarsi|Non ha spazio|Non ha un computer|È in ritardo|Per questo non gli piace il nuovo spazio.
+Q|detail|a|Perché non usa le cuffie?|Dopo qualche ora gli fanno male le orecchie|Non le ha|Sono rotte|Costano troppo|Marco ha già provato le cuffie ma gli fanno male le orecchie.
+Q|detail|a|Che cosa propone Giulia?|Una stanza silenziosa per lavorare in pace|Un nuovo ufficio|Un cambio di lavoro|Un aumento|La proposta va fatta al direttore.
+Q|detail|a|Qual è la paura di Marco?|Che la proposta sia respinta per i costi|Che il direttore sia assente|Di perdere il lavoro|Di essere in ritardo|Teme una risposta negativa.
+Q|inference|a|Perché Giulia pensa che la proposta sia fattibile?|La stanza archivio è quasi vuota|Il direttore è gentile|Ci sono molti soldi|Gli armadi sono nuovi|Basterebbe spostare due armadi.
+Q|detail|a|Che cosa offre Giulia a Marco?|Di accompagnarlo alla riunione|Di scrivere una lettera|Di prestargli delle cuffie|Di cambiare ufficio|Confermerebbe che anche altri hanno lo stesso bisogno.

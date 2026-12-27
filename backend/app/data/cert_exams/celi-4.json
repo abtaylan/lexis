@@ -1,0 +1,1501 @@
+{
+ "exam_type": "celi",
+ "lang": "it",
+ "field": null,
+ "mock_no": 4,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Ingresso vietato ai cani. Si prega di lasciarli all'esterno. »\nTesto 2 — Messaggio: « Anna, sono in ritardo di dieci minuti. Comincia pure a prendere il caffè. Ci vediamo al bar. Elena »\nTesto 3 — Annuncio: « Offro lezioni di chitarra per principianti. Prima lezione gratuita. Telefonare ad Andrea al 345 678901. »\nTesto 4 — Avviso sul treno: « Prossima fermata: Verona Porta Nuova. Il treno prosegue per Milano Centrale. »\nTesto 5 — E-mail: « Gentile cliente, il suo ordine sarà consegnato lunedì tra le 9 e le 13. Sarà necessaria la sua firma. »",
+   "question_text": "Testo 1: Che cosa è vietato?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entrare con i cani"
+    },
+    {
+     "id": "b",
+     "text": "Fumare"
+    },
+    {
+     "id": "c",
+     "text": "Mangiare"
+    },
+    {
+     "id": "d",
+     "text": "Telefonare"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il cartello dice di lasciare i cani fuori.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Ingresso vietato ai cani. Si prega di lasciarli all'esterno. »\nTesto 2 — Messaggio: « Anna, sono in ritardo di dieci minuti. Comincia pure a prendere il caffè. Ci vediamo al bar. Elena »\nTesto 3 — Annuncio: « Offro lezioni di chitarra per principianti. Prima lezione gratuita. Telefonare ad Andrea al 345 678901. »\nTesto 4 — Avviso sul treno: « Prossima fermata: Verona Porta Nuova. Il treno prosegue per Milano Centrale. »\nTesto 5 — E-mail: « Gentile cliente, il suo ordine sarà consegnato lunedì tra le 9 e le 13. Sarà necessaria la sua firma. »",
+   "question_text": "Testo 2: Dove si incontrano Anna ed Elena?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A casa di Anna"
+    },
+    {
+     "id": "b",
+     "text": "Al bar"
+    },
+    {
+     "id": "c",
+     "text": "In ufficio"
+    },
+    {
+     "id": "d",
+     "text": "Alla stazione"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elena avverte che arriva in ritardo di dieci minuti.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Ingresso vietato ai cani. Si prega di lasciarli all'esterno. »\nTesto 2 — Messaggio: « Anna, sono in ritardo di dieci minuti. Comincia pure a prendere il caffè. Ci vediamo al bar. Elena »\nTesto 3 — Annuncio: « Offro lezioni di chitarra per principianti. Prima lezione gratuita. Telefonare ad Andrea al 345 678901. »\nTesto 4 — Avviso sul treno: « Prossima fermata: Verona Porta Nuova. Il treno prosegue per Milano Centrale. »\nTesto 5 — E-mail: « Gentile cliente, il suo ordine sarà consegnato lunedì tra le 9 e le 13. Sarà necessaria la sua firma. »",
+   "question_text": "Testo 3: Che cosa è gratis?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La chitarra"
+    },
+    {
+     "id": "b",
+     "text": "Tutto il corso"
+    },
+    {
+     "id": "c",
+     "text": "La prima lezione"
+    },
+    {
+     "id": "d",
+     "text": "Il materiale"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Andrea offre lezioni a principianti.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Ingresso vietato ai cani. Si prega di lasciarli all'esterno. »\nTesto 2 — Messaggio: « Anna, sono in ritardo di dieci minuti. Comincia pure a prendere il caffè. Ci vediamo al bar. Elena »\nTesto 3 — Annuncio: « Offro lezioni di chitarra per principianti. Prima lezione gratuita. Telefonare ad Andrea al 345 678901. »\nTesto 4 — Avviso sul treno: « Prossima fermata: Verona Porta Nuova. Il treno prosegue per Milano Centrale. »\nTesto 5 — E-mail: « Gentile cliente, il suo ordine sarà consegnato lunedì tra le 9 e le 13. Sarà necessaria la sua firma. »",
+   "question_text": "Testo 4: Dove va il treno dopo Verona?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A Venezia"
+    },
+    {
+     "id": "b",
+     "text": "A Roma"
+    },
+    {
+     "id": "c",
+     "text": "A Bologna"
+    },
+    {
+     "id": "d",
+     "text": "A Milano Centrale"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'avviso indica la fermata e la destinazione finale.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Ingresso vietato ai cani. Si prega di lasciarli all'esterno. »\nTesto 2 — Messaggio: « Anna, sono in ritardo di dieci minuti. Comincia pure a prendere il caffè. Ci vediamo al bar. Elena »\nTesto 3 — Annuncio: « Offro lezioni di chitarra per principianti. Prima lezione gratuita. Telefonare ad Andrea al 345 678901. »\nTesto 4 — Avviso sul treno: « Prossima fermata: Verona Porta Nuova. Il treno prosegue per Milano Centrale. »\nTesto 5 — E-mail: « Gentile cliente, il suo ordine sarà consegnato lunedì tra le 9 e le 13. Sarà necessaria la sua firma. »",
+   "question_text": "Testo 5: Che cosa è necessario alla consegna?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La firma del cliente"
+    },
+    {
+     "id": "b",
+     "text": "Un documento d'identità"
+    },
+    {
+     "id": "c",
+     "text": "Il pagamento"
+    },
+    {
+     "id": "d",
+     "text": "Una fotografia"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'e-mail indica anche l'orario di consegna.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il valore delle biblioteche",
+   "passage": "Per molti anni le biblioteche pubbliche sono state viste come luoghi silenziosi e un po' vecchi, dove si andava solo per studiare o per prendere libri in prestito. Oggi non è più così. In molte città italiane le biblioteche sono diventate veri centri culturali: organizzano incontri con gli scrittori, laboratori per bambini, corsi di informatica per anziani e concerti.\nUn esempio è la biblioteca di una città del Nord, che ha creato uno spazio dedicato ai ragazzi con computer, giochi da tavolo e una piccola sala per le prove musicali. Il responsabile racconta che dopo questa novità il numero dei giovani iscritti è raddoppiato. «Molti ragazzi cercano un posto dove stare insieme senza spendere soldi», spiega. «La biblioteca può essere questo posto.»\nNaturalmente non mancano le difficoltà: i fondi sono limitati e il personale è spesso poco numeroso. Per questo molte biblioteche si appoggiano a volontari, che aiutano nell'organizzazione degli eventi. Secondo gli esperti, investire nelle biblioteche significa investire nella comunità, perché sono luoghi accessibili a tutti, di qualsiasi età e condizione sociale.",
+   "question_text": "Qual è l'idea principale del testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le biblioteche stanno chiudendo"
+    },
+    {
+     "id": "b",
+     "text": "Le biblioteche sono diventate centri culturali per tutti"
+    },
+    {
+     "id": "c",
+     "text": "I libri costano troppo"
+    },
+    {
+     "id": "d",
+     "text": "Gli scrittori non vendono"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo mostra come sono cambiate le biblioteche.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il valore delle biblioteche",
+   "passage": "Per molti anni le biblioteche pubbliche sono state viste come luoghi silenziosi e un po' vecchi, dove si andava solo per studiare o per prendere libri in prestito. Oggi non è più così. In molte città italiane le biblioteche sono diventate veri centri culturali: organizzano incontri con gli scrittori, laboratori per bambini, corsi di informatica per anziani e concerti.\nUn esempio è la biblioteca di una città del Nord, che ha creato uno spazio dedicato ai ragazzi con computer, giochi da tavolo e una piccola sala per le prove musicali. Il responsabile racconta che dopo questa novità il numero dei giovani iscritti è raddoppiato. «Molti ragazzi cercano un posto dove stare insieme senza spendere soldi», spiega. «La biblioteca può essere questo posto.»\nNaturalmente non mancano le difficoltà: i fondi sono limitati e il personale è spesso poco numeroso. Per questo molte biblioteche si appoggiano a volontari, che aiutano nell'organizzazione degli eventi. Secondo gli esperti, investire nelle biblioteche significa investire nella comunità, perché sono luoghi accessibili a tutti, di qualsiasi età e condizione sociale.",
+   "question_text": "Come erano viste le biblioteche in passato?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Come centri sportivi"
+    },
+    {
+     "id": "b",
+     "text": "Come luoghi di festa"
+    },
+    {
+     "id": "c",
+     "text": "Come luoghi silenziosi e un po' vecchi"
+    },
+    {
+     "id": "d",
+     "text": "Come uffici"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo lo dice all'inizio.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il valore delle biblioteche",
+   "passage": "Per molti anni le biblioteche pubbliche sono state viste come luoghi silenziosi e un po' vecchi, dove si andava solo per studiare o per prendere libri in prestito. Oggi non è più così. In molte città italiane le biblioteche sono diventate veri centri culturali: organizzano incontri con gli scrittori, laboratori per bambini, corsi di informatica per anziani e concerti.\nUn esempio è la biblioteca di una città del Nord, che ha creato uno spazio dedicato ai ragazzi con computer, giochi da tavolo e una piccola sala per le prove musicali. Il responsabile racconta che dopo questa novità il numero dei giovani iscritti è raddoppiato. «Molti ragazzi cercano un posto dove stare insieme senza spendere soldi», spiega. «La biblioteca può essere questo posto.»\nNaturalmente non mancano le difficoltà: i fondi sono limitati e il personale è spesso poco numeroso. Per questo molte biblioteche si appoggiano a volontari, che aiutano nell'organizzazione degli eventi. Secondo gli esperti, investire nelle biblioteche significa investire nella comunità, perché sono luoghi accessibili a tutti, di qualsiasi età e condizione sociale.",
+   "question_text": "Che cosa organizzano oggi molte biblioteche?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Viaggi"
+    },
+    {
+     "id": "b",
+     "text": "Mercati"
+    },
+    {
+     "id": "c",
+     "text": "Gare sportive"
+    },
+    {
+     "id": "d",
+     "text": "Incontri con scrittori e corsi di informatica"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il primo paragrafo elenca varie attività.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il valore delle biblioteche",
+   "passage": "Per molti anni le biblioteche pubbliche sono state viste come luoghi silenziosi e un po' vecchi, dove si andava solo per studiare o per prendere libri in prestito. Oggi non è più così. In molte città italiane le biblioteche sono diventate veri centri culturali: organizzano incontri con gli scrittori, laboratori per bambini, corsi di informatica per anziani e concerti.\nUn esempio è la biblioteca di una città del Nord, che ha creato uno spazio dedicato ai ragazzi con computer, giochi da tavolo e una piccola sala per le prove musicali. Il responsabile racconta che dopo questa novità il numero dei giovani iscritti è raddoppiato. «Molti ragazzi cercano un posto dove stare insieme senza spendere soldi», spiega. «La biblioteca può essere questo posto.»\nNaturalmente non mancano le difficoltà: i fondi sono limitati e il personale è spesso poco numeroso. Per questo molte biblioteche si appoggiano a volontari, che aiutano nell'organizzazione degli eventi. Secondo gli esperti, investire nelle biblioteche significa investire nella comunità, perché sono luoghi accessibili a tutti, di qualsiasi età e condizione sociale.",
+   "question_text": "Che cosa ha creato la biblioteca del Nord?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Uno spazio per i ragazzi con giochi e computer"
+    },
+    {
+     "id": "b",
+     "text": "Un ristorante"
+    },
+    {
+     "id": "c",
+     "text": "Una palestra"
+    },
+    {
+     "id": "d",
+     "text": "Un negozio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il responsabile descrive il nuovo spazio.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il valore delle biblioteche",
+   "passage": "Per molti anni le biblioteche pubbliche sono state viste come luoghi silenziosi e un po' vecchi, dove si andava solo per studiare o per prendere libri in prestito. Oggi non è più così. In molte città italiane le biblioteche sono diventate veri centri culturali: organizzano incontri con gli scrittori, laboratori per bambini, corsi di informatica per anziani e concerti.\nUn esempio è la biblioteca di una città del Nord, che ha creato uno spazio dedicato ai ragazzi con computer, giochi da tavolo e una piccola sala per le prove musicali. Il responsabile racconta che dopo questa novità il numero dei giovani iscritti è raddoppiato. «Molti ragazzi cercano un posto dove stare insieme senza spendere soldi», spiega. «La biblioteca può essere questo posto.»\nNaturalmente non mancano le difficoltà: i fondi sono limitati e il personale è spesso poco numeroso. Per questo molte biblioteche si appoggiano a volontari, che aiutano nell'organizzazione degli eventi. Secondo gli esperti, investire nelle biblioteche significa investire nella comunità, perché sono luoghi accessibili a tutti, di qualsiasi età e condizione sociale.",
+   "question_text": "Che cosa è successo dopo la novità?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I giovani sono diminuiti"
+    },
+    {
+     "id": "b",
+     "text": "Il numero dei giovani iscritti è raddoppiato"
+    },
+    {
+     "id": "c",
+     "text": "Il personale è aumentato"
+    },
+    {
+     "id": "d",
+     "text": "Il prezzo dei libri è sceso"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il responsabile lo racconta come un successo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il valore delle biblioteche",
+   "passage": "Per molti anni le biblioteche pubbliche sono state viste come luoghi silenziosi e un po' vecchi, dove si andava solo per studiare o per prendere libri in prestito. Oggi non è più così. In molte città italiane le biblioteche sono diventate veri centri culturali: organizzano incontri con gli scrittori, laboratori per bambini, corsi di informatica per anziani e concerti.\nUn esempio è la biblioteca di una città del Nord, che ha creato uno spazio dedicato ai ragazzi con computer, giochi da tavolo e una piccola sala per le prove musicali. Il responsabile racconta che dopo questa novità il numero dei giovani iscritti è raddoppiato. «Molti ragazzi cercano un posto dove stare insieme senza spendere soldi», spiega. «La biblioteca può essere questo posto.»\nNaturalmente non mancano le difficoltà: i fondi sono limitati e il personale è spesso poco numeroso. Per questo molte biblioteche si appoggiano a volontari, che aiutano nell'organizzazione degli eventi. Secondo gli esperti, investire nelle biblioteche significa investire nella comunità, perché sono luoghi accessibili a tutti, di qualsiasi età e condizione sociale.",
+   "question_text": "Perché i ragazzi vanno in biblioteca?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vogliono lavorare"
+    },
+    {
+     "id": "b",
+     "text": "Vogliono studiare da soli"
+    },
+    {
+     "id": "c",
+     "text": "Cercano un posto dove stare insieme senza spendere"
+    },
+    {
+     "id": "d",
+     "text": "Vogliono mangiare"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo spiega il responsabile con una citazione.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il valore delle biblioteche",
+   "passage": "Per molti anni le biblioteche pubbliche sono state viste come luoghi silenziosi e un po' vecchi, dove si andava solo per studiare o per prendere libri in prestito. Oggi non è più così. In molte città italiane le biblioteche sono diventate veri centri culturali: organizzano incontri con gli scrittori, laboratori per bambini, corsi di informatica per anziani e concerti.\nUn esempio è la biblioteca di una città del Nord, che ha creato uno spazio dedicato ai ragazzi con computer, giochi da tavolo e una piccola sala per le prove musicali. Il responsabile racconta che dopo questa novità il numero dei giovani iscritti è raddoppiato. «Molti ragazzi cercano un posto dove stare insieme senza spendere soldi», spiega. «La biblioteca può essere questo posto.»\nNaturalmente non mancano le difficoltà: i fondi sono limitati e il personale è spesso poco numeroso. Per questo molte biblioteche si appoggiano a volontari, che aiutano nell'organizzazione degli eventi. Secondo gli esperti, investire nelle biblioteche significa investire nella comunità, perché sono luoghi accessibili a tutti, di qualsiasi età e condizione sociale.",
+   "question_text": "Qual è una difficoltà delle biblioteche?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sono troppo grandi"
+    },
+    {
+     "id": "b",
+     "text": "Non ci sono libri"
+    },
+    {
+     "id": "c",
+     "text": "Non ci sono visitatori"
+    },
+    {
+     "id": "d",
+     "text": "I fondi sono limitati"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il testo cita anche poco personale.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il valore delle biblioteche",
+   "passage": "Per molti anni le biblioteche pubbliche sono state viste come luoghi silenziosi e un po' vecchi, dove si andava solo per studiare o per prendere libri in prestito. Oggi non è più così. In molte città italiane le biblioteche sono diventate veri centri culturali: organizzano incontri con gli scrittori, laboratori per bambini, corsi di informatica per anziani e concerti.\nUn esempio è la biblioteca di una città del Nord, che ha creato uno spazio dedicato ai ragazzi con computer, giochi da tavolo e una piccola sala per le prove musicali. Il responsabile racconta che dopo questa novità il numero dei giovani iscritti è raddoppiato. «Molti ragazzi cercano un posto dove stare insieme senza spendere soldi», spiega. «La biblioteca può essere questo posto.»\nNaturalmente non mancano le difficoltà: i fondi sono limitati e il personale è spesso poco numeroso. Per questo molte biblioteche si appoggiano a volontari, che aiutano nell'organizzazione degli eventi. Secondo gli esperti, investire nelle biblioteche significa investire nella comunità, perché sono luoghi accessibili a tutti, di qualsiasi età e condizione sociale.",
+   "question_text": "Chi aiuta le biblioteche a organizzare gli eventi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I volontari"
+    },
+    {
+     "id": "b",
+     "text": "Gli studenti stranieri"
+    },
+    {
+     "id": "c",
+     "text": "I politici"
+    },
+    {
+     "id": "d",
+     "text": "Le aziende"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il testo lo dice nel terzo paragrafo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il valore delle biblioteche",
+   "passage": "Per molti anni le biblioteche pubbliche sono state viste come luoghi silenziosi e un po' vecchi, dove si andava solo per studiare o per prendere libri in prestito. Oggi non è più così. In molte città italiane le biblioteche sono diventate veri centri culturali: organizzano incontri con gli scrittori, laboratori per bambini, corsi di informatica per anziani e concerti.\nUn esempio è la biblioteca di una città del Nord, che ha creato uno spazio dedicato ai ragazzi con computer, giochi da tavolo e una piccola sala per le prove musicali. Il responsabile racconta che dopo questa novità il numero dei giovani iscritti è raddoppiato. «Molti ragazzi cercano un posto dove stare insieme senza spendere soldi», spiega. «La biblioteca può essere questo posto.»\nNaturalmente non mancano le difficoltà: i fondi sono limitati e il personale è spesso poco numeroso. Per questo molte biblioteche si appoggiano a volontari, che aiutano nell'organizzazione degli eventi. Secondo gli esperti, investire nelle biblioteche significa investire nella comunità, perché sono luoghi accessibili a tutti, di qualsiasi età e condizione sociale.",
+   "question_text": "Perché gli esperti dicono che investire nelle biblioteche è importante?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fanno guadagnare molto"
+    },
+    {
+     "id": "b",
+     "text": "Sono luoghi accessibili a tutti"
+    },
+    {
+     "id": "c",
+     "text": "Sono moderni"
+    },
+    {
+     "id": "d",
+     "text": "Sono vicini alle scuole"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo conclude con questa idea.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Il valore delle biblioteche",
+   "passage": "Per molti anni le biblioteche pubbliche sono state viste come luoghi silenziosi e un po' vecchi, dove si andava solo per studiare o per prendere libri in prestito. Oggi non è più così. In molte città italiane le biblioteche sono diventate veri centri culturali: organizzano incontri con gli scrittori, laboratori per bambini, corsi di informatica per anziani e concerti.\nUn esempio è la biblioteca di una città del Nord, che ha creato uno spazio dedicato ai ragazzi con computer, giochi da tavolo e una piccola sala per le prove musicali. Il responsabile racconta che dopo questa novità il numero dei giovani iscritti è raddoppiato. «Molti ragazzi cercano un posto dove stare insieme senza spendere soldi», spiega. «La biblioteca può essere questo posto.»\nNaturalmente non mancano le difficoltà: i fondi sono limitati e il personale è spesso poco numeroso. Per questo molte biblioteche si appoggiano a volontari, che aiutano nell'organizzazione degli eventi. Secondo gli esperti, investire nelle biblioteche significa investire nella comunità, perché sono luoghi accessibili a tutti, di qualsiasi età e condizione sociale.",
+   "question_text": "Qual è il tono del testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ironico"
+    },
+    {
+     "id": "b",
+     "text": "Molto critico"
+    },
+    {
+     "id": "c",
+     "text": "Positivo, con qualche riserva"
+    },
+    {
+     "id": "d",
+     "text": "Tragico"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo racconta successi ma anche difficoltà.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto il mio primo colloquio di lavoro in un'azienda di Milano. Mi sono svegliato molto presto perché (1) ___ nervoso e non volevo arrivare in ritardo. Ho indossato un completo e (2) ___ di casa alle sette e mezza. Quando sono arrivato, la segretaria mi (3) ___ di aspettare in una piccola sala. Dopo dieci minuti è (4) ___ il direttore, un uomo gentile che mi ha stretto la mano. Mi ha (5) ___ molte domande sulla mia esperienza e sui miei studi. Io ho risposto con calma e ho raccontato che l'anno scorso (6) ___ un tirocinio in un'altra azienda. Alla fine il direttore mi ha spiegato che il lavoro (7) ___ un po' di viaggi in Italia e all'estero. Mi ha detto che (8) ___ la risposta entro una settimana. Sono uscito molto contento: spero che (9) ___ scelto proprio me! Se mi (10) ___ il lavoro, offrirò una cena a tutti i miei amici.",
+   "question_text": "Spazio 1",
+   "options": [
+    {
+     "id": "a",
+     "text": "sia"
+    },
+    {
+     "id": "b",
+     "text": "sono stato"
+    },
+    {
+     "id": "c",
+     "text": "sarei"
+    },
+    {
+     "id": "d",
+     "text": "ero"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Si descrive uno stato d'animo nel passato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto il mio primo colloquio di lavoro in un'azienda di Milano. Mi sono svegliato molto presto perché (1) ___ nervoso e non volevo arrivare in ritardo. Ho indossato un completo e (2) ___ di casa alle sette e mezza. Quando sono arrivato, la segretaria mi (3) ___ di aspettare in una piccola sala. Dopo dieci minuti è (4) ___ il direttore, un uomo gentile che mi ha stretto la mano. Mi ha (5) ___ molte domande sulla mia esperienza e sui miei studi. Io ho risposto con calma e ho raccontato che l'anno scorso (6) ___ un tirocinio in un'altra azienda. Alla fine il direttore mi ha spiegato che il lavoro (7) ___ un po' di viaggi in Italia e all'estero. Mi ha detto che (8) ___ la risposta entro una settimana. Sono uscito molto contento: spero che (9) ___ scelto proprio me! Se mi (10) ___ il lavoro, offrirò una cena a tutti i miei amici.",
+   "question_text": "Spazio 2",
+   "options": [
+    {
+     "id": "a",
+     "text": "sono uscito"
+    },
+    {
+     "id": "b",
+     "text": "ho uscito"
+    },
+    {
+     "id": "c",
+     "text": "uscivo stato"
+    },
+    {
+     "id": "d",
+     "text": "uscendo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Uscire usa essere nel passato prossimo.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto il mio primo colloquio di lavoro in un'azienda di Milano. Mi sono svegliato molto presto perché (1) ___ nervoso e non volevo arrivare in ritardo. Ho indossato un completo e (2) ___ di casa alle sette e mezza. Quando sono arrivato, la segretaria mi (3) ___ di aspettare in una piccola sala. Dopo dieci minuti è (4) ___ il direttore, un uomo gentile che mi ha stretto la mano. Mi ha (5) ___ molte domande sulla mia esperienza e sui miei studi. Io ho risposto con calma e ho raccontato che l'anno scorso (6) ___ un tirocinio in un'altra azienda. Alla fine il direttore mi ha spiegato che il lavoro (7) ___ un po' di viaggi in Italia e all'estero. Mi ha detto che (8) ___ la risposta entro una settimana. Sono uscito molto contento: spero che (9) ___ scelto proprio me! Se mi (10) ___ il lavoro, offrirò una cena a tutti i miei amici.",
+   "question_text": "Spazio 3",
+   "options": [
+    {
+     "id": "a",
+     "text": "è chiesto"
+    },
+    {
+     "id": "b",
+     "text": "ha chiesto"
+    },
+    {
+     "id": "c",
+     "text": "chiede stato"
+    },
+    {
+     "id": "d",
+     "text": "chiedeva stata"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il passato prossimo di chiedere vuole avere.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto il mio primo colloquio di lavoro in un'azienda di Milano. Mi sono svegliato molto presto perché (1) ___ nervoso e non volevo arrivare in ritardo. Ho indossato un completo e (2) ___ di casa alle sette e mezza. Quando sono arrivato, la segretaria mi (3) ___ di aspettare in una piccola sala. Dopo dieci minuti è (4) ___ il direttore, un uomo gentile che mi ha stretto la mano. Mi ha (5) ___ molte domande sulla mia esperienza e sui miei studi. Io ho risposto con calma e ho raccontato che l'anno scorso (6) ___ un tirocinio in un'altra azienda. Alla fine il direttore mi ha spiegato che il lavoro (7) ___ un po' di viaggi in Italia e all'estero. Mi ha detto che (8) ___ la risposta entro una settimana. Sono uscito molto contento: spero che (9) ___ scelto proprio me! Se mi (10) ___ il lavoro, offrirò una cena a tutti i miei amici.",
+   "question_text": "Spazio 4",
+   "options": [
+    {
+     "id": "a",
+     "text": "arrivare"
+    },
+    {
+     "id": "b",
+     "text": "arrivando"
+    },
+    {
+     "id": "c",
+     "text": "arrivato"
+    },
+    {
+     "id": "d",
+     "text": "arrivi"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Con è serve il participio passato concordato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto il mio primo colloquio di lavoro in un'azienda di Milano. Mi sono svegliato molto presto perché (1) ___ nervoso e non volevo arrivare in ritardo. Ho indossato un completo e (2) ___ di casa alle sette e mezza. Quando sono arrivato, la segretaria mi (3) ___ di aspettare in una piccola sala. Dopo dieci minuti è (4) ___ il direttore, un uomo gentile che mi ha stretto la mano. Mi ha (5) ___ molte domande sulla mia esperienza e sui miei studi. Io ho risposto con calma e ho raccontato che l'anno scorso (6) ___ un tirocinio in un'altra azienda. Alla fine il direttore mi ha spiegato che il lavoro (7) ___ un po' di viaggi in Italia e all'estero. Mi ha detto che (8) ___ la risposta entro una settimana. Sono uscito molto contento: spero che (9) ___ scelto proprio me! Se mi (10) ___ il lavoro, offrirò una cena a tutti i miei amici.",
+   "question_text": "Spazio 5",
+   "options": [
+    {
+     "id": "a",
+     "text": "faccio"
+    },
+    {
+     "id": "b",
+     "text": "fare"
+    },
+    {
+     "id": "c",
+     "text": "facendo"
+    },
+    {
+     "id": "d",
+     "text": "fatto"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Fare domande: ha fatto domande, participio fatto.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto il mio primo colloquio di lavoro in un'azienda di Milano. Mi sono svegliato molto presto perché (1) ___ nervoso e non volevo arrivare in ritardo. Ho indossato un completo e (2) ___ di casa alle sette e mezza. Quando sono arrivato, la segretaria mi (3) ___ di aspettare in una piccola sala. Dopo dieci minuti è (4) ___ il direttore, un uomo gentile che mi ha stretto la mano. Mi ha (5) ___ molte domande sulla mia esperienza e sui miei studi. Io ho risposto con calma e ho raccontato che l'anno scorso (6) ___ un tirocinio in un'altra azienda. Alla fine il direttore mi ha spiegato che il lavoro (7) ___ un po' di viaggi in Italia e all'estero. Mi ha detto che (8) ___ la risposta entro una settimana. Sono uscito molto contento: spero che (9) ___ scelto proprio me! Se mi (10) ___ il lavoro, offrirò una cena a tutti i miei amici.",
+   "question_text": "Spazio 6",
+   "options": [
+    {
+     "id": "a",
+     "text": "ho fatto"
+    },
+    {
+     "id": "b",
+     "text": "facevo stato"
+    },
+    {
+     "id": "c",
+     "text": "farò"
+    },
+    {
+     "id": "d",
+     "text": "farei"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'azione è conclusa nel passato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto il mio primo colloquio di lavoro in un'azienda di Milano. Mi sono svegliato molto presto perché (1) ___ nervoso e non volevo arrivare in ritardo. Ho indossato un completo e (2) ___ di casa alle sette e mezza. Quando sono arrivato, la segretaria mi (3) ___ di aspettare in una piccola sala. Dopo dieci minuti è (4) ___ il direttore, un uomo gentile che mi ha stretto la mano. Mi ha (5) ___ molte domande sulla mia esperienza e sui miei studi. Io ho risposto con calma e ho raccontato che l'anno scorso (6) ___ un tirocinio in un'altra azienda. Alla fine il direttore mi ha spiegato che il lavoro (7) ___ un po' di viaggi in Italia e all'estero. Mi ha detto che (8) ___ la risposta entro una settimana. Sono uscito molto contento: spero che (9) ___ scelto proprio me! Se mi (10) ___ il lavoro, offrirò una cena a tutti i miei amici.",
+   "question_text": "Spazio 7",
+   "options": [
+    {
+     "id": "a",
+     "text": "richiederebbe stato"
+    },
+    {
+     "id": "b",
+     "text": "richiedeva"
+    },
+    {
+     "id": "c",
+     "text": "ha richiedendo"
+    },
+    {
+     "id": "d",
+     "text": "richiedere"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Si descrive una caratteristica del lavoro.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto il mio primo colloquio di lavoro in un'azienda di Milano. Mi sono svegliato molto presto perché (1) ___ nervoso e non volevo arrivare in ritardo. Ho indossato un completo e (2) ___ di casa alle sette e mezza. Quando sono arrivato, la segretaria mi (3) ___ di aspettare in una piccola sala. Dopo dieci minuti è (4) ___ il direttore, un uomo gentile che mi ha stretto la mano. Mi ha (5) ___ molte domande sulla mia esperienza e sui miei studi. Io ho risposto con calma e ho raccontato che l'anno scorso (6) ___ un tirocinio in un'altra azienda. Alla fine il direttore mi ha spiegato che il lavoro (7) ___ un po' di viaggi in Italia e all'estero. Mi ha detto che (8) ___ la risposta entro una settimana. Sono uscito molto contento: spero che (9) ___ scelto proprio me! Se mi (10) ___ il lavoro, offrirò una cena a tutti i miei amici.",
+   "question_text": "Spazio 8",
+   "options": [
+    {
+     "id": "a",
+     "text": "mi dessero stato"
+    },
+    {
+     "id": "b",
+     "text": "mi darò"
+    },
+    {
+     "id": "c",
+     "text": "mi avrebbero dato"
+    },
+    {
+     "id": "d",
+     "text": "mi davano ieri"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Nel discorso indiretto passato, il futuro diventa condizionale passato.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto il mio primo colloquio di lavoro in un'azienda di Milano. Mi sono svegliato molto presto perché (1) ___ nervoso e non volevo arrivare in ritardo. Ho indossato un completo e (2) ___ di casa alle sette e mezza. Quando sono arrivato, la segretaria mi (3) ___ di aspettare in una piccola sala. Dopo dieci minuti è (4) ___ il direttore, un uomo gentile che mi ha stretto la mano. Mi ha (5) ___ molte domande sulla mia esperienza e sui miei studi. Io ho risposto con calma e ho raccontato che l'anno scorso (6) ___ un tirocinio in un'altra azienda. Alla fine il direttore mi ha spiegato che il lavoro (7) ___ un po' di viaggi in Italia e all'estero. Mi ha detto che (8) ___ la risposta entro una settimana. Sono uscito molto contento: spero che (9) ___ scelto proprio me! Se mi (10) ___ il lavoro, offrirò una cena a tutti i miei amici.",
+   "question_text": "Spazio 9",
+   "options": [
+    {
+     "id": "a",
+     "text": "avranno"
+    },
+    {
+     "id": "b",
+     "text": "hanno"
+    },
+    {
+     "id": "c",
+     "text": "avevano"
+    },
+    {
+     "id": "d",
+     "text": "abbiano"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dopo spero che serve il congiuntivo.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un colloquio di lavoro",
+   "passage": "Ieri ho avuto il mio primo colloquio di lavoro in un'azienda di Milano. Mi sono svegliato molto presto perché (1) ___ nervoso e non volevo arrivare in ritardo. Ho indossato un completo e (2) ___ di casa alle sette e mezza. Quando sono arrivato, la segretaria mi (3) ___ di aspettare in una piccola sala. Dopo dieci minuti è (4) ___ il direttore, un uomo gentile che mi ha stretto la mano. Mi ha (5) ___ molte domande sulla mia esperienza e sui miei studi. Io ho risposto con calma e ho raccontato che l'anno scorso (6) ___ un tirocinio in un'altra azienda. Alla fine il direttore mi ha spiegato che il lavoro (7) ___ un po' di viaggi in Italia e all'estero. Mi ha detto che (8) ___ la risposta entro una settimana. Sono uscito molto contento: spero che (9) ___ scelto proprio me! Se mi (10) ___ il lavoro, offrirò una cena a tutti i miei amici.",
+   "question_text": "Spazio 10",
+   "options": [
+    {
+     "id": "a",
+     "text": "danno"
+    },
+    {
+     "id": "b",
+     "text": "dessero"
+    },
+    {
+     "id": "c",
+     "text": "davano"
+    },
+    {
+     "id": "d",
+     "text": "daranno stato"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Dopo se si usa il presente indicativo nel periodo ipotetico possibile.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una recensione",
+   "passage": "Sono stato la settimana scorsa nell'agriturismo «La Quercia», in Toscana, e voglio raccontare la mia esperienza. La struttura è circondata da vigneti e oliveti e dalle camere si vedono le colline. Il proprietario, il signor Bruno, ci ha accolti con un bicchiere di vino e ci ha mostrato tutta la fattoria. Le camere sono semplici ma pulite e molto accoglienti. Il vero punto di forza è la cucina: la signora Rosa prepara ogni giorno piatti diversi con prodotti dell'orto e delle fattorie vicine. L'unico problema è la strada per arrivare, stretta e senza indicazioni, per cui è meglio utilizzare un navigatore. Consiglio questo posto a chi cerca tranquillità e buon cibo, non a chi vuole una vita notturna vivace.",
+   "question_text": "Che cos'è il testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un annuncio di lavoro"
+    },
+    {
+     "id": "b",
+     "text": "La recensione di un agriturismo"
+    },
+    {
+     "id": "c",
+     "text": "Una guida turistica"
+    },
+    {
+     "id": "d",
+     "text": "Una lettera ufficiale"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'autore racconta la propria esperienza.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una recensione",
+   "passage": "Sono stato la settimana scorsa nell'agriturismo «La Quercia», in Toscana, e voglio raccontare la mia esperienza. La struttura è circondata da vigneti e oliveti e dalle camere si vedono le colline. Il proprietario, il signor Bruno, ci ha accolti con un bicchiere di vino e ci ha mostrato tutta la fattoria. Le camere sono semplici ma pulite e molto accoglienti. Il vero punto di forza è la cucina: la signora Rosa prepara ogni giorno piatti diversi con prodotti dell'orto e delle fattorie vicine. L'unico problema è la strada per arrivare, stretta e senza indicazioni, per cui è meglio utilizzare un navigatore. Consiglio questo posto a chi cerca tranquillità e buon cibo, non a chi vuole una vita notturna vivace.",
+   "question_text": "Che cosa si vede dalle camere?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il centro storico"
+    },
+    {
+     "id": "b",
+     "text": "Il mare"
+    },
+    {
+     "id": "c",
+     "text": "Le colline"
+    },
+    {
+     "id": "d",
+     "text": "Una piscina"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo descrive il paesaggio intorno alla struttura.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una recensione",
+   "passage": "Sono stato la settimana scorsa nell'agriturismo «La Quercia», in Toscana, e voglio raccontare la mia esperienza. La struttura è circondata da vigneti e oliveti e dalle camere si vedono le colline. Il proprietario, il signor Bruno, ci ha accolti con un bicchiere di vino e ci ha mostrato tutta la fattoria. Le camere sono semplici ma pulite e molto accoglienti. Il vero punto di forza è la cucina: la signora Rosa prepara ogni giorno piatti diversi con prodotti dell'orto e delle fattorie vicine. L'unico problema è la strada per arrivare, stretta e senza indicazioni, per cui è meglio utilizzare un navigatore. Consiglio questo posto a chi cerca tranquillità e buon cibo, non a chi vuole una vita notturna vivace.",
+   "question_text": "Qual è il punto di forza?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La piscina"
+    },
+    {
+     "id": "b",
+     "text": "Il prezzo"
+    },
+    {
+     "id": "c",
+     "text": "La posizione"
+    },
+    {
+     "id": "d",
+     "text": "La cucina"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La signora Rosa prepara piatti diversi ogni giorno.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una recensione",
+   "passage": "Sono stato la settimana scorsa nell'agriturismo «La Quercia», in Toscana, e voglio raccontare la mia esperienza. La struttura è circondata da vigneti e oliveti e dalle camere si vedono le colline. Il proprietario, il signor Bruno, ci ha accolti con un bicchiere di vino e ci ha mostrato tutta la fattoria. Le camere sono semplici ma pulite e molto accoglienti. Il vero punto di forza è la cucina: la signora Rosa prepara ogni giorno piatti diversi con prodotti dell'orto e delle fattorie vicine. L'unico problema è la strada per arrivare, stretta e senza indicazioni, per cui è meglio utilizzare un navigatore. Consiglio questo posto a chi cerca tranquillità e buon cibo, non a chi vuole una vita notturna vivace.",
+   "question_text": "Qual è il problema?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La strada stretta e senza indicazioni"
+    },
+    {
+     "id": "b",
+     "text": "Il rumore"
+    },
+    {
+     "id": "c",
+     "text": "Le camere sporche"
+    },
+    {
+     "id": "d",
+     "text": "Il personale scortese"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Per questo si consiglia un navigatore.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una recensione",
+   "passage": "Sono stato la settimana scorsa nell'agriturismo «La Quercia», in Toscana, e voglio raccontare la mia esperienza. La struttura è circondata da vigneti e oliveti e dalle camere si vedono le colline. Il proprietario, il signor Bruno, ci ha accolti con un bicchiere di vino e ci ha mostrato tutta la fattoria. Le camere sono semplici ma pulite e molto accoglienti. Il vero punto di forza è la cucina: la signora Rosa prepara ogni giorno piatti diversi con prodotti dell'orto e delle fattorie vicine. L'unico problema è la strada per arrivare, stretta e senza indicazioni, per cui è meglio utilizzare un navigatore. Consiglio questo posto a chi cerca tranquillità e buon cibo, non a chi vuole una vita notturna vivace.",
+   "question_text": "A chi consiglia l'agriturismo l'autore?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A chi cerca la vita notturna"
+    },
+    {
+     "id": "b",
+     "text": "A chi cerca tranquillità e buon cibo"
+    },
+    {
+     "id": "c",
+     "text": "A chi viaggia in aereo"
+    },
+    {
+     "id": "d",
+     "text": "Alle famiglie con neonati"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Lo dice nell'ultima frase.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Carla dell'ufficio postale. Il suo pacco è arrivato. Può ritirarlo dal lunedì al venerdì, dalle otto alle due. »\nMessaggio 2 : « Ciao Fabio, la partita di domenica è rimandata a causa della pioggia. Ti faccio sapere la nuova data. »\nMessaggio 3 : « Gentili passeggeri, l'autobus numero 12 farà una deviazione per i lavori in via Dante. La fermata è spostata di duecento metri. »\nMessaggio 4 : « Ciao Chiara, il tuo vestito è pronto. La sarta ha accorciato l'orlo. Puoi passare a ritirarlo anche domani. »\nMessaggio 5 : « Buonasera, sono il tecnico della caldaia. Passerò giovedì tra le due e le quattro. Ci sarà qualcuno in casa? »",
+   "question_text": "Messaggio 1: Fino a che ora si può ritirare il pacco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fino alle due"
+    },
+    {
+     "id": "b",
+     "text": "Fino alle otto"
+    },
+    {
+     "id": "c",
+     "text": "Fino alle quattro"
+    },
+    {
+     "id": "d",
+     "text": "Fino a sera"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Carla indica i giorni e l'orario dell'ufficio postale.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Carla dell'ufficio postale. Il suo pacco è arrivato. Può ritirarlo dal lunedì al venerdì, dalle otto alle due. »\nMessaggio 2 : « Ciao Fabio, la partita di domenica è rimandata a causa della pioggia. Ti faccio sapere la nuova data. »\nMessaggio 3 : « Gentili passeggeri, l'autobus numero 12 farà una deviazione per i lavori in via Dante. La fermata è spostata di duecento metri. »\nMessaggio 4 : « Ciao Chiara, il tuo vestito è pronto. La sarta ha accorciato l'orlo. Puoi passare a ritirarlo anche domani. »\nMessaggio 5 : « Buonasera, sono il tecnico della caldaia. Passerò giovedì tra le due e le quattro. Ci sarà qualcuno in casa? »",
+   "question_text": "Messaggio 2: Perché la partita è rimandata?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per uno sciopero"
+    },
+    {
+     "id": "b",
+     "text": "Per la pioggia"
+    },
+    {
+     "id": "c",
+     "text": "Per un infortunio"
+    },
+    {
+     "id": "d",
+     "text": "Per mancanza di giocatori"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Fabio riceverà presto la nuova data.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Carla dell'ufficio postale. Il suo pacco è arrivato. Può ritirarlo dal lunedì al venerdì, dalle otto alle due. »\nMessaggio 2 : « Ciao Fabio, la partita di domenica è rimandata a causa della pioggia. Ti faccio sapere la nuova data. »\nMessaggio 3 : « Gentili passeggeri, l'autobus numero 12 farà una deviazione per i lavori in via Dante. La fermata è spostata di duecento metri. »\nMessaggio 4 : « Ciao Chiara, il tuo vestito è pronto. La sarta ha accorciato l'orlo. Puoi passare a ritirarlo anche domani. »\nMessaggio 5 : « Buonasera, sono il tecnico della caldaia. Passerò giovedì tra le due e le quattro. Ci sarà qualcuno in casa? »",
+   "question_text": "Messaggio 3: Che cosa cambia per l'autobus 12?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'autobus costa di più"
+    },
+    {
+     "id": "b",
+     "text": "L'autobus non passa più"
+    },
+    {
+     "id": "c",
+     "text": "La fermata si sposta di duecento metri"
+    },
+    {
+     "id": "d",
+     "text": "L'orario è anticipato"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La causa sono i lavori in via Dante.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Carla dell'ufficio postale. Il suo pacco è arrivato. Può ritirarlo dal lunedì al venerdì, dalle otto alle due. »\nMessaggio 2 : « Ciao Fabio, la partita di domenica è rimandata a causa della pioggia. Ti faccio sapere la nuova data. »\nMessaggio 3 : « Gentili passeggeri, l'autobus numero 12 farà una deviazione per i lavori in via Dante. La fermata è spostata di duecento metri. »\nMessaggio 4 : « Ciao Chiara, il tuo vestito è pronto. La sarta ha accorciato l'orlo. Puoi passare a ritirarlo anche domani. »\nMessaggio 5 : « Buonasera, sono il tecnico della caldaia. Passerò giovedì tra le due e le quattro. Ci sarà qualcuno in casa? »",
+   "question_text": "Messaggio 4: Che cosa ha fatto la sarta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ha cucito un bottone"
+    },
+    {
+     "id": "b",
+     "text": "Ha cambiato il colore"
+    },
+    {
+     "id": "c",
+     "text": "Ha allargato il vestito"
+    },
+    {
+     "id": "d",
+     "text": "Ha accorciato l'orlo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il vestito è pronto per il ritiro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buongiorno, sono Carla dell'ufficio postale. Il suo pacco è arrivato. Può ritirarlo dal lunedì al venerdì, dalle otto alle due. »\nMessaggio 2 : « Ciao Fabio, la partita di domenica è rimandata a causa della pioggia. Ti faccio sapere la nuova data. »\nMessaggio 3 : « Gentili passeggeri, l'autobus numero 12 farà una deviazione per i lavori in via Dante. La fermata è spostata di duecento metri. »\nMessaggio 4 : « Ciao Chiara, il tuo vestito è pronto. La sarta ha accorciato l'orlo. Puoi passare a ritirarlo anche domani. »\nMessaggio 5 : « Buonasera, sono il tecnico della caldaia. Passerò giovedì tra le due e le quattro. Ci sarà qualcuno in casa? »",
+   "question_text": "Messaggio 5: Che cosa chiede il tecnico?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Se ci sarà qualcuno in casa"
+    },
+    {
+     "id": "b",
+     "text": "Il numero della caldaia"
+    },
+    {
+     "id": "c",
+     "text": "Un pagamento anticipato"
+    },
+    {
+     "id": "d",
+     "text": "Una chiave"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il tecnico passerà giovedì pomeriggio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Giulia: Ciao Mario, ho sentito che hai cambiato lavoro. Mario: Sì, da tre mesi lavoro in una piccola azienda che produce biciclette elettriche. Giulia: Ti piace? Mario: Moltissimo. I colleghi sono giovani e simpatici, e lo stipendio è più alto di prima. Giulia: E gli orari? Mario: Lavoro dalle nove alle cinque e al venerdì finisco alle tre. L'unico problema è che l'ufficio è fuori città e devo andare in macchina. Giulia: Quanto tempo ci metti? Mario: Circa quaranta minuti, ma ascolto la musica e non mi pesa. Giulia: Mi fa piacere. Magari un giorno mi fai provare una bicicletta! Mario: Volentieri, ho già pensato di fartela provare.\nDialogo 2 — Cliente: Buonasera, ho comprato questa camicia ieri, ma è troppo piccola. Posso cambiarla? Commessa: Certo, ha lo scontrino? Cliente: Sì, eccolo. Commessa: Vediamo... Abbiamo la stessa camicia nella taglia più grande, ma in colore bianco, non azzurro. Cliente: Va bene anche bianco. Commessa: Perfetto. Dobbiamo però controllare il prezzo: quella bianca costa cinque euro in più. Cliente: Nessun problema, posso pagare la differenza. Commessa: Ecco a lei. Se vuole, può provarla nel camerino. Cliente: Sì, grazie, la provo subito.",
+   "question_text": "Dialogo 1: Da quanto tempo Mario ha il nuovo lavoro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Da un anno"
+    },
+    {
+     "id": "b",
+     "text": "Da tre mesi"
+    },
+    {
+     "id": "c",
+     "text": "Da una settimana"
+    },
+    {
+     "id": "d",
+     "text": "Da sei mesi"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Giulia ha saputo del cambiamento da altri.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Giulia: Ciao Mario, ho sentito che hai cambiato lavoro. Mario: Sì, da tre mesi lavoro in una piccola azienda che produce biciclette elettriche. Giulia: Ti piace? Mario: Moltissimo. I colleghi sono giovani e simpatici, e lo stipendio è più alto di prima. Giulia: E gli orari? Mario: Lavoro dalle nove alle cinque e al venerdì finisco alle tre. L'unico problema è che l'ufficio è fuori città e devo andare in macchina. Giulia: Quanto tempo ci metti? Mario: Circa quaranta minuti, ma ascolto la musica e non mi pesa. Giulia: Mi fa piacere. Magari un giorno mi fai provare una bicicletta! Mario: Volentieri, ho già pensato di fartela provare.\nDialogo 2 — Cliente: Buonasera, ho comprato questa camicia ieri, ma è troppo piccola. Posso cambiarla? Commessa: Certo, ha lo scontrino? Cliente: Sì, eccolo. Commessa: Vediamo... Abbiamo la stessa camicia nella taglia più grande, ma in colore bianco, non azzurro. Cliente: Va bene anche bianco. Commessa: Perfetto. Dobbiamo però controllare il prezzo: quella bianca costa cinque euro in più. Cliente: Nessun problema, posso pagare la differenza. Commessa: Ecco a lei. Se vuole, può provarla nel camerino. Cliente: Sì, grazie, la provo subito.",
+   "question_text": "Dialogo 1: Che cosa produce l'azienda?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mobili"
+    },
+    {
+     "id": "b",
+     "text": "Automobili"
+    },
+    {
+     "id": "c",
+     "text": "Biciclette elettriche"
+    },
+    {
+     "id": "d",
+     "text": "Abbigliamento"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Mario lo dice subito: l'azienda in cui lavora produce biciclette elettriche.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Giulia: Ciao Mario, ho sentito che hai cambiato lavoro. Mario: Sì, da tre mesi lavoro in una piccola azienda che produce biciclette elettriche. Giulia: Ti piace? Mario: Moltissimo. I colleghi sono giovani e simpatici, e lo stipendio è più alto di prima. Giulia: E gli orari? Mario: Lavoro dalle nove alle cinque e al venerdì finisco alle tre. L'unico problema è che l'ufficio è fuori città e devo andare in macchina. Giulia: Quanto tempo ci metti? Mario: Circa quaranta minuti, ma ascolto la musica e non mi pesa. Giulia: Mi fa piacere. Magari un giorno mi fai provare una bicicletta! Mario: Volentieri, ho già pensato di fartela provare.\nDialogo 2 — Cliente: Buonasera, ho comprato questa camicia ieri, ma è troppo piccola. Posso cambiarla? Commessa: Certo, ha lo scontrino? Cliente: Sì, eccolo. Commessa: Vediamo... Abbiamo la stessa camicia nella taglia più grande, ma in colore bianco, non azzurro. Cliente: Va bene anche bianco. Commessa: Perfetto. Dobbiamo però controllare il prezzo: quella bianca costa cinque euro in più. Cliente: Nessun problema, posso pagare la differenza. Commessa: Ecco a lei. Se vuole, può provarla nel camerino. Cliente: Sì, grazie, la provo subito.",
+   "question_text": "Dialogo 1: Che cosa piace a Mario del lavoro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I viaggi"
+    },
+    {
+     "id": "b",
+     "text": "La mensa"
+    },
+    {
+     "id": "c",
+     "text": "La vicinanza a casa"
+    },
+    {
+     "id": "d",
+     "text": "I colleghi e lo stipendio"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Mario lo descrive come molto positivo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Giulia: Ciao Mario, ho sentito che hai cambiato lavoro. Mario: Sì, da tre mesi lavoro in una piccola azienda che produce biciclette elettriche. Giulia: Ti piace? Mario: Moltissimo. I colleghi sono giovani e simpatici, e lo stipendio è più alto di prima. Giulia: E gli orari? Mario: Lavoro dalle nove alle cinque e al venerdì finisco alle tre. L'unico problema è che l'ufficio è fuori città e devo andare in macchina. Giulia: Quanto tempo ci metti? Mario: Circa quaranta minuti, ma ascolto la musica e non mi pesa. Giulia: Mi fa piacere. Magari un giorno mi fai provare una bicicletta! Mario: Volentieri, ho già pensato di fartela provare.\nDialogo 2 — Cliente: Buonasera, ho comprato questa camicia ieri, ma è troppo piccola. Posso cambiarla? Commessa: Certo, ha lo scontrino? Cliente: Sì, eccolo. Commessa: Vediamo... Abbiamo la stessa camicia nella taglia più grande, ma in colore bianco, non azzurro. Cliente: Va bene anche bianco. Commessa: Perfetto. Dobbiamo però controllare il prezzo: quella bianca costa cinque euro in più. Cliente: Nessun problema, posso pagare la differenza. Commessa: Ecco a lei. Se vuole, può provarla nel camerino. Cliente: Sì, grazie, la provo subito.",
+   "question_text": "Dialogo 1: Qual è l'unico problema di Mario?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'ufficio è lontano dalla città"
+    },
+    {
+     "id": "b",
+     "text": "Gli orari"
+    },
+    {
+     "id": "c",
+     "text": "Il capo"
+    },
+    {
+     "id": "d",
+     "text": "Lo stipendio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Deve andare in macchina perché l'ufficio si trova fuori città.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Giulia: Ciao Mario, ho sentito che hai cambiato lavoro. Mario: Sì, da tre mesi lavoro in una piccola azienda che produce biciclette elettriche. Giulia: Ti piace? Mario: Moltissimo. I colleghi sono giovani e simpatici, e lo stipendio è più alto di prima. Giulia: E gli orari? Mario: Lavoro dalle nove alle cinque e al venerdì finisco alle tre. L'unico problema è che l'ufficio è fuori città e devo andare in macchina. Giulia: Quanto tempo ci metti? Mario: Circa quaranta minuti, ma ascolto la musica e non mi pesa. Giulia: Mi fa piacere. Magari un giorno mi fai provare una bicicletta! Mario: Volentieri, ho già pensato di fartela provare.\nDialogo 2 — Cliente: Buonasera, ho comprato questa camicia ieri, ma è troppo piccola. Posso cambiarla? Commessa: Certo, ha lo scontrino? Cliente: Sì, eccolo. Commessa: Vediamo... Abbiamo la stessa camicia nella taglia più grande, ma in colore bianco, non azzurro. Cliente: Va bene anche bianco. Commessa: Perfetto. Dobbiamo però controllare il prezzo: quella bianca costa cinque euro in più. Cliente: Nessun problema, posso pagare la differenza. Commessa: Ecco a lei. Se vuole, può provarla nel camerino. Cliente: Sì, grazie, la provo subito.",
+   "question_text": "Dialogo 1: Quanto tempo ci mette Mario ad andare al lavoro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dieci minuti"
+    },
+    {
+     "id": "b",
+     "text": "Circa quaranta minuti"
+    },
+    {
+     "id": "c",
+     "text": "Un'ora e mezzo"
+    },
+    {
+     "id": "d",
+     "text": "Due ore"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Mario ascolta la musica durante il tragitto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Giulia: Ciao Mario, ho sentito che hai cambiato lavoro. Mario: Sì, da tre mesi lavoro in una piccola azienda che produce biciclette elettriche. Giulia: Ti piace? Mario: Moltissimo. I colleghi sono giovani e simpatici, e lo stipendio è più alto di prima. Giulia: E gli orari? Mario: Lavoro dalle nove alle cinque e al venerdì finisco alle tre. L'unico problema è che l'ufficio è fuori città e devo andare in macchina. Giulia: Quanto tempo ci metti? Mario: Circa quaranta minuti, ma ascolto la musica e non mi pesa. Giulia: Mi fa piacere. Magari un giorno mi fai provare una bicicletta! Mario: Volentieri, ho già pensato di fartela provare.\nDialogo 2 — Cliente: Buonasera, ho comprato questa camicia ieri, ma è troppo piccola. Posso cambiarla? Commessa: Certo, ha lo scontrino? Cliente: Sì, eccolo. Commessa: Vediamo... Abbiamo la stessa camicia nella taglia più grande, ma in colore bianco, non azzurro. Cliente: Va bene anche bianco. Commessa: Perfetto. Dobbiamo però controllare il prezzo: quella bianca costa cinque euro in più. Cliente: Nessun problema, posso pagare la differenza. Commessa: Ecco a lei. Se vuole, può provarla nel camerino. Cliente: Sì, grazie, la provo subito.",
+   "question_text": "Dialogo 2: Qual è il problema della camicia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "È rotta"
+    },
+    {
+     "id": "b",
+     "text": "È troppo cara"
+    },
+    {
+     "id": "c",
+     "text": "È troppo piccola"
+    },
+    {
+     "id": "d",
+     "text": "È sporca"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il cliente l'ha comprata il giorno prima.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Giulia: Ciao Mario, ho sentito che hai cambiato lavoro. Mario: Sì, da tre mesi lavoro in una piccola azienda che produce biciclette elettriche. Giulia: Ti piace? Mario: Moltissimo. I colleghi sono giovani e simpatici, e lo stipendio è più alto di prima. Giulia: E gli orari? Mario: Lavoro dalle nove alle cinque e al venerdì finisco alle tre. L'unico problema è che l'ufficio è fuori città e devo andare in macchina. Giulia: Quanto tempo ci metti? Mario: Circa quaranta minuti, ma ascolto la musica e non mi pesa. Giulia: Mi fa piacere. Magari un giorno mi fai provare una bicicletta! Mario: Volentieri, ho già pensato di fartela provare.\nDialogo 2 — Cliente: Buonasera, ho comprato questa camicia ieri, ma è troppo piccola. Posso cambiarla? Commessa: Certo, ha lo scontrino? Cliente: Sì, eccolo. Commessa: Vediamo... Abbiamo la stessa camicia nella taglia più grande, ma in colore bianco, non azzurro. Cliente: Va bene anche bianco. Commessa: Perfetto. Dobbiamo però controllare il prezzo: quella bianca costa cinque euro in più. Cliente: Nessun problema, posso pagare la differenza. Commessa: Ecco a lei. Se vuole, può provarla nel camerino. Cliente: Sì, grazie, la provo subito.",
+   "question_text": "Dialogo 2: Che cosa propone la commessa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una giacca"
+    },
+    {
+     "id": "b",
+     "text": "Un rimborso"
+    },
+    {
+     "id": "c",
+     "text": "Una camicia più piccola"
+    },
+    {
+     "id": "d",
+     "text": "La stessa camicia in una taglia più grande e in bianco"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La camicia azzurra non è disponibile nella nuova taglia.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Giulia: Ciao Mario, ho sentito che hai cambiato lavoro. Mario: Sì, da tre mesi lavoro in una piccola azienda che produce biciclette elettriche. Giulia: Ti piace? Mario: Moltissimo. I colleghi sono giovani e simpatici, e lo stipendio è più alto di prima. Giulia: E gli orari? Mario: Lavoro dalle nove alle cinque e al venerdì finisco alle tre. L'unico problema è che l'ufficio è fuori città e devo andare in macchina. Giulia: Quanto tempo ci metti? Mario: Circa quaranta minuti, ma ascolto la musica e non mi pesa. Giulia: Mi fa piacere. Magari un giorno mi fai provare una bicicletta! Mario: Volentieri, ho già pensato di fartela provare.\nDialogo 2 — Cliente: Buonasera, ho comprato questa camicia ieri, ma è troppo piccola. Posso cambiarla? Commessa: Certo, ha lo scontrino? Cliente: Sì, eccolo. Commessa: Vediamo... Abbiamo la stessa camicia nella taglia più grande, ma in colore bianco, non azzurro. Cliente: Va bene anche bianco. Commessa: Perfetto. Dobbiamo però controllare il prezzo: quella bianca costa cinque euro in più. Cliente: Nessun problema, posso pagare la differenza. Commessa: Ecco a lei. Se vuole, può provarla nel camerino. Cliente: Sì, grazie, la provo subito.",
+   "question_text": "Dialogo 2: Che cosa risponde il cliente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Va bene il colore bianco"
+    },
+    {
+     "id": "b",
+     "text": "Vuole l'azzurro"
+    },
+    {
+     "id": "c",
+     "text": "Vuole un rimborso"
+    },
+    {
+     "id": "d",
+     "text": "Non vuole cambiare"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Accetta anche il prezzo più alto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Giulia: Ciao Mario, ho sentito che hai cambiato lavoro. Mario: Sì, da tre mesi lavoro in una piccola azienda che produce biciclette elettriche. Giulia: Ti piace? Mario: Moltissimo. I colleghi sono giovani e simpatici, e lo stipendio è più alto di prima. Giulia: E gli orari? Mario: Lavoro dalle nove alle cinque e al venerdì finisco alle tre. L'unico problema è che l'ufficio è fuori città e devo andare in macchina. Giulia: Quanto tempo ci metti? Mario: Circa quaranta minuti, ma ascolto la musica e non mi pesa. Giulia: Mi fa piacere. Magari un giorno mi fai provare una bicicletta! Mario: Volentieri, ho già pensato di fartela provare.\nDialogo 2 — Cliente: Buonasera, ho comprato questa camicia ieri, ma è troppo piccola. Posso cambiarla? Commessa: Certo, ha lo scontrino? Cliente: Sì, eccolo. Commessa: Vediamo... Abbiamo la stessa camicia nella taglia più grande, ma in colore bianco, non azzurro. Cliente: Va bene anche bianco. Commessa: Perfetto. Dobbiamo però controllare il prezzo: quella bianca costa cinque euro in più. Cliente: Nessun problema, posso pagare la differenza. Commessa: Ecco a lei. Se vuole, può provarla nel camerino. Cliente: Sì, grazie, la provo subito.",
+   "question_text": "Dialogo 2: Quanto deve pagare in più il cliente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dieci euro"
+    },
+    {
+     "id": "b",
+     "text": "Cinque euro"
+    },
+    {
+     "id": "c",
+     "text": "Un euro"
+    },
+    {
+     "id": "d",
+     "text": "Venti euro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La camicia bianca costa di più.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Giulia: Ciao Mario, ho sentito che hai cambiato lavoro. Mario: Sì, da tre mesi lavoro in una piccola azienda che produce biciclette elettriche. Giulia: Ti piace? Mario: Moltissimo. I colleghi sono giovani e simpatici, e lo stipendio è più alto di prima. Giulia: E gli orari? Mario: Lavoro dalle nove alle cinque e al venerdì finisco alle tre. L'unico problema è che l'ufficio è fuori città e devo andare in macchina. Giulia: Quanto tempo ci metti? Mario: Circa quaranta minuti, ma ascolto la musica e non mi pesa. Giulia: Mi fa piacere. Magari un giorno mi fai provare una bicicletta! Mario: Volentieri, ho già pensato di fartela provare.\nDialogo 2 — Cliente: Buonasera, ho comprato questa camicia ieri, ma è troppo piccola. Posso cambiarla? Commessa: Certo, ha lo scontrino? Cliente: Sì, eccolo. Commessa: Vediamo... Abbiamo la stessa camicia nella taglia più grande, ma in colore bianco, non azzurro. Cliente: Va bene anche bianco. Commessa: Perfetto. Dobbiamo però controllare il prezzo: quella bianca costa cinque euro in più. Cliente: Nessun problema, posso pagare la differenza. Commessa: Ecco a lei. Se vuole, può provarla nel camerino. Cliente: Sì, grazie, la provo subito.",
+   "question_text": "Dialogo 2: Che cosa fa il cliente alla fine?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Chiede un rimborso"
+    },
+    {
+     "id": "b",
+     "text": "Esce dal negozio"
+    },
+    {
+     "id": "c",
+     "text": "Prova la camicia nel camerino"
+    },
+    {
+     "id": "d",
+     "text": "Cambia idea"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La commessa gliela offre.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una presentazione di un corso",
+   "passage": "Presentatrice: Benvenuti alla presentazione del nuovo corso di cucina italiana per stranieri. Il corso dura dieci settimane e si svolge ogni martedì dalle sei alle otto di sera. Imparerete a preparare i piatti più famosi: la pasta fresca, la pizza, il risotto e naturalmente il tiramisù. Ogni lezione è tenuta da uno chef professionista e si cucina in piccoli gruppi. Alla fine di ogni serata mangeremo insieme ciò che abbiamo preparato. Il costo è di duecentocinquanta euro e comprende tutti gli ingredienti, il grembiule e un libro di ricette. Chi si iscrive entro la fine del mese ha diritto a uno sconto del dieci per cento. Per iscriversi basta compilare il modulo sul nostro sito. I posti sono limitati a quindici persone, quindi vi consiglio di non aspettare.",
+   "question_text": "Quanto dura il corso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un anno"
+    },
+    {
+     "id": "b",
+     "text": "Un mese"
+    },
+    {
+     "id": "c",
+     "text": "Due settimane"
+    },
+    {
+     "id": "d",
+     "text": "Dieci settimane"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La presentatrice lo dice all'inizio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una presentazione di un corso",
+   "passage": "Presentatrice: Benvenuti alla presentazione del nuovo corso di cucina italiana per stranieri. Il corso dura dieci settimane e si svolge ogni martedì dalle sei alle otto di sera. Imparerete a preparare i piatti più famosi: la pasta fresca, la pizza, il risotto e naturalmente il tiramisù. Ogni lezione è tenuta da uno chef professionista e si cucina in piccoli gruppi. Alla fine di ogni serata mangeremo insieme ciò che abbiamo preparato. Il costo è di duecentocinquanta euro e comprende tutti gli ingredienti, il grembiule e un libro di ricette. Chi si iscrive entro la fine del mese ha diritto a uno sconto del dieci per cento. Per iscriversi basta compilare il modulo sul nostro sito. I posti sono limitati a quindici persone, quindi vi consiglio di non aspettare.",
+   "question_text": "Quando si svolge il corso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ogni martedì sera"
+    },
+    {
+     "id": "b",
+     "text": "Ogni sabato mattina"
+    },
+    {
+     "id": "c",
+     "text": "Ogni giorno"
+    },
+    {
+     "id": "d",
+     "text": "Ogni lunedì pomeriggio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le lezioni sono dalle sei alle otto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una presentazione di un corso",
+   "passage": "Presentatrice: Benvenuti alla presentazione del nuovo corso di cucina italiana per stranieri. Il corso dura dieci settimane e si svolge ogni martedì dalle sei alle otto di sera. Imparerete a preparare i piatti più famosi: la pasta fresca, la pizza, il risotto e naturalmente il tiramisù. Ogni lezione è tenuta da uno chef professionista e si cucina in piccoli gruppi. Alla fine di ogni serata mangeremo insieme ciò che abbiamo preparato. Il costo è di duecentocinquanta euro e comprende tutti gli ingredienti, il grembiule e un libro di ricette. Chi si iscrive entro la fine del mese ha diritto a uno sconto del dieci per cento. Per iscriversi basta compilare il modulo sul nostro sito. I posti sono limitati a quindici persone, quindi vi consiglio di non aspettare.",
+   "question_text": "Che cosa fanno alla fine di ogni lezione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fanno un esame"
+    },
+    {
+     "id": "b",
+     "text": "Mangiano insieme ciò che hanno preparato"
+    },
+    {
+     "id": "c",
+     "text": "Puliscono la cucina"
+    },
+    {
+     "id": "d",
+     "text": "Cantano"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La presentatrice lo descrive come momento conviviale.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una presentazione di un corso",
+   "passage": "Presentatrice: Benvenuti alla presentazione del nuovo corso di cucina italiana per stranieri. Il corso dura dieci settimane e si svolge ogni martedì dalle sei alle otto di sera. Imparerete a preparare i piatti più famosi: la pasta fresca, la pizza, il risotto e naturalmente il tiramisù. Ogni lezione è tenuta da uno chef professionista e si cucina in piccoli gruppi. Alla fine di ogni serata mangeremo insieme ciò che abbiamo preparato. Il costo è di duecentocinquanta euro e comprende tutti gli ingredienti, il grembiule e un libro di ricette. Chi si iscrive entro la fine del mese ha diritto a uno sconto del dieci per cento. Per iscriversi basta compilare il modulo sul nostro sito. I posti sono limitati a quindici persone, quindi vi consiglio di non aspettare.",
+   "question_text": "Che cosa comprende il costo del corso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Solo le lezioni"
+    },
+    {
+     "id": "b",
+     "text": "Solo gli ingredienti"
+    },
+    {
+     "id": "c",
+     "text": "Gli ingredienti, il grembiule e un libro di ricette"
+    },
+    {
+     "id": "d",
+     "text": "Un viaggio in Italia"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il costo è di duecentocinquanta euro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una presentazione di un corso",
+   "passage": "Presentatrice: Benvenuti alla presentazione del nuovo corso di cucina italiana per stranieri. Il corso dura dieci settimane e si svolge ogni martedì dalle sei alle otto di sera. Imparerete a preparare i piatti più famosi: la pasta fresca, la pizza, il risotto e naturalmente il tiramisù. Ogni lezione è tenuta da uno chef professionista e si cucina in piccoli gruppi. Alla fine di ogni serata mangeremo insieme ciò che abbiamo preparato. Il costo è di duecentocinquanta euro e comprende tutti gli ingredienti, il grembiule e un libro di ricette. Chi si iscrive entro la fine del mese ha diritto a uno sconto del dieci per cento. Per iscriversi basta compilare il modulo sul nostro sito. I posti sono limitati a quindici persone, quindi vi consiglio di non aspettare.",
+   "question_text": "Come ci si iscrive?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mandando una lettera"
+    },
+    {
+     "id": "b",
+     "text": "Telefonando"
+    },
+    {
+     "id": "c",
+     "text": "Andando di persona"
+    },
+    {
+     "id": "d",
+     "text": "Compilando il modulo sul sito"
+    }
+   ],
+   "correct": "d",
+   "explanation": "I posti sono limitati a quindici persone.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "writing",
+   "group": "w51",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 1. Sei in vacanza in una città italiana. Scrivi una cartolina a un amico: di' dove sei, che cosa hai visto e che cosa pensi della città. (almeno 60 parole)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Rispettare la consegna (luogo, attività, opinione)",
+     "Usare un registro informale",
+     "Usare il passato prossimo per dire che cosa si è fatto",
+     "Scrivere frasi semplici e corrette"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Caro Paolo,\n\nti scrivo da Venezia, dove sono arrivato lunedì con la mia famiglia. Abbiamo già visitato Piazza San Marco e fatto un giro in gondola. Ieri siamo anche andati a Murano a vedere come si lavora il vetro.\n\nLa città è davvero bellissima, anche se ci sono moltissimi turisti. Il cibo è ottimo e le persone sono gentili. Tornerò sicuramente un giorno!\n\nUn caro saluto,\nHamid",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 52,
+   "category": "writing",
+   "group": "w52",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 2. Scrivi un testo di circa 100 parole sul tema: «L'importanza degli amici». Spiega perché per te l'amicizia è importante, descrivi un amico o un'amica e racconta un ricordo condiviso. (almeno 100 parole)",
+   "options": {
+    "min_words": 100,
+    "minutes": 30,
+    "rubric": [
+     "Spiegare l'importanza dell'amicizia",
+     "Descrivere un amico o un'amica",
+     "Raccontare un ricordo usando i tempi del passato",
+     "Usare connettivi e un lessico adatto"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Gli amici\n\nPer me gli amici sono una seconda famiglia. Con loro posso parlare di tutto, ridere e trovare aiuto nei momenti difficili. Credo che senza amici la vita sarebbe molto più triste.\n\nLa mia migliore amica si chiama Leyla. Ci siamo conosciute al primo anno di università, perché eravamo sedute vicine durante una lezione. È una persona generosa e molto divertente, e ha sempre una parola buona per tutti.\n\nUn ricordo che non dimenticherò è un viaggio che abbiamo fatto insieme in treno fino a Napoli. Abbiamo perso la coincidenza e siamo dovute restare due ore in una piccola stazione. Invece di arrabbiarci, abbiamo giocato a carte e ci siamo molto divertite. Da allora siamo ancora più legate.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

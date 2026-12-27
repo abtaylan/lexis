@@ -1,0 +1,43 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tâche 1. Vous voulez organiser une fête pour l'anniversaire d'un ami. Vous écrivez un message à des amis pour les inviter, indiquer la date, le lieu et ce qu'ils doivent apporter. (60 mots minimum)",
+   "data": null,
+   "min_words": 60,
+   "minutes": 15,
+   "rubric": [
+    "Respecter la consigne et le registre amical",
+    "Donner la date, l'heure et le lieu",
+    "Préciser ce que chacun doit apporter",
+    "Écrire des phrases simples et correctes"
+   ],
+   "model": "Salut à tous,\n\nJe prépare une surprise pour l'anniversaire de Samir ! La fête aura lieu samedi 18 mai à partir de 19 heures chez moi, au 12 rue des Lilas. Il ne doit rien savoir, alors soyez discrets.\n\nPour le repas, chacun peut apporter quelque chose à partager : un plat salé, un dessert ou des boissons. Moi, je m'occupe du gâteau et de la musique.\n\nDites-moi vite si vous pouvez venir !\n\nÀ bientôt,\nNadia"
+  },
+  {
+   "prompt": "Tâche 2. Vous écrivez à un ami pour lui raconter une journée difficile au travail ou à l'école et lui expliquer comment vous avez réagi. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 20,
+   "rubric": [
+    "Respecter la consigne (lettre à un ami)",
+    "Raconter les événements dans l'ordre",
+    "Exprimer ses sentiments et sa réaction",
+    "Utiliser les temps du passé et des connecteurs"
+   ],
+   "model": "Salut Karim,\n\nJe voulais te raconter ma journée d'hier, qui a été vraiment compliquée. D'abord, mon réveil n'a pas sonné et je suis arrivé en retard à une réunion importante. Ensuite, mon ordinateur est tombé en panne au moment où je devais présenter mon projet.\n\nJ'étais très stressé et j'ai failli tout abandonner. Mais j'ai respiré un grand coup et j'ai décidé de présenter mon travail sans écran, en m'appuyant sur mes notes. À ma grande surprise, mon chef m'a félicité pour mon calme et la clarté de mon exposé.\n\nFinalement, la journée s'est bien terminée, même si j'étais épuisé le soir. Cette expérience m'a appris qu'il ne faut pas paniquer devant l'imprévu. Et toi, comment vas-tu ? Raconte-moi vite !\n\nÀ bientôt,\nAhmed"
+  },
+  {
+   "prompt": "Tâche 3. Document 1 : « Les devoirs à la maison devraient être supprimés. » Document 2 : « Les devoirs à la maison sont indispensables pour apprendre. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Présenter correctement les deux points de vue",
+    "Donner une opinion personnelle argumentée",
+    "Structurer le texte avec une introduction, un développement et une conclusion",
+    "Utiliser des connecteurs logiques et un lexique varié"
+   ],
+   "model": "Faut-il supprimer les devoirs ?\n\nLes deux documents s'opposent sur la place des devoirs. Le premier propose de les supprimer, car ils fatiguent les élèves, prennent du temps libre et creusent les inégalités entre ceux qui sont aidés à la maison et les autres. Le second les juge indispensables, parce qu'ils permettent de réviser, d'approfondir et de développer l'autonomie.\n\nÀ mon avis, il ne faut pas les supprimer, mais les repenser. Des devoirs courts, utiles et adaptés au niveau de chaque élève ont un vrai intérêt. En revanche, des devoirs trop longs ou répétitifs sont inefficaces.\n\nOn pourrait aussi organiser des séances d'étude accompagnée à l'école, pour que tous les élèves aient les mêmes chances. Ainsi, on garderait les bénéfices des devoirs tout en réduisant leurs inconvénients."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Prova 1. Scrivi una lettera a un'amica che ti ha chiesto un consiglio su come imparare meglio l'italiano. Racconta che cosa fai tu e dai tre consigli pratici. (almeno 100 parole)",
+   "data": null,
+   "min_words": 100,
+   "minutes": 30,
+   "rubric": [
+    "Rispondere alla richiesta di consiglio",
+    "Dare tre consigli concreti",
+    "Usare un registro informale coerente",
+    "Organizzare il testo con connettivi"
+   ],
+   "model": "Cara Leila,\n\ngrazie per la tua lettera! Mi chiedi come ho fatto a migliorare il mio italiano in così poco tempo. Ti racconto che cosa ho fatto io: ho cominciato ad ascoltare ogni giorno canzoni italiane e a guardare serie televisive con i sottotitoli, e piano piano ho capito sempre di più.\n\nTi do tre consigli pratici. Primo, cerca di parlare ogni giorno, anche solo per cinque minuti, con un amico o con un insegnante online. Secondo, tieni un quaderno dove scrivi le parole nuove e ripassalo spesso. Terzo, non avere paura di sbagliare: gli errori fanno parte del percorso.\n\nVedrai che con un po' di costanza i risultati arriveranno. Se vuoi, possiamo anche fare delle videochiamate per esercitarci insieme!\n\nUn abbraccio,\nNadia"
+  },
+  {
+   "prompt": "Prova 2. Scrivi un testo argomentativo di almeno 150 parole sul tema: «Gli animali domestici nelle grandi città». Presenta vantaggi e problemi ed esprimi la tua opinione. (almeno 150 parole)",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Presentare vantaggi e problemi con esempi",
+    "Esprimere una posizione personale motivata",
+    "Usare connettivi argomentativi",
+    "Concludere con una proposta o un invito"
+   ],
+   "model": "Gli animali domestici in città\n\nSempre più persone che vivono nelle grandi città scelgono di avere un animale domestico. I vantaggi sono evidenti: un cane o un gatto offrono compagnia, riducono la solitudine e possono migliorare l'umore. Per molti anziani, ad esempio, l'animale è un motivo per uscire e fare movimento ogni giorno.\n\nTuttavia, vivere con un animale in un appartamento piccolo comporta anche dei problemi. Gli spazi per far correre i cani sono pochi, i costi per il veterinario possono essere elevati e non tutti rispettano le regole, come raccogliere gli escrementi o tenere il guinzaglio. Inoltre, in alcuni condomini il rumore può disturbare i vicini.\n\nA mio parere, avere un animale domestico in città è possibile, purché il proprietario sia responsabile e si prenda cura del suo animale con attenzione. È importante che l'animale abbia lo spazio e il tempo di cui ha bisogno.\n\nIn conclusione, credo che i comuni dovrebbero creare più aree attrezzate per i cani e promuovere campagne di educazione, in modo che gli animali possano convivere serenamente con tutti i cittadini."
+  }
+ ]
+}

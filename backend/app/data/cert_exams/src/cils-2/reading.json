@@ -1,0 +1,385 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Testo 1 — La dieta e l'ambiente",
+   "passage": "Mangiare meno carne è una delle scelte più efficaci per ridurre il nostro impatto sull'ambiente. Gli allevamenti intensivi producono grandi quantità di gas serra e richiedono enormi quantità di acqua e terreno per coltivare il mangime. Secondo diversi studi, sostituire anche solo alcuni pasti settimanali a base di carne con legumi, cereali e verdure potrebbe ridurre in modo significativo le emissioni di una famiglia media.\nCiò non significa che tutti debbano diventare vegetariani. Molti nutrizionisti suggeriscono piuttosto una dieta flessibile, in cui la carne non sparisce ma si consuma meno spesso e di migliore qualità. Importante è anche la provenienza degli alimenti: comprare prodotti locali e di stagione riduce il trasporto e quindi l'inquinamento. Infine, si può fare molto contro lo spreco: in Italia ogni anno finiscono nella spazzatura milioni di tonnellate di cibo ancora commestibile.",
+   "qs": [
+    {
+     "q": "Qual è l'argomento principale del testo?",
+     "o": [
+      "Come l'alimentazione influisce sull'ambiente",
+      "La storia della cucina italiana",
+      "Le ricette vegetariane",
+      "Il costo del cibo"
+     ],
+     "c": "a",
+     "e": "Il testo collega scelte alimentari e impatto ambientale.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Che cosa producono gli allevamenti intensivi?",
+     "o": [
+      "Grandi quantità di gas serra",
+      "Energia pulita",
+      "Più ossigeno",
+      "Fertilizzanti naturali"
+     ],
+     "c": "a",
+     "e": "Il testo lo dice nella prima frase.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa richiede il mangime?",
+     "o": [
+      "Molta acqua e terreno",
+      "Poca acqua",
+      "Poca energia",
+      "Nessuna risorsa"
+     ],
+     "c": "a",
+     "e": "Il testo parla di risorse necessarie alle coltivazioni.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa succede sostituendo alcuni pasti di carne?",
+     "o": [
+      "Si riducono le emissioni di una famiglia",
+      "Aumenta la spesa",
+      "Si perde peso per forza",
+      "Si inquina di più"
+     ],
+     "c": "a",
+     "e": "Lo dicono diversi studi citati.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa suggeriscono molti nutrizionisti?",
+     "o": [
+      "Una dieta flessibile",
+      "Una dieta solo vegetale",
+      "Una dieta senza cereali",
+      "Una dieta solo di carne"
+     ],
+     "c": "a",
+     "e": "La carne non sparisce ma si consuma meno.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa significa «di stagione»?",
+     "o": [
+      "Prodotti maturi nel periodo giusto",
+      "Prodotti congelati",
+      "Prodotti importati",
+      "Prodotti industriali"
+     ],
+     "c": "a",
+     "e": "Si riferisce ai prodotti locali e freschi.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Perché comprare prodotti locali è utile?",
+     "o": [
+      "Riduce il trasporto e l'inquinamento",
+      "Costa meno sempre",
+      "Sono più grandi",
+      "Durano di più"
+     ],
+     "c": "a",
+     "e": "Lo spiega il secondo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Di che cosa si può ridurre lo spreco?",
+     "o": [
+      "Del cibo ancora commestibile",
+      "Dei vestiti",
+      "Dell'acqua potabile",
+      "Dei libri"
+     ],
+     "c": "a",
+     "e": "Si parla di milioni di tonnellate.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa pensa l'autore dei vegetariani?",
+     "o": [
+      "Non tutti devono diventarlo",
+      "Hanno sempre ragione",
+      "Sbagliano",
+      "Sono pochi"
+     ],
+     "c": "a",
+     "e": "Il testo propone una scelta flessibile.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è lo scopo del testo?",
+     "o": [
+      "Informare e consigliare comportamenti",
+      "Vendere cibo",
+      "Raccontare un viaggio",
+      "Criticare i nutrizionisti"
+     ],
+     "c": "a",
+     "e": "Il tono è informativo con suggerimenti pratici.",
+     "t": "author_purpose"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Testo 2 — Un'e-mail all'amministrazione",
+   "passage": "Oggetto: Richiesta di chiarimenti sul rimborso\nGentile ufficio rimborsi,\nil 12 marzo ho acquistato online un biglietto per il concerto del 20 aprile a Milano, che poi è stato annullato per motivi organizzativi. Ho ricevuto un messaggio in cui mi si assicurava il rimborso entro trenta giorni, ma sono passati quasi due mesi e il denaro non è ancora arrivato sul mio conto. Ho già provato a chiamare il numero verde, ma la linea è sempre occupata, e la chat di assistenza risponde solo con messaggi automatici.\nVi chiedo quindi di verificare la mia pratica, il cui numero è 458921, e di comunicarmi una data certa per l'accredito. In caso contrario, sarò costretto a rivolgermi a un'associazione di consumatori.\nCordiali saluti,\nPaolo Ferri",
+   "qs": [
+    {
+     "q": "Perché scrive Paolo Ferri?",
+     "o": [
+      "Per sollecitare un rimborso non ricevuto",
+      "Per comprare un biglietto",
+      "Per ringraziare",
+      "Per annullare una prenotazione"
+     ],
+     "c": "a",
+     "e": "Lo scopo è indicato nell'oggetto.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quando era previsto il concerto?",
+     "o": [
+      "Il 20 aprile",
+      "Il 12 marzo",
+      "Il 30 aprile",
+      "Il 2 maggio"
+     ],
+     "c": "a",
+     "e": "Il 12 marzo è la data dell'acquisto.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché il rimborso è dovuto?",
+     "o": [
+      "Il concerto è stato annullato",
+      "Il biglietto era sbagliato",
+      "Il cliente è malato",
+      "Il prezzo era alto"
+     ],
+     "c": "a",
+     "e": "Il testo parla di motivi organizzativi.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto tempo è passato dalla promessa?",
+     "o": [
+      "Quasi due mesi",
+      "Una settimana",
+      "Dieci giorni",
+      "Un anno"
+     ],
+     "c": "a",
+     "e": "Il rimborso doveva arrivare entro trenta giorni.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa ha già provato a fare il cliente?",
+     "o": [
+      "Telefonare al numero verde e usare la chat",
+      "Andare in ufficio",
+      "Scrivere al sindaco",
+      "Chiamare un avvocato"
+     ],
+     "c": "a",
+     "e": "Entrambi i canali non hanno risolto il problema.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa significa «pratica» nel testo?",
+     "o": [
+      "Il fascicolo con il numero 458921",
+      "Un esercizio",
+      "Una abitudine",
+      "Un corso"
+     ],
+     "c": "a",
+     "e": "È la richiesta registrata dall'ufficio.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Che cosa chiede alla fine?",
+     "o": [
+      "Una data certa per l'accredito",
+      "Un nuovo biglietto",
+      "Un invito",
+      "Un buono sconto"
+     ],
+     "c": "a",
+     "e": "Chiede un termine preciso.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa farà se non riceve risposta?",
+     "o": [
+      "Si rivolgerà a un'associazione di consumatori",
+      "Andrà in tribunale subito",
+      "Chiuderà il conto",
+      "Non scriverà più"
+     ],
+     "c": "a",
+     "e": "Lo minaccia in modo educato.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è il tono del messaggio?",
+     "o": [
+      "Formale e fermo",
+      "Amichevole",
+      "Ironico",
+      "Scherzoso"
+     ],
+     "c": "a",
+     "e": "Usa un registro formale e una richiesta decisa.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "Che opinione ha dell'assistenza?",
+     "o": [
+      "Poco efficace",
+      "Ottima",
+      "Molto rapida",
+      "Gentile"
+     ],
+     "c": "a",
+     "e": "Il numero è sempre occupato e la chat è automatica.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Testo 3 — Il successo del turismo lento",
+   "passage": "Negli ultimi anni è cresciuto il numero di viaggiatori che scelgono il cosiddetto turismo lento: invece di visitare molte città in pochi giorni, preferiscono fermarsi più a lungo in un solo luogo, spostandosi a piedi, in bicicletta o in treno. Il fenomeno è legato alla voglia di conoscere davvero un territorio, di incontrare gli abitanti e di assaggiare i prodotti tipici, evitando le località più affollate.\nMolti cammini storici, come la Via Francigena o il Cammino di San Francesco, hanno visto raddoppiare i visitatori in cinque anni. Le piccole strutture ricettive lungo i percorsi, come agriturismi e ostelli, hanno trovato nuove opportunità di lavoro. Ma c'è anche chi mette in guardia: senza una buona organizzazione, il turismo lento può trasformarsi in una nuova forma di sovraffollamento, con sentieri rovinati e prezzi in aumento. Per questo molte amministrazioni stanno limitando gli accessi nei periodi di punta.",
+   "qs": [
+    {
+     "q": "Di che cosa parla il testo?",
+     "o": [
+      "Del turismo lento e dei suoi effetti",
+      "Dei voli low cost",
+      "Delle grandi città",
+      "Dei prezzi degli alberghi"
+     ],
+     "c": "a",
+     "e": "Il testo descrive caratteristiche e rischi del fenomeno.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Che cosa preferiscono i viaggiatori del turismo lento?",
+     "o": [
+      "Fermarsi a lungo in un solo luogo",
+      "Visitare molte città",
+      "Usare l'aereo",
+      "Restare in albergo"
+     ],
+     "c": "a",
+     "e": "Il testo contrappone questa scelta ai viaggi veloci.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Come si spostano questi turisti?",
+     "o": [
+      "A piedi, in bici o in treno",
+      "In aereo",
+      "In auto",
+      "In nave"
+     ],
+     "c": "a",
+     "e": "Sono mezzi lenti e poco inquinanti.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa cercano i viaggiatori?",
+     "o": [
+      "Conoscere davvero un territorio",
+      "Risparmiare",
+      "Fare acquisti",
+      "Divertirsi di notte"
+     ],
+     "c": "a",
+     "e": "Vogliono incontrare gli abitanti e assaggiare i prodotti tipici.",
+     "t": "inference"
+    },
+    {
+     "q": "Quale esempio di cammino è citato?",
+     "o": [
+      "La Via Francigena",
+      "La Via Appia",
+      "La Via Emilia",
+      "La Via Aurelia"
+     ],
+     "c": "a",
+     "e": "Il testo cita anche il Cammino di San Francesco.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa è successo ai visitatori dei cammini?",
+     "o": [
+      "Sono raddoppiati in cinque anni",
+      "Sono diminuiti",
+      "Sono rimasti uguali",
+      "Sono triplicati"
+     ],
+     "c": "a",
+     "e": "Il dato è nel secondo paragrafo.",
+     "t": "detail"
+    },
+    {
+     "q": "Chi ha trovato nuove opportunità?",
+     "o": [
+      "Agriturismi e ostelli lungo i percorsi",
+      "Le grandi catene",
+      "Le compagnie aeree",
+      "I musei"
+     ],
+     "c": "a",
+     "e": "Sono strutture ricettive piccole.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quale rischio segnalano alcuni esperti?",
+     "o": [
+      "Un nuovo tipo di sovraffollamento",
+      "La chiusura dei cammini",
+      "La mancanza di turisti",
+      "La scarsa sicurezza"
+     ],
+     "c": "a",
+     "e": "Possono rovinarsi i sentieri e salire i prezzi.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa significa «periodi di punta»?",
+     "o": [
+      "Momenti di maggiore affluenza",
+      "Momenti di vacanza",
+      "Periodi di silenzio",
+      "Mesi freddi"
+     ],
+     "c": "a",
+     "e": "Le amministrazioni limitano gli accessi in quei momenti.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Qual è l'atteggiamento dell'autore?",
+     "o": [
+      "Informativo, con attenzione ai rischi",
+      "Entusiasta senza riserve",
+      "Molto critico",
+      "Ironico"
+     ],
+     "c": "a",
+     "e": "Presenta sia vantaggi che problemi.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

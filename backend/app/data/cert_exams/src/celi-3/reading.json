@@ -1,0 +1,392 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello in piscina: « È obbligatorio indossare la cuffia. Vietato correre intorno alle vasche. »\nTesto 2 — Messaggio: « Francesco, la riunione di domani è alle 10 e non alle 9. Porta anche il computer. Chiara »\nTesto 3 — Annuncio: « Vendo bicicletta da città, in ottimo stato, 90 euro. Chiamare il numero 333 123456 dopo le 19. »\nTesto 4 — Avviso della scuola: « Le lezioni di lunedì 6 maggio sono sospese per un problema al riscaldamento. Si riprende martedì. »\nTesto 5 — E-mail: « Gentile socio, la quota annuale del circolo è di 40 euro. Può pagare con bonifico entro il 31 gennaio. »",
+   "qs": [
+    {
+     "q": "Testo 1: Che cosa è obbligatorio in piscina?",
+     "o": [
+      "Indossare la cuffia",
+      "Portare l'asciugamano",
+      "Fare la doccia fredda",
+      "Nuotare in fila"
+     ],
+     "c": "a",
+     "e": "Il cartello elenca un obbligo e un divieto.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 2: Che cosa cambia per la riunione?",
+     "o": [
+      "L'orario",
+      "Il luogo",
+      "Il giorno",
+      "I partecipanti"
+     ],
+     "c": "a",
+     "e": "La riunione è spostata dalle nove alle dieci.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 3: Quando si può chiamare per la bicicletta?",
+     "o": [
+      "Dopo le diciannove",
+      "La mattina",
+      "A pranzo",
+      "Di notte"
+     ],
+     "c": "a",
+     "e": "L'annuncio indica l'orario in cui rispondere.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 4: Perché le lezioni sono sospese?",
+     "o": [
+      "Per un problema al riscaldamento",
+      "Per uno sciopero",
+      "Per una festa",
+      "Per un esame"
+     ],
+     "c": "a",
+     "e": "L'avviso dice anche quando si riprende.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 5: Entro quando bisogna pagare la quota?",
+     "o": [
+      "Entro il trentuno gennaio",
+      "Entro il quaranta febbraio",
+      "Entro dicembre",
+      "Entro marzo"
+     ],
+     "c": "a",
+     "e": "L'e-mail indica importo, modalità e scadenza.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "A2 — Lettura: Il lavoro da casa",
+   "passage": "Negli ultimi anni lavorare da casa è diventato normale per molte persone. All'inizio sembrava la soluzione perfetta: niente traffico, più tempo per la famiglia, meno spese per il pranzo. Con il tempo, però, sono emersi anche alcuni problemi.\nIl primo è la difficoltà di separare il lavoro dalla vita privata. Chi lavora a casa spesso resta davanti al computer fino a sera e fa fatica a staccare. Il secondo è la solitudine: non si incontrano più i colleghi alla macchina del caffè e molte occasioni di scambio spontaneo sono sparite. Alcune persone dicono anche di sentirsi meno motivate.\nPer questo molte aziende hanno scelto una soluzione intermedia, chiamata «lavoro ibrido»: due o tre giorni in ufficio e il resto a casa. I dipendenti possono così unire i vantaggi dei due sistemi. Gli esperti consigliano comunque di creare delle regole chiare, per esempio un orario preciso di inizio e fine, e di avere uno spazio dedicato solo al lavoro, anche se piccolo.",
+   "qs": [
+    {
+     "q": "Di che cosa parla il testo?",
+     "o": [
+      "Vantaggi e problemi del lavoro da casa",
+      "La storia degli uffici",
+      "I viaggi di lavoro",
+      "Le nuove tecnologie"
+     ],
+     "c": "a",
+     "e": "Il testo parla di vantaggi, problemi e soluzioni.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Qual era un vantaggio iniziale del lavoro da casa?",
+     "o": [
+      "Niente traffico",
+      "Stipendi più alti",
+      "Meno lavoro",
+      "Più ferie"
+     ],
+     "c": "a",
+     "e": "Il testo cita traffico, famiglia e pranzo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Qual è il primo problema?",
+     "o": [
+      "Separare lavoro e vita privata",
+      "Trovare un computer",
+      "Pagare le bollette",
+      "Cambiare lavoro"
+     ],
+     "c": "a",
+     "e": "Chi lavora a casa spesso non riesce a staccare.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa significa «solitudine» nel testo?",
+     "o": [
+      "Non si incontrano più i colleghi",
+      "Si vive da soli",
+      "Si lavora di notte",
+      "Non si usa il telefono"
+     ],
+     "c": "a",
+     "e": "Il testo cita la macchina del caffè.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cos'è il «lavoro ibrido»?",
+     "o": [
+      "Alcuni giorni in ufficio e altri a casa",
+      "Lavoro solo in ufficio",
+      "Lavoro solo di notte",
+      "Lavoro in due aziende"
+     ],
+     "c": "a",
+     "e": "Il testo lo definisce con un esempio preciso.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché molte aziende scelgono il lavoro ibrido?",
+     "o": [
+      "Perché unisce i vantaggi dei due sistemi",
+      "Perché costa meno",
+      "Perché è obbligatorio",
+      "Perché piace ai clienti"
+     ],
+     "c": "a",
+     "e": "Lo dice il testo nel terzo paragrafo.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa consigliano gli esperti?",
+     "o": [
+      "Un orario chiaro e uno spazio dedicato al lavoro",
+      "Lavorare di notte",
+      "Non usare il computer",
+      "Cambiare casa"
+     ],
+     "c": "a",
+     "e": "Il testo parla di regole chiare.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa suggerisce il testo sullo spazio di lavoro?",
+     "o": [
+      "Può essere piccolo, ma deve servire solo al lavoro",
+      "Deve essere molto grande",
+      "Deve essere in cucina",
+      "Non è importante"
+     ],
+     "c": "a",
+     "e": "Il testo dice «anche se piccolo».",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa dicono alcune persone sul lavoro da casa?",
+     "o": [
+      "Si sentono meno motivate",
+      "Si sentono più ricche",
+      "Si sentono più sane",
+      "Si sentono più veloci"
+     ],
+     "c": "a",
+     "e": "Il testo cita la motivazione nel secondo paragrafo.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è lo scopo del testo?",
+     "o": [
+      "Informare e dare consigli",
+      "Vendere un prodotto",
+      "Raccontare una storia",
+      "Criticare le aziende"
+     ],
+     "c": "a",
+     "e": "Il testo descrive e propone soluzioni.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "A3 — Completamento: Una mail a un'amica",
+   "passage": "Cara Silvia,\ncome stai? Io sto bene, anche se in questo periodo (1) ___ molto da fare. Ti scrivo perché finalmente ho (2) ___ di visitare la tua città! Se per te va bene, (3) ___ da te il primo fine settimana di giugno. Ho già controllato i treni: parto venerdì sera e (4) ___ alle dieci. Ho letto su internet che c'è una mostra molto interessante al museo cittadino e (5) ___ andarci insieme. Non so se (6) ___ tempo, ma mi farebbe molto piacere. Se hai altri impegni, non (7) ___ problema: posso andare anche da solo. Dimmi se ti va di (8) ___ una passeggiata nel centro storico e di mangiare in un ristorante tipico. Quando (9) ___ a Roma, ti porterò io nei miei posti preferiti. Aspetto la tua risposta e ti (10) ___ un grande abbraccio.",
+   "qs": [
+    {
+     "q": "Spazio 1",
+     "o": [
+      "ho",
+      "sono",
+      "faccio",
+      "vado"
+     ],
+     "c": "a",
+     "e": "Con molto da fare si usa il verbo avere.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 2",
+     "o": [
+      "deciso",
+      "decide",
+      "decidere",
+      "decidendo"
+     ],
+     "c": "a",
+     "e": "Con ho serve il participio passato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 3",
+     "o": [
+      "verrò",
+      "vengo stato",
+      "veniva",
+      "sarei venuto"
+     ],
+     "c": "a",
+     "e": "Si esprime un'intenzione futura.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 4",
+     "o": [
+      "arrivo",
+      "arrivavo",
+      "sono arrivato",
+      "arriverei stato"
+     ],
+     "c": "a",
+     "e": "Con un orario futuro programmato si usa il presente.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 5",
+     "o": [
+      "vorrei",
+      "voglio stato",
+      "volevo",
+      "vorrebbe"
+     ],
+     "c": "a",
+     "e": "Si esprime un desiderio gentile con il condizionale.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 6",
+     "o": [
+      "hai",
+      "sei",
+      "fai",
+      "stai"
+     ],
+     "c": "a",
+     "e": "Si dice avere tempo, quindi serve la seconda persona di avere.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 7",
+     "o": [
+      "c'è",
+      "è stato",
+      "ha",
+      "fa"
+     ],
+     "c": "a",
+     "e": "Si dice non c'è problema.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 8",
+     "o": [
+      "fare",
+      "fatto",
+      "facendo",
+      "faccio"
+     ],
+     "c": "a",
+     "e": "Dopo ti va di serve l'infinito.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 9",
+     "o": [
+      "verrai",
+      "vieni stato",
+      "venivi",
+      "venga"
+     ],
+     "c": "a",
+     "e": "Dopo quando si usa il futuro per un'azione che deve ancora avvenire.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 10",
+     "o": [
+      "mando",
+      "manda",
+      "mandi",
+      "mandare"
+     ],
+     "c": "a",
+     "e": "Alla prima persona singolare serve mando.",
+     "t": "sentence_completion"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "A4 — Lettura: Un articolo sul teatro",
+   "passage": "Da qualche anno il teatro dell'opera di una piccola città italiana ha deciso di aprire le sue porte ai giovani. Ogni mese organizza una serata a prezzo ridotto per gli studenti: il biglietto costa solo cinque euro e prima dello spettacolo un attore racconta la trama in modo semplice. I risultati sono stati sorprendenti: all'inizio le persone sotto i venticinque anni erano poche, ma oggi riempiono quasi metà della sala. Il direttore dice che molti ragazzi, dopo la prima volta, tornano con gli amici o con i genitori. Per il futuro il teatro vuole organizzare anche laboratori con gli attori, perché pensa che il modo migliore per amare il teatro sia provarlo da vicino.",
+   "qs": [
+    {
+     "q": "Qual è l'iniziativa del teatro?",
+     "o": [
+      "Serate a prezzo ridotto per gli studenti",
+      "Corsi di musica",
+      "Una nuova sala",
+      "Un festival estivo"
+     ],
+     "c": "a",
+     "e": "L'iniziativa riguarda un biglietto a cinque euro.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quanto costa il biglietto per gli studenti?",
+     "o": [
+      "Cinque euro",
+      "Dieci euro",
+      "Venticinque euro",
+      "Un euro"
+     ],
+     "c": "a",
+     "e": "Il testo indica il prezzo ridotto.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa fa un attore prima dello spettacolo?",
+     "o": [
+      "Racconta la trama in modo semplice",
+      "Canta",
+      "Vende i biglietti",
+      "Presenta il direttore"
+     ],
+     "c": "a",
+     "e": "Questo aiuta i ragazzi a capire lo spettacolo.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è il risultato dell'iniziativa?",
+     "o": [
+      "I giovani riempiono quasi metà della sala",
+      "La sala è vuota",
+      "Il teatro chiude",
+      "Il direttore si dimette"
+     ],
+     "c": "a",
+     "e": "All'inizio i giovani erano pochi.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa pensa il teatro dei laboratori?",
+     "o": [
+      "Sono il modo migliore per far amare il teatro",
+      "Sono troppo costosi",
+      "Sono inutili",
+      "Sono solo per professionisti"
+     ],
+     "c": "a",
+     "e": "Il testo spiega l'idea di provare il teatro da vicino.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

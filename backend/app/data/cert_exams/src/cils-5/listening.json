@@ -1,0 +1,313 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Prova 1 — Intervista a una insegnante",
+   "passage": "Intervistatore: Professoressa Neri, lei insegna lettere da trent'anni. Che cosa è cambiato di più nella scuola? Neri: Soprattutto l'uso della tecnologia: oggi gli studenti hanno sempre un telefono in mano e a volte si distraggono facilmente. Intervistatore: È un problema per l'insegnamento? Neri: Può esserlo, ma anche una risorsa. Per esempio, usiamo applicazioni per studiare le lingue o per cercare informazioni durante le lezioni. Intervistatore: Qual è la cosa più bella del suo lavoro? Neri: Vedere gli studenti crescere. Alcuni di loro, anni dopo, mi scrivono per ringraziarmi. Intervistatore: E la più difficile? Neri: Motivare i ragazzi che non hanno fiducia in se stessi. Con loro serve molta pazienza. Intervistatore: Consiglierebbe questo lavoro ai giovani? Neri: Sì, ma solo se hanno una vera passione, perché è un lavoro impegnativo e non sempre ben pagato.",
+   "qs": [
+    {
+     "q": "Da quanto tempo insegna la professoressa?",
+     "o": [
+      "Da trent'anni",
+      "Da dieci anni",
+      "Da venti anni",
+      "Da cinque anni"
+     ],
+     "c": "a",
+     "e": "La professoressa Neri insegna lettere da trent'anni e racconta i cambiamenti avvenuti.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa è cambiato di più nella scuola?",
+     "o": [
+      "L'uso della tecnologia",
+      "Gli orari",
+      "I programmi",
+      "Gli edifici"
+     ],
+     "c": "a",
+     "e": "Gli studenti hanno sempre un telefono in mano.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa pensa del telefono in classe?",
+     "o": [
+      "Può essere un problema ma anche una risorsa",
+      "È sempre dannoso",
+      "È inutile",
+      "Va vietato"
+     ],
+     "c": "a",
+     "e": "Cita esempi di uso positivo.",
+     "t": "inference"
+    },
+    {
+     "q": "Per che cosa usano le applicazioni?",
+     "o": [
+      "Per studiare le lingue e cercare informazioni",
+      "Per giocare",
+      "Per fare foto",
+      "Per chattare"
+     ],
+     "c": "a",
+     "e": "Sono usi didattici durante la lezione.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è la cosa più bella del suo lavoro?",
+     "o": [
+      "Vedere gli studenti crescere",
+      "Lo stipendio",
+      "Le vacanze",
+      "I viaggi"
+     ],
+     "c": "a",
+     "e": "Alcuni ex studenti le scrivono per ringraziarla.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è la cosa più difficile?",
+     "o": [
+      "Motivare ragazzi poco sicuri di sé",
+      "Correggere i compiti",
+      "Fare lezione",
+      "Organizzare gite"
+     ],
+     "c": "a",
+     "e": "Con i ragazzi poco sicuri di sé la professoressa dice che serve molta pazienza.",
+     "t": "detail"
+    },
+    {
+     "q": "A quale condizione consiglia questo lavoro?",
+     "o": [
+      "Se si ha una vera passione",
+      "Se si cerca denaro",
+      "Se si ama viaggiare",
+      "Se si è giovani"
+     ],
+     "c": "a",
+     "e": "Dice che è impegnativo e non sempre ben pagato.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è l'atteggiamento della professoressa?",
+     "o": [
+      "Appassionato e realistico",
+      "Deluso",
+      "Annoiato",
+      "Arrabbiato"
+     ],
+     "c": "a",
+     "e": "Mostra amore per il lavoro e consapevolezza dei limiti.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Prova 2 — Messaggio di una compagnia telefonica",
+   "passage": "Speaker: Gentile cliente, Le comunichiamo che dal primo luglio cambieranno le condizioni della Sua offerta. Il costo mensile passerà da dieci a dodici euro, ma il numero di gigabyte disponibili aumenterà da trenta a cinquanta. I minuti di conversazione verso tutti i numeri nazionali restano illimitati. Se non desidera accettare le nuove condizioni, può recedere dal contratto senza penali entro il trenta giugno, con una semplice comunicazione tramite l'area riservata del sito. Le ricordiamo inoltre che chi attiva il servizio di fatturazione online avrà uno sconto di un euro al mese. Per assistenza potete chiamare il numero verde 800 123456, attivo dal lunedì al sabato dalle otto alle venti, oppure usare la chat del sito, disponibile ventiquattro ore su ventiquattro.",
+   "qs": [
+    {
+     "q": "Da quando cambiano le condizioni?",
+     "o": [
+      "Dal primo luglio",
+      "Dal trenta giugno",
+      "Da domani",
+      "Dal primo agosto"
+     ],
+     "c": "a",
+     "e": "Il messaggio informa di una modifica dell'offerta.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto costerà l'offerta al mese?",
+     "o": [
+      "Dodici euro",
+      "Dieci euro",
+      "Trenta euro",
+      "Cinquanta euro"
+     ],
+     "c": "a",
+     "e": "Il costo passa da dieci a dodici euro.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanti gigabyte avrà il cliente?",
+     "o": [
+      "Cinquanta",
+      "Trenta",
+      "Dieci",
+      "Cento"
+     ],
+     "c": "a",
+     "e": "Il numero aumenta rispetto a prima.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa resta illimitato?",
+     "o": [
+      "I minuti verso i numeri nazionali",
+      "I messaggi",
+      "Internet",
+      "Le chiamate estere"
+     ],
+     "c": "a",
+     "e": "Lo speaker lo precisa dopo i gigabyte.",
+     "t": "detail"
+    },
+    {
+     "q": "Fino a quando si può recedere senza penali?",
+     "o": [
+      "Fino al trenta giugno",
+      "Fino al primo luglio",
+      "Fino a fine mese successivo",
+      "Per sempre"
+     ],
+     "c": "a",
+     "e": "Serve una comunicazione tramite l'area riservata.",
+     "t": "detail"
+    },
+    {
+     "q": "Che sconto offre la fatturazione online?",
+     "o": [
+      "Un euro al mese",
+      "Cinque euro",
+      "Dieci euro",
+      "Nessuno"
+     ],
+     "c": "a",
+     "e": "Lo sconto vale per chi attiva il servizio.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando è attivo il numero verde?",
+     "o": [
+      "Dal lunedì al sabato dalle otto alle venti",
+      "Tutti i giorni",
+      "Solo la mattina",
+      "Dalle nove alle diciotto"
+     ],
+     "c": "a",
+     "e": "Lo speaker dà l'orario preciso.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando è disponibile la chat?",
+     "o": [
+      "Ventiquattro ore su ventiquattro",
+      "Solo di giorno",
+      "Dalle otto alle venti",
+      "Solo il sabato"
+     ],
+     "c": "a",
+     "e": "La chat è un'alternativa al numero verde.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Prova 3 — Una discussione tra amici",
+   "passage": "Elisa: Allora, Paolo, hai deciso dove passare le vacanze? Paolo: Sto pensando di andare in montagna, ma Marta preferisce il mare. Elisa: E i bambini? Paolo: Loro vogliono andare in un posto con tanti giochi e attività. Elisa: Perché non scegliete un villaggio turistico in Puglia? Ci sono il mare, la piscina, e un'animazione per bambini. Paolo: Non è male, ma costa troppo. Abbiamo un budget di duemila euro per dieci giorni. Elisa: Ci sono offerte se si prenota entro fine mese. L'anno scorso io ho risparmiato il venti per cento. Paolo: Davvero? Mi dai il sito? Elisa: Certo. E poi in Puglia il cibo è fantastico! Paolo: Su questo sono d'accordo. Ne parlo con Marta stasera e ti faccio sapere domani.",
+   "qs": [
+    {
+     "q": "Qual è il problema di Paolo?",
+     "o": [
+      "Lui vuole la montagna e Marta il mare",
+      "Non ha ferie",
+      "Non ha soldi",
+      "Non ha un'auto"
+     ],
+     "c": "a",
+     "e": "I due preferiscono luoghi diversi.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa vogliono i bambini?",
+     "o": [
+      "Un posto con giochi e attività",
+      "La montagna",
+      "Un albergo",
+      "Una città"
+     ],
+     "c": "a",
+     "e": "Paolo riferisce il loro desiderio.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa suggerisce Elisa?",
+     "o": [
+      "Un villaggio turistico in Puglia",
+      "Un rifugio",
+      "Un campeggio",
+      "Un viaggio all'estero"
+     ],
+     "c": "a",
+     "e": "Elisa elenca mare, piscina e animazione.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è il budget di Paolo?",
+     "o": [
+      "Duemila euro per dieci giorni",
+      "Mille euro",
+      "Cinquemila euro",
+      "Cento euro"
+     ],
+     "c": "a",
+     "e": "Per lui il villaggio costa troppo.",
+     "t": "detail"
+    },
+    {
+     "q": "Come si può risparmiare?",
+     "o": [
+      "Prenotando entro fine mese",
+      "Andando in autunno",
+      "Viaggiando di notte",
+      "Pagando in contanti"
+     ],
+     "c": "a",
+     "e": "Elisa ha risparmiato il venti per cento.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa chiede Paolo a Elisa?",
+     "o": [
+      "Il sito per prenotare",
+      "Il telefono",
+      "Un prestito",
+      "Un consiglio sul viaggio"
+     ],
+     "c": "a",
+     "e": "Elisa promette di darglielo.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa pensa Paolo del cibo pugliese?",
+     "o": [
+      "È d'accordo che sia ottimo",
+      "Non gli piace",
+      "È indifferente",
+      "Preferisce altro"
+     ],
+     "c": "a",
+     "e": "Dice di essere d'accordo con Elisa.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa farà Paolo?",
+     "o": [
+      "Ne parlerà con Marta e risponderà domani",
+      "Prenoterà subito",
+      "Rinuncerà",
+      "Partirà da solo"
+     ],
+     "c": "a",
+     "e": "Lo dice nell'ultima battuta.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

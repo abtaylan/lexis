@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Prova 1. Scrivi un'e-mail a un collega per scusarti di non poter partecipare a una riunione importante. Spiega il motivo, proponi un'alternativa e chiedi di essere informato sulle decisioni. (almeno 100 parole)",
+   "data": null,
+   "min_words": 100,
+   "minutes": 30,
+   "rubric": [
+    "Spiegare il motivo con chiarezza",
+    "Proporre un'alternativa concreta",
+    "Usare un registro semiformale",
+    "Usare formule di apertura e chiusura"
+   ],
+   "model": "Caro Andrea,\n\nti scrivo per avvisarti che purtroppo non potrò partecipare alla riunione di giovedì alle dieci. Ho un'importante visita medica che non è stato possibile spostare, e mi dispiace molto perché so quanto sia importante discutere il nuovo piano di lavoro.\n\nPer non perdere tempo, ti propongo di inviarti entro mercoledì sera una breve relazione con le mie osservazioni, così potrai presentarla anche a nome mio. Se preferisci, posso anche collegarmi in videochiamata per i primi quindici minuti.\n\nTi chiedo gentilmente di mandarmi il verbale della riunione appena possibile, in modo da essere aggiornato sulle decisioni prese.\n\nTi ringrazio per la comprensione e ti auguro una buona riunione.\n\nA presto,\nGiulia"
+  },
+  {
+   "prompt": "Prova 2. Scrivi un testo argomentativo di almeno 150 parole sul tema: «Leggere libri di carta o leggere sullo schermo?». Presenta le due posizioni ed esprimi la tua opinione. (almeno 150 parole)",
+   "data": null,
+   "min_words": 150,
+   "minutes": 40,
+   "rubric": [
+    "Presentare entrambe le posizioni con esempi",
+    "Esprimere un'opinione personale motivata",
+    "Usare connettivi argomentativi",
+    "Concludere in modo coerente"
+   ],
+   "model": "Libri di carta o schermo?\n\nOggi molte persone leggono sullo schermo di un telefono o di un e-reader, mentre altre continuano a preferire i libri tradizionali. Entrambe le scelte hanno dei vantaggi.\n\nChi sostiene la lettura digitale ricorda che un solo dispositivo può contenere centinaia di libri, che i testi si possono ingrandire e che molti titoli costano meno. Inoltre, è comodo portare con sé la propria biblioteca durante un viaggio.\n\nD'altra parte, i lettori di carta apprezzano l'odore delle pagine, la possibilità di sottolineare e il fatto che non ci sono distrazioni, come le notifiche. Alcuni studi suggeriscono anche che si ricordi meglio ciò che si legge su un libro stampato.\n\nPersonalmente preferisco i libri di carta quando devo studiare o leggere con calma, mentre uso l'e-reader quando viaggio. Credo quindi che non sia necessario scegliere: i due formati possono convivere.\n\nIn conclusione, penso che l'importante sia leggere, indipendentemente dal supporto. Per questo le scuole dovrebbero incoraggiare i giovani a usare sia la carta sia gli strumenti digitali, scegliendo di volta in volta quello più adatto."
+  }
+ ]
+}

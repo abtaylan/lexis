@@ -1,0 +1,2276 @@
+{
+ "exam_type": "tcf",
+ "lang": "fr",
+ "field": null,
+ "mock_no": 3,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Cours de cuisine italienne tous les mercredis soir à 19 h. Inscription à l'accueil du centre culturel. »\nDocument 2 — Message : « Anna, la réunion est annulée. On se voit demain à 9 h dans mon bureau. Cordialement, M. Berger »\nDocument 3 — Panneau : « Attention, sol glissant. Ne pas courir. »\nDocument 4 — Annonce : « Vends vélo d'enfant, très bon état, 40 euros. Téléphone : 06 55 44 33 22. »\nDocument 5 — Courriel : « Votre abonnement à la salle de sport expire le 30 juin. Pour le renouveler, passez à l'accueil. »",
+   "question_text": "Document 1 : Quand a lieu le cours de cuisine ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le mercredi soir"
+    },
+    {
+     "id": "b",
+     "text": "Le mardi matin"
+    },
+    {
+     "id": "c",
+     "text": "Le samedi soir"
+    },
+    {
+     "id": "d",
+     "text": "Tous les jours"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'affiche indique mercredi, dix-neuf heures.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Cours de cuisine italienne tous les mercredis soir à 19 h. Inscription à l'accueil du centre culturel. »\nDocument 2 — Message : « Anna, la réunion est annulée. On se voit demain à 9 h dans mon bureau. Cordialement, M. Berger »\nDocument 3 — Panneau : « Attention, sol glissant. Ne pas courir. »\nDocument 4 — Annonce : « Vends vélo d'enfant, très bon état, 40 euros. Téléphone : 06 55 44 33 22. »\nDocument 5 — Courriel : « Votre abonnement à la salle de sport expire le 30 juin. Pour le renouveler, passez à l'accueil. »",
+   "question_text": "Document 2 : Que dit M. Berger à Anna ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La réunion est avancée"
+    },
+    {
+     "id": "b",
+     "text": "La réunion est annulée et ils se verront demain à neuf heures"
+    },
+    {
+     "id": "c",
+     "text": "Il est absent demain"
+    },
+    {
+     "id": "d",
+     "text": "Elle doit envoyer un courriel"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le message annonce un nouveau rendez-vous.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Cours de cuisine italienne tous les mercredis soir à 19 h. Inscription à l'accueil du centre culturel. »\nDocument 2 — Message : « Anna, la réunion est annulée. On se voit demain à 9 h dans mon bureau. Cordialement, M. Berger »\nDocument 3 — Panneau : « Attention, sol glissant. Ne pas courir. »\nDocument 4 — Annonce : « Vends vélo d'enfant, très bon état, 40 euros. Téléphone : 06 55 44 33 22. »\nDocument 5 — Courriel : « Votre abonnement à la salle de sport expire le 30 juin. Pour le renouveler, passez à l'accueil. »",
+   "question_text": "Document 3 : Que signifie ce panneau ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La salle est fermée"
+    },
+    {
+     "id": "b",
+     "text": "Il est interdit d'entrer"
+    },
+    {
+     "id": "c",
+     "text": "Il faut faire attention car le sol est glissant"
+    },
+    {
+     "id": "d",
+     "text": "Il faut courir"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le panneau recommande de ne pas courir.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Cours de cuisine italienne tous les mercredis soir à 19 h. Inscription à l'accueil du centre culturel. »\nDocument 2 — Message : « Anna, la réunion est annulée. On se voit demain à 9 h dans mon bureau. Cordialement, M. Berger »\nDocument 3 — Panneau : « Attention, sol glissant. Ne pas courir. »\nDocument 4 — Annonce : « Vends vélo d'enfant, très bon état, 40 euros. Téléphone : 06 55 44 33 22. »\nDocument 5 — Courriel : « Votre abonnement à la salle de sport expire le 30 juin. Pour le renouveler, passez à l'accueil. »",
+   "question_text": "Document 4 : Que vend la personne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un jouet"
+    },
+    {
+     "id": "b",
+     "text": "Une voiture"
+    },
+    {
+     "id": "c",
+     "text": "Un téléphone"
+    },
+    {
+     "id": "d",
+     "text": "Un vélo d'enfant"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'annonce donne un prix de quarante euros.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Cours de cuisine italienne tous les mercredis soir à 19 h. Inscription à l'accueil du centre culturel. »\nDocument 2 — Message : « Anna, la réunion est annulée. On se voit demain à 9 h dans mon bureau. Cordialement, M. Berger »\nDocument 3 — Panneau : « Attention, sol glissant. Ne pas courir. »\nDocument 4 — Annonce : « Vends vélo d'enfant, très bon état, 40 euros. Téléphone : 06 55 44 33 22. »\nDocument 5 — Courriel : « Votre abonnement à la salle de sport expire le 30 juin. Pour le renouveler, passez à l'accueil. »",
+   "question_text": "Document 5 : Que doit faire l'abonné pour renouveler son abonnement ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Passer à l'accueil"
+    },
+    {
+     "id": "b",
+     "text": "Écrire un courriel"
+    },
+    {
+     "id": "c",
+     "text": "Payer en ligne"
+    },
+    {
+     "id": "d",
+     "text": "Appeler le directeur"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le courriel invite à passer à l'accueil avant le trente juin.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je suis désolée, je ne pourrai pas venir à ton anniversaire samedi, ma grand-mère est à l'hôpital. Je t'appelle dimanche. »\nDocument 7 — Annonce du cinéma : « La séance de 20 h est complète. Il reste des places pour celle de 22 h. »\nDocument 8 — Courriel du propriétaire : « Les travaux de peinture dans l'escalier commenceront lundi et dureront deux semaines. Merci de votre compréhension. »\nDocument 9 — Notice de médicament : « Prendre un comprimé matin et soir, pendant les repas. Ne pas dépasser sept jours de traitement. »\nDocument 10 — Annonce de l'école de langues : « Nouveaux horaires du cours de français : lundi et jeudi de 18 h à 20 h. Les inscriptions sont ouvertes jusqu'au 10 septembre. »",
+   "question_text": "Document 6 : Pourquoi la personne ne vient-elle pas ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle travaille"
+    },
+    {
+     "id": "b",
+     "text": "Sa grand-mère est à l'hôpital"
+    },
+    {
+     "id": "c",
+     "text": "Elle est en vacances"
+    },
+    {
+     "id": "d",
+     "text": "Elle est malade"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elle promet de téléphoner dimanche.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je suis désolée, je ne pourrai pas venir à ton anniversaire samedi, ma grand-mère est à l'hôpital. Je t'appelle dimanche. »\nDocument 7 — Annonce du cinéma : « La séance de 20 h est complète. Il reste des places pour celle de 22 h. »\nDocument 8 — Courriel du propriétaire : « Les travaux de peinture dans l'escalier commenceront lundi et dureront deux semaines. Merci de votre compréhension. »\nDocument 9 — Notice de médicament : « Prendre un comprimé matin et soir, pendant les repas. Ne pas dépasser sept jours de traitement. »\nDocument 10 — Annonce de l'école de langues : « Nouveaux horaires du cours de français : lundi et jeudi de 18 h à 20 h. Les inscriptions sont ouvertes jusqu'au 10 septembre. »",
+   "question_text": "Document 7 : Que peut faire un spectateur qui veut voir le film ce soir ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Attendre demain"
+    },
+    {
+     "id": "b",
+     "text": "Choisir la séance de vingt heures"
+    },
+    {
+     "id": "c",
+     "text": "Choisir la séance de vingt-deux heures"
+    },
+    {
+     "id": "d",
+     "text": "Annuler"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La séance de vingt heures est complète.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je suis désolée, je ne pourrai pas venir à ton anniversaire samedi, ma grand-mère est à l'hôpital. Je t'appelle dimanche. »\nDocument 7 — Annonce du cinéma : « La séance de 20 h est complète. Il reste des places pour celle de 22 h. »\nDocument 8 — Courriel du propriétaire : « Les travaux de peinture dans l'escalier commenceront lundi et dureront deux semaines. Merci de votre compréhension. »\nDocument 9 — Notice de médicament : « Prendre un comprimé matin et soir, pendant les repas. Ne pas dépasser sept jours de traitement. »\nDocument 10 — Annonce de l'école de langues : « Nouveaux horaires du cours de français : lundi et jeudi de 18 h à 20 h. Les inscriptions sont ouvertes jusqu'au 10 septembre. »",
+   "question_text": "Document 8 : Combien de temps dureront les travaux ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une semaine"
+    },
+    {
+     "id": "b",
+     "text": "Deux jours"
+    },
+    {
+     "id": "c",
+     "text": "Un mois"
+    },
+    {
+     "id": "d",
+     "text": "Deux semaines"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Les travaux de peinture commenceront lundi et dureront deux semaines.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je suis désolée, je ne pourrai pas venir à ton anniversaire samedi, ma grand-mère est à l'hôpital. Je t'appelle dimanche. »\nDocument 7 — Annonce du cinéma : « La séance de 20 h est complète. Il reste des places pour celle de 22 h. »\nDocument 8 — Courriel du propriétaire : « Les travaux de peinture dans l'escalier commenceront lundi et dureront deux semaines. Merci de votre compréhension. »\nDocument 9 — Notice de médicament : « Prendre un comprimé matin et soir, pendant les repas. Ne pas dépasser sept jours de traitement. »\nDocument 10 — Annonce de l'école de langues : « Nouveaux horaires du cours de français : lundi et jeudi de 18 h à 20 h. Les inscriptions sont ouvertes jusqu'au 10 septembre. »",
+   "question_text": "Document 9 : Quelle est la durée maximale du traitement ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sept jours"
+    },
+    {
+     "id": "b",
+     "text": "Trois jours"
+    },
+    {
+     "id": "c",
+     "text": "Un mois"
+    },
+    {
+     "id": "d",
+     "text": "Dix jours"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La notice interdit de dépasser cette durée.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je suis désolée, je ne pourrai pas venir à ton anniversaire samedi, ma grand-mère est à l'hôpital. Je t'appelle dimanche. »\nDocument 7 — Annonce du cinéma : « La séance de 20 h est complète. Il reste des places pour celle de 22 h. »\nDocument 8 — Courriel du propriétaire : « Les travaux de peinture dans l'escalier commenceront lundi et dureront deux semaines. Merci de votre compréhension. »\nDocument 9 — Notice de médicament : « Prendre un comprimé matin et soir, pendant les repas. Ne pas dépasser sept jours de traitement. »\nDocument 10 — Annonce de l'école de langues : « Nouveaux horaires du cours de français : lundi et jeudi de 18 h à 20 h. Les inscriptions sont ouvertes jusqu'au 10 septembre. »",
+   "question_text": "Document 10 : Jusqu'à quand peut-on s'inscrire ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jusqu'à lundi"
+    },
+    {
+     "id": "b",
+     "text": "Jusqu'au dix septembre"
+    },
+    {
+     "id": "c",
+     "text": "Jusqu'à la fin de l'année"
+    },
+    {
+     "id": "d",
+     "text": "Jusqu'à jeudi"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Les cours ont lieu le lundi et le jeudi.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les petits commerces de village (B1)",
+   "passage": "Dans beaucoup de villages, les petits commerces ferment les uns après les autres. La boulangerie, l'épicerie ou le café ne trouvent plus assez de clients, car les habitants font leurs courses en voiture dans les grands supermarchés de la ville voisine. Pourtant, ces commerces jouent un rôle important : ils créent du lien entre les habitants et rendent service aux personnes âgées qui ne conduisent pas.\nPour les sauver, certaines mairies agissent. Elles réduisent le loyer des locaux commerciaux ou construisent elles-mêmes un « multiservice » qui réunit une épicerie, un point poste et un petit café. Les habitants peuvent aussi aider en achetant leur pain et leurs légumes dans le village. Dans certaines communes, ce système fonctionne bien et attire même de nouveaux habitants.",
+   "question_text": "De quoi parle le texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des voyages"
+    },
+    {
+     "id": "b",
+     "text": "Des grands supermarchés"
+    },
+    {
+     "id": "c",
+     "text": "De la difficulté des petits commerces de village"
+    },
+    {
+     "id": "d",
+     "text": "Des écoles"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte décrit les fermetures et les solutions possibles.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les petits commerces de village (B1)",
+   "passage": "Dans beaucoup de villages, les petits commerces ferment les uns après les autres. La boulangerie, l'épicerie ou le café ne trouvent plus assez de clients, car les habitants font leurs courses en voiture dans les grands supermarchés de la ville voisine. Pourtant, ces commerces jouent un rôle important : ils créent du lien entre les habitants et rendent service aux personnes âgées qui ne conduisent pas.\nPour les sauver, certaines mairies agissent. Elles réduisent le loyer des locaux commerciaux ou construisent elles-mêmes un « multiservice » qui réunit une épicerie, un point poste et un petit café. Les habitants peuvent aussi aider en achetant leur pain et leurs légumes dans le village. Dans certaines communes, ce système fonctionne bien et attire même de nouveaux habitants.",
+   "question_text": "Pourquoi les petits commerces ferment-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il n'y a plus de produits"
+    },
+    {
+     "id": "b",
+     "text": "Les commerçants sont trop âgés"
+    },
+    {
+     "id": "c",
+     "text": "Les loyers sont gratuits"
+    },
+    {
+     "id": "d",
+     "text": "Les habitants font leurs courses dans de grands supermarchés"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Les clients vont en voiture à la ville voisine.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les petits commerces de village (B1)",
+   "passage": "Dans beaucoup de villages, les petits commerces ferment les uns après les autres. La boulangerie, l'épicerie ou le café ne trouvent plus assez de clients, car les habitants font leurs courses en voiture dans les grands supermarchés de la ville voisine. Pourtant, ces commerces jouent un rôle important : ils créent du lien entre les habitants et rendent service aux personnes âgées qui ne conduisent pas.\nPour les sauver, certaines mairies agissent. Elles réduisent le loyer des locaux commerciaux ou construisent elles-mêmes un « multiservice » qui réunit une épicerie, un point poste et un petit café. Les habitants peuvent aussi aider en achetant leur pain et leurs légumes dans le village. Dans certaines communes, ce système fonctionne bien et attire même de nouveaux habitants.",
+   "question_text": "Quel rôle jouent ces commerces ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils créent du lien et aident les personnes âgées"
+    },
+    {
+     "id": "b",
+     "text": "Ils vendent des voitures"
+    },
+    {
+     "id": "c",
+     "text": "Ils sont inutiles"
+    },
+    {
+     "id": "d",
+     "text": "Ils fabriquent des produits"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le texte souligne leur utilité sociale.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les petits commerces de village (B1)",
+   "passage": "Dans beaucoup de villages, les petits commerces ferment les uns après les autres. La boulangerie, l'épicerie ou le café ne trouvent plus assez de clients, car les habitants font leurs courses en voiture dans les grands supermarchés de la ville voisine. Pourtant, ces commerces jouent un rôle important : ils créent du lien entre les habitants et rendent service aux personnes âgées qui ne conduisent pas.\nPour les sauver, certaines mairies agissent. Elles réduisent le loyer des locaux commerciaux ou construisent elles-mêmes un « multiservice » qui réunit une épicerie, un point poste et un petit café. Les habitants peuvent aussi aider en achetant leur pain et leurs légumes dans le village. Dans certaines communes, ce système fonctionne bien et attire même de nouveaux habitants.",
+   "question_text": "Qu'est-ce qu'un « multiservice » ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un grand supermarché"
+    },
+    {
+     "id": "b",
+     "text": "Un lieu réunissant épicerie, point poste et café"
+    },
+    {
+     "id": "c",
+     "text": "Une école"
+    },
+    {
+     "id": "d",
+     "text": "Une mairie"
+    }
+   ],
+   "correct": "b",
+   "explanation": "C'est une solution créée par certaines mairies.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les petits commerces de village (B1)",
+   "passage": "Dans beaucoup de villages, les petits commerces ferment les uns après les autres. La boulangerie, l'épicerie ou le café ne trouvent plus assez de clients, car les habitants font leurs courses en voiture dans les grands supermarchés de la ville voisine. Pourtant, ces commerces jouent un rôle important : ils créent du lien entre les habitants et rendent service aux personnes âgées qui ne conduisent pas.\nPour les sauver, certaines mairies agissent. Elles réduisent le loyer des locaux commerciaux ou construisent elles-mêmes un « multiservice » qui réunit une épicerie, un point poste et un petit café. Les habitants peuvent aussi aider en achetant leur pain et leurs légumes dans le village. Dans certaines communes, ce système fonctionne bien et attire même de nouveaux habitants.",
+   "question_text": "Quel peut être l'effet de ce système ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il augmente les loyers"
+    },
+    {
+     "id": "b",
+     "text": "Il fait fermer les commerces"
+    },
+    {
+     "id": "c",
+     "text": "Il attire de nouveaux habitants"
+    },
+    {
+     "id": "d",
+     "text": "Il isole les villages"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Dans certaines communes, il fonctionne bien.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Les vacances sans avion (B2)",
+   "passage": "De plus en plus de voyageurs choisissent de renoncer à l'avion pour leurs vacances. Cette tendance, parfois appelée « flygskam » dans les pays nordiques, s'explique par la prise de conscience de l'impact climatique du transport aérien. Les voyageurs préfèrent le train, le bus ou même le voilier, et choisissent des destinations plus proches.\nLes professionnels du tourisme s'adaptent : des agences proposent des séjours « zéro avion » avec des itinéraires en train à travers l'Europe, et des compagnies ferroviaires développent leurs liaisons de nuit. Les destinations de proximité, comme les régions françaises, bénéficient de cet engouement.\nCependant, cette tendance a ses limites. Le train reste souvent plus cher que l'avion, et les trajets sont plus longs, ce qui est difficile à concilier avec des congés limités. Les spécialistes soulignent donc que le changement de comportement doit s'accompagner d'une amélioration de l'offre ferroviaire pour toucher un public plus large.",
+   "question_text": "Quel est le sujet principal du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les prix des hôtels"
+    },
+    {
+     "id": "b",
+     "text": "Les voyages d'affaires"
+    },
+    {
+     "id": "c",
+     "text": "Les compagnies aériennes"
+    },
+    {
+     "id": "d",
+     "text": "Le choix de renoncer à l'avion pour les vacances"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte décrit une tendance et ses limites.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Les vacances sans avion (B2)",
+   "passage": "De plus en plus de voyageurs choisissent de renoncer à l'avion pour leurs vacances. Cette tendance, parfois appelée « flygskam » dans les pays nordiques, s'explique par la prise de conscience de l'impact climatique du transport aérien. Les voyageurs préfèrent le train, le bus ou même le voilier, et choisissent des destinations plus proches.\nLes professionnels du tourisme s'adaptent : des agences proposent des séjours « zéro avion » avec des itinéraires en train à travers l'Europe, et des compagnies ferroviaires développent leurs liaisons de nuit. Les destinations de proximité, comme les régions françaises, bénéficient de cet engouement.\nCependant, cette tendance a ses limites. Le train reste souvent plus cher que l'avion, et les trajets sont plus longs, ce qui est difficile à concilier avec des congés limités. Les spécialistes soulignent donc que le changement de comportement doit s'accompagner d'une amélioration de l'offre ferroviaire pour toucher un public plus large.",
+   "question_text": "Comment cette tendance s'explique-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Par la prise de conscience de l'impact climatique de l'avion"
+    },
+    {
+     "id": "b",
+     "text": "Par la peur de voler"
+    },
+    {
+     "id": "c",
+     "text": "Par le prix du carburant seulement"
+    },
+    {
+     "id": "d",
+     "text": "Par la mode"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elle vient des pays nordiques.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Les vacances sans avion (B2)",
+   "passage": "De plus en plus de voyageurs choisissent de renoncer à l'avion pour leurs vacances. Cette tendance, parfois appelée « flygskam » dans les pays nordiques, s'explique par la prise de conscience de l'impact climatique du transport aérien. Les voyageurs préfèrent le train, le bus ou même le voilier, et choisissent des destinations plus proches.\nLes professionnels du tourisme s'adaptent : des agences proposent des séjours « zéro avion » avec des itinéraires en train à travers l'Europe, et des compagnies ferroviaires développent leurs liaisons de nuit. Les destinations de proximité, comme les régions françaises, bénéficient de cet engouement.\nCependant, cette tendance a ses limites. Le train reste souvent plus cher que l'avion, et les trajets sont plus longs, ce qui est difficile à concilier avec des congés limités. Les spécialistes soulignent donc que le changement de comportement doit s'accompagner d'une amélioration de l'offre ferroviaire pour toucher un public plus large.",
+   "question_text": "Comment les professionnels du tourisme s'adaptent-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils ferment leurs agences"
+    },
+    {
+     "id": "b",
+     "text": "Ils proposent des séjours sans avion et des liaisons ferroviaires de nuit"
+    },
+    {
+     "id": "c",
+     "text": "Ils vendent plus de billets d'avion"
+    },
+    {
+     "id": "d",
+     "text": "Ils baissent les prix"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Les régions françaises en profitent.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Les vacances sans avion (B2)",
+   "passage": "De plus en plus de voyageurs choisissent de renoncer à l'avion pour leurs vacances. Cette tendance, parfois appelée « flygskam » dans les pays nordiques, s'explique par la prise de conscience de l'impact climatique du transport aérien. Les voyageurs préfèrent le train, le bus ou même le voilier, et choisissent des destinations plus proches.\nLes professionnels du tourisme s'adaptent : des agences proposent des séjours « zéro avion » avec des itinéraires en train à travers l'Europe, et des compagnies ferroviaires développent leurs liaisons de nuit. Les destinations de proximité, comme les régions françaises, bénéficient de cet engouement.\nCependant, cette tendance a ses limites. Le train reste souvent plus cher que l'avion, et les trajets sont plus longs, ce qui est difficile à concilier avec des congés limités. Les spécialistes soulignent donc que le changement de comportement doit s'accompagner d'une amélioration de l'offre ferroviaire pour toucher un public plus large.",
+   "question_text": "Quelles sont les limites évoquées ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le train est interdit"
+    },
+    {
+     "id": "b",
+     "text": "Le train est dangereux"
+    },
+    {
+     "id": "c",
+     "text": "Le train est souvent plus cher et plus long"
+    },
+    {
+     "id": "d",
+     "text": "Le train est trop rapide"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Cela s'ajoute à des congés limités.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Les vacances sans avion (B2)",
+   "passage": "De plus en plus de voyageurs choisissent de renoncer à l'avion pour leurs vacances. Cette tendance, parfois appelée « flygskam » dans les pays nordiques, s'explique par la prise de conscience de l'impact climatique du transport aérien. Les voyageurs préfèrent le train, le bus ou même le voilier, et choisissent des destinations plus proches.\nLes professionnels du tourisme s'adaptent : des agences proposent des séjours « zéro avion » avec des itinéraires en train à travers l'Europe, et des compagnies ferroviaires développent leurs liaisons de nuit. Les destinations de proximité, comme les régions françaises, bénéficient de cet engouement.\nCependant, cette tendance a ses limites. Le train reste souvent plus cher que l'avion, et les trajets sont plus longs, ce qui est difficile à concilier avec des congés limités. Les spécialistes soulignent donc que le changement de comportement doit s'accompagner d'une amélioration de l'offre ferroviaire pour toucher un public plus large.",
+   "question_text": "Que faut-il selon les spécialistes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Réduire les trains"
+    },
+    {
+     "id": "b",
+     "text": "Interdire l'avion"
+    },
+    {
+     "id": "c",
+     "text": "Supprimer les vacances"
+    },
+    {
+     "id": "d",
+     "text": "Améliorer l'offre ferroviaire"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Cela permettrait de toucher un public plus large.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : Les médias et la vérification des faits (B2–C1)",
+   "passage": "À l'heure où l'information circule instantanément sur les réseaux sociaux, de nombreuses rédactions ont créé des équipes dédiées à la vérification des faits. Leur travail consiste à contrôler l'origine d'une photo, à croiser les sources, à consulter des experts et à publier des corrections lorsqu'une information fausse devient virale.\nCette activité se heurte pourtant à une difficulté de fond : une fausse information se diffuse plus vite et plus largement qu'un démenti. Les chercheurs expliquent que les contenus qui provoquent une émotion forte, comme la colère ou la peur, sont partagés davantage, indépendamment de leur véracité. De plus, ceux qui adhèrent à une rumeur tendent à rejeter les corrections, qu'ils perçoivent comme une attaque contre leur identité.\nPour mieux lutter contre la désinformation, les spécialistes recommandent de renforcer l'éducation aux médias dès l'école, afin d'apprendre à repérer les signaux d'alerte : source inconnue, titre alarmiste, absence de date. Ils insistent aussi sur la responsabilité des plateformes, qui pourraient ralentir la diffusion des contenus douteux sans pour autant censurer.",
+   "question_text": "Quel est le sujet du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La vérification des faits face à la désinformation"
+    },
+    {
+     "id": "b",
+     "text": "La publicité"
+    },
+    {
+     "id": "c",
+     "text": "La photographie"
+    },
+    {
+     "id": "d",
+     "text": "Les journalistes sportifs"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le texte décrit un travail et ses difficultés.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : Les médias et la vérification des faits (B2–C1)",
+   "passage": "À l'heure où l'information circule instantanément sur les réseaux sociaux, de nombreuses rédactions ont créé des équipes dédiées à la vérification des faits. Leur travail consiste à contrôler l'origine d'une photo, à croiser les sources, à consulter des experts et à publier des corrections lorsqu'une information fausse devient virale.\nCette activité se heurte pourtant à une difficulté de fond : une fausse information se diffuse plus vite et plus largement qu'un démenti. Les chercheurs expliquent que les contenus qui provoquent une émotion forte, comme la colère ou la peur, sont partagés davantage, indépendamment de leur véracité. De plus, ceux qui adhèrent à une rumeur tendent à rejeter les corrections, qu'ils perçoivent comme une attaque contre leur identité.\nPour mieux lutter contre la désinformation, les spécialistes recommandent de renforcer l'éducation aux médias dès l'école, afin d'apprendre à repérer les signaux d'alerte : source inconnue, titre alarmiste, absence de date. Ils insistent aussi sur la responsabilité des plateformes, qui pourraient ralentir la diffusion des contenus douteux sans pour autant censurer.",
+   "question_text": "En quoi consiste le travail des équipes de vérification ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Écrire des romans"
+    },
+    {
+     "id": "b",
+     "text": "Contrôler l'origine des contenus, croiser les sources et publier des corrections"
+    },
+    {
+     "id": "c",
+     "text": "Créer des rumeurs"
+    },
+    {
+     "id": "d",
+     "text": "Vendre des journaux"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le texte détaille leurs tâches.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : Les médias et la vérification des faits (B2–C1)",
+   "passage": "À l'heure où l'information circule instantanément sur les réseaux sociaux, de nombreuses rédactions ont créé des équipes dédiées à la vérification des faits. Leur travail consiste à contrôler l'origine d'une photo, à croiser les sources, à consulter des experts et à publier des corrections lorsqu'une information fausse devient virale.\nCette activité se heurte pourtant à une difficulté de fond : une fausse information se diffuse plus vite et plus largement qu'un démenti. Les chercheurs expliquent que les contenus qui provoquent une émotion forte, comme la colère ou la peur, sont partagés davantage, indépendamment de leur véracité. De plus, ceux qui adhèrent à une rumeur tendent à rejeter les corrections, qu'ils perçoivent comme une attaque contre leur identité.\nPour mieux lutter contre la désinformation, les spécialistes recommandent de renforcer l'éducation aux médias dès l'école, afin d'apprendre à repérer les signaux d'alerte : source inconnue, titre alarmiste, absence de date. Ils insistent aussi sur la responsabilité des plateformes, qui pourraient ralentir la diffusion des contenus douteux sans pour autant censurer.",
+   "question_text": "Pourquoi les fausses informations se diffusent-elles si vite ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elles sont gratuites"
+    },
+    {
+     "id": "b",
+     "text": "Elles sont plus longues"
+    },
+    {
+     "id": "c",
+     "text": "Elles provoquent des émotions fortes qui sont davantage partagées"
+    },
+    {
+     "id": "d",
+     "text": "Elles sont plus fiables"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La colère et la peur favorisent le partage.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : Les médias et la vérification des faits (B2–C1)",
+   "passage": "À l'heure où l'information circule instantanément sur les réseaux sociaux, de nombreuses rédactions ont créé des équipes dédiées à la vérification des faits. Leur travail consiste à contrôler l'origine d'une photo, à croiser les sources, à consulter des experts et à publier des corrections lorsqu'une information fausse devient virale.\nCette activité se heurte pourtant à une difficulté de fond : une fausse information se diffuse plus vite et plus largement qu'un démenti. Les chercheurs expliquent que les contenus qui provoquent une émotion forte, comme la colère ou la peur, sont partagés davantage, indépendamment de leur véracité. De plus, ceux qui adhèrent à une rumeur tendent à rejeter les corrections, qu'ils perçoivent comme une attaque contre leur identité.\nPour mieux lutter contre la désinformation, les spécialistes recommandent de renforcer l'éducation aux médias dès l'école, afin d'apprendre à repérer les signaux d'alerte : source inconnue, titre alarmiste, absence de date. Ils insistent aussi sur la responsabilité des plateformes, qui pourraient ralentir la diffusion des contenus douteux sans pour autant censurer.",
+   "question_text": "Pourquoi certains rejettent-ils les corrections ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elles sont payantes"
+    },
+    {
+     "id": "b",
+     "text": "Ils ne savent pas lire"
+    },
+    {
+     "id": "c",
+     "text": "Elles sont trop longues"
+    },
+    {
+     "id": "d",
+     "text": "Ils les perçoivent comme une attaque contre leur identité"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte parle de ceux qui adhèrent à une rumeur.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : Les médias et la vérification des faits (B2–C1)",
+   "passage": "À l'heure où l'information circule instantanément sur les réseaux sociaux, de nombreuses rédactions ont créé des équipes dédiées à la vérification des faits. Leur travail consiste à contrôler l'origine d'une photo, à croiser les sources, à consulter des experts et à publier des corrections lorsqu'une information fausse devient virale.\nCette activité se heurte pourtant à une difficulté de fond : une fausse information se diffuse plus vite et plus largement qu'un démenti. Les chercheurs expliquent que les contenus qui provoquent une émotion forte, comme la colère ou la peur, sont partagés davantage, indépendamment de leur véracité. De plus, ceux qui adhèrent à une rumeur tendent à rejeter les corrections, qu'ils perçoivent comme une attaque contre leur identité.\nPour mieux lutter contre la désinformation, les spécialistes recommandent de renforcer l'éducation aux médias dès l'école, afin d'apprendre à repérer les signaux d'alerte : source inconnue, titre alarmiste, absence de date. Ils insistent aussi sur la responsabilité des plateformes, qui pourraient ralentir la diffusion des contenus douteux sans pour autant censurer.",
+   "question_text": "Quelle solution les spécialistes recommandent-ils ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Renforcer l'éducation aux médias dès l'école"
+    },
+    {
+     "id": "b",
+     "text": "Fermer les réseaux sociaux"
+    },
+    {
+     "id": "c",
+     "text": "Censurer les contenus"
+    },
+    {
+     "id": "d",
+     "text": "Supprimer les journaux"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ils parlent aussi de la responsabilité des plateformes.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : La dette écologique (C1–C2)",
+   "passage": "On dit souvent que les générations futures hériteront d'une dette financière, mais on évoque moins la dette écologique que nous leur laissons. Elle désigne l'ensemble des dommages causés à l'environnement que nous ne compensons pas : épuisement des ressources, perte de biodiversité, accumulation de déchets. À la différence d'une dette financière, elle ne peut pas être renégociée ou effacée : certains dommages sont irréversibles.\nCette notion fait l'objet de débats. Certains économistes jugent que l'on peut compenser des dégâts écologiques par de la croissance et de l'innovation, estimant que les générations futures disposeront de technologies qui résoudront en partie les problèmes actuels. D'autres répliquent que ce pari est risqué et que l'on ne peut ni remplacer une espèce disparue ni garantir le progrès technique.\nAu-delà de la controverse, la notion a un mérite : elle rappelle que nos choix présents engagent des personnes qui ne peuvent pas encore s'exprimer. Elle invite à considérer la responsabilité envers le futur comme un enjeu politique à part entière.",
+   "question_text": "Que désigne la « dette écologique » ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une dette d'argent"
+    },
+    {
+     "id": "b",
+     "text": "Les dommages à l'environnement que nous ne compensons pas"
+    },
+    {
+     "id": "c",
+     "text": "Une taxe"
+    },
+    {
+     "id": "d",
+     "text": "Un impôt local"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'auteur la compare à une dette financière.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : La dette écologique (C1–C2)",
+   "passage": "On dit souvent que les générations futures hériteront d'une dette financière, mais on évoque moins la dette écologique que nous leur laissons. Elle désigne l'ensemble des dommages causés à l'environnement que nous ne compensons pas : épuisement des ressources, perte de biodiversité, accumulation de déchets. À la différence d'une dette financière, elle ne peut pas être renégociée ou effacée : certains dommages sont irréversibles.\nCette notion fait l'objet de débats. Certains économistes jugent que l'on peut compenser des dégâts écologiques par de la croissance et de l'innovation, estimant que les générations futures disposeront de technologies qui résoudront en partie les problèmes actuels. D'autres répliquent que ce pari est risqué et que l'on ne peut ni remplacer une espèce disparue ni garantir le progrès technique.\nAu-delà de la controverse, la notion a un mérite : elle rappelle que nos choix présents engagent des personnes qui ne peuvent pas encore s'exprimer. Elle invite à considérer la responsabilité envers le futur comme un enjeu politique à part entière.",
+   "question_text": "En quoi diffère-t-elle d'une dette financière ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle est plus facile à payer"
+    },
+    {
+     "id": "b",
+     "text": "Elle est plus petite"
+    },
+    {
+     "id": "c",
+     "text": "Elle ne peut pas être renégociée car certains dommages sont irréversibles"
+    },
+    {
+     "id": "d",
+     "text": "Elle est effacée automatiquement"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte souligne l'irréversibilité.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : La dette écologique (C1–C2)",
+   "passage": "On dit souvent que les générations futures hériteront d'une dette financière, mais on évoque moins la dette écologique que nous leur laissons. Elle désigne l'ensemble des dommages causés à l'environnement que nous ne compensons pas : épuisement des ressources, perte de biodiversité, accumulation de déchets. À la différence d'une dette financière, elle ne peut pas être renégociée ou effacée : certains dommages sont irréversibles.\nCette notion fait l'objet de débats. Certains économistes jugent que l'on peut compenser des dégâts écologiques par de la croissance et de l'innovation, estimant que les générations futures disposeront de technologies qui résoudront en partie les problèmes actuels. D'autres répliquent que ce pari est risqué et que l'on ne peut ni remplacer une espèce disparue ni garantir le progrès technique.\nAu-delà de la controverse, la notion a un mérite : elle rappelle que nos choix présents engagent des personnes qui ne peuvent pas encore s'exprimer. Elle invite à considérer la responsabilité envers le futur comme un enjeu politique à part entière.",
+   "question_text": "Quel est l'argument de certains économistes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les générations futures paieront"
+    },
+    {
+     "id": "b",
+     "text": "Il faut arrêter de produire"
+    },
+    {
+     "id": "c",
+     "text": "La nature se répare seule"
+    },
+    {
+     "id": "d",
+     "text": "La croissance et l'innovation pourraient compenser les dégâts"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Ils font le pari du progrès technique.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : La dette écologique (C1–C2)",
+   "passage": "On dit souvent que les générations futures hériteront d'une dette financière, mais on évoque moins la dette écologique que nous leur laissons. Elle désigne l'ensemble des dommages causés à l'environnement que nous ne compensons pas : épuisement des ressources, perte de biodiversité, accumulation de déchets. À la différence d'une dette financière, elle ne peut pas être renégociée ou effacée : certains dommages sont irréversibles.\nCette notion fait l'objet de débats. Certains économistes jugent que l'on peut compenser des dégâts écologiques par de la croissance et de l'innovation, estimant que les générations futures disposeront de technologies qui résoudront en partie les problèmes actuels. D'autres répliquent que ce pari est risqué et que l'on ne peut ni remplacer une espèce disparue ni garantir le progrès technique.\nAu-delà de la controverse, la notion a un mérite : elle rappelle que nos choix présents engagent des personnes qui ne peuvent pas encore s'exprimer. Elle invite à considérer la responsabilité envers le futur comme un enjeu politique à part entière.",
+   "question_text": "Quel mérite l'auteur reconnaît-il à cette notion ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle rappelle que nos choix engagent des personnes qui ne peuvent pas encore s'exprimer"
+    },
+    {
+     "id": "b",
+     "text": "Elle réduit les impôts"
+    },
+    {
+     "id": "c",
+     "text": "Elle simplifie l'économie"
+    },
+    {
+     "id": "d",
+     "text": "Elle supprime le débat"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La responsabilité envers le futur devient un enjeu politique.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 30,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je prends le bus tous les matins pour aller au travail. »\nPhrase 2 : « Voulez-vous du sucre dans votre thé ? »\nPhrase 3 : « Mon anniversaire est le quinze mars. »\nPhrase 4 : « Attention, il y a un chien dans le jardin. »\nPhrase 5 : « Le magasin ferme à dix-neuf heures. »",
+   "question_text": "Phrase 1 : Comment la personne va-t-elle au travail ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En bus"
+    },
+    {
+     "id": "b",
+     "text": "En voiture"
+    },
+    {
+     "id": "c",
+     "text": "À pied"
+    },
+    {
+     "id": "d",
+     "text": "À vélo"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elle le fait tous les matins.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je prends le bus tous les matins pour aller au travail. »\nPhrase 2 : « Voulez-vous du sucre dans votre thé ? »\nPhrase 3 : « Mon anniversaire est le quinze mars. »\nPhrase 4 : « Attention, il y a un chien dans le jardin. »\nPhrase 5 : « Le magasin ferme à dix-neuf heures. »",
+   "question_text": "Phrase 2 : Que propose-t-on à la personne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Du lait"
+    },
+    {
+     "id": "b",
+     "text": "Du sucre dans son thé"
+    },
+    {
+     "id": "c",
+     "text": "Du café"
+    },
+    {
+     "id": "d",
+     "text": "Un gâteau"
+    }
+   ],
+   "correct": "b",
+   "explanation": "C'est une question de politesse.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je prends le bus tous les matins pour aller au travail. »\nPhrase 2 : « Voulez-vous du sucre dans votre thé ? »\nPhrase 3 : « Mon anniversaire est le quinze mars. »\nPhrase 4 : « Attention, il y a un chien dans le jardin. »\nPhrase 5 : « Le magasin ferme à dix-neuf heures. »",
+   "question_text": "Phrase 3 : Quelle est la date de l'anniversaire ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le quinze mai"
+    },
+    {
+     "id": "b",
+     "text": "Le cinq mars"
+    },
+    {
+     "id": "c",
+     "text": "Le quinze mars"
+    },
+    {
+     "id": "d",
+     "text": "Le cinquante mars"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La date est donnée dans la phrase.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je prends le bus tous les matins pour aller au travail. »\nPhrase 2 : « Voulez-vous du sucre dans votre thé ? »\nPhrase 3 : « Mon anniversaire est le quinze mars. »\nPhrase 4 : « Attention, il y a un chien dans le jardin. »\nPhrase 5 : « Le magasin ferme à dix-neuf heures. »",
+   "question_text": "Phrase 4 : Que signale la personne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un incendie"
+    },
+    {
+     "id": "b",
+     "text": "Un chat dans la maison"
+    },
+    {
+     "id": "c",
+     "text": "Un voleur"
+    },
+    {
+     "id": "d",
+     "text": "Un chien dans le jardin"
+    }
+   ],
+   "correct": "d",
+   "explanation": "C'est un avertissement : il y a un chien dans le jardin.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Je prends le bus tous les matins pour aller au travail. »\nPhrase 2 : « Voulez-vous du sucre dans votre thé ? »\nPhrase 3 : « Mon anniversaire est le quinze mars. »\nPhrase 4 : « Attention, il y a un chien dans le jardin. »\nPhrase 5 : « Le magasin ferme à dix-neuf heures. »",
+   "question_text": "Phrase 5 : À quelle heure le magasin ferme-t-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À dix-neuf heures"
+    },
+    {
+     "id": "b",
+     "text": "À neuf heures"
+    },
+    {
+     "id": "c",
+     "text": "À dix-sept heures"
+    },
+    {
+     "id": "d",
+     "text": "À vingt heures"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Dix-neuf heures correspond à sept heures du soir.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu veux un thé ou un café ? Lui : Un thé, merci, je ne bois pas de café le soir.\nDialogue 7 — Lui : Tu as ton billet de train ? Elle : Oui, je l'ai imprimé hier. Le départ est à neuf heures.\nDialogue 8 — Cliente : Je voudrais deux kilos de pommes et une salade. Marchand : Voilà. Ça fait six euros cinquante.\nDialogue 9 — Elle : Il fait froid ici, tu peux fermer la fenêtre ? Lui : Bien sûr, désolé.\nDialogue 10 — Elle : Tu habites loin du travail ? Lui : Non, à dix minutes à pied seulement.",
+   "question_text": "Dialogue 6 : Pourquoi l'homme choisit-il le thé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il n'aime pas le café"
+    },
+    {
+     "id": "b",
+     "text": "Il ne boit pas de café le soir"
+    },
+    {
+     "id": "c",
+     "text": "Il n'y a pas de café"
+    },
+    {
+     "id": "d",
+     "text": "Il est malade"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il donne cette raison : il ne boit pas de café le soir.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu veux un thé ou un café ? Lui : Un thé, merci, je ne bois pas de café le soir.\nDialogue 7 — Lui : Tu as ton billet de train ? Elle : Oui, je l'ai imprimé hier. Le départ est à neuf heures.\nDialogue 8 — Cliente : Je voudrais deux kilos de pommes et une salade. Marchand : Voilà. Ça fait six euros cinquante.\nDialogue 9 — Elle : Il fait froid ici, tu peux fermer la fenêtre ? Lui : Bien sûr, désolé.\nDialogue 10 — Elle : Tu habites loin du travail ? Lui : Non, à dix minutes à pied seulement.",
+   "question_text": "Dialogue 7 : À quelle heure part le train ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À dix heures"
+    },
+    {
+     "id": "b",
+     "text": "À sept heures"
+    },
+    {
+     "id": "c",
+     "text": "À neuf heures"
+    },
+    {
+     "id": "d",
+     "text": "À midi"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La femme a imprimé son billet hier.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu veux un thé ou un café ? Lui : Un thé, merci, je ne bois pas de café le soir.\nDialogue 7 — Lui : Tu as ton billet de train ? Elle : Oui, je l'ai imprimé hier. Le départ est à neuf heures.\nDialogue 8 — Cliente : Je voudrais deux kilos de pommes et une salade. Marchand : Voilà. Ça fait six euros cinquante.\nDialogue 9 — Elle : Il fait froid ici, tu peux fermer la fenêtre ? Lui : Bien sûr, désolé.\nDialogue 10 — Elle : Tu habites loin du travail ? Lui : Non, à dix minutes à pied seulement.",
+   "question_text": "Dialogue 8 : Combien la cliente doit-elle payer ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Soixante euros"
+    },
+    {
+     "id": "b",
+     "text": "Cinq euros"
+    },
+    {
+     "id": "c",
+     "text": "Huit euros"
+    },
+    {
+     "id": "d",
+     "text": "Six euros cinquante"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le prix correspond aux pommes et à la salade.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu veux un thé ou un café ? Lui : Un thé, merci, je ne bois pas de café le soir.\nDialogue 7 — Lui : Tu as ton billet de train ? Elle : Oui, je l'ai imprimé hier. Le départ est à neuf heures.\nDialogue 8 — Cliente : Je voudrais deux kilos de pommes et une salade. Marchand : Voilà. Ça fait six euros cinquante.\nDialogue 9 — Elle : Il fait froid ici, tu peux fermer la fenêtre ? Lui : Bien sûr, désolé.\nDialogue 10 — Elle : Tu habites loin du travail ? Lui : Non, à dix minutes à pied seulement.",
+   "question_text": "Dialogue 9 : Que demande la femme ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De fermer la fenêtre"
+    },
+    {
+     "id": "b",
+     "text": "D'ouvrir la porte"
+    },
+    {
+     "id": "c",
+     "text": "D'allumer le chauffage"
+    },
+    {
+     "id": "d",
+     "text": "De sortir"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elle a froid, donc elle demande de fermer la fenêtre.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu veux un thé ou un café ? Lui : Un thé, merci, je ne bois pas de café le soir.\nDialogue 7 — Lui : Tu as ton billet de train ? Elle : Oui, je l'ai imprimé hier. Le départ est à neuf heures.\nDialogue 8 — Cliente : Je voudrais deux kilos de pommes et une salade. Marchand : Voilà. Ça fait six euros cinquante.\nDialogue 9 — Elle : Il fait froid ici, tu peux fermer la fenêtre ? Lui : Bien sûr, désolé.\nDialogue 10 — Elle : Tu habites loin du travail ? Lui : Non, à dix minutes à pied seulement.",
+   "question_text": "Dialogue 10 : Comment l'homme va-t-il au travail ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "En voiture"
+    },
+    {
+     "id": "b",
+     "text": "À pied, en dix minutes"
+    },
+    {
+     "id": "c",
+     "text": "En bus"
+    },
+    {
+     "id": "d",
+     "text": "En métro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il habite près de son travail.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce à l'aéroport : « Les passagers du vol pour Madrid sont priés de se rendre porte douze. L'embarquement commence dans quinze minutes. »\nÉchange 12 — Message : « Bonjour, c'est Claire. Je voulais te dire que j'ai trouvé un appartement. Je déménage le premier mai. Tu pourras m'aider ? »\nÉchange 13 — Lui : Tu connais un bon restaurant près d'ici ? Elle : Il y a une crêperie très sympa au coin de la rue, mais elle est fermée le lundi.\nÉchange 14 — Employé : Votre colis est bloqué à la douane, vous devez payer des frais de cinq euros. Cliente : Ah bon ? Je n'étais pas au courant.\nÉchange 15 — Guide : Ce tableau a été peint en 1889. Il est exposé ici depuis dix ans et il attire beaucoup de visiteurs chaque année.",
+   "question_text": "Échange 11 : Où les passagers doivent-ils se rendre ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Au guichet"
+    },
+    {
+     "id": "b",
+     "text": "À la porte quinze"
+    },
+    {
+     "id": "c",
+     "text": "À la porte douze"
+    },
+    {
+     "id": "d",
+     "text": "À la consigne"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'embarquement commence bientôt.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce à l'aéroport : « Les passagers du vol pour Madrid sont priés de se rendre porte douze. L'embarquement commence dans quinze minutes. »\nÉchange 12 — Message : « Bonjour, c'est Claire. Je voulais te dire que j'ai trouvé un appartement. Je déménage le premier mai. Tu pourras m'aider ? »\nÉchange 13 — Lui : Tu connais un bon restaurant près d'ici ? Elle : Il y a une crêperie très sympa au coin de la rue, mais elle est fermée le lundi.\nÉchange 14 — Employé : Votre colis est bloqué à la douane, vous devez payer des frais de cinq euros. Cliente : Ah bon ? Je n'étais pas au courant.\nÉchange 15 — Guide : Ce tableau a été peint en 1889. Il est exposé ici depuis dix ans et il attire beaucoup de visiteurs chaque année.",
+   "question_text": "Échange 12 : Que demande Claire ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un conseil de voyage"
+    },
+    {
+     "id": "b",
+     "text": "De l'argent"
+    },
+    {
+     "id": "c",
+     "text": "Un appartement"
+    },
+    {
+     "id": "d",
+     "text": "De l'aide pour déménager"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Elle déménage le premier mai.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce à l'aéroport : « Les passagers du vol pour Madrid sont priés de se rendre porte douze. L'embarquement commence dans quinze minutes. »\nÉchange 12 — Message : « Bonjour, c'est Claire. Je voulais te dire que j'ai trouvé un appartement. Je déménage le premier mai. Tu pourras m'aider ? »\nÉchange 13 — Lui : Tu connais un bon restaurant près d'ici ? Elle : Il y a une crêperie très sympa au coin de la rue, mais elle est fermée le lundi.\nÉchange 14 — Employé : Votre colis est bloqué à la douane, vous devez payer des frais de cinq euros. Cliente : Ah bon ? Je n'étais pas au courant.\nÉchange 15 — Guide : Ce tableau a été peint en 1889. Il est exposé ici depuis dix ans et il attire beaucoup de visiteurs chaque année.",
+   "question_text": "Échange 13 : Quel jour la crêperie est-elle fermée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le lundi"
+    },
+    {
+     "id": "b",
+     "text": "Le mardi"
+    },
+    {
+     "id": "c",
+     "text": "Le dimanche"
+    },
+    {
+     "id": "d",
+     "text": "Le samedi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'homme cherche un restaurant ouvert.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce à l'aéroport : « Les passagers du vol pour Madrid sont priés de se rendre porte douze. L'embarquement commence dans quinze minutes. »\nÉchange 12 — Message : « Bonjour, c'est Claire. Je voulais te dire que j'ai trouvé un appartement. Je déménage le premier mai. Tu pourras m'aider ? »\nÉchange 13 — Lui : Tu connais un bon restaurant près d'ici ? Elle : Il y a une crêperie très sympa au coin de la rue, mais elle est fermée le lundi.\nÉchange 14 — Employé : Votre colis est bloqué à la douane, vous devez payer des frais de cinq euros. Cliente : Ah bon ? Je n'étais pas au courant.\nÉchange 15 — Guide : Ce tableau a été peint en 1889. Il est exposé ici depuis dix ans et il attire beaucoup de visiteurs chaque année.",
+   "question_text": "Échange 14 : Comment réagit la cliente ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle est contente"
+    },
+    {
+     "id": "b",
+     "text": "Elle est surprise"
+    },
+    {
+     "id": "c",
+     "text": "Elle est en colère"
+    },
+    {
+     "id": "d",
+     "text": "Elle est indifférente"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Elle dit qu'elle n'était pas au courant.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce à l'aéroport : « Les passagers du vol pour Madrid sont priés de se rendre porte douze. L'embarquement commence dans quinze minutes. »\nÉchange 12 — Message : « Bonjour, c'est Claire. Je voulais te dire que j'ai trouvé un appartement. Je déménage le premier mai. Tu pourras m'aider ? »\nÉchange 13 — Lui : Tu connais un bon restaurant près d'ici ? Elle : Il y a une crêperie très sympa au coin de la rue, mais elle est fermée le lundi.\nÉchange 14 — Employé : Votre colis est bloqué à la douane, vous devez payer des frais de cinq euros. Cliente : Ah bon ? Je n'étais pas au courant.\nÉchange 15 — Guide : Ce tableau a été peint en 1889. Il est exposé ici depuis dix ans et il attire beaucoup de visiteurs chaque année.",
+   "question_text": "Échange 15 : Depuis combien de temps le tableau est-il exposé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Depuis 1889"
+    },
+    {
+     "id": "b",
+     "text": "Depuis cent ans"
+    },
+    {
+     "id": "c",
+     "text": "Depuis dix ans"
+    },
+    {
+     "id": "d",
+     "text": "Depuis un an"
+    }
+   ],
+   "correct": "c",
+   "explanation": "1889 est la date de la peinture.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Mesdames et messieurs, le concert va commencer dans cinq minutes. Nous vous demandons de bien vouloir éteindre vos téléphones portables. Il est interdit de filmer le spectacle. »\nInterview : Journaliste : Vous êtes jardinier. Quel conseil donnez-vous pour avoir un beau jardin ? Jardinier : Il faut d'abord choisir des plantes adaptées au climat. Ensuite, arroser le soir plutôt que le matin pour limiter l'évaporation. Journaliste : Et contre les insectes ? Jardinier : J'évite les produits chimiques, je préfère les solutions naturelles, comme le savon noir ou les coccinelles.",
+   "question_text": "Que doivent faire les spectateurs ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Applaudir"
+    },
+    {
+     "id": "b",
+     "text": "Filmer le concert"
+    },
+    {
+     "id": "c",
+     "text": "Quitter la salle"
+    },
+    {
+     "id": "d",
+     "text": "Éteindre leurs téléphones portables"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il est interdit de filmer le spectacle.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Mesdames et messieurs, le concert va commencer dans cinq minutes. Nous vous demandons de bien vouloir éteindre vos téléphones portables. Il est interdit de filmer le spectacle. »\nInterview : Journaliste : Vous êtes jardinier. Quel conseil donnez-vous pour avoir un beau jardin ? Jardinier : Il faut d'abord choisir des plantes adaptées au climat. Ensuite, arroser le soir plutôt que le matin pour limiter l'évaporation. Journaliste : Et contre les insectes ? Jardinier : J'évite les produits chimiques, je préfère les solutions naturelles, comme le savon noir ou les coccinelles.",
+   "question_text": "Dans combien de temps le concert va-t-il commencer ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dans cinq minutes"
+    },
+    {
+     "id": "b",
+     "text": "Dans une heure"
+    },
+    {
+     "id": "c",
+     "text": "Dans trente minutes"
+    },
+    {
+     "id": "d",
+     "text": "Immédiatement"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'annonce est faite juste avant le début.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Mesdames et messieurs, le concert va commencer dans cinq minutes. Nous vous demandons de bien vouloir éteindre vos téléphones portables. Il est interdit de filmer le spectacle. »\nInterview : Journaliste : Vous êtes jardinier. Quel conseil donnez-vous pour avoir un beau jardin ? Jardinier : Il faut d'abord choisir des plantes adaptées au climat. Ensuite, arroser le soir plutôt que le matin pour limiter l'évaporation. Journaliste : Et contre les insectes ? Jardinier : J'évite les produits chimiques, je préfère les solutions naturelles, comme le savon noir ou les coccinelles.",
+   "question_text": "Quel premier conseil donne le jardinier ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Planter beaucoup"
+    },
+    {
+     "id": "b",
+     "text": "Choisir des plantes adaptées au climat"
+    },
+    {
+     "id": "c",
+     "text": "Arroser le matin"
+    },
+    {
+     "id": "d",
+     "text": "Utiliser des produits chimiques"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il donne plusieurs conseils successifs.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Mesdames et messieurs, le concert va commencer dans cinq minutes. Nous vous demandons de bien vouloir éteindre vos téléphones portables. Il est interdit de filmer le spectacle. »\nInterview : Journaliste : Vous êtes jardinier. Quel conseil donnez-vous pour avoir un beau jardin ? Jardinier : Il faut d'abord choisir des plantes adaptées au climat. Ensuite, arroser le soir plutôt que le matin pour limiter l'évaporation. Journaliste : Et contre les insectes ? Jardinier : J'évite les produits chimiques, je préfère les solutions naturelles, comme le savon noir ou les coccinelles.",
+   "question_text": "Pourquoi arroser le soir ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pour éviter les insectes"
+    },
+    {
+     "id": "b",
+     "text": "Pour économiser de l'eau chaude"
+    },
+    {
+     "id": "c",
+     "text": "Pour limiter l'évaporation"
+    },
+    {
+     "id": "d",
+     "text": "Pour faire du bruit"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le matin, l'eau s'évapore davantage.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Mesdames et messieurs, le concert va commencer dans cinq minutes. Nous vous demandons de bien vouloir éteindre vos téléphones portables. Il est interdit de filmer le spectacle. »\nInterview : Journaliste : Vous êtes jardinier. Quel conseil donnez-vous pour avoir un beau jardin ? Jardinier : Il faut d'abord choisir des plantes adaptées au climat. Ensuite, arroser le soir plutôt que le matin pour limiter l'évaporation. Journaliste : Et contre les insectes ? Jardinier : J'évite les produits chimiques, je préfère les solutions naturelles, comme le savon noir ou les coccinelles.",
+   "question_text": "Quelle solution préfère-t-il contre les insectes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rien"
+    },
+    {
+     "id": "b",
+     "text": "Des produits chimiques"
+    },
+    {
+     "id": "c",
+     "text": "Des pièges électriques"
+    },
+    {
+     "id": "d",
+     "text": "Des solutions naturelles comme le savon noir ou les coccinelles"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il évite les produits chimiques.",
+   "topic_tag": "opinion"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un directeur de musée (B2)",
+   "passage": "Journaliste : Votre musée est gratuit le premier dimanche de chaque mois. Quel est l'objectif ?\nDirecteur : Rendre la culture accessible à ceux qui n'osent pas franchir la porte, pour des raisons financières ou parce qu'ils pensent que ce n'est pas pour eux. Ce jour-là, nous accueillons trois fois plus de visiteurs.\nJournaliste : Est-ce que cela change le public ?\nDirecteur : Oui, nous voyons plus de familles et de jeunes. Mais nous constatons aussi que beaucoup reviennent ensuite en payant, ce qui montre que la gratuité fonctionne comme une invitation.\nJournaliste : N'est-ce pas un risque de foule ?\nDirecteur : C'est une difficulté. Les salles sont bondées et l'expérience est moins agréable. Nous testons donc des réservations d'horaires pour mieux répartir les visiteurs.\nJournaliste : Et financièrement ?\nDirecteur : La perte de recettes est compensée en partie par les ventes à la boutique et au café, et par une subvention supplémentaire de la région.\nJournaliste : Un projet pour l'avenir ?\nDirecteur : Développer les visites guidées pour les enfants des écoles voisines, afin qu'ils fassent connaissance avec le musée dès le plus jeune âge.",
+   "question_text": "Quel est l'objectif de la gratuité le premier dimanche ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rendre la culture accessible à ceux qui n'osent pas venir"
+    },
+    {
+     "id": "b",
+     "text": "Gagner de l'argent"
+    },
+    {
+     "id": "c",
+     "text": "Fermer le musée"
+    },
+    {
+     "id": "d",
+     "text": "Réduire le public"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le directeur le dit clairement.",
+   "topic_tag": "rhetorical_purpose"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un directeur de musée (B2)",
+   "passage": "Journaliste : Votre musée est gratuit le premier dimanche de chaque mois. Quel est l'objectif ?\nDirecteur : Rendre la culture accessible à ceux qui n'osent pas franchir la porte, pour des raisons financières ou parce qu'ils pensent que ce n'est pas pour eux. Ce jour-là, nous accueillons trois fois plus de visiteurs.\nJournaliste : Est-ce que cela change le public ?\nDirecteur : Oui, nous voyons plus de familles et de jeunes. Mais nous constatons aussi que beaucoup reviennent ensuite en payant, ce qui montre que la gratuité fonctionne comme une invitation.\nJournaliste : N'est-ce pas un risque de foule ?\nDirecteur : C'est une difficulté. Les salles sont bondées et l'expérience est moins agréable. Nous testons donc des réservations d'horaires pour mieux répartir les visiteurs.\nJournaliste : Et financièrement ?\nDirecteur : La perte de recettes est compensée en partie par les ventes à la boutique et au café, et par une subvention supplémentaire de la région.\nJournaliste : Un projet pour l'avenir ?\nDirecteur : Développer les visites guidées pour les enfants des écoles voisines, afin qu'ils fassent connaissance avec le musée dès le plus jeune âge.",
+   "question_text": "Que constate-t-on chez le public ce jour-là ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moins de visiteurs"
+    },
+    {
+     "id": "b",
+     "text": "Plus de familles et de jeunes"
+    },
+    {
+     "id": "c",
+     "text": "Seulement des touristes"
+    },
+    {
+     "id": "d",
+     "text": "Des étudiants seulement"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il y a aussi trois fois plus de visiteurs.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un directeur de musée (B2)",
+   "passage": "Journaliste : Votre musée est gratuit le premier dimanche de chaque mois. Quel est l'objectif ?\nDirecteur : Rendre la culture accessible à ceux qui n'osent pas franchir la porte, pour des raisons financières ou parce qu'ils pensent que ce n'est pas pour eux. Ce jour-là, nous accueillons trois fois plus de visiteurs.\nJournaliste : Est-ce que cela change le public ?\nDirecteur : Oui, nous voyons plus de familles et de jeunes. Mais nous constatons aussi que beaucoup reviennent ensuite en payant, ce qui montre que la gratuité fonctionne comme une invitation.\nJournaliste : N'est-ce pas un risque de foule ?\nDirecteur : C'est une difficulté. Les salles sont bondées et l'expérience est moins agréable. Nous testons donc des réservations d'horaires pour mieux répartir les visiteurs.\nJournaliste : Et financièrement ?\nDirecteur : La perte de recettes est compensée en partie par les ventes à la boutique et au café, et par une subvention supplémentaire de la région.\nJournaliste : Un projet pour l'avenir ?\nDirecteur : Développer les visites guidées pour les enfants des écoles voisines, afin qu'ils fassent connaissance avec le musée dès le plus jeune âge.",
+   "question_text": "Que montre le fait que beaucoup reviennent en payant ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le public est frustré"
+    },
+    {
+     "id": "b",
+     "text": "Le musée est trop cher"
+    },
+    {
+     "id": "c",
+     "text": "La gratuité fonctionne comme une invitation"
+    },
+    {
+     "id": "d",
+     "text": "Les visiteurs sont riches"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le directeur y voit un effet positif.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un directeur de musée (B2)",
+   "passage": "Journaliste : Votre musée est gratuit le premier dimanche de chaque mois. Quel est l'objectif ?\nDirecteur : Rendre la culture accessible à ceux qui n'osent pas franchir la porte, pour des raisons financières ou parce qu'ils pensent que ce n'est pas pour eux. Ce jour-là, nous accueillons trois fois plus de visiteurs.\nJournaliste : Est-ce que cela change le public ?\nDirecteur : Oui, nous voyons plus de familles et de jeunes. Mais nous constatons aussi que beaucoup reviennent ensuite en payant, ce qui montre que la gratuité fonctionne comme une invitation.\nJournaliste : N'est-ce pas un risque de foule ?\nDirecteur : C'est une difficulté. Les salles sont bondées et l'expérience est moins agréable. Nous testons donc des réservations d'horaires pour mieux répartir les visiteurs.\nJournaliste : Et financièrement ?\nDirecteur : La perte de recettes est compensée en partie par les ventes à la boutique et au café, et par une subvention supplémentaire de la région.\nJournaliste : Un projet pour l'avenir ?\nDirecteur : Développer les visites guidées pour les enfants des écoles voisines, afin qu'ils fassent connaissance avec le musée dès le plus jeune âge.",
+   "question_text": "Quelle difficulté cette gratuité entraîne-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le personnel manque"
+    },
+    {
+     "id": "b",
+     "text": "Les œuvres sont volées"
+    },
+    {
+     "id": "c",
+     "text": "Le musée ferme"
+    },
+    {
+     "id": "d",
+     "text": "Les salles sont bondées"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il teste des réservations d'horaires.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un directeur de musée (B2)",
+   "passage": "Journaliste : Votre musée est gratuit le premier dimanche de chaque mois. Quel est l'objectif ?\nDirecteur : Rendre la culture accessible à ceux qui n'osent pas franchir la porte, pour des raisons financières ou parce qu'ils pensent que ce n'est pas pour eux. Ce jour-là, nous accueillons trois fois plus de visiteurs.\nJournaliste : Est-ce que cela change le public ?\nDirecteur : Oui, nous voyons plus de familles et de jeunes. Mais nous constatons aussi que beaucoup reviennent ensuite en payant, ce qui montre que la gratuité fonctionne comme une invitation.\nJournaliste : N'est-ce pas un risque de foule ?\nDirecteur : C'est une difficulté. Les salles sont bondées et l'expérience est moins agréable. Nous testons donc des réservations d'horaires pour mieux répartir les visiteurs.\nJournaliste : Et financièrement ?\nDirecteur : La perte de recettes est compensée en partie par les ventes à la boutique et au café, et par une subvention supplémentaire de la région.\nJournaliste : Un projet pour l'avenir ?\nDirecteur : Développer les visites guidées pour les enfants des écoles voisines, afin qu'ils fassent connaissance avec le musée dès le plus jeune âge.",
+   "question_text": "Quel est le projet d'avenir ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Développer les visites guidées pour les enfants des écoles voisines"
+    },
+    {
+     "id": "b",
+     "text": "Ouvrir un restaurant"
+    },
+    {
+     "id": "c",
+     "text": "Fermer le dimanche"
+    },
+    {
+     "id": "d",
+     "text": "Augmenter les prix"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il veut familiariser les enfants dès le plus jeune âge.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la biodiversité urbaine (C1)",
+   "passage": "Conférencier : On imagine souvent la ville comme un désert écologique. Or les recherches menées dans plusieurs capitales européennes montrent qu'elle abrite une biodiversité étonnante : des centaines d'espèces d'oiseaux, d'insectes et de plantes y vivent, parfois plus nombreuses qu'en zone agricole intensive. Les parcs, les toits végétalisés, les friches et même les murs offrent des refuges. Cette diversité n'est pas qu'un détail : elle améliore la qualité de l'air, régule la température et favorise le bien-être des habitants. Cependant, elle est menacée par la pollution lumineuse, l'imperméabilisation des sols et l'usage de pesticides. Plusieurs villes ont donc adopté des plans de gestion différenciée, qui consistent à tondre moins souvent et à laisser pousser certaines zones. Les premiers résultats sont encourageants : le nombre de papillons et d'abeilles sauvages a augmenté. Reste à convaincre les habitants que des herbes hautes ne sont pas un signe de négligence, mais un choix écologique.",
+   "question_text": "Quelle est l'idée principale de la conférence ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La ville est un désert"
+    },
+    {
+     "id": "b",
+     "text": "La ville abrite une biodiversité importante qu'il faut protéger"
+    },
+    {
+     "id": "c",
+     "text": "La campagne est inutile"
+    },
+    {
+     "id": "d",
+     "text": "Les insectes sont dangereux"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il corrige une idée reçue.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la biodiversité urbaine (C1)",
+   "passage": "Conférencier : On imagine souvent la ville comme un désert écologique. Or les recherches menées dans plusieurs capitales européennes montrent qu'elle abrite une biodiversité étonnante : des centaines d'espèces d'oiseaux, d'insectes et de plantes y vivent, parfois plus nombreuses qu'en zone agricole intensive. Les parcs, les toits végétalisés, les friches et même les murs offrent des refuges. Cette diversité n'est pas qu'un détail : elle améliore la qualité de l'air, régule la température et favorise le bien-être des habitants. Cependant, elle est menacée par la pollution lumineuse, l'imperméabilisation des sols et l'usage de pesticides. Plusieurs villes ont donc adopté des plans de gestion différenciée, qui consistent à tondre moins souvent et à laisser pousser certaines zones. Les premiers résultats sont encourageants : le nombre de papillons et d'abeilles sauvages a augmenté. Reste à convaincre les habitants que des herbes hautes ne sont pas un signe de négligence, mais un choix écologique.",
+   "question_text": "Quels bénéfices la biodiversité apporte-t-elle ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle fait du bruit"
+    },
+    {
+     "id": "b",
+     "text": "Elle augmente les prix"
+    },
+    {
+     "id": "c",
+     "text": "Elle améliore l'air, régule la température et favorise le bien-être"
+    },
+    {
+     "id": "d",
+     "text": "Elle ferme les parcs"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le conférencier cite trois bénéfices.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la biodiversité urbaine (C1)",
+   "passage": "Conférencier : On imagine souvent la ville comme un désert écologique. Or les recherches menées dans plusieurs capitales européennes montrent qu'elle abrite une biodiversité étonnante : des centaines d'espèces d'oiseaux, d'insectes et de plantes y vivent, parfois plus nombreuses qu'en zone agricole intensive. Les parcs, les toits végétalisés, les friches et même les murs offrent des refuges. Cette diversité n'est pas qu'un détail : elle améliore la qualité de l'air, régule la température et favorise le bien-être des habitants. Cependant, elle est menacée par la pollution lumineuse, l'imperméabilisation des sols et l'usage de pesticides. Plusieurs villes ont donc adopté des plans de gestion différenciée, qui consistent à tondre moins souvent et à laisser pousser certaines zones. Les premiers résultats sont encourageants : le nombre de papillons et d'abeilles sauvages a augmenté. Reste à convaincre les habitants que des herbes hautes ne sont pas un signe de négligence, mais un choix écologique.",
+   "question_text": "Qu'est-ce que la gestion différenciée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Supprimer les parcs"
+    },
+    {
+     "id": "b",
+     "text": "Tondre plus souvent"
+    },
+    {
+     "id": "c",
+     "text": "Utiliser des pesticides"
+    },
+    {
+     "id": "d",
+     "text": "Tondre moins souvent et laisser pousser certaines zones"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Elle donne des résultats encourageants.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur la biodiversité urbaine (C1)",
+   "passage": "Conférencier : On imagine souvent la ville comme un désert écologique. Or les recherches menées dans plusieurs capitales européennes montrent qu'elle abrite une biodiversité étonnante : des centaines d'espèces d'oiseaux, d'insectes et de plantes y vivent, parfois plus nombreuses qu'en zone agricole intensive. Les parcs, les toits végétalisés, les friches et même les murs offrent des refuges. Cette diversité n'est pas qu'un détail : elle améliore la qualité de l'air, régule la température et favorise le bien-être des habitants. Cependant, elle est menacée par la pollution lumineuse, l'imperméabilisation des sols et l'usage de pesticides. Plusieurs villes ont donc adopté des plans de gestion différenciée, qui consistent à tondre moins souvent et à laisser pousser certaines zones. Les premiers résultats sont encourageants : le nombre de papillons et d'abeilles sauvages a augmenté. Reste à convaincre les habitants que des herbes hautes ne sont pas un signe de négligence, mais un choix écologique.",
+   "question_text": "Quel défi reste-t-il à relever ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Convaincre les habitants que les herbes hautes sont un choix écologique"
+    },
+    {
+     "id": "b",
+     "text": "Planter des arbres"
+    },
+    {
+     "id": "c",
+     "text": "Construire des routes"
+    },
+    {
+     "id": "d",
+     "text": "Ouvrir des musées"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Beaucoup y voient de la négligence.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Hier, il ___ toute la journée.",
+   "options": [
+    {
+     "id": "a",
+     "text": "a plu"
+    },
+    {
+     "id": "b",
+     "text": "est plu"
+    },
+    {
+     "id": "c",
+     "text": "pleuvait"
+    },
+    {
+     "id": "d",
+     "text": "pleuvrait"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le verbe « pleuvoir » se conjugue avec l'auxiliaire avoir au passé composé.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 60,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je voudrais que vous ___ plus attentifs.",
+   "options": [
+    {
+     "id": "a",
+     "text": "êtes"
+    },
+    {
+     "id": "b",
+     "text": "soyez"
+    },
+    {
+     "id": "c",
+     "text": "serez"
+    },
+    {
+     "id": "d",
+     "text": "seriez"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Après « vouloir que », on emploie le subjonctif présent.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 61,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "La personne ___ je parle est ma voisine.",
+   "options": [
+    {
+     "id": "a",
+     "text": "qui"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "c",
+   "explanation": "On dit « parler de quelqu'un » : dont.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 62,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il a deux frères, ___ vivent à l'étranger.",
+   "options": [
+    {
+     "id": "a",
+     "text": "où"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "qui"
+    }
+   ],
+   "correct": "d",
+   "explanation": "« Qui » est le sujet du verbe « vivent ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 63,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle travaille ___ un hôpital.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dans"
+    },
+    {
+     "id": "b",
+     "text": "à"
+    },
+    {
+     "id": "c",
+     "text": "sur"
+    },
+    {
+     "id": "d",
+     "text": "chez"
+    }
+   ],
+   "correct": "a",
+   "explanation": "On travaille « dans un hôpital ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 64,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Ils ___ le train de justesse.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sont pris"
+    },
+    {
+     "id": "b",
+     "text": "ont pris"
+    },
+    {
+     "id": "c",
+     "text": "ont prit"
+    },
+    {
+     "id": "d",
+     "text": "ont prendre"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le participe passé de « prendre » est « pris », avec l'auxiliaire avoir.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 65,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Si j'avais su, je ne ___ pas venu.",
+   "options": [
+    {
+     "id": "a",
+     "text": "étais"
+    },
+    {
+     "id": "b",
+     "text": "suis"
+    },
+    {
+     "id": "c",
+     "text": "serais"
+    },
+    {
+     "id": "d",
+     "text": "serai"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La phrase décrit une condition irréelle du passé : conditionnel passé.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 66,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il faut ___ le courrier avant midi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "postera"
+    },
+    {
+     "id": "b",
+     "text": "postant"
+    },
+    {
+     "id": "c",
+     "text": "posté"
+    },
+    {
+     "id": "d",
+     "text": "poster"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Après « il faut », on utilise l'infinitif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 67,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je n'ai rien ___ de la réunion.",
+   "options": [
+    {
+     "id": "a",
+     "text": "compris"
+    },
+    {
+     "id": "b",
+     "text": "comprendre"
+    },
+    {
+     "id": "c",
+     "text": "comprenant"
+    },
+    {
+     "id": "d",
+     "text": "comprise"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le participe passé de « comprendre » est « compris ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 68,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "C'est ___ que j'ai rencontré mes amis.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ci"
+    },
+    {
+     "id": "b",
+     "text": "ici"
+    },
+    {
+     "id": "c",
+     "text": "là-bas dessus"
+    },
+    {
+     "id": "d",
+     "text": "dedans"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Ici » indique le lieu de la rencontre.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 69,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Mes parents m'ont offert un voyage, ___ je suis très reconnaissant.",
+   "options": [
+    {
+     "id": "a",
+     "text": "où"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "lequel"
+    }
+   ],
+   "correct": "c",
+   "explanation": "On dit « être reconnaissant de quelque chose ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 70,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "À peine ___-il arrivé qu'il a dû repartir.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sera"
+    },
+    {
+     "id": "b",
+     "text": "est"
+    },
+    {
+     "id": "c",
+     "text": "serait"
+    },
+    {
+     "id": "d",
+     "text": "était"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Après « à peine », on utilise l'inversion du sujet : « était-il arrivé ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 71,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Quel que ___ le résultat, nous continuerons.",
+   "options": [
+    {
+     "id": "a",
+     "text": "soit"
+    },
+    {
+     "id": "b",
+     "text": "est"
+    },
+    {
+     "id": "c",
+     "text": "sera"
+    },
+    {
+     "id": "d",
+     "text": "serait"
+    }
+   ],
+   "correct": "a",
+   "explanation": "« Quel que soit » exige le subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 72,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle a perdu son sac ___ elle avait mis ses papiers.",
+   "options": [
+    {
+     "id": "a",
+     "text": "que"
+    },
+    {
+     "id": "b",
+     "text": "où"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "qui"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Où » reprend un lieu : le sac dans lequel elle avait mis ses papiers.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 73,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il parle fort, ___ il ne veut pas être compris.",
+   "options": [
+    {
+     "id": "a",
+     "text": "avant qu'"
+    },
+    {
+     "id": "b",
+     "text": "parce qu'"
+    },
+    {
+     "id": "c",
+     "text": "comme s'"
+    },
+    {
+     "id": "d",
+     "text": "pendant qu'"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Après « comme si », on emploie l'imparfait.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 74,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Les réponses ___ vous avez donné ne sont pas correctes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "où"
+    },
+    {
+     "id": "b",
+     "text": "qui"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "que"
+    }
+   ],
+   "correct": "d",
+   "explanation": "« Que » est COD de « avez donné ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 75,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il est ___ difficile de trouver un logement que de trouver un emploi.",
+   "options": [
+    {
+     "id": "a",
+     "text": "aussi"
+    },
+    {
+     "id": "b",
+     "text": "autant"
+    },
+    {
+     "id": "c",
+     "text": "plus"
+    },
+    {
+     "id": "d",
+     "text": "si"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La comparaison d'égalité : aussi difficile que.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 76,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "En ___ la musique, il a oublié de fermer la porte.",
+   "options": [
+    {
+     "id": "a",
+     "text": "écouter"
+    },
+    {
+     "id": "b",
+     "text": "écoutant"
+    },
+    {
+     "id": "c",
+     "text": "écouté"
+    },
+    {
+     "id": "d",
+     "text": "écoute"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le gérondif exprime la simultanéité : en écoutant.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 1. Vous avez perdu votre sac dans un train. Vous écrivez un message au service des objets trouvés pour décrire votre sac et expliquer comment vous récupérer. (60 mots minimum)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Respecter la consigne et le registre formel",
+     "Décrire le sac et préciser le contexte (train, date)",
+     "Demander comment le récupérer",
+     "Écrire des phrases simples et correctes"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Madame, Monsieur,\n\nJ'ai perdu mon sac hier dans le train de Lyon à Paris, qui est arrivé à quatorze heures. C'est un sac noir en cuir, de taille moyenne, avec une petite poche sur le côté. Il contient mon ordinateur et des papiers personnels.\n\nPourriez-vous me dire si quelqu'un l'a retrouvé et comment je peux le récupérer ? Je peux passer à la gare demain matin.\n\nJe vous remercie de votre aide.\n\nCordialement,\nJulie Moreau",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 2. Vous écrivez un message sur un forum pour raconter un voyage récent et donner des conseils aux futurs voyageurs. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 20,
+    "rubric": [
+     "Respecter la consigne (message de forum)",
+     "Raconter le voyage avec des détails",
+     "Donner des conseils utiles",
+     "Utiliser des connecteurs et un vocabulaire varié"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Mon séjour en Bretagne\n\nJe reviens d'une semaine en Bretagne et je voulais partager mon expérience. Nous avons loué une petite maison près de la mer, à Perros-Guirec. Chaque jour, nous nous promenions sur le sentier des douaniers, qui offre des paysages magnifiques, et nous goûtions les crêpes dans les villages voisins.\n\nVoici mes conseils. D'abord, réservez votre logement longtemps à l'avance, car l'été, tout est complet. Ensuite, prenez des vêtements chauds et un imperméable : le temps change très vite. Enfin, essayez de louer une voiture, car les transports en commun sont rares dans les petits villages.\n\nLe point négatif : certaines plages sont très fréquentées en août. Si vous préférez le calme, allez-y plutôt en juin ou en septembre. Dans l'ensemble, c'était un séjour parfait et je compte y retourner !",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 79,
+   "category": "writing",
+   "group": "w79",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 3. Document 1 : « Il faut interdire les voitures dans les centres-villes. » Document 2 : « Interdire les voitures nuirait au commerce et aux personnes à mobilité réduite. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Présenter correctement les deux points de vue",
+     "Donner une opinion personnelle argumentée",
+     "Structurer le texte avec une introduction, un développement et une conclusion",
+     "Utiliser des connecteurs logiques et un lexique varié"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Voitures en centre-ville : pour ou contre ?\n\nLes deux documents expriment des avis opposés. Le premier demande l'interdiction totale des voitures dans les centres-villes, en pensant sans doute à la pollution et au bruit. Le second répond qu'une telle mesure nuirait aux commerces, dont les clients viennent parfois en voiture, et aux personnes qui ont du mal à marcher.\n\nJe pense que ni l'interdiction totale ni la liberté complète ne sont de bonnes solutions. Il vaut mieux limiter la circulation, par exemple en réservant certaines rues aux piétons le week-end et en permettant l'accès aux personnes handicapées et aux livraisons.\n\nEn parallèle, il faudrait développer les transports en commun et les parkings en périphérie, afin que chacun puisse venir en ville facilement sans polluer. Ainsi, on protégerait à la fois l'environnement et l'activité commerciale.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

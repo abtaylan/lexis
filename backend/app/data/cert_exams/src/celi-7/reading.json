@@ -1,0 +1,392 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Per favore, spegnete il telefono cellulare durante lo spettacolo. »\nTesto 2 — Messaggio: « Mamma, sono andato a giocare a calcio con Pietro. Torno per cena, verso le otto. Marco »\nTesto 3 — Annuncio: « Cerco un passaggio in auto da Padova a Milano il venerdì sera. Divido le spese. Rispondere a questa e-mail. »\nTesto 4 — Avviso: « Da domani il bar dell'università aprirà alle 7.30. Chiuderà alle 17. »\nTesto 5 — E-mail: « Gentile signora Rossi, la sua visita è fissata per il 12 marzo alle 10.15. Si prega di portare gli esami precedenti. »",
+   "qs": [
+    {
+     "q": "Testo 1: Che cosa devono fare gli spettatori?",
+     "o": [
+      "Spegnere il telefono",
+      "Parlare piano",
+      "Restare seduti",
+      "Applaudire"
+     ],
+     "c": "a",
+     "e": "Il cartello riguarda il comportamento durante lo spettacolo.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 2: Quando torna a casa Marco?",
+     "o": [
+      "Verso le otto, per cena",
+      "A mezzogiorno",
+      "Dopo mezzanotte",
+      "Domani"
+     ],
+     "c": "a",
+     "e": "Marco è andato a giocare a calcio.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 3: Che cosa cerca l'autore dell'annuncio?",
+     "o": [
+      "Un passaggio in auto",
+      "Un lavoro",
+      "Un appartamento",
+      "Un treno"
+     ],
+     "c": "a",
+     "e": "Vuole viaggiare il venerdì sera dividendo le spese.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 4: A che ora chiude il bar?",
+     "o": [
+      "Alle diciassette",
+      "Alle sette e mezza",
+      "Alle diciotto",
+      "Alle quattordici"
+     ],
+     "c": "a",
+     "e": "Il bar apre alle sette e mezza da domani.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 5: Che cosa deve portare la signora Rossi?",
+     "o": [
+      "Gli esami precedenti",
+      "La tessera sanitaria",
+      "Un certificato",
+      "Una ricetta"
+     ],
+     "c": "a",
+     "e": "La visita è fissata per il dodici marzo.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "A2 — Lettura: I mercatini di Natale",
+   "passage": "Ogni anno, tra la fine di novembre e Natale, molte città italiane si riempiono di mercatini natalizi. I più famosi si trovano nelle regioni del Nord, come l'Alto Adige, dove la tradizione è influenzata dai paesi di lingua tedesca. Nelle piazze si vedono piccole casette di legno illuminate dove si vendono decorazioni, giocattoli, dolci e oggetti di artigianato.\nVisitare un mercatino non significa solo fare acquisti. Molte persone ci vanno per passeggiare, bere una bevanda calda e stare in compagnia. Uno dei prodotti più amati è il vin brulé, un vino caldo con spezie, accompagnato da biscotti e castagne arrostite. Per i bambini ci sono spesso giostre, spettacoli e la casa di Babbo Natale.\nIl successo dei mercatini porta però anche problemi. Nei fine settimana le strade sono molto affollate e i prezzi di alberghi e ristoranti aumentano. Per questo gli esperti consigliano di visitare i mercatini nei giorni feriali e di prenotare con molto anticipo. Alcuni comuni hanno introdotto sistemi di prenotazione per limitare il numero dei visitatori e per proteggere i centri storici.",
+   "qs": [
+    {
+     "q": "Di che cosa parla il testo?",
+     "o": [
+      "Dei mercatini di Natale in Italia",
+      "Della storia di Natale",
+      "Di un viaggio in Germania",
+      "Dei ristoranti del Nord"
+     ],
+     "c": "a",
+     "e": "Il testo descrive i mercatini e i loro effetti.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Dove si trovano i mercatini più famosi?",
+     "o": [
+      "Nelle regioni del Nord",
+      "Nel Sud",
+      "Sulle isole",
+      "Solo a Roma"
+     ],
+     "c": "a",
+     "e": "Il testo cita l'Alto Adige.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa si vende nelle casette di legno?",
+     "o": [
+      "Decorazioni, giocattoli, dolci e artigianato",
+      "Auto",
+      "Elettrodomestici",
+      "Libri scolastici"
+     ],
+     "c": "a",
+     "e": "La descrizione è nel primo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cos'è il vin brulé?",
+     "o": [
+      "Un vino caldo con spezie",
+      "Un dolce",
+      "Un formaggio",
+      "Una bevanda fredda"
+     ],
+     "c": "a",
+     "e": "Il testo lo definisce nel secondo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa c'è per i bambini?",
+     "o": [
+      "Giostre, spettacoli e la casa di Babbo Natale",
+      "Soltanto biscotti",
+      "Scuole",
+      "Musei"
+     ],
+     "c": "a",
+     "e": "Il testo li cita come attrazioni per i più piccoli.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché le persone vanno ai mercatini?",
+     "o": [
+      "Per passeggiare e stare in compagnia",
+      "Per lavorare",
+      "Per studiare",
+      "Per fare sport"
+     ],
+     "c": "a",
+     "e": "Il testo dice che non si va solo per fare acquisti.",
+     "t": "inference"
+    },
+    {
+     "q": "Quali problemi causa il successo dei mercatini?",
+     "o": [
+      "Strade affollate e prezzi più alti",
+      "Troppo silenzio",
+      "Mancanza di bevande",
+      "Strade vuote"
+     ],
+     "c": "a",
+     "e": "Il testo li cita nel terzo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quando conviene visitare i mercatini?",
+     "o": [
+      "Nei giorni feriali",
+      "Nel weekend",
+      "Solo a Natale",
+      "Di notte"
+     ],
+     "c": "a",
+     "e": "Gli esperti consigliano di evitare la folla.",
+     "t": "inference"
+    },
+    {
+     "q": "Perché alcuni comuni hanno introdotto sistemi di prenotazione?",
+     "o": [
+      "Per limitare il numero dei visitatori e proteggere i centri storici",
+      "Per guadagnare di più",
+      "Per vendere biglietti",
+      "Per chiudere i mercatini"
+     ],
+     "c": "a",
+     "e": "Il testo lo dice nell'ultima frase.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è il tono del testo?",
+     "o": [
+      "Informativo e positivo, con qualche avvertimento",
+      "Molto critico",
+      "Poetico",
+      "Drammatico"
+     ],
+     "c": "a",
+     "e": "Il testo descrive e consiglia.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "A3 — Completamento: Un viaggio in treno",
+   "passage": "L'estate scorsa ho (1) ___ un viaggio in treno da Roma a Venezia con la mia famiglia. Siamo partiti la mattina presto e (2) ___ il treno delle sette. Il viaggio è durato quasi quattro ore, ma non ci siamo annoiati perché (3) ___ molte cose da guardare dal finestrino. Quando siamo (4) ___ a Firenze, una signora anziana si è seduta accanto a me e abbiamo cominciato a chiacchierare. Mi ha raccontato che (5) ___ a Venezia per incontrare la sua nipotina. Il treno è arrivato in orario e (6) ___ appena il tempo di salutare la signora prima di uscire dalla stazione. Fuori, (7) ___ un sole bellissimo. Prima di (8) ___ in albergo, abbiamo preso un vaporetto per andare in Piazza San Marco. Penso che (9) ___ una delle città più belle del mondo. Se potrò, (10) ___ ancora l'anno prossimo.",
+   "qs": [
+    {
+     "q": "Spazio 1",
+     "o": [
+      "fatto",
+      "fare",
+      "facendo",
+      "faccio"
+     ],
+     "c": "a",
+     "e": "Con ho serve il participio passato di fare.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 2",
+     "o": [
+      "abbiamo preso",
+      "siamo presi",
+      "prendiamo",
+      "prendessimo"
+     ],
+     "c": "a",
+     "e": "Prendere usa avere nel passato prossimo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 3",
+     "o": [
+      "c'erano",
+      "ci sono state",
+      "ci saranno",
+      "ci siano"
+     ],
+     "c": "a",
+     "e": "Si descrive una situazione nel passato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 4",
+     "o": [
+      "arrivati",
+      "arrivato",
+      "arrivando",
+      "arrivare"
+     ],
+     "c": "a",
+     "e": "Con siamo il participio concorda con il soggetto plurale.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 5",
+     "o": [
+      "andava",
+      "va stato",
+      "andare",
+      "è andando"
+     ],
+     "c": "a",
+     "e": "Nel discorso indiretto al passato si usa l'imperfetto.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 6",
+     "o": [
+      "abbiamo avuto",
+      "siamo avuti",
+      "avevamo stati",
+      "avremmo"
+     ],
+     "c": "a",
+     "e": "Con avere si usa il passato prossimo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 7",
+     "o": [
+      "c'era",
+      "c'è stato",
+      "ci sarà",
+      "ci sia"
+     ],
+     "c": "a",
+     "e": "Si descrive il tempo nel passato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 8",
+     "o": [
+      "andare",
+      "andato",
+      "andando",
+      "vado"
+     ],
+     "c": "a",
+     "e": "Dopo prima di serve l'infinito.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 9",
+     "o": [
+      "sia",
+      "è",
+      "sarebbe",
+      "fosse"
+     ],
+     "c": "a",
+     "e": "Dopo penso che serve il congiuntivo presente.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 10",
+     "o": [
+      "tornerò",
+      "torno stato",
+      "tornavo",
+      "tornassi"
+     ],
+     "c": "a",
+     "e": "Dopo se potrò si usa il futuro.",
+     "t": "sentence_completion"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "A4 — Lettura: Un avviso",
+   "passage": "Gentili condomini,\nvi informiamo che lunedì 15 aprile, dalle 8 alle 17, l'ascensore dell'edificio sarà fuori servizio per un intervento di manutenzione. Durante questo periodo sarà necessario usare le scale. Per le persone anziane o con difficoltà motorie sarà disponibile un servizio di aiuto: basta telefonare al portiere, signor Carlo, al numero 06 123456, entro venerdì. Vi preghiamo inoltre di non lasciare biciclette o altri oggetti nell'androne, perché i tecnici dovranno portare dei materiali. Ci scusiamo per il disagio e ringraziamo tutti per la collaborazione.\nL'amministratore",
+   "qs": [
+    {
+     "q": "Qual è lo scopo dell'avviso?",
+     "o": [
+      "Avvisare di un intervento all'ascensore",
+      "Chiedere soldi",
+      "Annunciare una festa",
+      "Cercare un portiere"
+     ],
+     "c": "a",
+     "e": "L'ascensore sarà fuori servizio per manutenzione.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quando sarà fuori servizio l'ascensore?",
+     "o": [
+      "Lunedì 15 aprile dalle 8 alle 17",
+      "Venerdì sera",
+      "Tutto il mese",
+      "Sabato mattina"
+     ],
+     "c": "a",
+     "e": "L'avviso indica data e orario.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa possono fare le persone con difficoltà motorie?",
+     "o": [
+      "Telefonare al portiere per avere aiuto",
+      "Restare a casa",
+      "Chiamare un taxi",
+      "Usare le scale da sole"
+     ],
+     "c": "a",
+     "e": "Devono telefonare entro venerdì.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa non bisogna lasciare nell'androne?",
+     "o": [
+      "Biciclette o altri oggetti",
+      "Auto",
+      "Sacchi dei rifiuti",
+      "Scarpe"
+     ],
+     "c": "a",
+     "e": "I tecnici porteranno materiali.",
+     "t": "detail"
+    },
+    {
+     "q": "Chi ha scritto l'avviso?",
+     "o": [
+      "L'amministratore del condominio",
+      "Il portiere",
+      "Un tecnico",
+      "Un residente"
+     ],
+     "c": "a",
+     "e": "L'avviso è firmato alla fine.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

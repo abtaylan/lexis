@@ -1,0 +1,392 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Avviso in biblioteca: « La biblioteca resterà chiusa lunedì 2 giugno per la Festa della Repubblica. Riapriremo martedì alle 9. »\nTesto 2 — Messaggio: « Ciao Marco, sono in ritardo. Il treno parte alle 18.40 e arriva alle 20. Mi puoi aspettare in stazione? Laura »\nTesto 3 — Cartello in un negozio: « Saldi! Tutti i cappotti a metà prezzo fino a sabato. »\nTesto 4 — Annuncio: « Affittasi stanza singola in appartamento con due studenti. Cucina e bagno in comune. 300 euro al mese, spese incluse. »\nTesto 5 — Avviso del medico: « Lo studio è aperto dal lunedì al venerdì dalle 15 alle 19. Per un appuntamento telefonare la mattina. »",
+   "qs": [
+    {
+     "q": "Testo 1: Quando riapre la biblioteca?",
+     "o": [
+      "Martedì alle nove",
+      "Lunedì alle nove",
+      "Mercoledì mattina",
+      "Il due giugno sera"
+     ],
+     "c": "a",
+     "e": "L'avviso dice che il lunedì è festa e la biblioteca riapre il giorno dopo.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 2: Che cosa chiede Laura a Marco?",
+     "o": [
+      "Di aspettarla in stazione",
+      "Di venirla a prendere a casa",
+      "Di comprare i biglietti",
+      "Di telefonare al capotreno"
+     ],
+     "c": "a",
+     "e": "Laura scrive che arriva in ritardo e chiede di essere aspettata.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 3: Quanto costano i cappotti fino a sabato?",
+     "o": [
+      "Metà del prezzo normale",
+      "Un terzo del prezzo normale",
+      "Il prezzo normale",
+      "Un euro in meno"
+     ],
+     "c": "a",
+     "e": "Il cartello annuncia i saldi con prezzo dimezzato.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 4: Che cosa è compreso nei trecento euro?",
+     "o": [
+      "Le spese",
+      "Il cibo",
+      "I mobili nuovi",
+      "Il bagno privato"
+     ],
+     "c": "a",
+     "e": "Nell'annuncio si legge che le spese sono incluse nell'affitto mensile.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 5: Quando bisogna telefonare per un appuntamento?",
+     "o": [
+      "La mattina",
+      "Il pomeriggio",
+      "La sera",
+      "Il sabato"
+     ],
+     "c": "a",
+     "e": "Lo studio è aperto nel pomeriggio, quindi si telefona al mattino.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "A2 — Lettura: Le mense scolastiche",
+   "passage": "In Italia la mensa scolastica non è solo un servizio per le famiglie: è un momento educativo. Negli ultimi anni molte scuole hanno cambiato i loro menù, riducendo la carne rossa e aumentando la quantità di frutta e verdura di stagione. In molte città i prodotti arrivano da aziende agricole vicine alla scuola, e questo permette ai bambini di conoscere da dove arriva il cibo che mangiano.\nNon mancano però i problemi. Una parte del cibo viene ancora buttata, perché ai bambini non piacciono alcune verdure o le porzioni sono troppo grandi. Per ridurre lo spreco, alcune scuole hanno organizzato laboratori di cucina e incontri con i produttori. I risultati sono incoraggianti: dopo questi incontri, i bambini mangiano più volentieri anche i piatti che prima rifiutavano.\nUn altro tema è il costo. In alcuni comuni il prezzo del pasto è molto alto e le famiglie con meno reddito faticano a pagarlo. Per questo molti comuni applicano tariffe diverse in base al reddito, e in alcuni casi il pasto è gratuito per chi ha più bisogno. Secondo gli esperti, garantire a tutti i bambini un pasto sano a scuola è una forma importante di uguaglianza.",
+   "qs": [
+    {
+     "q": "Qual è l'argomento principale del testo?",
+     "o": [
+      "Il valore educativo e sociale della mensa scolastica",
+      "La storia delle scuole italiane",
+      "I menù dei ristoranti",
+      "Le ricette della cucina regionale"
+     ],
+     "c": "a",
+     "e": "Il testo parla di cibo, spreco e costo nelle mense.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Come sono cambiati i menù delle scuole?",
+     "o": [
+      "C'è meno carne rossa e più frutta e verdura di stagione",
+      "C'è più carne e meno verdura",
+      "Sono uguali a prima",
+      "Non ci sono più primi piatti"
+     ],
+     "c": "a",
+     "e": "Il testo lo dice all'inizio del primo paragrafo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché i prodotti locali sono utili ai bambini?",
+     "o": [
+      "Perché imparano da dove arriva il cibo",
+      "Perché costano di meno",
+      "Perché sono più grandi",
+      "Perché si conservano più a lungo"
+     ],
+     "c": "a",
+     "e": "Il testo collega il cibo locale alla conoscenza dell'origine degli alimenti.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché una parte del cibo viene buttata?",
+     "o": [
+      "Ad alcuni bambini non piacciono certe verdure e le porzioni sono grandi",
+      "La cucina è chiusa",
+      "Il cibo arriva scaduto",
+      "Le scuole hanno troppi cuochi"
+     ],
+     "c": "a",
+     "e": "Il testo indica due cause dello spreco.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che effetto hanno i laboratori di cucina?",
+     "o": [
+      "I bambini mangiano più volentieri i piatti rifiutati",
+      "I bambini mangiano meno",
+      "I bambini cucinano a casa",
+      "I genitori pagano di più"
+     ],
+     "c": "a",
+     "e": "Il testo parla di risultati incoraggianti dopo gli incontri.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è il problema del costo del pasto?",
+     "o": [
+      "Per alcune famiglie è difficile pagarlo",
+      "È troppo basso",
+      "Non è mai gratuito",
+      "Dipende dall'età del bambino"
+     ],
+     "c": "a",
+     "e": "Il testo parla di famiglie con meno reddito.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa fanno molti comuni per aiutare le famiglie?",
+     "o": [
+      "Applicano tariffe diverse in base al reddito",
+      "Chiudono le mense",
+      "Aumentano i prezzi",
+      "Eliminano il pranzo"
+     ],
+     "c": "a",
+     "e": "In alcuni casi il pasto è addirittura gratuito.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa pensano gli esperti?",
+     "o": [
+      "Un pasto sano per tutti è una forma di uguaglianza",
+      "La mensa è inutile",
+      "I bambini devono mangiare a casa",
+      "La carne è necessaria ogni giorno"
+     ],
+     "c": "a",
+     "e": "Lo dicono nell'ultima frase del testo.",
+     "t": "inference"
+    },
+    {
+     "q": "Quale parola sostituisce meglio «faticano»?",
+     "o": [
+      "Hanno difficoltà",
+      "Sono stanchi",
+      "Corrono",
+      "Si riposano"
+     ],
+     "c": "a",
+     "e": "Nel contesto significa che pagare è difficile per queste famiglie.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è il tono generale del testo?",
+     "o": [
+      "Informativo, con speranza per il futuro",
+      "Molto critico",
+      "Ironico",
+      "Drammatico"
+     ],
+     "c": "a",
+     "e": "Il testo descrive problemi ma anche risultati positivi.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "A3 — Completamento: Una gita in montagna",
+   "passage": "Domenica scorsa io e i miei amici (1) ___ in montagna. Siamo partiti presto la mattina, (2) ___ il tempo era bellissimo e non volevamo perdere la giornata. Il sentiero (3) ___ saliva tra i boschi era abbastanza facile, anche se dopo due ore eravamo già stanchi. Verso mezzogiorno (4) ___ in un piccolo rifugio, dove abbiamo mangiato polenta e formaggio. Il gestore ci ha raccontato che d'inverno, quando c'è molta neve, il rifugio (5) ___ chiuso per quasi tre mesi. Dopo pranzo abbiamo (6) ___ fino alla cima, da dove la vista era stupenda. Purtroppo, mentre scendevamo, (7) ___ a piovere e siamo arrivati alla macchina tutti bagnati. Se avessimo (8) ___ le giacche impermeabili, non avremmo avuto problemi. Tuttavia, la giornata è stata così bella che (9) ___ già di organizzare un'altra gita il mese prossimo. Chi (10) ___ ancora venire con noi?",
+   "qs": [
+    {
+     "q": "Spazio 1",
+     "o": [
+      "siamo andati",
+      "abbiamo andato",
+      "andiamo stati",
+      "andati siamo"
+     ],
+     "c": "a",
+     "e": "Il verbo andare usa l'ausiliare essere al passato prossimo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 2",
+     "o": [
+      "perché",
+      "ma",
+      "quindi",
+      "oppure"
+     ],
+     "c": "a",
+     "e": "Si spiega il motivo della partenza, quindi serve perché.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 3",
+     "o": [
+      "che",
+      "chi",
+      "cui",
+      "dove"
+     ],
+     "c": "a",
+     "e": "Il pronome relativo soggetto riferito a sentiero è che.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 4",
+     "o": [
+      "siamo arrivati",
+      "abbiamo arrivato",
+      "arrivammo noi",
+      "siamo arrivato"
+     ],
+     "c": "a",
+     "e": "Il verbo arrivare vuole essere e il participio concorda con il soggetto plurale.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 5",
+     "o": [
+      "resta",
+      "rimane stato",
+      "restato",
+      "stia"
+     ],
+     "c": "a",
+     "e": "Per un fatto abituale serve il presente indicativo di restare.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 6",
+     "o": [
+      "camminato",
+      "camminando stato",
+      "camminare",
+      "cammino"
+     ],
+     "c": "a",
+     "e": "Con abbiamo serve il participio passato camminato.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 7",
+     "o": [
+      "ha cominciato",
+      "è cominciato di",
+      "cominciava di",
+      "cominciare"
+     ],
+     "c": "a",
+     "e": "Per un evento puntuale e improvviso si usa il passato prossimo.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 8",
+     "o": [
+      "portato",
+      "portare",
+      "portando",
+      "porto"
+     ],
+     "c": "a",
+     "e": "Nel periodo ipotetico del passato serve avessimo più participio.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 9",
+     "o": [
+      "abbiamo deciso",
+      "decidiamo stato",
+      "decido",
+      "deciderei"
+     ],
+     "c": "a",
+     "e": "Il passato prossimo di decidere con abbiamo indica azione conclusa.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 10",
+     "o": [
+      "vuole",
+      "volere",
+      "volendo",
+      "volesse stato"
+     ],
+     "c": "a",
+     "e": "Nella domanda diretta serve la terza persona singolare del presente.",
+     "t": "sentence_completion"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "A4 — Lettura: Lettera al direttore",
+   "passage": "Gentile direttore,\nLe scrivo perché abito da vent'anni in un quartiere che negli ultimi tempi è molto cambiato. Una volta c'erano il fornaio, il macellaio e la piccola libreria dove i ragazzi compravano i libri di scuola. Oggi quasi tutti i negozi hanno chiuso e al loro posto ci sono locali che aprono la sera e restano aperti fino a notte fonda. Capisco che anche questi locali offrono lavoro, ma la sera è diventato impossibile dormire.\nHo parlato con i miei vicini e quasi tutti hanno lo stesso problema. Abbiamo mandato una lettera al comune, ma finora nessuno ci ha risposto. Non chiediamo di chiudere i locali: chiediamo soltanto che la musica si fermi a mezzanotte e che i clienti non facciano rumore per strada. Credo che si possa trovare un equilibrio tra la vita notturna e il diritto al riposo.\nDistinti saluti,\nGiulia Ferri",
+   "qs": [
+    {
+     "q": "Perché scrive Giulia Ferri?",
+     "o": [
+      "Per lamentarsi del rumore notturno nel quartiere",
+      "Per aprire un locale",
+      "Per chiedere più negozi",
+      "Per cercare lavoro"
+     ],
+     "c": "a",
+     "e": "La lettera descrive il problema di chi non riesce a dormire.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Che cosa c'era nel quartiere vent'anni fa?",
+     "o": [
+      "Piccoli negozi come fornaio, macellaio e libreria",
+      "Soltanto locali notturni",
+      "Grandi supermercati",
+      "Uffici del comune"
+     ],
+     "c": "a",
+     "e": "La prima parte della lettera descrive il passato.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa ha fatto il gruppo di vicini?",
+     "o": [
+      "Ha scritto una lettera al comune",
+      "Ha chiuso i locali",
+      "Ha cambiato quartiere",
+      "Ha chiamato la polizia ogni sera"
+     ],
+     "c": "a",
+     "e": "La risposta del comune non è ancora arrivata.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa chiede Giulia?",
+     "o": [
+      "Di fermare la musica a mezzanotte",
+      "Di chiudere tutti i locali",
+      "Di aprire più negozi",
+      "Di ridurre le tasse"
+     ],
+     "c": "a",
+     "e": "Chiede di fermare la musica e il rumore in strada.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è la sua posizione sui locali?",
+     "o": [
+      "Non vuole chiuderli ma cerca un equilibrio",
+      "Li considera inutili",
+      "Li considera ottimi",
+      "Vuole lavorarci"
+     ],
+     "c": "a",
+     "e": "La frase finale parla di equilibrio tra vita notturna e riposo.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

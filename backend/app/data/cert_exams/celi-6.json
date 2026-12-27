@@ -1,0 +1,1501 @@
+{
+ "exam_type": "celi",
+ "lang": "it",
+ "field": null,
+ "mock_no": 6,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Silenzio, prego. Si sta svolgendo un esame. »\nTesto 2 — Messaggio: « Ciao Sofia, ti ho preso i biglietti per il teatro. Sono in tasca del tuo cappotto. A stasera! Dario »\nTesto 3 — Annuncio: « Regalo gattini di due mesi, molto affettuosi. Per informazioni chiamare la signora Lucia. »\nTesto 4 — Avviso: « La farmacia di via Verdi resterà chiusa per ferie dal 10 al 24 agosto. La farmacia di turno è in piazza Dante. »\nTesto 5 — E-mail: « Gentile studente, la lezione di domani è annullata. Il professore recupererà la lezione venerdì alle 11. »",
+   "question_text": "Testo 1: Che cosa bisogna fare?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fare silenzio"
+    },
+    {
+     "id": "b",
+     "text": "Spegnere la luce"
+    },
+    {
+     "id": "c",
+     "text": "Aprire le finestre"
+    },
+    {
+     "id": "d",
+     "text": "Uscire in fretta"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il cartello indica che c'è un esame in corso.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Silenzio, prego. Si sta svolgendo un esame. »\nTesto 2 — Messaggio: « Ciao Sofia, ti ho preso i biglietti per il teatro. Sono in tasca del tuo cappotto. A stasera! Dario »\nTesto 3 — Annuncio: « Regalo gattini di due mesi, molto affettuosi. Per informazioni chiamare la signora Lucia. »\nTesto 4 — Avviso: « La farmacia di via Verdi resterà chiusa per ferie dal 10 al 24 agosto. La farmacia di turno è in piazza Dante. »\nTesto 5 — E-mail: « Gentile studente, la lezione di domani è annullata. Il professore recupererà la lezione venerdì alle 11. »",
+   "question_text": "Testo 2: Dove sono i biglietti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sul tavolo"
+    },
+    {
+     "id": "b",
+     "text": "Nella tasca del cappotto di Sofia"
+    },
+    {
+     "id": "c",
+     "text": "In ufficio"
+    },
+    {
+     "id": "d",
+     "text": "Nella borsa di Dario"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Dario li ha già comprati.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Silenzio, prego. Si sta svolgendo un esame. »\nTesto 2 — Messaggio: « Ciao Sofia, ti ho preso i biglietti per il teatro. Sono in tasca del tuo cappotto. A stasera! Dario »\nTesto 3 — Annuncio: « Regalo gattini di due mesi, molto affettuosi. Per informazioni chiamare la signora Lucia. »\nTesto 4 — Avviso: « La farmacia di via Verdi resterà chiusa per ferie dal 10 al 24 agosto. La farmacia di turno è in piazza Dante. »\nTesto 5 — E-mail: « Gentile studente, la lezione di domani è annullata. Il professore recupererà la lezione venerdì alle 11. »",
+   "question_text": "Testo 3: Che cosa regala la signora Lucia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dei libri"
+    },
+    {
+     "id": "b",
+     "text": "Dei cani"
+    },
+    {
+     "id": "c",
+     "text": "Dei gattini"
+    },
+    {
+     "id": "d",
+     "text": "Dei mobili"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'annuncio parla di animali di due mesi.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Silenzio, prego. Si sta svolgendo un esame. »\nTesto 2 — Messaggio: « Ciao Sofia, ti ho preso i biglietti per il teatro. Sono in tasca del tuo cappotto. A stasera! Dario »\nTesto 3 — Annuncio: « Regalo gattini di due mesi, molto affettuosi. Per informazioni chiamare la signora Lucia. »\nTesto 4 — Avviso: « La farmacia di via Verdi resterà chiusa per ferie dal 10 al 24 agosto. La farmacia di turno è in piazza Dante. »\nTesto 5 — E-mail: « Gentile studente, la lezione di domani è annullata. Il professore recupererà la lezione venerdì alle 11. »",
+   "question_text": "Testo 4: Dove si trova la farmacia di turno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In via Mazzini"
+    },
+    {
+     "id": "b",
+     "text": "In via Verdi"
+    },
+    {
+     "id": "c",
+     "text": "In piazza Roma"
+    },
+    {
+     "id": "d",
+     "text": "In piazza Dante"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La farmacia di via Verdi è chiusa per ferie.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Silenzio, prego. Si sta svolgendo un esame. »\nTesto 2 — Messaggio: « Ciao Sofia, ti ho preso i biglietti per il teatro. Sono in tasca del tuo cappotto. A stasera! Dario »\nTesto 3 — Annuncio: « Regalo gattini di due mesi, molto affettuosi. Per informazioni chiamare la signora Lucia. »\nTesto 4 — Avviso: « La farmacia di via Verdi resterà chiusa per ferie dal 10 al 24 agosto. La farmacia di turno è in piazza Dante. »\nTesto 5 — E-mail: « Gentile studente, la lezione di domani è annullata. Il professore recupererà la lezione venerdì alle 11. »",
+   "question_text": "Testo 5: Quando sarà recuperata la lezione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Venerdì alle undici"
+    },
+    {
+     "id": "b",
+     "text": "Domani"
+    },
+    {
+     "id": "c",
+     "text": "Sabato mattina"
+    },
+    {
+     "id": "d",
+     "text": "Lunedì"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'e-mail annuncia l'annullamento della lezione di domani.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le città a misura di bambino",
+   "passage": "Negli ultimi anni molte città europee hanno cominciato a ripensare gli spazi pubblici per renderli più adatti ai bambini. L'idea è semplice: se una città è sicura e piacevole per i più piccoli, lo è anche per tutti gli altri. Per questo sono nate zone senza auto davanti alle scuole, piste ciclabili protette e piccoli parchi giochi in ogni quartiere.\nA Bologna, per esempio, in alcune strade vicino alle scuole le macchine non possono passare all'ora di entrata e di uscita. I genitori hanno notato che i bambini ora vanno a scuola a piedi o in bicicletta più spesso, e che nelle strade c'è meno traffico e meno inquinamento. Inoltre, i bambini sono più autonomi e si muovono con più sicurezza.\nNon tutti, però, sono d'accordo. Alcuni commercianti temono di perdere clienti perché le auto non possono parcheggiare vicino ai negozi. Le amministrazioni rispondono che i dati mostrano un effetto positivo: nelle zone pedonali, in genere, le vendite non diminuiscono perché più persone si fermano a camminare e a guardare le vetrine. Gli esperti consigliano di far partecipare cittadini e commercianti alle decisioni, per trovare soluzioni condivise.",
+   "question_text": "Qual è l'argomento del testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La storia di Bologna"
+    },
+    {
+     "id": "b",
+     "text": "Come rendere le città più adatte ai bambini"
+    },
+    {
+     "id": "c",
+     "text": "Il commercio in Europa"
+    },
+    {
+     "id": "d",
+     "text": "Le scuole private"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo parla di zone senza auto e di sicurezza.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le città a misura di bambino",
+   "passage": "Negli ultimi anni molte città europee hanno cominciato a ripensare gli spazi pubblici per renderli più adatti ai bambini. L'idea è semplice: se una città è sicura e piacevole per i più piccoli, lo è anche per tutti gli altri. Per questo sono nate zone senza auto davanti alle scuole, piste ciclabili protette e piccoli parchi giochi in ogni quartiere.\nA Bologna, per esempio, in alcune strade vicino alle scuole le macchine non possono passare all'ora di entrata e di uscita. I genitori hanno notato che i bambini ora vanno a scuola a piedi o in bicicletta più spesso, e che nelle strade c'è meno traffico e meno inquinamento. Inoltre, i bambini sono più autonomi e si muovono con più sicurezza.\nNon tutti, però, sono d'accordo. Alcuni commercianti temono di perdere clienti perché le auto non possono parcheggiare vicino ai negozi. Le amministrazioni rispondono che i dati mostrano un effetto positivo: nelle zone pedonali, in genere, le vendite non diminuiscono perché più persone si fermano a camminare e a guardare le vetrine. Gli esperti consigliano di far partecipare cittadini e commercianti alle decisioni, per trovare soluzioni condivise.",
+   "question_text": "Qual è l'idea di base?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le auto sono necessarie"
+    },
+    {
+     "id": "b",
+     "text": "I bambini devono restare a casa"
+    },
+    {
+     "id": "c",
+     "text": "Una città sicura per i bambini è migliore per tutti"
+    },
+    {
+     "id": "d",
+     "text": "Le scuole devono chiudere"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo dice il testo nel primo paragrafo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le città a misura di bambino",
+   "passage": "Negli ultimi anni molte città europee hanno cominciato a ripensare gli spazi pubblici per renderli più adatti ai bambini. L'idea è semplice: se una città è sicura e piacevole per i più piccoli, lo è anche per tutti gli altri. Per questo sono nate zone senza auto davanti alle scuole, piste ciclabili protette e piccoli parchi giochi in ogni quartiere.\nA Bologna, per esempio, in alcune strade vicino alle scuole le macchine non possono passare all'ora di entrata e di uscita. I genitori hanno notato che i bambini ora vanno a scuola a piedi o in bicicletta più spesso, e che nelle strade c'è meno traffico e meno inquinamento. Inoltre, i bambini sono più autonomi e si muovono con più sicurezza.\nNon tutti, però, sono d'accordo. Alcuni commercianti temono di perdere clienti perché le auto non possono parcheggiare vicino ai negozi. Le amministrazioni rispondono che i dati mostrano un effetto positivo: nelle zone pedonali, in genere, le vendite non diminuiscono perché più persone si fermano a camminare e a guardare le vetrine. Gli esperti consigliano di far partecipare cittadini e commercianti alle decisioni, per trovare soluzioni condivise.",
+   "question_text": "Che cosa è nato in molte città?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Più strade"
+    },
+    {
+     "id": "b",
+     "text": "Nuovi centri commerciali"
+    },
+    {
+     "id": "c",
+     "text": "Più parcheggi"
+    },
+    {
+     "id": "d",
+     "text": "Zone senza auto davanti alle scuole"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il testo cita anche piste ciclabili protette.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le città a misura di bambino",
+   "passage": "Negli ultimi anni molte città europee hanno cominciato a ripensare gli spazi pubblici per renderli più adatti ai bambini. L'idea è semplice: se una città è sicura e piacevole per i più piccoli, lo è anche per tutti gli altri. Per questo sono nate zone senza auto davanti alle scuole, piste ciclabili protette e piccoli parchi giochi in ogni quartiere.\nA Bologna, per esempio, in alcune strade vicino alle scuole le macchine non possono passare all'ora di entrata e di uscita. I genitori hanno notato che i bambini ora vanno a scuola a piedi o in bicicletta più spesso, e che nelle strade c'è meno traffico e meno inquinamento. Inoltre, i bambini sono più autonomi e si muovono con più sicurezza.\nNon tutti, però, sono d'accordo. Alcuni commercianti temono di perdere clienti perché le auto non possono parcheggiare vicino ai negozi. Le amministrazioni rispondono che i dati mostrano un effetto positivo: nelle zone pedonali, in genere, le vendite non diminuiscono perché più persone si fermano a camminare e a guardare le vetrine. Gli esperti consigliano di far partecipare cittadini e commercianti alle decisioni, per trovare soluzioni condivise.",
+   "question_text": "Che cosa succede a Bologna all'ora di entrata e uscita?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le macchine non possono passare"
+    },
+    {
+     "id": "b",
+     "text": "Le scuole chiudono"
+    },
+    {
+     "id": "c",
+     "text": "Le strade sono piene"
+    },
+    {
+     "id": "d",
+     "text": "Si paga un biglietto"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Succede in alcune strade vicino alle scuole.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le città a misura di bambino",
+   "passage": "Negli ultimi anni molte città europee hanno cominciato a ripensare gli spazi pubblici per renderli più adatti ai bambini. L'idea è semplice: se una città è sicura e piacevole per i più piccoli, lo è anche per tutti gli altri. Per questo sono nate zone senza auto davanti alle scuole, piste ciclabili protette e piccoli parchi giochi in ogni quartiere.\nA Bologna, per esempio, in alcune strade vicino alle scuole le macchine non possono passare all'ora di entrata e di uscita. I genitori hanno notato che i bambini ora vanno a scuola a piedi o in bicicletta più spesso, e che nelle strade c'è meno traffico e meno inquinamento. Inoltre, i bambini sono più autonomi e si muovono con più sicurezza.\nNon tutti, però, sono d'accordo. Alcuni commercianti temono di perdere clienti perché le auto non possono parcheggiare vicino ai negozi. Le amministrazioni rispondono che i dati mostrano un effetto positivo: nelle zone pedonali, in genere, le vendite non diminuiscono perché più persone si fermano a camminare e a guardare le vetrine. Gli esperti consigliano di far partecipare cittadini e commercianti alle decisioni, per trovare soluzioni condivise.",
+   "question_text": "Che cosa hanno notato i genitori?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I bambini sono più stanchi"
+    },
+    {
+     "id": "b",
+     "text": "I bambini vanno più spesso a scuola a piedi o in bici"
+    },
+    {
+     "id": "c",
+     "text": "Il traffico è aumentato"
+    },
+    {
+     "id": "d",
+     "text": "Le scuole sono più care"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo parla anche di meno inquinamento.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le città a misura di bambino",
+   "passage": "Negli ultimi anni molte città europee hanno cominciato a ripensare gli spazi pubblici per renderli più adatti ai bambini. L'idea è semplice: se una città è sicura e piacevole per i più piccoli, lo è anche per tutti gli altri. Per questo sono nate zone senza auto davanti alle scuole, piste ciclabili protette e piccoli parchi giochi in ogni quartiere.\nA Bologna, per esempio, in alcune strade vicino alle scuole le macchine non possono passare all'ora di entrata e di uscita. I genitori hanno notato che i bambini ora vanno a scuola a piedi o in bicicletta più spesso, e che nelle strade c'è meno traffico e meno inquinamento. Inoltre, i bambini sono più autonomi e si muovono con più sicurezza.\nNon tutti, però, sono d'accordo. Alcuni commercianti temono di perdere clienti perché le auto non possono parcheggiare vicino ai negozi. Le amministrazioni rispondono che i dati mostrano un effetto positivo: nelle zone pedonali, in genere, le vendite non diminuiscono perché più persone si fermano a camminare e a guardare le vetrine. Gli esperti consigliano di far partecipare cittadini e commercianti alle decisioni, per trovare soluzioni condivise.",
+   "question_text": "Perché alcuni commercianti sono preoccupati?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Temono la pioggia"
+    },
+    {
+     "id": "b",
+     "text": "Temono i furti"
+    },
+    {
+     "id": "c",
+     "text": "Temono di perdere clienti"
+    },
+    {
+     "id": "d",
+     "text": "Temono le tasse"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le auto non possono parcheggiare vicino ai negozi.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le città a misura di bambino",
+   "passage": "Negli ultimi anni molte città europee hanno cominciato a ripensare gli spazi pubblici per renderli più adatti ai bambini. L'idea è semplice: se una città è sicura e piacevole per i più piccoli, lo è anche per tutti gli altri. Per questo sono nate zone senza auto davanti alle scuole, piste ciclabili protette e piccoli parchi giochi in ogni quartiere.\nA Bologna, per esempio, in alcune strade vicino alle scuole le macchine non possono passare all'ora di entrata e di uscita. I genitori hanno notato che i bambini ora vanno a scuola a piedi o in bicicletta più spesso, e che nelle strade c'è meno traffico e meno inquinamento. Inoltre, i bambini sono più autonomi e si muovono con più sicurezza.\nNon tutti, però, sono d'accordo. Alcuni commercianti temono di perdere clienti perché le auto non possono parcheggiare vicino ai negozi. Le amministrazioni rispondono che i dati mostrano un effetto positivo: nelle zone pedonali, in genere, le vendite non diminuiscono perché più persone si fermano a camminare e a guardare le vetrine. Gli esperti consigliano di far partecipare cittadini e commercianti alle decisioni, per trovare soluzioni condivise.",
+   "question_text": "Che cosa rispondono le amministrazioni?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I negozi chiudono"
+    },
+    {
+     "id": "b",
+     "text": "Le vendite aumentano sempre del doppio"
+    },
+    {
+     "id": "c",
+     "text": "Le vendite si fermano"
+    },
+    {
+     "id": "d",
+     "text": "Le vendite in genere non diminuiscono"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Si basano sui dati delle zone pedonali.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le città a misura di bambino",
+   "passage": "Negli ultimi anni molte città europee hanno cominciato a ripensare gli spazi pubblici per renderli più adatti ai bambini. L'idea è semplice: se una città è sicura e piacevole per i più piccoli, lo è anche per tutti gli altri. Per questo sono nate zone senza auto davanti alle scuole, piste ciclabili protette e piccoli parchi giochi in ogni quartiere.\nA Bologna, per esempio, in alcune strade vicino alle scuole le macchine non possono passare all'ora di entrata e di uscita. I genitori hanno notato che i bambini ora vanno a scuola a piedi o in bicicletta più spesso, e che nelle strade c'è meno traffico e meno inquinamento. Inoltre, i bambini sono più autonomi e si muovono con più sicurezza.\nNon tutti, però, sono d'accordo. Alcuni commercianti temono di perdere clienti perché le auto non possono parcheggiare vicino ai negozi. Le amministrazioni rispondono che i dati mostrano un effetto positivo: nelle zone pedonali, in genere, le vendite non diminuiscono perché più persone si fermano a camminare e a guardare le vetrine. Gli esperti consigliano di far partecipare cittadini e commercianti alle decisioni, per trovare soluzioni condivise.",
+   "question_text": "Perché le vendite non diminuiscono nelle zone pedonali?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Più persone si fermano a camminare e guardare le vetrine"
+    },
+    {
+     "id": "b",
+     "text": "I prezzi sono più bassi"
+    },
+    {
+     "id": "c",
+     "text": "I negozi aprono più tardi"
+    },
+    {
+     "id": "d",
+     "text": "Ci sono più turisti"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il testo dà questa spiegazione.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le città a misura di bambino",
+   "passage": "Negli ultimi anni molte città europee hanno cominciato a ripensare gli spazi pubblici per renderli più adatti ai bambini. L'idea è semplice: se una città è sicura e piacevole per i più piccoli, lo è anche per tutti gli altri. Per questo sono nate zone senza auto davanti alle scuole, piste ciclabili protette e piccoli parchi giochi in ogni quartiere.\nA Bologna, per esempio, in alcune strade vicino alle scuole le macchine non possono passare all'ora di entrata e di uscita. I genitori hanno notato che i bambini ora vanno a scuola a piedi o in bicicletta più spesso, e che nelle strade c'è meno traffico e meno inquinamento. Inoltre, i bambini sono più autonomi e si muovono con più sicurezza.\nNon tutti, però, sono d'accordo. Alcuni commercianti temono di perdere clienti perché le auto non possono parcheggiare vicino ai negozi. Le amministrazioni rispondono che i dati mostrano un effetto positivo: nelle zone pedonali, in genere, le vendite non diminuiscono perché più persone si fermano a camminare e a guardare le vetrine. Gli esperti consigliano di far partecipare cittadini e commercianti alle decisioni, per trovare soluzioni condivise.",
+   "question_text": "Che consiglio danno gli esperti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Non cambiare le strade"
+    },
+    {
+     "id": "b",
+     "text": "Far partecipare cittadini e commercianti alle decisioni"
+    },
+    {
+     "id": "c",
+     "text": "Chiudere i negozi"
+    },
+    {
+     "id": "d",
+     "text": "Costruire più parcheggi"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Servono soluzioni condivise.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Le città a misura di bambino",
+   "passage": "Negli ultimi anni molte città europee hanno cominciato a ripensare gli spazi pubblici per renderli più adatti ai bambini. L'idea è semplice: se una città è sicura e piacevole per i più piccoli, lo è anche per tutti gli altri. Per questo sono nate zone senza auto davanti alle scuole, piste ciclabili protette e piccoli parchi giochi in ogni quartiere.\nA Bologna, per esempio, in alcune strade vicino alle scuole le macchine non possono passare all'ora di entrata e di uscita. I genitori hanno notato che i bambini ora vanno a scuola a piedi o in bicicletta più spesso, e che nelle strade c'è meno traffico e meno inquinamento. Inoltre, i bambini sono più autonomi e si muovono con più sicurezza.\nNon tutti, però, sono d'accordo. Alcuni commercianti temono di perdere clienti perché le auto non possono parcheggiare vicino ai negozi. Le amministrazioni rispondono che i dati mostrano un effetto positivo: nelle zone pedonali, in genere, le vendite non diminuiscono perché più persone si fermano a camminare e a guardare le vetrine. Gli esperti consigliano di far partecipare cittadini e commercianti alle decisioni, per trovare soluzioni condivise.",
+   "question_text": "Qual è il tono del testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Drammatico"
+    },
+    {
+     "id": "b",
+     "text": "Molto critico"
+    },
+    {
+     "id": "c",
+     "text": "Informativo e equilibrato"
+    },
+    {
+     "id": "d",
+     "text": "Ironico"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo presenta vantaggi e obiezioni.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un invito a cena",
+   "passage": "Cari amici,\nsabato prossimo vorrei (1) ___ a cena a casa mia per festeggiare il mio compleanno. Non è una festa grande: ci (2) ___ solo i miei amici più cari. Cucinerò io, e (3) ___ preparare il mio piatto preferito, le lasagne. Se qualcuno è vegetariano, mi (4) ___ di dirmelo prima, così preparo qualcosa di diverso. La cena comincerà alle otto, ma potete (5) ___ anche prima, se volete aiutarmi in cucina. Purtroppo non ho molti posti per parcheggiare, quindi (6) ___ meglio venire con i mezzi pubblici. L'ultimo autobus (7) ___ alle undici e mezza, ma se resterete più a lungo vi (8) ___ io a casa in macchina. Vi chiedo solo di (9) ___ entro mercoledì se potete venire. Spero che nessuno (10) ___ altri impegni!",
+   "question_text": "Spazio 1",
+   "options": [
+    {
+     "id": "a",
+     "text": "inviterete"
+    },
+    {
+     "id": "b",
+     "text": "invitate"
+    },
+    {
+     "id": "c",
+     "text": "invitando"
+    },
+    {
+     "id": "d",
+     "text": "invitarvi"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dopo vorrei serve l'infinito.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un invito a cena",
+   "passage": "Cari amici,\nsabato prossimo vorrei (1) ___ a cena a casa mia per festeggiare il mio compleanno. Non è una festa grande: ci (2) ___ solo i miei amici più cari. Cucinerò io, e (3) ___ preparare il mio piatto preferito, le lasagne. Se qualcuno è vegetariano, mi (4) ___ di dirmelo prima, così preparo qualcosa di diverso. La cena comincerà alle otto, ma potete (5) ___ anche prima, se volete aiutarmi in cucina. Purtroppo non ho molti posti per parcheggiare, quindi (6) ___ meglio venire con i mezzi pubblici. L'ultimo autobus (7) ___ alle undici e mezza, ma se resterete più a lungo vi (8) ___ io a casa in macchina. Vi chiedo solo di (9) ___ entro mercoledì se potete venire. Spero che nessuno (10) ___ altri impegni!",
+   "question_text": "Spazio 2",
+   "options": [
+    {
+     "id": "a",
+     "text": "saranno"
+    },
+    {
+     "id": "b",
+     "text": "sono stati"
+    },
+    {
+     "id": "c",
+     "text": "erano"
+    },
+    {
+     "id": "d",
+     "text": "siano"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Si indica il numero dei partecipanti nel futuro.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un invito a cena",
+   "passage": "Cari amici,\nsabato prossimo vorrei (1) ___ a cena a casa mia per festeggiare il mio compleanno. Non è una festa grande: ci (2) ___ solo i miei amici più cari. Cucinerò io, e (3) ___ preparare il mio piatto preferito, le lasagne. Se qualcuno è vegetariano, mi (4) ___ di dirmelo prima, così preparo qualcosa di diverso. La cena comincerà alle otto, ma potete (5) ___ anche prima, se volete aiutarmi in cucina. Purtroppo non ho molti posti per parcheggiare, quindi (6) ___ meglio venire con i mezzi pubblici. L'ultimo autobus (7) ___ alle undici e mezza, ma se resterete più a lungo vi (8) ___ io a casa in macchina. Vi chiedo solo di (9) ___ entro mercoledì se potete venire. Spero che nessuno (10) ___ altri impegni!",
+   "question_text": "Spazio 3",
+   "options": [
+    {
+     "id": "a",
+     "text": "volevo stato"
+    },
+    {
+     "id": "b",
+     "text": "vorrei"
+    },
+    {
+     "id": "c",
+     "text": "voglio stato"
+    },
+    {
+     "id": "d",
+     "text": "volessi"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Si esprime un desiderio educato con il condizionale.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un invito a cena",
+   "passage": "Cari amici,\nsabato prossimo vorrei (1) ___ a cena a casa mia per festeggiare il mio compleanno. Non è una festa grande: ci (2) ___ solo i miei amici più cari. Cucinerò io, e (3) ___ preparare il mio piatto preferito, le lasagne. Se qualcuno è vegetariano, mi (4) ___ di dirmelo prima, così preparo qualcosa di diverso. La cena comincerà alle otto, ma potete (5) ___ anche prima, se volete aiutarmi in cucina. Purtroppo non ho molti posti per parcheggiare, quindi (6) ___ meglio venire con i mezzi pubblici. L'ultimo autobus (7) ___ alle undici e mezza, ma se resterete più a lungo vi (8) ___ io a casa in macchina. Vi chiedo solo di (9) ___ entro mercoledì se potete venire. Spero che nessuno (10) ___ altri impegni!",
+   "question_text": "Spazio 4",
+   "options": [
+    {
+     "id": "a",
+     "text": "piace"
+    },
+    {
+     "id": "b",
+     "text": "dispiace"
+    },
+    {
+     "id": "c",
+     "text": "raccomando"
+    },
+    {
+     "id": "d",
+     "text": "vergogno"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'espressione mi raccomando di + infinito introduce una richiesta insistente.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un invito a cena",
+   "passage": "Cari amici,\nsabato prossimo vorrei (1) ___ a cena a casa mia per festeggiare il mio compleanno. Non è una festa grande: ci (2) ___ solo i miei amici più cari. Cucinerò io, e (3) ___ preparare il mio piatto preferito, le lasagne. Se qualcuno è vegetariano, mi (4) ___ di dirmelo prima, così preparo qualcosa di diverso. La cena comincerà alle otto, ma potete (5) ___ anche prima, se volete aiutarmi in cucina. Purtroppo non ho molti posti per parcheggiare, quindi (6) ___ meglio venire con i mezzi pubblici. L'ultimo autobus (7) ___ alle undici e mezza, ma se resterete più a lungo vi (8) ___ io a casa in macchina. Vi chiedo solo di (9) ___ entro mercoledì se potete venire. Spero che nessuno (10) ___ altri impegni!",
+   "question_text": "Spazio 5",
+   "options": [
+    {
+     "id": "a",
+     "text": "arrivate"
+    },
+    {
+     "id": "b",
+     "text": "arrivato"
+    },
+    {
+     "id": "c",
+     "text": "arrivando"
+    },
+    {
+     "id": "d",
+     "text": "arrivare"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dopo potete serve l'infinito.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un invito a cena",
+   "passage": "Cari amici,\nsabato prossimo vorrei (1) ___ a cena a casa mia per festeggiare il mio compleanno. Non è una festa grande: ci (2) ___ solo i miei amici più cari. Cucinerò io, e (3) ___ preparare il mio piatto preferito, le lasagne. Se qualcuno è vegetariano, mi (4) ___ di dirmelo prima, così preparo qualcosa di diverso. La cena comincerà alle otto, ma potete (5) ___ anche prima, se volete aiutarmi in cucina. Purtroppo non ho molti posti per parcheggiare, quindi (6) ___ meglio venire con i mezzi pubblici. L'ultimo autobus (7) ___ alle undici e mezza, ma se resterete più a lungo vi (8) ___ io a casa in macchina. Vi chiedo solo di (9) ___ entro mercoledì se potete venire. Spero che nessuno (10) ___ altri impegni!",
+   "question_text": "Spazio 6",
+   "options": [
+    {
+     "id": "a",
+     "text": "è"
+    },
+    {
+     "id": "b",
+     "text": "sono"
+    },
+    {
+     "id": "c",
+     "text": "sia"
+    },
+    {
+     "id": "d",
+     "text": "stato"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Si esprime un'opinione generale con è meglio.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un invito a cena",
+   "passage": "Cari amici,\nsabato prossimo vorrei (1) ___ a cena a casa mia per festeggiare il mio compleanno. Non è una festa grande: ci (2) ___ solo i miei amici più cari. Cucinerò io, e (3) ___ preparare il mio piatto preferito, le lasagne. Se qualcuno è vegetariano, mi (4) ___ di dirmelo prima, così preparo qualcosa di diverso. La cena comincerà alle otto, ma potete (5) ___ anche prima, se volete aiutarmi in cucina. Purtroppo non ho molti posti per parcheggiare, quindi (6) ___ meglio venire con i mezzi pubblici. L'ultimo autobus (7) ___ alle undici e mezza, ma se resterete più a lungo vi (8) ___ io a casa in macchina. Vi chiedo solo di (9) ___ entro mercoledì se potete venire. Spero che nessuno (10) ___ altri impegni!",
+   "question_text": "Spazio 7",
+   "options": [
+    {
+     "id": "a",
+     "text": "passerebbe stato"
+    },
+    {
+     "id": "b",
+     "text": "passa"
+    },
+    {
+     "id": "c",
+     "text": "passava"
+    },
+    {
+     "id": "d",
+     "text": "passato"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Si descrive un orario fisso con il presente.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un invito a cena",
+   "passage": "Cari amici,\nsabato prossimo vorrei (1) ___ a cena a casa mia per festeggiare il mio compleanno. Non è una festa grande: ci (2) ___ solo i miei amici più cari. Cucinerò io, e (3) ___ preparare il mio piatto preferito, le lasagne. Se qualcuno è vegetariano, mi (4) ___ di dirmelo prima, così preparo qualcosa di diverso. La cena comincerà alle otto, ma potete (5) ___ anche prima, se volete aiutarmi in cucina. Purtroppo non ho molti posti per parcheggiare, quindi (6) ___ meglio venire con i mezzi pubblici. L'ultimo autobus (7) ___ alle undici e mezza, ma se resterete più a lungo vi (8) ___ io a casa in macchina. Vi chiedo solo di (9) ___ entro mercoledì se potete venire. Spero che nessuno (10) ___ altri impegni!",
+   "question_text": "Spazio 8",
+   "options": [
+    {
+     "id": "a",
+     "text": "riaccompagnato"
+    },
+    {
+     "id": "b",
+     "text": "riaccompagnavo"
+    },
+    {
+     "id": "c",
+     "text": "riaccompagno"
+    },
+    {
+     "id": "d",
+     "text": "riaccompagnando"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Si promette di accompagnare gli amici con il presente.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un invito a cena",
+   "passage": "Cari amici,\nsabato prossimo vorrei (1) ___ a cena a casa mia per festeggiare il mio compleanno. Non è una festa grande: ci (2) ___ solo i miei amici più cari. Cucinerò io, e (3) ___ preparare il mio piatto preferito, le lasagne. Se qualcuno è vegetariano, mi (4) ___ di dirmelo prima, così preparo qualcosa di diverso. La cena comincerà alle otto, ma potete (5) ___ anche prima, se volete aiutarmi in cucina. Purtroppo non ho molti posti per parcheggiare, quindi (6) ___ meglio venire con i mezzi pubblici. L'ultimo autobus (7) ___ alle undici e mezza, ma se resterete più a lungo vi (8) ___ io a casa in macchina. Vi chiedo solo di (9) ___ entro mercoledì se potete venire. Spero che nessuno (10) ___ altri impegni!",
+   "question_text": "Spazio 9",
+   "options": [
+    {
+     "id": "a",
+     "text": "conferma"
+    },
+    {
+     "id": "b",
+     "text": "confermato"
+    },
+    {
+     "id": "c",
+     "text": "confermando"
+    },
+    {
+     "id": "d",
+     "text": "confermare"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dopo di serve l'infinito.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Un invito a cena",
+   "passage": "Cari amici,\nsabato prossimo vorrei (1) ___ a cena a casa mia per festeggiare il mio compleanno. Non è una festa grande: ci (2) ___ solo i miei amici più cari. Cucinerò io, e (3) ___ preparare il mio piatto preferito, le lasagne. Se qualcuno è vegetariano, mi (4) ___ di dirmelo prima, così preparo qualcosa di diverso. La cena comincerà alle otto, ma potete (5) ___ anche prima, se volete aiutarmi in cucina. Purtroppo non ho molti posti per parcheggiare, quindi (6) ___ meglio venire con i mezzi pubblici. L'ultimo autobus (7) ___ alle undici e mezza, ma se resterete più a lungo vi (8) ___ io a casa in macchina. Vi chiedo solo di (9) ___ entro mercoledì se potete venire. Spero che nessuno (10) ___ altri impegni!",
+   "question_text": "Spazio 10",
+   "options": [
+    {
+     "id": "a",
+     "text": "abbia"
+    },
+    {
+     "id": "b",
+     "text": "ha"
+    },
+    {
+     "id": "c",
+     "text": "avrà"
+    },
+    {
+     "id": "d",
+     "text": "aveva"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Dopo spero che serve il congiuntivo presente.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un racconto breve",
+   "passage": "Ogni mattina Carlo andava al lavoro in autobus e si sedeva sempre accanto al finestrino. Guardava la città svegliarsi: i negozi che aprivano, i bambini che correvano verso la scuola, i vecchi che prendevano il caffè al bar. Un giorno notò una donna che lo salutava dall'altra parte della strada. Non la conosceva, eppure il suo viso gli sembrava familiare. Il giorno dopo la rivide e ricambiò il saluto con un sorriso. Dopo una settimana, scese dall'autobus un po' prima del solito e le andò incontro per presentarsi. Scoprì che era la nuova libraia di una piccola libreria. Da quella mattina cominciarono a parlare di libri e, dopo qualche mese, aprirono insieme un piccolo circolo di lettura per il quartiere.",
+   "question_text": "Di che cosa parla il racconto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Di un viaggio lungo"
+    },
+    {
+     "id": "b",
+     "text": "Di un incontro che porta a una nuova attività"
+    },
+    {
+     "id": "c",
+     "text": "Di un incidente"
+    },
+    {
+     "id": "d",
+     "text": "Di un lavoro difficile"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Dal saluto nasce un'amicizia e poi un circolo di lettura.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un racconto breve",
+   "passage": "Ogni mattina Carlo andava al lavoro in autobus e si sedeva sempre accanto al finestrino. Guardava la città svegliarsi: i negozi che aprivano, i bambini che correvano verso la scuola, i vecchi che prendevano il caffè al bar. Un giorno notò una donna che lo salutava dall'altra parte della strada. Non la conosceva, eppure il suo viso gli sembrava familiare. Il giorno dopo la rivide e ricambiò il saluto con un sorriso. Dopo una settimana, scese dall'autobus un po' prima del solito e le andò incontro per presentarsi. Scoprì che era la nuova libraia di una piccola libreria. Da quella mattina cominciarono a parlare di libri e, dopo qualche mese, aprirono insieme un piccolo circolo di lettura per il quartiere.",
+   "question_text": "Come andava al lavoro Carlo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A piedi"
+    },
+    {
+     "id": "b",
+     "text": "In bicicletta"
+    },
+    {
+     "id": "c",
+     "text": "In autobus"
+    },
+    {
+     "id": "d",
+     "text": "In auto"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Si sedeva sempre vicino al finestrino.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un racconto breve",
+   "passage": "Ogni mattina Carlo andava al lavoro in autobus e si sedeva sempre accanto al finestrino. Guardava la città svegliarsi: i negozi che aprivano, i bambini che correvano verso la scuola, i vecchi che prendevano il caffè al bar. Un giorno notò una donna che lo salutava dall'altra parte della strada. Non la conosceva, eppure il suo viso gli sembrava familiare. Il giorno dopo la rivide e ricambiò il saluto con un sorriso. Dopo una settimana, scese dall'autobus un po' prima del solito e le andò incontro per presentarsi. Scoprì che era la nuova libraia di una piccola libreria. Da quella mattina cominciarono a parlare di libri e, dopo qualche mese, aprirono insieme un piccolo circolo di lettura per il quartiere.",
+   "question_text": "Che cosa notò un giorno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un amico"
+    },
+    {
+     "id": "b",
+     "text": "Un cane"
+    },
+    {
+     "id": "c",
+     "text": "Un incidente"
+    },
+    {
+     "id": "d",
+     "text": "Una donna che lo salutava"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La donna era dall'altra parte della strada.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un racconto breve",
+   "passage": "Ogni mattina Carlo andava al lavoro in autobus e si sedeva sempre accanto al finestrino. Guardava la città svegliarsi: i negozi che aprivano, i bambini che correvano verso la scuola, i vecchi che prendevano il caffè al bar. Un giorno notò una donna che lo salutava dall'altra parte della strada. Non la conosceva, eppure il suo viso gli sembrava familiare. Il giorno dopo la rivide e ricambiò il saluto con un sorriso. Dopo una settimana, scese dall'autobus un po' prima del solito e le andò incontro per presentarsi. Scoprì che era la nuova libraia di una piccola libreria. Da quella mattina cominciarono a parlare di libri e, dopo qualche mese, aprirono insieme un piccolo circolo di lettura per il quartiere.",
+   "question_text": "Chi era la donna?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La nuova libraia"
+    },
+    {
+     "id": "b",
+     "text": "Una vecchia amica"
+    },
+    {
+     "id": "c",
+     "text": "Una collega"
+    },
+    {
+     "id": "d",
+     "text": "Una vicina di casa"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Carlo lo scoprì quando scese dall'autobus.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Un racconto breve",
+   "passage": "Ogni mattina Carlo andava al lavoro in autobus e si sedeva sempre accanto al finestrino. Guardava la città svegliarsi: i negozi che aprivano, i bambini che correvano verso la scuola, i vecchi che prendevano il caffè al bar. Un giorno notò una donna che lo salutava dall'altra parte della strada. Non la conosceva, eppure il suo viso gli sembrava familiare. Il giorno dopo la rivide e ricambiò il saluto con un sorriso. Dopo una settimana, scese dall'autobus un po' prima del solito e le andò incontro per presentarsi. Scoprì che era la nuova libraia di una piccola libreria. Da quella mattina cominciarono a parlare di libri e, dopo qualche mese, aprirono insieme un piccolo circolo di lettura per il quartiere.",
+   "question_text": "Che cosa fecero insieme dopo qualche mese?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aprirono una libreria"
+    },
+    {
+     "id": "b",
+     "text": "Aprirono un circolo di lettura"
+    },
+    {
+     "id": "c",
+     "text": "Partirono"
+    },
+    {
+     "id": "d",
+     "text": "Cambiarono lavoro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il circolo era rivolto al quartiere.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao, sono Chiara. Sabato sera facciamo una cena a sorpresa per Anna. Porta una bottiglia di vino e non dire niente a nessuno! »\nMessaggio 2 : « Gentile cliente, la sua prenotazione del volo per Londra è stata modificata. La partenza è ora alle 6.50 invece che alle 8. »\nMessaggio 3 : « Signori passeggeri, vi informiamo che questo treno ha un ritardo di quindici minuti a causa di un guasto. »\nMessaggio 4 : « Buongiorno, sono la maestra di Luca. Domani i bambini devono portare una merenda sana e una bottiglietta d'acqua. »\nMessaggio 5 : « Ciao Gianni, ho ricevuto il tuo messaggio. Purtroppo non posso aiutarti con il trasloco sabato, ma domenica sono libero. »",
+   "question_text": "Messaggio 1: Che cosa deve portare l'ascoltatore?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una bottiglia di vino"
+    },
+    {
+     "id": "b",
+     "text": "Un dolce"
+    },
+    {
+     "id": "c",
+     "text": "Un regalo"
+    },
+    {
+     "id": "d",
+     "text": "Dei fiori"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Chiara organizza una cena a sorpresa.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao, sono Chiara. Sabato sera facciamo una cena a sorpresa per Anna. Porta una bottiglia di vino e non dire niente a nessuno! »\nMessaggio 2 : « Gentile cliente, la sua prenotazione del volo per Londra è stata modificata. La partenza è ora alle 6.50 invece che alle 8. »\nMessaggio 3 : « Signori passeggeri, vi informiamo che questo treno ha un ritardo di quindici minuti a causa di un guasto. »\nMessaggio 4 : « Buongiorno, sono la maestra di Luca. Domani i bambini devono portare una merenda sana e una bottiglietta d'acqua. »\nMessaggio 5 : « Ciao Gianni, ho ricevuto il tuo messaggio. Purtroppo non posso aiutarti con il trasloco sabato, ma domenica sono libero. »",
+   "question_text": "Messaggio 2: Che cosa cambia nel volo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La destinazione"
+    },
+    {
+     "id": "b",
+     "text": "L'orario di partenza"
+    },
+    {
+     "id": "c",
+     "text": "Il prezzo"
+    },
+    {
+     "id": "d",
+     "text": "Il numero del posto"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La partenza è anticipata.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao, sono Chiara. Sabato sera facciamo una cena a sorpresa per Anna. Porta una bottiglia di vino e non dire niente a nessuno! »\nMessaggio 2 : « Gentile cliente, la sua prenotazione del volo per Londra è stata modificata. La partenza è ora alle 6.50 invece che alle 8. »\nMessaggio 3 : « Signori passeggeri, vi informiamo che questo treno ha un ritardo di quindici minuti a causa di un guasto. »\nMessaggio 4 : « Buongiorno, sono la maestra di Luca. Domani i bambini devono portare una merenda sana e una bottiglietta d'acqua. »\nMessaggio 5 : « Ciao Gianni, ho ricevuto il tuo messaggio. Purtroppo non posso aiutarti con il trasloco sabato, ma domenica sono libero. »",
+   "question_text": "Messaggio 3: Perché il treno è in ritardo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A causa della neve"
+    },
+    {
+     "id": "b",
+     "text": "A causa di uno sciopero"
+    },
+    {
+     "id": "c",
+     "text": "A causa di un guasto"
+    },
+    {
+     "id": "d",
+     "text": "A causa di un incidente"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il ritardo è di quindici minuti.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao, sono Chiara. Sabato sera facciamo una cena a sorpresa per Anna. Porta una bottiglia di vino e non dire niente a nessuno! »\nMessaggio 2 : « Gentile cliente, la sua prenotazione del volo per Londra è stata modificata. La partenza è ora alle 6.50 invece che alle 8. »\nMessaggio 3 : « Signori passeggeri, vi informiamo che questo treno ha un ritardo di quindici minuti a causa di un guasto. »\nMessaggio 4 : « Buongiorno, sono la maestra di Luca. Domani i bambini devono portare una merenda sana e una bottiglietta d'acqua. »\nMessaggio 5 : « Ciao Gianni, ho ricevuto il tuo messaggio. Purtroppo non posso aiutarti con il trasloco sabato, ma domenica sono libero. »",
+   "question_text": "Messaggio 4: Che cosa devono portare i bambini?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una felpa"
+    },
+    {
+     "id": "b",
+     "text": "Un libro"
+    },
+    {
+     "id": "c",
+     "text": "Un gioco"
+    },
+    {
+     "id": "d",
+     "text": "Una merenda sana e una bottiglietta d'acqua"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La maestra lo comunica per il giorno dopo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao, sono Chiara. Sabato sera facciamo una cena a sorpresa per Anna. Porta una bottiglia di vino e non dire niente a nessuno! »\nMessaggio 2 : « Gentile cliente, la sua prenotazione del volo per Londra è stata modificata. La partenza è ora alle 6.50 invece che alle 8. »\nMessaggio 3 : « Signori passeggeri, vi informiamo che questo treno ha un ritardo di quindici minuti a causa di un guasto. »\nMessaggio 4 : « Buongiorno, sono la maestra di Luca. Domani i bambini devono portare una merenda sana e una bottiglietta d'acqua. »\nMessaggio 5 : « Ciao Gianni, ho ricevuto il tuo messaggio. Purtroppo non posso aiutarti con il trasloco sabato, ma domenica sono libero. »",
+   "question_text": "Messaggio 5: Quando può aiutare con il trasloco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Domenica"
+    },
+    {
+     "id": "b",
+     "text": "Sabato"
+    },
+    {
+     "id": "c",
+     "text": "Venerdì"
+    },
+    {
+     "id": "d",
+     "text": "Mai"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Non può aiutare il sabato.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Tina: Che bello rivederti, Paolo! Come va l'università? Paolo: Bene, ma sono molto stanco. Ho tre esami a giugno e devo ancora studiare molto. Tina: Quale ti preoccupa di più? Paolo: Diritto privato. È una materia difficile, con tantissimi articoli da ricordare. Tina: Studi da solo? Paolo: No, abbiamo formato un gruppo di quattro persone. Ci incontriamo in biblioteca tre volte alla settimana. Tina: Che bella idea. Io non ci sono mai riuscita: mi distraevo. Paolo: All'inizio succedeva anche a noi, ma poi abbiamo stabilito delle regole: niente telefono e una pausa ogni ora.\nDialogo 2 — Cliente: Buongiorno, ho un problema con la connessione internet. Da due giorni va molto lenta. Operatore: Mi dispiace. Può dirmi il suo numero di cliente? Cliente: Sì, è il 4521. Operatore: Grazie. Vedo che c'è un guasto nella sua zona. I tecnici stanno lavorando e il servizio sarà ripristinato entro domani sera. Cliente: Ma io lavoro da casa, non posso aspettare così tanto! Operatore: Capisco. Posso offrirle un abbonamento mobile con dati illimitati per due giorni, gratis. Cliente: Va bene, può essere una soluzione. Operatore: Perfetto. Le invio un messaggio con le istruzioni.",
+   "question_text": "Dialogo 1: Quanti esami ha Paolo a giugno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Due"
+    },
+    {
+     "id": "b",
+     "text": "Tre"
+    },
+    {
+     "id": "c",
+     "text": "Quattro"
+    },
+    {
+     "id": "d",
+     "text": "Uno"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Paolo dice di essere stanco.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Tina: Che bello rivederti, Paolo! Come va l'università? Paolo: Bene, ma sono molto stanco. Ho tre esami a giugno e devo ancora studiare molto. Tina: Quale ti preoccupa di più? Paolo: Diritto privato. È una materia difficile, con tantissimi articoli da ricordare. Tina: Studi da solo? Paolo: No, abbiamo formato un gruppo di quattro persone. Ci incontriamo in biblioteca tre volte alla settimana. Tina: Che bella idea. Io non ci sono mai riuscita: mi distraevo. Paolo: All'inizio succedeva anche a noi, ma poi abbiamo stabilito delle regole: niente telefono e una pausa ogni ora.\nDialogo 2 — Cliente: Buongiorno, ho un problema con la connessione internet. Da due giorni va molto lenta. Operatore: Mi dispiace. Può dirmi il suo numero di cliente? Cliente: Sì, è il 4521. Operatore: Grazie. Vedo che c'è un guasto nella sua zona. I tecnici stanno lavorando e il servizio sarà ripristinato entro domani sera. Cliente: Ma io lavoro da casa, non posso aspettare così tanto! Operatore: Capisco. Posso offrirle un abbonamento mobile con dati illimitati per due giorni, gratis. Cliente: Va bene, può essere una soluzione. Operatore: Perfetto. Le invio un messaggio con le istruzioni.",
+   "question_text": "Dialogo 1: Quale materia preoccupa Paolo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Matematica"
+    },
+    {
+     "id": "b",
+     "text": "Storia"
+    },
+    {
+     "id": "c",
+     "text": "Diritto privato"
+    },
+    {
+     "id": "d",
+     "text": "Medicina"
+    }
+   ],
+   "correct": "c",
+   "explanation": "È una materia con molti articoli da ricordare.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Tina: Che bello rivederti, Paolo! Come va l'università? Paolo: Bene, ma sono molto stanco. Ho tre esami a giugno e devo ancora studiare molto. Tina: Quale ti preoccupa di più? Paolo: Diritto privato. È una materia difficile, con tantissimi articoli da ricordare. Tina: Studi da solo? Paolo: No, abbiamo formato un gruppo di quattro persone. Ci incontriamo in biblioteca tre volte alla settimana. Tina: Che bella idea. Io non ci sono mai riuscita: mi distraevo. Paolo: All'inizio succedeva anche a noi, ma poi abbiamo stabilito delle regole: niente telefono e una pausa ogni ora.\nDialogo 2 — Cliente: Buongiorno, ho un problema con la connessione internet. Da due giorni va molto lenta. Operatore: Mi dispiace. Può dirmi il suo numero di cliente? Cliente: Sì, è il 4521. Operatore: Grazie. Vedo che c'è un guasto nella sua zona. I tecnici stanno lavorando e il servizio sarà ripristinato entro domani sera. Cliente: Ma io lavoro da casa, non posso aspettare così tanto! Operatore: Capisco. Posso offrirle un abbonamento mobile con dati illimitati per due giorni, gratis. Cliente: Va bene, può essere una soluzione. Operatore: Perfetto. Le invio un messaggio con le istruzioni.",
+   "question_text": "Dialogo 1: Quante persone ci sono nel gruppo di studio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dieci"
+    },
+    {
+     "id": "b",
+     "text": "Due"
+    },
+    {
+     "id": "c",
+     "text": "Sei"
+    },
+    {
+     "id": "d",
+     "text": "Quattro"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Si incontrano tre volte alla settimana.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Tina: Che bello rivederti, Paolo! Come va l'università? Paolo: Bene, ma sono molto stanco. Ho tre esami a giugno e devo ancora studiare molto. Tina: Quale ti preoccupa di più? Paolo: Diritto privato. È una materia difficile, con tantissimi articoli da ricordare. Tina: Studi da solo? Paolo: No, abbiamo formato un gruppo di quattro persone. Ci incontriamo in biblioteca tre volte alla settimana. Tina: Che bella idea. Io non ci sono mai riuscita: mi distraevo. Paolo: All'inizio succedeva anche a noi, ma poi abbiamo stabilito delle regole: niente telefono e una pausa ogni ora.\nDialogo 2 — Cliente: Buongiorno, ho un problema con la connessione internet. Da due giorni va molto lenta. Operatore: Mi dispiace. Può dirmi il suo numero di cliente? Cliente: Sì, è il 4521. Operatore: Grazie. Vedo che c'è un guasto nella sua zona. I tecnici stanno lavorando e il servizio sarà ripristinato entro domani sera. Cliente: Ma io lavoro da casa, non posso aspettare così tanto! Operatore: Capisco. Posso offrirle un abbonamento mobile con dati illimitati per due giorni, gratis. Cliente: Va bene, può essere una soluzione. Operatore: Perfetto. Le invio un messaggio con le istruzioni.",
+   "question_text": "Dialogo 1: Dove studiano?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In biblioteca"
+    },
+    {
+     "id": "b",
+     "text": "A casa di Paolo"
+    },
+    {
+     "id": "c",
+     "text": "In un bar"
+    },
+    {
+     "id": "d",
+     "text": "In un parco"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il gruppo si incontra in un luogo di studio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Tina: Che bello rivederti, Paolo! Come va l'università? Paolo: Bene, ma sono molto stanco. Ho tre esami a giugno e devo ancora studiare molto. Tina: Quale ti preoccupa di più? Paolo: Diritto privato. È una materia difficile, con tantissimi articoli da ricordare. Tina: Studi da solo? Paolo: No, abbiamo formato un gruppo di quattro persone. Ci incontriamo in biblioteca tre volte alla settimana. Tina: Che bella idea. Io non ci sono mai riuscita: mi distraevo. Paolo: All'inizio succedeva anche a noi, ma poi abbiamo stabilito delle regole: niente telefono e una pausa ogni ora.\nDialogo 2 — Cliente: Buongiorno, ho un problema con la connessione internet. Da due giorni va molto lenta. Operatore: Mi dispiace. Può dirmi il suo numero di cliente? Cliente: Sì, è il 4521. Operatore: Grazie. Vedo che c'è un guasto nella sua zona. I tecnici stanno lavorando e il servizio sarà ripristinato entro domani sera. Cliente: Ma io lavoro da casa, non posso aspettare così tanto! Operatore: Capisco. Posso offrirle un abbonamento mobile con dati illimitati per due giorni, gratis. Cliente: Va bene, può essere una soluzione. Operatore: Perfetto. Le invio un messaggio con le istruzioni.",
+   "question_text": "Dialogo 1: Quali regole hanno stabilito?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Studiare solo di notte"
+    },
+    {
+     "id": "b",
+     "text": "Niente telefono e una pausa ogni ora"
+    },
+    {
+     "id": "c",
+     "text": "Parlare molto"
+    },
+    {
+     "id": "d",
+     "text": "Mangiare insieme"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le regole servono per non distrarsi.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Tina: Che bello rivederti, Paolo! Come va l'università? Paolo: Bene, ma sono molto stanco. Ho tre esami a giugno e devo ancora studiare molto. Tina: Quale ti preoccupa di più? Paolo: Diritto privato. È una materia difficile, con tantissimi articoli da ricordare. Tina: Studi da solo? Paolo: No, abbiamo formato un gruppo di quattro persone. Ci incontriamo in biblioteca tre volte alla settimana. Tina: Che bella idea. Io non ci sono mai riuscita: mi distraevo. Paolo: All'inizio succedeva anche a noi, ma poi abbiamo stabilito delle regole: niente telefono e una pausa ogni ora.\nDialogo 2 — Cliente: Buongiorno, ho un problema con la connessione internet. Da due giorni va molto lenta. Operatore: Mi dispiace. Può dirmi il suo numero di cliente? Cliente: Sì, è il 4521. Operatore: Grazie. Vedo che c'è un guasto nella sua zona. I tecnici stanno lavorando e il servizio sarà ripristinato entro domani sera. Cliente: Ma io lavoro da casa, non posso aspettare così tanto! Operatore: Capisco. Posso offrirle un abbonamento mobile con dati illimitati per due giorni, gratis. Cliente: Va bene, può essere una soluzione. Operatore: Perfetto. Le invio un messaggio con le istruzioni.",
+   "question_text": "Dialogo 2: Qual è il problema del cliente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La bolletta è alta"
+    },
+    {
+     "id": "b",
+     "text": "Il telefono è rotto"
+    },
+    {
+     "id": "c",
+     "text": "Internet è molto lento"
+    },
+    {
+     "id": "d",
+     "text": "La linea non c'è"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il problema dura da due giorni.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Tina: Che bello rivederti, Paolo! Come va l'università? Paolo: Bene, ma sono molto stanco. Ho tre esami a giugno e devo ancora studiare molto. Tina: Quale ti preoccupa di più? Paolo: Diritto privato. È una materia difficile, con tantissimi articoli da ricordare. Tina: Studi da solo? Paolo: No, abbiamo formato un gruppo di quattro persone. Ci incontriamo in biblioteca tre volte alla settimana. Tina: Che bella idea. Io non ci sono mai riuscita: mi distraevo. Paolo: All'inizio succedeva anche a noi, ma poi abbiamo stabilito delle regole: niente telefono e una pausa ogni ora.\nDialogo 2 — Cliente: Buongiorno, ho un problema con la connessione internet. Da due giorni va molto lenta. Operatore: Mi dispiace. Può dirmi il suo numero di cliente? Cliente: Sì, è il 4521. Operatore: Grazie. Vedo che c'è un guasto nella sua zona. I tecnici stanno lavorando e il servizio sarà ripristinato entro domani sera. Cliente: Ma io lavoro da casa, non posso aspettare così tanto! Operatore: Capisco. Posso offrirle un abbonamento mobile con dati illimitati per due giorni, gratis. Cliente: Va bene, può essere una soluzione. Operatore: Perfetto. Le invio un messaggio con le istruzioni.",
+   "question_text": "Dialogo 2: Qual è il numero di cliente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Due quattro cinque uno"
+    },
+    {
+     "id": "b",
+     "text": "Cinque quattro uno due"
+    },
+    {
+     "id": "c",
+     "text": "Quattro due cinque uno"
+    },
+    {
+     "id": "d",
+     "text": "Quattro cinque due uno"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'operatore lo chiede per controllare.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Tina: Che bello rivederti, Paolo! Come va l'università? Paolo: Bene, ma sono molto stanco. Ho tre esami a giugno e devo ancora studiare molto. Tina: Quale ti preoccupa di più? Paolo: Diritto privato. È una materia difficile, con tantissimi articoli da ricordare. Tina: Studi da solo? Paolo: No, abbiamo formato un gruppo di quattro persone. Ci incontriamo in biblioteca tre volte alla settimana. Tina: Che bella idea. Io non ci sono mai riuscita: mi distraevo. Paolo: All'inizio succedeva anche a noi, ma poi abbiamo stabilito delle regole: niente telefono e una pausa ogni ora.\nDialogo 2 — Cliente: Buongiorno, ho un problema con la connessione internet. Da due giorni va molto lenta. Operatore: Mi dispiace. Può dirmi il suo numero di cliente? Cliente: Sì, è il 4521. Operatore: Grazie. Vedo che c'è un guasto nella sua zona. I tecnici stanno lavorando e il servizio sarà ripristinato entro domani sera. Cliente: Ma io lavoro da casa, non posso aspettare così tanto! Operatore: Capisco. Posso offrirle un abbonamento mobile con dati illimitati per due giorni, gratis. Cliente: Va bene, può essere una soluzione. Operatore: Perfetto. Le invio un messaggio con le istruzioni.",
+   "question_text": "Dialogo 2: Quando sarà risolto il guasto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entro domani sera"
+    },
+    {
+     "id": "b",
+     "text": "Subito"
+    },
+    {
+     "id": "c",
+     "text": "Tra una settimana"
+    },
+    {
+     "id": "d",
+     "text": "Oggi pomeriggio"
+    }
+   ],
+   "correct": "a",
+   "explanation": "I tecnici stanno lavorando.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Tina: Che bello rivederti, Paolo! Come va l'università? Paolo: Bene, ma sono molto stanco. Ho tre esami a giugno e devo ancora studiare molto. Tina: Quale ti preoccupa di più? Paolo: Diritto privato. È una materia difficile, con tantissimi articoli da ricordare. Tina: Studi da solo? Paolo: No, abbiamo formato un gruppo di quattro persone. Ci incontriamo in biblioteca tre volte alla settimana. Tina: Che bella idea. Io non ci sono mai riuscita: mi distraevo. Paolo: All'inizio succedeva anche a noi, ma poi abbiamo stabilito delle regole: niente telefono e una pausa ogni ora.\nDialogo 2 — Cliente: Buongiorno, ho un problema con la connessione internet. Da due giorni va molto lenta. Operatore: Mi dispiace. Può dirmi il suo numero di cliente? Cliente: Sì, è il 4521. Operatore: Grazie. Vedo che c'è un guasto nella sua zona. I tecnici stanno lavorando e il servizio sarà ripristinato entro domani sera. Cliente: Ma io lavoro da casa, non posso aspettare così tanto! Operatore: Capisco. Posso offrirle un abbonamento mobile con dati illimitati per due giorni, gratis. Cliente: Va bene, può essere una soluzione. Operatore: Perfetto. Le invio un messaggio con le istruzioni.",
+   "question_text": "Dialogo 2: Perché il cliente è preoccupato?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deve uscire"
+    },
+    {
+     "id": "b",
+     "text": "Lavora da casa"
+    },
+    {
+     "id": "c",
+     "text": "Ha un esame"
+    },
+    {
+     "id": "d",
+     "text": "Ha un viaggio"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il cliente non può aspettare così tanto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Tina: Che bello rivederti, Paolo! Come va l'università? Paolo: Bene, ma sono molto stanco. Ho tre esami a giugno e devo ancora studiare molto. Tina: Quale ti preoccupa di più? Paolo: Diritto privato. È una materia difficile, con tantissimi articoli da ricordare. Tina: Studi da solo? Paolo: No, abbiamo formato un gruppo di quattro persone. Ci incontriamo in biblioteca tre volte alla settimana. Tina: Che bella idea. Io non ci sono mai riuscita: mi distraevo. Paolo: All'inizio succedeva anche a noi, ma poi abbiamo stabilito delle regole: niente telefono e una pausa ogni ora.\nDialogo 2 — Cliente: Buongiorno, ho un problema con la connessione internet. Da due giorni va molto lenta. Operatore: Mi dispiace. Può dirmi il suo numero di cliente? Cliente: Sì, è il 4521. Operatore: Grazie. Vedo che c'è un guasto nella sua zona. I tecnici stanno lavorando e il servizio sarà ripristinato entro domani sera. Cliente: Ma io lavoro da casa, non posso aspettare così tanto! Operatore: Capisco. Posso offrirle un abbonamento mobile con dati illimitati per due giorni, gratis. Cliente: Va bene, può essere una soluzione. Operatore: Perfetto. Le invio un messaggio con le istruzioni.",
+   "question_text": "Dialogo 2: Che cosa offre l'operatore?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un nuovo contratto"
+    },
+    {
+     "id": "b",
+     "text": "Uno sconto"
+    },
+    {
+     "id": "c",
+     "text": "Un abbonamento mobile con dati illimitati per due giorni"
+    },
+    {
+     "id": "d",
+     "text": "Un rimborso"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'offerta dell'operatore è gratuita e dura due giorni, in attesa della riparazione.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un notiziario locale",
+   "passage": "Speaker: Buonasera, ecco le notizie principali della nostra città. Da lunedì prossimo comincerà la sperimentazione della nuova linea di autobus elettrici, che collegherà la stazione con l'ospedale ogni quindici minuti. Il biglietto costerà come quello degli altri autobus. Nel fine settimana, inoltre, la biblioteca comunale organizza una grande vendita di libri usati, con prezzi da uno a cinque euro; i soldi serviranno a comprare nuovi libri per i bambini. Per quanto riguarda il tempo, domani sarà nuvoloso al mattino, con possibili piogge nel pomeriggio, mentre da giovedì tornerà il sole e la temperatura salirà fino a ventiquattro gradi. Infine, ricordiamo che martedì il servizio di raccolta dei rifiuti sarà sospeso a causa di una manifestazione sindacale.",
+   "question_text": "Quale linea comincia lunedì?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una linea di metro"
+    },
+    {
+     "id": "b",
+     "text": "Una linea di treni"
+    },
+    {
+     "id": "c",
+     "text": "Una linea di tram"
+    },
+    {
+     "id": "d",
+     "text": "Una linea di autobus elettrici"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Collegherà la stazione con l'ospedale.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un notiziario locale",
+   "passage": "Speaker: Buonasera, ecco le notizie principali della nostra città. Da lunedì prossimo comincerà la sperimentazione della nuova linea di autobus elettrici, che collegherà la stazione con l'ospedale ogni quindici minuti. Il biglietto costerà come quello degli altri autobus. Nel fine settimana, inoltre, la biblioteca comunale organizza una grande vendita di libri usati, con prezzi da uno a cinque euro; i soldi serviranno a comprare nuovi libri per i bambini. Per quanto riguarda il tempo, domani sarà nuvoloso al mattino, con possibili piogge nel pomeriggio, mentre da giovedì tornerà il sole e la temperatura salirà fino a ventiquattro gradi. Infine, ricordiamo che martedì il servizio di raccolta dei rifiuti sarà sospeso a causa di una manifestazione sindacale.",
+   "question_text": "Ogni quanto passano gli autobus?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ogni quindici minuti"
+    },
+    {
+     "id": "b",
+     "text": "Ogni ora"
+    },
+    {
+     "id": "c",
+     "text": "Ogni cinque minuti"
+    },
+    {
+     "id": "d",
+     "text": "Ogni mezz'ora"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il biglietto costa come per gli altri autobus.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un notiziario locale",
+   "passage": "Speaker: Buonasera, ecco le notizie principali della nostra città. Da lunedì prossimo comincerà la sperimentazione della nuova linea di autobus elettrici, che collegherà la stazione con l'ospedale ogni quindici minuti. Il biglietto costerà come quello degli altri autobus. Nel fine settimana, inoltre, la biblioteca comunale organizza una grande vendita di libri usati, con prezzi da uno a cinque euro; i soldi serviranno a comprare nuovi libri per i bambini. Per quanto riguarda il tempo, domani sarà nuvoloso al mattino, con possibili piogge nel pomeriggio, mentre da giovedì tornerà il sole e la temperatura salirà fino a ventiquattro gradi. Infine, ricordiamo che martedì il servizio di raccolta dei rifiuti sarà sospeso a causa di una manifestazione sindacale.",
+   "question_text": "Quanto costano i libri usati?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sono gratuiti"
+    },
+    {
+     "id": "b",
+     "text": "Da uno a cinque euro"
+    },
+    {
+     "id": "c",
+     "text": "Da dieci a venti euro"
+    },
+    {
+     "id": "d",
+     "text": "Cinquanta euro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La vendita è nel fine settimana.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un notiziario locale",
+   "passage": "Speaker: Buonasera, ecco le notizie principali della nostra città. Da lunedì prossimo comincerà la sperimentazione della nuova linea di autobus elettrici, che collegherà la stazione con l'ospedale ogni quindici minuti. Il biglietto costerà come quello degli altri autobus. Nel fine settimana, inoltre, la biblioteca comunale organizza una grande vendita di libri usati, con prezzi da uno a cinque euro; i soldi serviranno a comprare nuovi libri per i bambini. Per quanto riguarda il tempo, domani sarà nuvoloso al mattino, con possibili piogge nel pomeriggio, mentre da giovedì tornerà il sole e la temperatura salirà fino a ventiquattro gradi. Infine, ricordiamo che martedì il servizio di raccolta dei rifiuti sarà sospeso a causa di una manifestazione sindacale.",
+   "question_text": "Come sarà il tempo giovedì?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nevoso"
+    },
+    {
+     "id": "b",
+     "text": "Piovoso"
+    },
+    {
+     "id": "c",
+     "text": "Soleggiato, con temperature fino a ventiquattro gradi"
+    },
+    {
+     "id": "d",
+     "text": "Freddo"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Domani invece il pomeriggio sarà piovoso.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Un notiziario locale",
+   "passage": "Speaker: Buonasera, ecco le notizie principali della nostra città. Da lunedì prossimo comincerà la sperimentazione della nuova linea di autobus elettrici, che collegherà la stazione con l'ospedale ogni quindici minuti. Il biglietto costerà come quello degli altri autobus. Nel fine settimana, inoltre, la biblioteca comunale organizza una grande vendita di libri usati, con prezzi da uno a cinque euro; i soldi serviranno a comprare nuovi libri per i bambini. Per quanto riguarda il tempo, domani sarà nuvoloso al mattino, con possibili piogge nel pomeriggio, mentre da giovedì tornerà il sole e la temperatura salirà fino a ventiquattro gradi. Infine, ricordiamo che martedì il servizio di raccolta dei rifiuti sarà sospeso a causa di una manifestazione sindacale.",
+   "question_text": "Perché martedì non ci sarà la raccolta dei rifiuti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per un guasto"
+    },
+    {
+     "id": "b",
+     "text": "A causa della pioggia"
+    },
+    {
+     "id": "c",
+     "text": "Per una festa"
+    },
+    {
+     "id": "d",
+     "text": "A causa di una manifestazione sindacale"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Lo speaker lo ricorda alla fine.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "writing",
+   "group": "w51",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 1. Sei stato/a male e non puoi andare a lavorare. Scrivi un'e-mail al tuo capo: spiega perché non vieni, di' per quanto tempo pensi di restare a casa e proponi come organizzare il lavoro. (almeno 60 parole)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Rispettare la consegna (motivo, durata, proposta)",
+     "Usare un registro formale",
+     "Scrivere frasi corrette",
+     "Usare formule di apertura e chiusura"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Gentile dottor Bianchi,\n\nle scrivo per informarla che oggi non potrò venire in ufficio perché ho la febbre alta e il medico mi ha consigliato di restare a casa. Penso di poter tornare lunedì prossimo.\n\nNel frattempo, posso lavorare da casa sui documenti più urgenti e rispondere alle e-mail dei clienti. Ho già avvisato la collega Marta per la riunione di domani.\n\nLa ringrazio per la comprensione.\n\nCordiali saluti,\nFrancesca Neri",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 52,
+   "category": "writing",
+   "group": "w52",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 2. Scrivi un testo di circa 100 parole sul tema: «Un posto che mi piace molto». Descrivi il luogo, racconta che cosa fai lì e spiega perché è importante per te. (almeno 100 parole)",
+   "options": {
+    "min_words": 100,
+    "minutes": 30,
+    "rubric": [
+     "Descrivere il luogo con dettagli",
+     "Raccontare le attività svolte lì",
+     "Spiegare l'importanza personale del luogo",
+     "Usare connettivi e lessico adatto"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Il mio posto preferito\n\nIl posto che amo di più è un piccolo parco vicino a casa mia. Ci sono molti alberi, alcune panchine e un laghetto dove vivono le anatre. D'estate l'ombra è fresca e d'autunno i colori delle foglie sono bellissimi.\n\nQuando ho tempo, vado lì con un libro e mi siedo vicino all'acqua. A volte faccio una passeggiata con la mia amica, altre volte porto un panino e pranzo all'aperto. Nel fine settimana ci sono anche molte famiglie con bambini e l'atmosfera è molto allegra.\n\nPer me questo parco è importante perché è un luogo dove posso rilassarmi dopo una settimana di lavoro. Inoltre mi ricorda il giardino della casa dove sono cresciuta e mi fa sentire un po' a casa anche in una città nuova.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Cours de cuisine italienne tous les mercredis soir à 19 h. Inscription à l'accueil du centre culturel. »\nDocument 2 — Message : « Anna, la réunion est annulée. On se voit demain à 9 h dans mon bureau. Cordialement, M. Berger »\nDocument 3 — Panneau : « Attention, sol glissant. Ne pas courir. »\nDocument 4 — Annonce : « Vends vélo d'enfant, très bon état, 40 euros. Téléphone : 06 55 44 33 22. »\nDocument 5 — Courriel : « Votre abonnement à la salle de sport expire le 30 juin. Pour le renouveler, passez à l'accueil. »",
+   "qs": [
+    {
+     "q": "Document 1 : Quand a lieu le cours de cuisine ?",
+     "o": [
+      "Le mercredi soir",
+      "Le mardi matin",
+      "Le samedi soir",
+      "Tous les jours"
+     ],
+     "c": "a",
+     "e": "L'affiche indique mercredi, dix-neuf heures.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 2 : Que dit M. Berger à Anna ?",
+     "o": [
+      "La réunion est annulée et ils se verront demain à neuf heures",
+      "La réunion est avancée",
+      "Il est absent demain",
+      "Elle doit envoyer un courriel"
+     ],
+     "c": "a",
+     "e": "Le message annonce un nouveau rendez-vous.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 3 : Que signifie ce panneau ?",
+     "o": [
+      "Il faut faire attention car le sol est glissant",
+      "Il est interdit d'entrer",
+      "La salle est fermée",
+      "Il faut courir"
+     ],
+     "c": "a",
+     "e": "Le panneau recommande de ne pas courir.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 4 : Que vend la personne ?",
+     "o": [
+      "Un vélo d'enfant",
+      "Une voiture",
+      "Un téléphone",
+      "Un jouet"
+     ],
+     "c": "a",
+     "e": "L'annonce donne un prix de quarante euros.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 5 : Que doit faire l'abonné pour renouveler son abonnement ?",
+     "o": [
+      "Passer à l'accueil",
+      "Écrire un courriel",
+      "Payer en ligne",
+      "Appeler le directeur"
+     ],
+     "c": "a",
+     "e": "Le courriel invite à passer à l'accueil avant le trente juin.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « Je suis désolée, je ne pourrai pas venir à ton anniversaire samedi, ma grand-mère est à l'hôpital. Je t'appelle dimanche. »\nDocument 7 — Annonce du cinéma : « La séance de 20 h est complète. Il reste des places pour celle de 22 h. »\nDocument 8 — Courriel du propriétaire : « Les travaux de peinture dans l'escalier commenceront lundi et dureront deux semaines. Merci de votre compréhension. »\nDocument 9 — Notice de médicament : « Prendre un comprimé matin et soir, pendant les repas. Ne pas dépasser sept jours de traitement. »\nDocument 10 — Annonce de l'école de langues : « Nouveaux horaires du cours de français : lundi et jeudi de 18 h à 20 h. Les inscriptions sont ouvertes jusqu'au 10 septembre. »",
+   "qs": [
+    {
+     "q": "Document 6 : Pourquoi la personne ne vient-elle pas ?",
+     "o": [
+      "Sa grand-mère est à l'hôpital",
+      "Elle travaille",
+      "Elle est en vacances",
+      "Elle est malade"
+     ],
+     "c": "a",
+     "e": "Elle promet de téléphoner dimanche.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 7 : Que peut faire un spectateur qui veut voir le film ce soir ?",
+     "o": [
+      "Choisir la séance de vingt-deux heures",
+      "Choisir la séance de vingt heures",
+      "Attendre demain",
+      "Annuler"
+     ],
+     "c": "a",
+     "e": "La séance de vingt heures est complète.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 8 : Combien de temps dureront les travaux ?",
+     "o": [
+      "Deux semaines",
+      "Deux jours",
+      "Un mois",
+      "Une semaine"
+     ],
+     "c": "a",
+     "e": "Les travaux de peinture commenceront lundi et dureront deux semaines.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 9 : Quelle est la durée maximale du traitement ?",
+     "o": [
+      "Sept jours",
+      "Trois jours",
+      "Un mois",
+      "Dix jours"
+     ],
+     "c": "a",
+     "e": "La notice interdit de dépasser cette durée.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 10 : Jusqu'à quand peut-on s'inscrire ?",
+     "o": [
+      "Jusqu'au dix septembre",
+      "Jusqu'à lundi",
+      "Jusqu'à la fin de l'année",
+      "Jusqu'à jeudi"
+     ],
+     "c": "a",
+     "e": "Les cours ont lieu le lundi et le jeudi.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Texte 1 : Les petits commerces de village (B1)",
+   "passage": "Dans beaucoup de villages, les petits commerces ferment les uns après les autres. La boulangerie, l'épicerie ou le café ne trouvent plus assez de clients, car les habitants font leurs courses en voiture dans les grands supermarchés de la ville voisine. Pourtant, ces commerces jouent un rôle important : ils créent du lien entre les habitants et rendent service aux personnes âgées qui ne conduisent pas.\nPour les sauver, certaines mairies agissent. Elles réduisent le loyer des locaux commerciaux ou construisent elles-mêmes un « multiservice » qui réunit une épicerie, un point poste et un petit café. Les habitants peuvent aussi aider en achetant leur pain et leurs légumes dans le village. Dans certaines communes, ce système fonctionne bien et attire même de nouveaux habitants.",
+   "qs": [
+    {
+     "q": "De quoi parle le texte ?",
+     "o": [
+      "De la difficulté des petits commerces de village",
+      "Des grands supermarchés",
+      "Des voyages",
+      "Des écoles"
+     ],
+     "c": "a",
+     "e": "Le texte décrit les fermetures et les solutions possibles.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Pourquoi les petits commerces ferment-ils ?",
+     "o": [
+      "Les habitants font leurs courses dans de grands supermarchés",
+      "Les commerçants sont trop âgés",
+      "Les loyers sont gratuits",
+      "Il n'y a plus de produits"
+     ],
+     "c": "a",
+     "e": "Les clients vont en voiture à la ville voisine.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel rôle jouent ces commerces ?",
+     "o": [
+      "Ils créent du lien et aident les personnes âgées",
+      "Ils vendent des voitures",
+      "Ils sont inutiles",
+      "Ils fabriquent des produits"
+     ],
+     "c": "a",
+     "e": "Le texte souligne leur utilité sociale.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Qu'est-ce qu'un « multiservice » ?",
+     "o": [
+      "Un lieu réunissant épicerie, point poste et café",
+      "Un grand supermarché",
+      "Une école",
+      "Une mairie"
+     ],
+     "c": "a",
+     "e": "C'est une solution créée par certaines mairies.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel peut être l'effet de ce système ?",
+     "o": [
+      "Il attire de nouveaux habitants",
+      "Il fait fermer les commerces",
+      "Il augmente les loyers",
+      "Il isole les villages"
+     ],
+     "c": "a",
+     "e": "Dans certaines communes, il fonctionne bien.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Texte 2 : Les vacances sans avion (B2)",
+   "passage": "De plus en plus de voyageurs choisissent de renoncer à l'avion pour leurs vacances. Cette tendance, parfois appelée « flygskam » dans les pays nordiques, s'explique par la prise de conscience de l'impact climatique du transport aérien. Les voyageurs préfèrent le train, le bus ou même le voilier, et choisissent des destinations plus proches.\nLes professionnels du tourisme s'adaptent : des agences proposent des séjours « zéro avion » avec des itinéraires en train à travers l'Europe, et des compagnies ferroviaires développent leurs liaisons de nuit. Les destinations de proximité, comme les régions françaises, bénéficient de cet engouement.\nCependant, cette tendance a ses limites. Le train reste souvent plus cher que l'avion, et les trajets sont plus longs, ce qui est difficile à concilier avec des congés limités. Les spécialistes soulignent donc que le changement de comportement doit s'accompagner d'une amélioration de l'offre ferroviaire pour toucher un public plus large.",
+   "qs": [
+    {
+     "q": "Quel est le sujet principal du texte ?",
+     "o": [
+      "Le choix de renoncer à l'avion pour les vacances",
+      "Les voyages d'affaires",
+      "Les compagnies aériennes",
+      "Les prix des hôtels"
+     ],
+     "c": "a",
+     "e": "Le texte décrit une tendance et ses limites.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Comment cette tendance s'explique-t-elle ?",
+     "o": [
+      "Par la prise de conscience de l'impact climatique de l'avion",
+      "Par la peur de voler",
+      "Par le prix du carburant seulement",
+      "Par la mode"
+     ],
+     "c": "a",
+     "e": "Elle vient des pays nordiques.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Comment les professionnels du tourisme s'adaptent-ils ?",
+     "o": [
+      "Ils proposent des séjours sans avion et des liaisons ferroviaires de nuit",
+      "Ils ferment leurs agences",
+      "Ils vendent plus de billets d'avion",
+      "Ils baissent les prix"
+     ],
+     "c": "a",
+     "e": "Les régions françaises en profitent.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelles sont les limites évoquées ?",
+     "o": [
+      "Le train est souvent plus cher et plus long",
+      "Le train est dangereux",
+      "Le train est interdit",
+      "Le train est trop rapide"
+     ],
+     "c": "a",
+     "e": "Cela s'ajoute à des congés limités.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Que faut-il selon les spécialistes ?",
+     "o": [
+      "Améliorer l'offre ferroviaire",
+      "Interdire l'avion",
+      "Supprimer les vacances",
+      "Réduire les trains"
+     ],
+     "c": "a",
+     "e": "Cela permettrait de toucher un public plus large.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Texte 3 : Les médias et la vérification des faits (B2–C1)",
+   "passage": "À l'heure où l'information circule instantanément sur les réseaux sociaux, de nombreuses rédactions ont créé des équipes dédiées à la vérification des faits. Leur travail consiste à contrôler l'origine d'une photo, à croiser les sources, à consulter des experts et à publier des corrections lorsqu'une information fausse devient virale.\nCette activité se heurte pourtant à une difficulté de fond : une fausse information se diffuse plus vite et plus largement qu'un démenti. Les chercheurs expliquent que les contenus qui provoquent une émotion forte, comme la colère ou la peur, sont partagés davantage, indépendamment de leur véracité. De plus, ceux qui adhèrent à une rumeur tendent à rejeter les corrections, qu'ils perçoivent comme une attaque contre leur identité.\nPour mieux lutter contre la désinformation, les spécialistes recommandent de renforcer l'éducation aux médias dès l'école, afin d'apprendre à repérer les signaux d'alerte : source inconnue, titre alarmiste, absence de date. Ils insistent aussi sur la responsabilité des plateformes, qui pourraient ralentir la diffusion des contenus douteux sans pour autant censurer.",
+   "qs": [
+    {
+     "q": "Quel est le sujet du texte ?",
+     "o": [
+      "La vérification des faits face à la désinformation",
+      "La publicité",
+      "La photographie",
+      "Les journalistes sportifs"
+     ],
+     "c": "a",
+     "e": "Le texte décrit un travail et ses difficultés.",
+     "t": "main_idea"
+    },
+    {
+     "q": "En quoi consiste le travail des équipes de vérification ?",
+     "o": [
+      "Contrôler l'origine des contenus, croiser les sources et publier des corrections",
+      "Écrire des romans",
+      "Créer des rumeurs",
+      "Vendre des journaux"
+     ],
+     "c": "a",
+     "e": "Le texte détaille leurs tâches.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Pourquoi les fausses informations se diffusent-elles si vite ?",
+     "o": [
+      "Elles provoquent des émotions fortes qui sont davantage partagées",
+      "Elles sont plus longues",
+      "Elles sont gratuites",
+      "Elles sont plus fiables"
+     ],
+     "c": "a",
+     "e": "La colère et la peur favorisent le partage.",
+     "t": "inference"
+    },
+    {
+     "q": "Pourquoi certains rejettent-ils les corrections ?",
+     "o": [
+      "Ils les perçoivent comme une attaque contre leur identité",
+      "Ils ne savent pas lire",
+      "Elles sont trop longues",
+      "Elles sont payantes"
+     ],
+     "c": "a",
+     "e": "Le texte parle de ceux qui adhèrent à une rumeur.",
+     "t": "inference"
+    },
+    {
+     "q": "Quelle solution les spécialistes recommandent-ils ?",
+     "o": [
+      "Renforcer l'éducation aux médias dès l'école",
+      "Fermer les réseaux sociaux",
+      "Censurer les contenus",
+      "Supprimer les journaux"
+     ],
+     "c": "a",
+     "e": "Ils parlent aussi de la responsabilité des plateformes.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "r6",
+   "title": "Texte 4 : La dette écologique (C1–C2)",
+   "passage": "On dit souvent que les générations futures hériteront d'une dette financière, mais on évoque moins la dette écologique que nous leur laissons. Elle désigne l'ensemble des dommages causés à l'environnement que nous ne compensons pas : épuisement des ressources, perte de biodiversité, accumulation de déchets. À la différence d'une dette financière, elle ne peut pas être renégociée ou effacée : certains dommages sont irréversibles.\nCette notion fait l'objet de débats. Certains économistes jugent que l'on peut compenser des dégâts écologiques par de la croissance et de l'innovation, estimant que les générations futures disposeront de technologies qui résoudront en partie les problèmes actuels. D'autres répliquent que ce pari est risqué et que l'on ne peut ni remplacer une espèce disparue ni garantir le progrès technique.\nAu-delà de la controverse, la notion a un mérite : elle rappelle que nos choix présents engagent des personnes qui ne peuvent pas encore s'exprimer. Elle invite à considérer la responsabilité envers le futur comme un enjeu politique à part entière.",
+   "qs": [
+    {
+     "q": "Que désigne la « dette écologique » ?",
+     "o": [
+      "Les dommages à l'environnement que nous ne compensons pas",
+      "Une dette d'argent",
+      "Une taxe",
+      "Un impôt local"
+     ],
+     "c": "a",
+     "e": "L'auteur la compare à une dette financière.",
+     "t": "main_idea"
+    },
+    {
+     "q": "En quoi diffère-t-elle d'une dette financière ?",
+     "o": [
+      "Elle ne peut pas être renégociée car certains dommages sont irréversibles",
+      "Elle est plus petite",
+      "Elle est plus facile à payer",
+      "Elle est effacée automatiquement"
+     ],
+     "c": "a",
+     "e": "Le texte souligne l'irréversibilité.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel est l'argument de certains économistes ?",
+     "o": [
+      "La croissance et l'innovation pourraient compenser les dégâts",
+      "Il faut arrêter de produire",
+      "La nature se répare seule",
+      "Les générations futures paieront"
+     ],
+     "c": "a",
+     "e": "Ils font le pari du progrès technique.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel mérite l'auteur reconnaît-il à cette notion ?",
+     "o": [
+      "Elle rappelle que nos choix engagent des personnes qui ne peuvent pas encore s'exprimer",
+      "Elle réduit les impôts",
+      "Elle simplifie l'économie",
+      "Elle supprime le débat"
+     ],
+     "c": "a",
+     "e": "La responsabilité envers le futur devient un enjeu politique.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Il y a un grand supermarché à côté de la gare. »\nPhrase 2 : « Je mange du poisson le vendredi. »\nPhrase 3 : « Mon anniversaire est le douze mars. »\nPhrase 4 : « Nous avons deux chats et un chien. »\nPhrase 5 : « Le cours de français commence à neuf heures. »",
+   "qs": [
+    {
+     "q": "Phrase 1 : Où est le supermarché ?",
+     "o": [
+      "À côté de la gare",
+      "Près de l'école",
+      "En face de la banque",
+      "Derrière l'église"
+     ],
+     "c": "a",
+     "e": "La phrase donne une indication de lieu.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 2 : Quand la personne mange-t-elle du poisson ?",
+     "o": [
+      "Le vendredi",
+      "Le lundi",
+      "Le dimanche",
+      "Tous les jours"
+     ],
+     "c": "a",
+     "e": "C'est une habitude hebdomadaire.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 3 : Quelle est la date de l'anniversaire ?",
+     "o": [
+      "Le douze mars",
+      "Le deux mars",
+      "Le douze mai",
+      "Le vingt mars"
+     ],
+     "c": "a",
+     "e": "La personne donne le jour et le mois.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 4 : Combien d'animaux la famille a-t-elle ?",
+     "o": [
+      "Trois",
+      "Deux",
+      "Quatre",
+      "Cinq"
+     ],
+     "c": "a",
+     "e": "Elle a deux chats et un chien.",
+     "t": "detail"
+    },
+    {
+     "q": "Phrase 5 : À quelle heure commence le cours ?",
+     "o": [
+      "À neuf heures",
+      "À dix heures",
+      "À huit heures",
+      "À midi"
+     ],
+     "c": "a",
+     "e": "Le cours est un cours de français.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Lui : Il fait froid aujourd'hui, n'oublie pas ton manteau. Elle : Oui, merci, je prends aussi mon écharpe.\nDialogue 7 — Elle : Vous avez une table pour quatre personnes ? Serveur : Oui, par ici, près de la fenêtre.\nDialogue 8 — Lui : J'ai raté mon examen. Elle : Ne t'inquiète pas, tu pourras le repasser en septembre.\nDialogue 9 — Elle : Tu viens à la soirée de Léa ? Lui : Je voudrais bien, mais je dois garder mon petit frère.\nDialogue 10 — Lui : Qu'est-ce que tu as acheté ? Elle : Un cadeau pour ma mère, un joli foulard bleu.",
+   "qs": [
+    {
+     "q": "Dialogue 6 : Qu'est-ce que la femme va prendre ?",
+     "o": [
+      "Son manteau et son écharpe",
+      "Son parapluie",
+      "Ses gants",
+      "Son sac"
+     ],
+     "c": "a",
+     "e": "Il fait froid aujourd'hui.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 7 : Où le serveur installe-t-il les clients ?",
+     "o": [
+      "Près de la fenêtre",
+      "Près de la porte",
+      "Au fond",
+      "Dehors"
+     ],
+     "c": "a",
+     "e": "Ils veulent une table pour quatre personnes.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 8 : Quand l'homme pourra-t-il repasser l'examen ?",
+     "o": [
+      "En septembre",
+      "En juin",
+      "Demain",
+      "En décembre"
+     ],
+     "c": "a",
+     "e": "La femme le rassure en disant qu'il pourra repasser l'examen en septembre.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 9 : Pourquoi l'homme ne peut-il pas aller à la soirée ?",
+     "o": [
+      "Il doit garder son petit frère",
+      "Il est malade",
+      "Il travaille",
+      "Il voyage"
+     ],
+     "c": "a",
+     "e": "Il aimerait venir mais doit garder son petit frère ce soir-là.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogue 10 : Qu'a acheté la femme ?",
+     "o": [
+      "Un foulard bleu pour sa mère",
+      "Un livre",
+      "Un sac",
+      "Des fleurs"
+     ],
+     "c": "a",
+     "e": "C'est un cadeau pour sa mère : un joli foulard de couleur bleue.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans un centre commercial : « Un enfant de cinq ans, prénommé Lucas, vêtu d'un pull rouge, a été perdu. Ses parents sont priés de venir à l'accueil. »\nÉchange 12 — Message : « Bonjour, c'est Isabelle. Je vous appelle au sujet de l'annonce du poste de vendeur. Pourriez-vous me rappeler ? Je suis disponible toute la matinée. »\nÉchange 13 — Elle : Tu as vu la nouvelle exposition ? Lui : Oui, c'était très intéressant, mais il y avait trop de monde pour bien profiter des œuvres.\nÉchange 14 — Client : Mon forfait téléphonique est trop cher. Conseillère : Je peux vous proposer une offre moins chère, avec moins de données mais des appels illimités.\nÉchange 15 — Guide : Ce château a été construit au quinzième siècle. Il est ouvert au public de dix heures à dix-sept heures, sauf le mardi.",
+   "qs": [
+    {
+     "q": "Échange 11 : Que doivent faire les parents de Lucas ?",
+     "o": [
+      "Venir à l'accueil",
+      "Quitter le magasin",
+      "Appeler la police",
+      "Attendre dehors"
+     ],
+     "c": "a",
+     "e": "L'enfant porte un pull rouge.",
+     "t": "announcement"
+    },
+    {
+     "q": "Échange 12 : Pourquoi Isabelle appelle-t-elle ?",
+     "o": [
+      "À propos du poste de vendeur",
+      "Pour un rendez-vous",
+      "Pour une réclamation",
+      "Pour un achat"
+     ],
+     "c": "a",
+     "e": "Elle demande qu'on la rappelle.",
+     "t": "detail"
+    },
+    {
+     "q": "Échange 13 : Qu'a pensé l'homme de l'exposition ?",
+     "o": [
+      "C'était intéressant mais il y avait trop de monde",
+      "C'était ennuyeux",
+      "C'était décevant",
+      "C'était trop court"
+     ],
+     "c": "a",
+     "e": "Il a trouvé l'exposition intéressante.",
+     "t": "opinion"
+    },
+    {
+     "q": "Échange 14 : Que propose la conseillère ?",
+     "o": [
+      "Une offre moins chère avec moins de données et des appels illimités",
+      "Une offre plus chère",
+      "Un nouveau téléphone",
+      "Aucune offre"
+     ],
+     "c": "a",
+     "e": "Elle répond à un client mécontent du prix.",
+     "t": "detail"
+    },
+    {
+     "q": "Échange 15 : Quel jour le château est-il fermé ?",
+     "o": [
+      "Le mardi",
+      "Le lundi",
+      "Le dimanche",
+      "Le samedi"
+     ],
+     "c": "a",
+     "e": "Il est ouvert de dix heures à dix-sept heures.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Le concours de pâtisserie aura lieu samedi à quatorze heures à la salle polyvalente. Les participants doivent s'inscrire avant jeudi soir auprès de Madame Bernard. Les gâteaux seront dégustés par un jury de professionnels. »\nInterview : Journaliste : Vous êtes jardinier au parc municipal. Quelle est la période la plus intense ? Jardinier : Le printemps, car c'est le moment des plantations. Il faut préparer la terre et planter des milliers de fleurs. Journaliste : Et l'hiver ? Jardinier : Plus calme, mais on taille les arbres et on entretient le matériel.",
+   "qs": [
+    {
+     "q": "Quand a lieu le concours de pâtisserie ?",
+     "o": [
+      "Samedi à quatorze heures",
+      "Dimanche à midi",
+      "Jeudi soir",
+      "Vendredi à dix heures"
+     ],
+     "c": "a",
+     "e": "Il se tient à la salle polyvalente.",
+     "t": "announcement"
+    },
+    {
+     "q": "Auprès de qui faut-il s'inscrire ?",
+     "o": [
+      "Madame Bernard",
+      "Monsieur Martin",
+      "Le maire",
+      "Le jury"
+     ],
+     "c": "a",
+     "e": "L'inscription doit avoir lieu avant jeudi soir.",
+     "t": "announcement"
+    },
+    {
+     "q": "Quelle est la période la plus intense pour le jardinier ?",
+     "o": [
+      "Le printemps",
+      "L'été",
+      "L'automne",
+      "L'hiver"
+     ],
+     "c": "a",
+     "e": "C'est le moment des plantations.",
+     "t": "detail"
+    },
+    {
+     "q": "Que fait-on au printemps ?",
+     "o": [
+      "On prépare la terre et on plante des fleurs",
+      "On taille les arbres",
+      "On répare le matériel",
+      "On ferme le parc"
+     ],
+     "c": "a",
+     "e": "Des milliers de fleurs sont plantées.",
+     "t": "detail"
+    },
+    {
+     "q": "Que fait-on en hiver ?",
+     "o": [
+      "On taille les arbres et on entretient le matériel",
+      "On plante des fleurs",
+      "On récolte",
+      "On arrose"
+     ],
+     "c": "a",
+     "e": "L'hiver est plus calme mais on taille les arbres et on entretient le matériel.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l5",
+   "title": "Interview d'un chef d'entreprise sur le management (B2)",
+   "passage": "Journaliste : Vous dirigez une entreprise de quatre-vingts salariés. Quelle est votre philosophie de management ?\nChef d'entreprise : Je crois à la confiance et à l'autonomie. Chaque employé doit comprendre les objectifs et avoir la liberté de choisir comment les atteindre.\nJournaliste : Cela ne crée-t-il pas des difficultés de coordination ?\nChef d'entreprise : Si, parfois. C'est pourquoi nous organisons des réunions courtes chaque semaine pour partager les avancées et résoudre les problèmes.\nJournaliste : Comment gérez-vous les erreurs ?\nChef d'entreprise : Nous les considérons comme une source d'apprentissage. Un salarié qui craint de se tromper n'ose pas innover.\nJournaliste : Quels résultats avez-vous observés ?\nChef d'entreprise : Une baisse du taux de départ de vingt pour cent en trois ans, et une hausse de la satisfaction des équipes.\nJournaliste : Un conseil à un jeune manager ?\nChef d'entreprise : Écouter beaucoup, parler moins, et reconnaître les réussites de chacun.",
+   "qs": [
+    {
+     "q": "Quelle est la philosophie du chef d'entreprise ?",
+     "o": [
+      "La confiance et l'autonomie des employés",
+      "Le contrôle strict",
+      "La compétition",
+      "La hiérarchie"
+     ],
+     "c": "a",
+     "e": "Il veut que chacun choisisse comment atteindre les objectifs.",
+     "t": "rhetorical_purpose"
+    },
+    {
+     "q": "Comment gère-t-il la coordination ?",
+     "o": [
+      "Par des réunions courtes chaque semaine",
+      "Par des rapports quotidiens",
+      "Par un logiciel",
+      "Par des appels"
+     ],
+     "c": "a",
+     "e": "Ces réunions servent à partager les avancées.",
+     "t": "detail"
+    },
+    {
+     "q": "Comment considère-t-il les erreurs ?",
+     "o": [
+      "Comme une source d'apprentissage",
+      "Comme des fautes graves",
+      "Comme des échecs",
+      "Comme un manque de talent"
+     ],
+     "c": "a",
+     "e": "Un salarié qui craint de se tromper n'ose pas innover.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel résultat a-t-il observé ?",
+     "o": [
+      "Une baisse du taux de départ de vingt pour cent en trois ans",
+      "Une hausse des salaires",
+      "Une baisse des ventes",
+      "Une hausse des départs"
+     ],
+     "c": "a",
+     "e": "La satisfaction des équipes a aussi augmenté.",
+     "t": "detail"
+    },
+    {
+     "q": "Quel conseil donne-t-il à un jeune manager ?",
+     "o": [
+      "Écouter beaucoup, parler moins et reconnaître les réussites",
+      "Parler beaucoup",
+      "Contrôler chaque tâche",
+      "Éviter les réunions"
+     ],
+     "c": "a",
+     "e": "Il insiste sur l'écoute et sur la reconnaissance des réussites de chacun.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l6",
+   "title": "Conférence sur la robotique médicale (C1)",
+   "passage": "Conférencier : La robotique médicale connaît un essor spectaculaire. En chirurgie, des robots assistés permettent d'opérer avec une précision supérieure à celle de la main humaine, par de très petites incisions, ce qui réduit les douleurs postopératoires et accélère la guérison. En rééducation, des exosquelettes aident des patients paralysés à marcher à nouveau. Dans les maisons de retraite, des robots compagnons stimulent la mémoire et luttent contre l'isolement. Malgré ces avancées, plusieurs questions éthiques se posent : qui est responsable en cas d'erreur, le chirurgien ou le constructeur ? Comment garantir la confidentialité des données de santé collectées par ces machines ? Enfin, le coût élevé de ces technologies risque d'accroître les inégalités d'accès aux soins. Le conférencier conclut que le robot doit rester un outil au service du soignant, et non un substitut de la relation humaine, essentielle à la guérison.",
+   "qs": [
+    {
+     "q": "Quelle est la conclusion du conférencier ?",
+     "o": [
+      "Le robot doit rester un outil au service du soignant",
+      "Le robot remplacera les médecins",
+      "Il faut interdire les robots",
+      "Les robots sont trop chers"
+     ],
+     "c": "a",
+     "e": "La relation humaine reste essentielle.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quel avantage la chirurgie assistée par robot offre-t-elle ?",
+     "o": [
+      "Une précision supérieure et moins de douleurs postopératoires",
+      "Une opération plus longue",
+      "Un coût plus bas",
+      "Moins d'anesthésie"
+     ],
+     "c": "a",
+     "e": "Elle permet de petites incisions.",
+     "t": "detail"
+    },
+    {
+     "q": "À quoi servent les exosquelettes ?",
+     "o": [
+      "À aider des patients paralysés à marcher",
+      "À soulever des charges",
+      "À opérer",
+      "À soigner la vue"
+     ],
+     "c": "a",
+     "e": "Ils concernent la rééducation.",
+     "t": "detail"
+    },
+    {
+     "q": "Quelle question éthique est évoquée ?",
+     "o": [
+      "Qui est responsable en cas d'erreur",
+      "Quel est le prix de la batterie",
+      "Quelle couleur choisir",
+      "Quelle langue utiliser"
+     ],
+     "c": "a",
+     "e": "Le conférencier cite aussi les données de santé.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Affiche : « Exposition de photographies du 3 au 20 mai, musée de la Ville. Ouvert tous les jours sauf le lundi. »\nDocument 2 — Message : « Maman, je suis à la bibliothèque avec Inès. On révise pour l'examen. Je rentre à 18 h. Théo »\nDocument 3 — Panneau : « Sortie de secours. Ne pas obstruer. »\nDocument 4 — Annonce : « Cours de guitare pour débutants, à domicile. 20 euros l'heure. Contactez Marc au 06 12 34 56 78. »\nDocument 5 — Courriel : « Bonjour, votre réservation à l'hôtel du Lac est confirmée pour deux nuits, du 12 au 14 juillet. »",
+   "qs": [
+    {
+     "q": "Document 1 : Quel jour le musée est-il fermé ?",
+     "o": [
+      "Le lundi",
+      "Le dimanche",
+      "Le samedi",
+      "Le mardi"
+     ],
+     "c": "a",
+     "e": "L'exposition dure du trois au vingt mai.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 2 : Que fait Théo ?",
+     "o": [
+      "Il révise à la bibliothèque",
+      "Il joue",
+      "Il dort",
+      "Il fait du sport"
+     ],
+     "c": "a",
+     "e": "Il rentrera à dix-huit heures.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 3 : Que signifie le panneau ?",
+     "o": [
+      "Il faut laisser libre la sortie de secours",
+      "La sortie est fermée",
+      "La sortie est payante",
+      "La sortie est interdite"
+     ],
+     "c": "a",
+     "e": "Le panneau demande de ne pas l'obstruer.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 4 : Combien coûte une heure de cours ?",
+     "o": [
+      "Vingt euros",
+      "Dix euros",
+      "Trente euros",
+      "Cinquante euros"
+     ],
+     "c": "a",
+     "e": "Les cours sont à domicile.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 5 : Combien de nuits la réservation couvre-t-elle ?",
+     "o": [
+      "Deux nuits",
+      "Une nuit",
+      "Quatre nuits",
+      "Une semaine"
+     ],
+     "c": "a",
+     "e": "Elle va du douze au quatorze juillet.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Message : « J'ai trouvé ton portefeuille dans le bus. Je l'ai déposé au commissariat de la rue Victor-Hugo. Tu peux le récupérer avec ta carte d'identité. »\nDocument 7 — Annonce de la gare : « En raison de travaux, les trains entre Lille et Paris auront en moyenne trente minutes de retard jusqu'à la fin du mois. »\nDocument 8 — Courriel : « Nous avons le plaisir de vous informer que votre candidature a été retenue. Merci de nous retourner le contrat signé avant vendredi. »\nDocument 9 — Règlement de la piscine : « Le bonnet de bain est obligatoire. Il est interdit de courir autour des bassins. »\nDocument 10 — Offre : « Abonnement mensuel à la salle de sport : 25 euros. Premier mois offert pour toute inscription avant le 15 septembre. »",
+   "qs": [
+    {
+     "q": "Document 6 : Où se trouve le portefeuille ?",
+     "o": [
+      "Au commissariat de la rue Victor-Hugo",
+      "Dans le bus",
+      "Chez la personne",
+      "À la gare"
+     ],
+     "c": "a",
+     "e": "Il faut une carte d'identité pour le récupérer.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 7 : Pourquoi les trains ont-ils du retard ?",
+     "o": [
+      "À cause de travaux",
+      "À cause de la neige",
+      "À cause d'une grève",
+      "À cause d'un accident"
+     ],
+     "c": "a",
+     "e": "Le retard est d'environ trente minutes.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 8 : Que doit faire la personne avant vendredi ?",
+     "o": [
+      "Retourner le contrat signé",
+      "Passer un entretien",
+      "Envoyer son CV",
+      "Téléphoner"
+     ],
+     "c": "a",
+     "e": "Sa candidature a été retenue.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 9 : Qu'est-ce qui est interdit à la piscine ?",
+     "o": [
+      "Courir autour des bassins",
+      "Nager",
+      "Plonger",
+      "Crier"
+     ],
+     "c": "a",
+     "e": "Le bonnet est aussi obligatoire.",
+     "t": "detail"
+    },
+    {
+     "q": "Document 10 : Quand le premier mois est-il offert ?",
+     "o": [
+      "Pour toute inscription avant le quinze septembre",
+      "Toute l'année",
+      "Après le quinze",
+      "Pour les étudiants"
+     ],
+     "c": "a",
+     "e": "L'abonnement mensuel coûte vingt-cinq euros.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Texte 1 : Les jeux vidéo (B1)",
+   "passage": "Les jeux vidéo ont longtemps eu mauvaise réputation, souvent associés à la violence ou à l'isolement. Pourtant, ils sont aujourd'hui l'un des loisirs les plus répandus : en France, près d'un habitant sur deux joue régulièrement, et l'âge moyen des joueurs dépasse trente ans.\nLes études montrent que les jeux vidéo peuvent aussi avoir des effets positifs. Certains développent la rapidité de réaction, la coordination ou la capacité à résoudre des problèmes. D'autres, joués en ligne, permettent de rester en contact avec des amis ou de rencontrer de nouvelles personnes. Cependant, un usage excessif peut nuire au sommeil et aux résultats scolaires, c'est pourquoi les spécialistes recommandent de fixer des limites de temps.",
+   "qs": [
+    {
+     "q": "Quelle idée le texte défend-il ?",
+     "o": [
+      "Les jeux vidéo ont des effets positifs mais demandent des limites",
+      "Les jeux vidéo sont dangereux",
+      "Les jeux vidéo sont pour les enfants",
+      "Les jeux vidéo sont inutiles"
+     ],
+     "c": "a",
+     "e": "Le texte nuance l'image négative.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quelle part des Français joue régulièrement ?",
+     "o": [
+      "Près d'un habitant sur deux",
+      "Un sur dix",
+      "Un sur vingt",
+      "Tous"
+     ],
+     "c": "a",
+     "e": "Le texte donne une proportion approximative.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel âge moyen les joueurs ont-ils ?",
+     "o": [
+      "Plus de trente ans",
+      "Dix ans",
+      "Quinze ans",
+      "Vingt ans"
+     ],
+     "c": "a",
+     "e": "Ce ne sont pas seulement des adolescents.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel effet positif est cité ?",
+     "o": [
+      "La rapidité de réaction et la résolution de problèmes",
+      "Un meilleur sommeil",
+      "De meilleures notes",
+      "Moins de stress"
+     ],
+     "c": "a",
+     "e": "Les jeux en ligne permettent aussi de rester en contact.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel conseil donnent les spécialistes ?",
+     "o": [
+      "Fixer des limites de temps",
+      "Arrêter de jouer",
+      "Jouer seul",
+      "Jouer plus"
+     ],
+     "c": "a",
+     "e": "Un usage excessif nuit au sommeil.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Texte 2 : Le bruit en ville (B2)",
+   "passage": "Le bruit est devenu l'une des principales nuisances en milieu urbain. Selon l'Organisation mondiale de la santé, une exposition prolongée à des niveaux sonores élevés peut provoquer des troubles du sommeil, du stress, voire des maladies cardiovasculaires. Les principales sources de bruit sont le trafic routier, les chantiers et les activités de loisirs.\nPour lutter contre ce problème, les villes disposent de plusieurs moyens : réduction de la vitesse des voitures, revêtements routiers silencieux, murs antibruit, ou encore création de zones de calme. Certaines municipalités ont aussi mis en place des capteurs sonores pour mesurer précisément le niveau de bruit et identifier les quartiers les plus touchés.\nMais ces mesures ont un coût et se heurtent parfois à des intérêts contradictoires : les commerçants et les organisateurs d'événements défendent la vie nocturne, alors que les riverains réclament la tranquillité. L'enjeu est donc de trouver un équilibre entre l'animation de la ville et le droit au repos.",
+   "qs": [
+    {
+     "q": "De quoi parle le texte ?",
+     "o": [
+      "Du bruit en ville, de ses effets et des solutions",
+      "Du trafic routier uniquement",
+      "Des concerts",
+      "Des écoles"
+     ],
+     "c": "a",
+     "e": "Il présente problème, solutions et enjeux.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quels effets l'exposition prolongée au bruit peut-elle avoir ?",
+     "o": [
+      "Troubles du sommeil, stress et maladies cardiovasculaires",
+      "Une meilleure concentration",
+      "Une perte de poids",
+      "Aucun effet"
+     ],
+     "c": "a",
+     "e": "L'OMS alerte sur ces risques.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle mesure est citée pour lutter contre le bruit ?",
+     "o": [
+      "Réduire la vitesse des voitures",
+      "Interdire tous les chantiers",
+      "Supprimer les commerces",
+      "Fermer les rues la nuit"
+     ],
+     "c": "a",
+     "e": "Le texte cite aussi les murs antibruit.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "À quoi servent les capteurs sonores ?",
+     "o": [
+      "À mesurer le bruit et identifier les quartiers les plus touchés",
+      "À réduire le bruit",
+      "À enregistrer des conversations",
+      "À décorer"
+     ],
+     "c": "a",
+     "e": "Ils fournissent des mesures précises.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel conflit d'intérêts est mentionné ?",
+     "o": [
+      "Entre la vie nocturne défendue par les commerçants et la tranquillité réclamée par les riverains",
+      "Entre élus et habitants",
+      "Entre touristes et habitants",
+      "Entre voitures et vélos"
+     ],
+     "c": "a",
+     "e": "Le texte conclut sur la recherche d'un équilibre.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "title": "Texte 3 : L'héritage des Lumières (B2–C1)",
+   "passage": "Le XVIIIe siècle européen, souvent appelé « siècle des Lumières », a vu naître des idées qui continuent de structurer nos sociétés : la liberté de pensée, la tolérance, l'égalité devant la loi et la souveraineté du peuple. Des philosophes comme Voltaire, Rousseau ou Montesquieu ont contesté l'absolutisme et défendu la raison comme instrument du progrès.\nCet héritage est toutefois ambigu. Les mêmes penseurs qui proclamaient l'universalité des droits ont parfois toléré, voire justifié, l'esclavage et la hiérarchie des peuples. Des historiens soulignent ainsi que les Lumières portent à la fois un idéal d'émancipation et les germes de l'impérialisme européen.\nAujourd'hui, le débat porte moins sur l'adhésion ou le rejet de cet héritage que sur la manière de le prolonger de façon critique. Faut-il le défendre comme un socle universel ou le relire à la lumière des critiques postcoloniales ? La question reste ouverte.",
+   "qs": [
+    {
+     "q": "Quelle est la thèse du texte ?",
+     "o": [
+      "L'héritage des Lumières est ambigu et doit être relu de manière critique",
+      "Les Lumières sont sans défaut",
+      "Les Lumières sont à rejeter",
+      "Les Lumières n'ont eu aucun effet"
+     ],
+     "c": "a",
+     "e": "Le débat actuel porte sur la manière de prolonger cet héritage.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quelles idées sont nées au siècle des Lumières ?",
+     "o": [
+      "Liberté de pensée, tolérance, égalité devant la loi, souveraineté du peuple",
+      "Le communisme",
+      "Le capitalisme",
+      "La monarchie absolue"
+     ],
+     "c": "a",
+     "e": "Ces idées structurent encore nos sociétés.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quelle contradiction les historiens soulignent-ils ?",
+     "o": [
+      "Des penseurs défendant l'universalité des droits ont toléré l'esclavage",
+      "Les philosophes étaient pauvres",
+      "Les philosophes étaient jeunes",
+      "Les philosophes refusaient la raison"
+     ],
+     "c": "a",
+     "e": "L'héritage est à la fois émancipateur et ambigu.",
+     "t": "inference"
+    },
+    {
+     "q": "Que signifie « relire » cet héritage ?",
+     "o": [
+      "L'examiner à la lumière des critiques postcoloniales",
+      "L'oublier",
+      "Le défendre sans nuance",
+      "Le traduire"
+     ],
+     "c": "a",
+     "e": "Le texte oppose deux manières de l'aborder.",
+     "t": "inference"
+    },
+    {
+     "q": "Quel est l'état du débat actuel ?",
+     "o": [
+      "La question reste ouverte",
+      "Le débat est clos",
+      "Le débat est impossible",
+      "Le débat est résolu"
+     ],
+     "c": "a",
+     "e": "Le texte termine sur une interrogation.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r6",
+   "title": "Texte 4 : La décroissance (C1–C2)",
+   "passage": "Le concept de décroissance, longtemps cantonné aux marges du débat économique, gagne en visibilité à mesure que les limites écologiques de la croissance deviennent évidentes. Ses partisans soutiennent qu'une économie fondée sur la croissance perpétuelle de la production est incompatible avec des ressources finies, et plaident pour une réduction planifiée de la consommation matérielle, au profit de la sobriété et du bien-être collectif.\nLeurs détracteurs objectent que la croissance reste indispensable pour financer les services publics, réduire le chômage et permettre aux pays les moins développés de sortir de la pauvreté. Ils font valoir que l'innovation technologique permettra de découpler croissance et impact environnemental, bien que ce découplage ne soit pas encore démontré à l'échelle nécessaire.\nAu-delà de ces positions antagonistes, une question demeure : peut-on transformer en profondeur nos modes de vie sans susciter de résistances sociales ? L'histoire montre que les transitions ne réussissent que lorsqu'elles sont perçues comme justes, ce qui suppose de répartir équitablement les efforts.",
+   "qs": [
+    {
+     "q": "Quelle est la question de fond posée par l'auteur ?",
+     "o": [
+      "Peut-on transformer nos modes de vie sans susciter de résistances sociales ?",
+      "La croissance est-elle infinie ?",
+      "L'innovation est-elle utile ?",
+      "Les ressources sont-elles rares ?"
+     ],
+     "c": "a",
+     "e": "Il insiste sur la justice des transitions.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Que soutiennent les partisans de la décroissance ?",
+     "o": [
+      "Une économie fondée sur la croissance perpétuelle est incompatible avec des ressources finies",
+      "La croissance est toujours bonne",
+      "La technologie résoudra tout",
+      "Il faut produire plus"
+     ],
+     "c": "a",
+     "e": "Ils plaident pour la sobriété.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quel argument les détracteurs opposent-ils ?",
+     "o": [
+      "La croissance finance les services publics et réduit la pauvreté",
+      "La croissance est dangereuse",
+      "La croissance est inutile",
+      "La croissance détruit l'emploi"
+     ],
+     "c": "a",
+     "e": "Ils font valoir aussi l'innovation.",
+     "t": "inference"
+    },
+    {
+     "q": "Quelle réserve est faite sur le découplage ?",
+     "o": [
+      "Il n'est pas encore démontré à l'échelle nécessaire",
+      "Il est impossible",
+      "Il est déjà réalisé",
+      "Il est trop cher"
+     ],
+     "c": "a",
+     "e": "Le texte reste prudent sur l'innovation.",
+     "t": "author_purpose"
+    }
+   ]
+  }
+ ]
+}

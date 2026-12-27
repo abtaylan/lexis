@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Prova 1. Hai perso il telefono cellulare in treno. Scrivi un'e-mail all'ufficio oggetti smarriti: descrivi il telefono, di' dove e quando lo hai perso e chiedi come puoi recuperarlo. (almeno 60 parole)",
+   "data": null,
+   "min_words": 60,
+   "minutes": 15,
+   "rubric": [
+    "Rispettare la consegna (descrizione, luogo e tempo, richiesta)",
+    "Usare un registro formale",
+    "Scrivere frasi corrette",
+    "Usare formule di apertura e chiusura"
+   ],
+   "model": "Gentili signori,\n\nieri sera ho perso il mio telefono cellulare sul treno regionale delle 19.15 da Bologna a Firenze. È un telefono nero con una custodia blu e una piccola crepa sullo schermo.\n\nVi chiedo gentilmente se qualcuno lo ha consegnato e come posso recuperarlo. Sono disponibile a venire in ufficio con un documento d'identità.\n\nVi ringrazio in anticipo per la collaborazione.\n\nCordiali saluti,\nLuca Moretti"
+  },
+  {
+   "prompt": "Prova 2. Scrivi un testo di circa 100 parole sul tema: «Le feste che mi piacciono». Descrivi una festa che ami, come la celebri e perché ti piace. (almeno 100 parole)",
+   "data": null,
+   "min_words": 100,
+   "minutes": 30,
+   "rubric": [
+    "Descrivere la festa e le tradizioni",
+    "Raccontare come viene celebrata",
+    "Spiegare i motivi della preferenza",
+    "Usare connettivi e lessico appropriato"
+   ],
+   "model": "La mia festa preferita\n\nLa festa che mi piace di più è il Natale. Nella mia famiglia ci prepariamo con molto anticipo: all'inizio di dicembre decoriamo la casa e l'albero, e la sera ascoltiamo musica natalizia mentre prepariamo i biscotti.\n\nIl giorno di Natale ci riuniamo tutti a casa dei nonni. Mia nonna cucina un pranzo enorme con tanti piatti tradizionali, e dopo mangiato scambiamo i regali e giochiamo a tombola. È il momento dell'anno in cui anche gli zii che vivono lontano tornano a casa.\n\nMi piace il Natale perché è una festa di famiglia e di calore. Anche se fuori fa freddo, dentro casa c'è un'atmosfera speciale che mi rende felice e mi fa sentire protetto."
+  }
+ ]
+}

@@ -1,0 +1,1501 @@
+{
+ "exam_type": "celi",
+ "lang": "it",
+ "field": null,
+ "mock_no": 8,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Vietato fumare in tutto l'edificio. Si può fumare solo nel cortile. »\nTesto 2 — Messaggio: « Ciao Elena, il tuo libro è in cucina sul tavolo. Puoi passare a prenderlo quando vuoi. Giorgio »\nTesto 3 — Annuncio: « Vendo bicicletta da città in ottime condizioni, con cestino e luci. Prezzo: 90 euro. Telefonare dopo le 18. »\nTesto 4 — Avviso: « Il museo è chiuso il lunedì. Dal martedì alla domenica è aperto dalle 9 alle 19. »\nTesto 5 — E-mail: « Gentile cliente, il suo pacco è stato spedito oggi e arriverà entro tre giorni lavorativi. Può controllare la consegna con il codice allegato. »",
+   "question_text": "Testo 1: Dove si può fumare?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Solo nel cortile"
+    },
+    {
+     "id": "b",
+     "text": "In tutto l'edificio"
+    },
+    {
+     "id": "c",
+     "text": "Alla reception"
+    },
+    {
+     "id": "d",
+     "text": "Nelle sale"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il cartello vieta di fumare dentro l'edificio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Vietato fumare in tutto l'edificio. Si può fumare solo nel cortile. »\nTesto 2 — Messaggio: « Ciao Elena, il tuo libro è in cucina sul tavolo. Puoi passare a prenderlo quando vuoi. Giorgio »\nTesto 3 — Annuncio: « Vendo bicicletta da città in ottime condizioni, con cestino e luci. Prezzo: 90 euro. Telefonare dopo le 18. »\nTesto 4 — Avviso: « Il museo è chiuso il lunedì. Dal martedì alla domenica è aperto dalle 9 alle 19. »\nTesto 5 — E-mail: « Gentile cliente, il suo pacco è stato spedito oggi e arriverà entro tre giorni lavorativi. Può controllare la consegna con il codice allegato. »",
+   "question_text": "Testo 2: Dove si trova il libro di Elena?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In ufficio"
+    },
+    {
+     "id": "b",
+     "text": "Sul tavolo della cucina"
+    },
+    {
+     "id": "c",
+     "text": "Nella borsa"
+    },
+    {
+     "id": "d",
+     "text": "In camera"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Giorgio invita Elena a passare quando vuole.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Vietato fumare in tutto l'edificio. Si può fumare solo nel cortile. »\nTesto 2 — Messaggio: « Ciao Elena, il tuo libro è in cucina sul tavolo. Puoi passare a prenderlo quando vuoi. Giorgio »\nTesto 3 — Annuncio: « Vendo bicicletta da città in ottime condizioni, con cestino e luci. Prezzo: 90 euro. Telefonare dopo le 18. »\nTesto 4 — Avviso: « Il museo è chiuso il lunedì. Dal martedì alla domenica è aperto dalle 9 alle 19. »\nTesto 5 — E-mail: « Gentile cliente, il suo pacco è stato spedito oggi e arriverà entro tre giorni lavorativi. Può controllare la consegna con il codice allegato. »",
+   "question_text": "Testo 3: Quanto costa la bicicletta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Centonovanta euro"
+    },
+    {
+     "id": "b",
+     "text": "Nove euro"
+    },
+    {
+     "id": "c",
+     "text": "Novanta euro"
+    },
+    {
+     "id": "d",
+     "text": "Cinquanta euro"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'annuncio dice di telefonare dopo le diciotto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Vietato fumare in tutto l'edificio. Si può fumare solo nel cortile. »\nTesto 2 — Messaggio: « Ciao Elena, il tuo libro è in cucina sul tavolo. Puoi passare a prenderlo quando vuoi. Giorgio »\nTesto 3 — Annuncio: « Vendo bicicletta da città in ottime condizioni, con cestino e luci. Prezzo: 90 euro. Telefonare dopo le 18. »\nTesto 4 — Avviso: « Il museo è chiuso il lunedì. Dal martedì alla domenica è aperto dalle 9 alle 19. »\nTesto 5 — E-mail: « Gentile cliente, il suo pacco è stato spedito oggi e arriverà entro tre giorni lavorativi. Può controllare la consegna con il codice allegato. »",
+   "question_text": "Testo 4: Quando è chiuso il museo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il sabato"
+    },
+    {
+     "id": "b",
+     "text": "La domenica"
+    },
+    {
+     "id": "c",
+     "text": "Il martedì"
+    },
+    {
+     "id": "d",
+     "text": "Il lunedì"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Negli altri giorni è aperto dalle nove alle diciannove.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Vietato fumare in tutto l'edificio. Si può fumare solo nel cortile. »\nTesto 2 — Messaggio: « Ciao Elena, il tuo libro è in cucina sul tavolo. Puoi passare a prenderlo quando vuoi. Giorgio »\nTesto 3 — Annuncio: « Vendo bicicletta da città in ottime condizioni, con cestino e luci. Prezzo: 90 euro. Telefonare dopo le 18. »\nTesto 4 — Avviso: « Il museo è chiuso il lunedì. Dal martedì alla domenica è aperto dalle 9 alle 19. »\nTesto 5 — E-mail: « Gentile cliente, il suo pacco è stato spedito oggi e arriverà entro tre giorni lavorativi. Può controllare la consegna con il codice allegato. »",
+   "question_text": "Testo 5: Quando arriverà il pacco?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entro tre giorni lavorativi"
+    },
+    {
+     "id": "b",
+     "text": "Domani mattina"
+    },
+    {
+     "id": "c",
+     "text": "Tra due settimane"
+    },
+    {
+     "id": "d",
+     "text": "Oggi stesso"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il pacco è stato spedito oggi.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare con i videogiochi",
+   "passage": "Per molto tempo i videogiochi sono stati considerati una semplice perdita di tempo, soprattutto dai genitori. Oggi però molti insegnanti pensano che, usati nel modo giusto, possano aiutare a imparare. Esistono giochi che insegnano la storia, la geografia, la matematica o le lingue straniere, e che trasformano lo studio in una sfida divertente.\nSecondo alcune ricerche, i videogiochi possono migliorare la concentrazione e la capacità di risolvere problemi. Inoltre, molti giochi si fanno in gruppo: i ragazzi devono comunicare, collaborare e prendere decisioni insieme, e questo sviluppa le competenze sociali. In alcune scuole italiane gli studenti creano perfino i propri videogiochi, imparando così anche un po' di programmazione.\nGli esperti, però, ricordano che bisogna usare il buon senso. Giocare per molte ore senza pause può causare stanchezza, problemi agli occhi e mancanza di sonno. Per questo consigliano di limitare il tempo davanti allo schermo a una o due ore al giorno e di scegliere giochi adatti all'età. I genitori dovrebbero giocare insieme ai figli, almeno ogni tanto, per capire che cosa piace loro.",
+   "question_text": "Di che cosa parla il testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Della storia dei computer"
+    },
+    {
+     "id": "b",
+     "text": "Del valore educativo dei videogiochi"
+    },
+    {
+     "id": "c",
+     "text": "Di come costruire un gioco"
+    },
+    {
+     "id": "d",
+     "text": "Dei problemi della scuola"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il testo descrive vantaggi e limiti dei videogiochi.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare con i videogiochi",
+   "passage": "Per molto tempo i videogiochi sono stati considerati una semplice perdita di tempo, soprattutto dai genitori. Oggi però molti insegnanti pensano che, usati nel modo giusto, possano aiutare a imparare. Esistono giochi che insegnano la storia, la geografia, la matematica o le lingue straniere, e che trasformano lo studio in una sfida divertente.\nSecondo alcune ricerche, i videogiochi possono migliorare la concentrazione e la capacità di risolvere problemi. Inoltre, molti giochi si fanno in gruppo: i ragazzi devono comunicare, collaborare e prendere decisioni insieme, e questo sviluppa le competenze sociali. In alcune scuole italiane gli studenti creano perfino i propri videogiochi, imparando così anche un po' di programmazione.\nGli esperti, però, ricordano che bisogna usare il buon senso. Giocare per molte ore senza pause può causare stanchezza, problemi agli occhi e mancanza di sonno. Per questo consigliano di limitare il tempo davanti allo schermo a una o due ore al giorno e di scegliere giochi adatti all'età. I genitori dovrebbero giocare insieme ai figli, almeno ogni tanto, per capire che cosa piace loro.",
+   "question_text": "Come erano considerati i videogiochi in passato?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un lavoro"
+    },
+    {
+     "id": "b",
+     "text": "Uno sport"
+    },
+    {
+     "id": "c",
+     "text": "Una perdita di tempo"
+    },
+    {
+     "id": "d",
+     "text": "Un'arte"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo pensavano soprattutto i genitori.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare con i videogiochi",
+   "passage": "Per molto tempo i videogiochi sono stati considerati una semplice perdita di tempo, soprattutto dai genitori. Oggi però molti insegnanti pensano che, usati nel modo giusto, possano aiutare a imparare. Esistono giochi che insegnano la storia, la geografia, la matematica o le lingue straniere, e che trasformano lo studio in una sfida divertente.\nSecondo alcune ricerche, i videogiochi possono migliorare la concentrazione e la capacità di risolvere problemi. Inoltre, molti giochi si fanno in gruppo: i ragazzi devono comunicare, collaborare e prendere decisioni insieme, e questo sviluppa le competenze sociali. In alcune scuole italiane gli studenti creano perfino i propri videogiochi, imparando così anche un po' di programmazione.\nGli esperti, però, ricordano che bisogna usare il buon senso. Giocare per molte ore senza pause può causare stanchezza, problemi agli occhi e mancanza di sonno. Per questo consigliano di limitare il tempo davanti allo schermo a una o due ore al giorno e di scegliere giochi adatti all'età. I genitori dovrebbero giocare insieme ai figli, almeno ogni tanto, per capire che cosa piace loro.",
+   "question_text": "Che cosa insegnano alcuni giochi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La cucina"
+    },
+    {
+     "id": "b",
+     "text": "Soltanto la musica"
+    },
+    {
+     "id": "c",
+     "text": "Soltanto lo sport"
+    },
+    {
+     "id": "d",
+     "text": "Storia, geografia, matematica e lingue"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Gli insegnanti li considerano utili per imparare.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare con i videogiochi",
+   "passage": "Per molto tempo i videogiochi sono stati considerati una semplice perdita di tempo, soprattutto dai genitori. Oggi però molti insegnanti pensano che, usati nel modo giusto, possano aiutare a imparare. Esistono giochi che insegnano la storia, la geografia, la matematica o le lingue straniere, e che trasformano lo studio in una sfida divertente.\nSecondo alcune ricerche, i videogiochi possono migliorare la concentrazione e la capacità di risolvere problemi. Inoltre, molti giochi si fanno in gruppo: i ragazzi devono comunicare, collaborare e prendere decisioni insieme, e questo sviluppa le competenze sociali. In alcune scuole italiane gli studenti creano perfino i propri videogiochi, imparando così anche un po' di programmazione.\nGli esperti, però, ricordano che bisogna usare il buon senso. Giocare per molte ore senza pause può causare stanchezza, problemi agli occhi e mancanza di sonno. Per questo consigliano di limitare il tempo davanti allo schermo a una o due ore al giorno e di scegliere giochi adatti all'età. I genitori dovrebbero giocare insieme ai figli, almeno ogni tanto, per capire che cosa piace loro.",
+   "question_text": "Quali capacità possono migliorare i videogiochi?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Concentrazione e capacità di risolvere problemi"
+    },
+    {
+     "id": "b",
+     "text": "Solo la forza"
+    },
+    {
+     "id": "c",
+     "text": "La memoria dei numeri di telefono"
+    },
+    {
+     "id": "d",
+     "text": "La velocità di corsa"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Lo dicono alcune ricerche citate nel testo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare con i videogiochi",
+   "passage": "Per molto tempo i videogiochi sono stati considerati una semplice perdita di tempo, soprattutto dai genitori. Oggi però molti insegnanti pensano che, usati nel modo giusto, possano aiutare a imparare. Esistono giochi che insegnano la storia, la geografia, la matematica o le lingue straniere, e che trasformano lo studio in una sfida divertente.\nSecondo alcune ricerche, i videogiochi possono migliorare la concentrazione e la capacità di risolvere problemi. Inoltre, molti giochi si fanno in gruppo: i ragazzi devono comunicare, collaborare e prendere decisioni insieme, e questo sviluppa le competenze sociali. In alcune scuole italiane gli studenti creano perfino i propri videogiochi, imparando così anche un po' di programmazione.\nGli esperti, però, ricordano che bisogna usare il buon senso. Giocare per molte ore senza pause può causare stanchezza, problemi agli occhi e mancanza di sonno. Per questo consigliano di limitare il tempo davanti allo schermo a una o due ore al giorno e di scegliere giochi adatti all'età. I genitori dovrebbero giocare insieme ai figli, almeno ogni tanto, per capire che cosa piace loro.",
+   "question_text": "Perché i giochi di gruppo sono utili?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Costano meno"
+    },
+    {
+     "id": "b",
+     "text": "Sviluppano le competenze sociali"
+    },
+    {
+     "id": "c",
+     "text": "Durano poco"
+    },
+    {
+     "id": "d",
+     "text": "Sono più facili"
+    }
+   ],
+   "correct": "b",
+   "explanation": "I ragazzi devono comunicare e collaborare.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare con i videogiochi",
+   "passage": "Per molto tempo i videogiochi sono stati considerati una semplice perdita di tempo, soprattutto dai genitori. Oggi però molti insegnanti pensano che, usati nel modo giusto, possano aiutare a imparare. Esistono giochi che insegnano la storia, la geografia, la matematica o le lingue straniere, e che trasformano lo studio in una sfida divertente.\nSecondo alcune ricerche, i videogiochi possono migliorare la concentrazione e la capacità di risolvere problemi. Inoltre, molti giochi si fanno in gruppo: i ragazzi devono comunicare, collaborare e prendere decisioni insieme, e questo sviluppa le competenze sociali. In alcune scuole italiane gli studenti creano perfino i propri videogiochi, imparando così anche un po' di programmazione.\nGli esperti, però, ricordano che bisogna usare il buon senso. Giocare per molte ore senza pause può causare stanchezza, problemi agli occhi e mancanza di sonno. Per questo consigliano di limitare il tempo davanti allo schermo a una o due ore al giorno e di scegliere giochi adatti all'età. I genitori dovrebbero giocare insieme ai figli, almeno ogni tanto, per capire che cosa piace loro.",
+   "question_text": "Che cosa fanno gli studenti in alcune scuole?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vendono videogiochi"
+    },
+    {
+     "id": "b",
+     "text": "Vietano i videogiochi"
+    },
+    {
+     "id": "c",
+     "text": "Creano i propri videogiochi"
+    },
+    {
+     "id": "d",
+     "text": "Giocano tutto il giorno"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Così imparano un po' di programmazione.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare con i videogiochi",
+   "passage": "Per molto tempo i videogiochi sono stati considerati una semplice perdita di tempo, soprattutto dai genitori. Oggi però molti insegnanti pensano che, usati nel modo giusto, possano aiutare a imparare. Esistono giochi che insegnano la storia, la geografia, la matematica o le lingue straniere, e che trasformano lo studio in una sfida divertente.\nSecondo alcune ricerche, i videogiochi possono migliorare la concentrazione e la capacità di risolvere problemi. Inoltre, molti giochi si fanno in gruppo: i ragazzi devono comunicare, collaborare e prendere decisioni insieme, e questo sviluppa le competenze sociali. In alcune scuole italiane gli studenti creano perfino i propri videogiochi, imparando così anche un po' di programmazione.\nGli esperti, però, ricordano che bisogna usare il buon senso. Giocare per molte ore senza pause può causare stanchezza, problemi agli occhi e mancanza di sonno. Per questo consigliano di limitare il tempo davanti allo schermo a una o due ore al giorno e di scegliere giochi adatti all'età. I genitori dovrebbero giocare insieme ai figli, almeno ogni tanto, per capire che cosa piace loro.",
+   "question_text": "Quali problemi può causare il gioco eccessivo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Raffreddore"
+    },
+    {
+     "id": "b",
+     "text": "Mal di denti"
+    },
+    {
+     "id": "c",
+     "text": "Mal di schiena soltanto"
+    },
+    {
+     "id": "d",
+     "text": "Stanchezza, problemi agli occhi e poco sonno"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il testo parla di molte ore senza pause.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare con i videogiochi",
+   "passage": "Per molto tempo i videogiochi sono stati considerati una semplice perdita di tempo, soprattutto dai genitori. Oggi però molti insegnanti pensano che, usati nel modo giusto, possano aiutare a imparare. Esistono giochi che insegnano la storia, la geografia, la matematica o le lingue straniere, e che trasformano lo studio in una sfida divertente.\nSecondo alcune ricerche, i videogiochi possono migliorare la concentrazione e la capacità di risolvere problemi. Inoltre, molti giochi si fanno in gruppo: i ragazzi devono comunicare, collaborare e prendere decisioni insieme, e questo sviluppa le competenze sociali. In alcune scuole italiane gli studenti creano perfino i propri videogiochi, imparando così anche un po' di programmazione.\nGli esperti, però, ricordano che bisogna usare il buon senso. Giocare per molte ore senza pause può causare stanchezza, problemi agli occhi e mancanza di sonno. Per questo consigliano di limitare il tempo davanti allo schermo a una o due ore al giorno e di scegliere giochi adatti all'età. I genitori dovrebbero giocare insieme ai figli, almeno ogni tanto, per capire che cosa piace loro.",
+   "question_text": "Quanto tempo al giorno consigliano gli esperti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una o due ore"
+    },
+    {
+     "id": "b",
+     "text": "Cinque ore"
+    },
+    {
+     "id": "c",
+     "text": "Mezz'ora"
+    },
+    {
+     "id": "d",
+     "text": "Dieci ore"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il tempo va limitato davanti allo schermo.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare con i videogiochi",
+   "passage": "Per molto tempo i videogiochi sono stati considerati una semplice perdita di tempo, soprattutto dai genitori. Oggi però molti insegnanti pensano che, usati nel modo giusto, possano aiutare a imparare. Esistono giochi che insegnano la storia, la geografia, la matematica o le lingue straniere, e che trasformano lo studio in una sfida divertente.\nSecondo alcune ricerche, i videogiochi possono migliorare la concentrazione e la capacità di risolvere problemi. Inoltre, molti giochi si fanno in gruppo: i ragazzi devono comunicare, collaborare e prendere decisioni insieme, e questo sviluppa le competenze sociali. In alcune scuole italiane gli studenti creano perfino i propri videogiochi, imparando così anche un po' di programmazione.\nGli esperti, però, ricordano che bisogna usare il buon senso. Giocare per molte ore senza pause può causare stanchezza, problemi agli occhi e mancanza di sonno. Per questo consigliano di limitare il tempo davanti allo schermo a una o due ore al giorno e di scegliere giochi adatti all'età. I genitori dovrebbero giocare insieme ai figli, almeno ogni tanto, per capire che cosa piace loro.",
+   "question_text": "Che cosa dovrebbero fare i genitori?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vietare i giochi"
+    },
+    {
+     "id": "b",
+     "text": "Giocare ogni tanto insieme ai figli"
+    },
+    {
+     "id": "c",
+     "text": "Comprare più giochi"
+    },
+    {
+     "id": "d",
+     "text": "Restare lontani"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Così capiscono che cosa piace ai figli.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "A2 — Lettura: Imparare con i videogiochi",
+   "passage": "Per molto tempo i videogiochi sono stati considerati una semplice perdita di tempo, soprattutto dai genitori. Oggi però molti insegnanti pensano che, usati nel modo giusto, possano aiutare a imparare. Esistono giochi che insegnano la storia, la geografia, la matematica o le lingue straniere, e che trasformano lo studio in una sfida divertente.\nSecondo alcune ricerche, i videogiochi possono migliorare la concentrazione e la capacità di risolvere problemi. Inoltre, molti giochi si fanno in gruppo: i ragazzi devono comunicare, collaborare e prendere decisioni insieme, e questo sviluppa le competenze sociali. In alcune scuole italiane gli studenti creano perfino i propri videogiochi, imparando così anche un po' di programmazione.\nGli esperti, però, ricordano che bisogna usare il buon senso. Giocare per molte ore senza pause può causare stanchezza, problemi agli occhi e mancanza di sonno. Per questo consigliano di limitare il tempo davanti allo schermo a una o due ore al giorno e di scegliere giochi adatti all'età. I genitori dovrebbero giocare insieme ai figli, almeno ogni tanto, per capire che cosa piace loro.",
+   "question_text": "Qual è l'atteggiamento dell'autore?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entusiasta senza riserve"
+    },
+    {
+     "id": "b",
+     "text": "Del tutto contrario"
+    },
+    {
+     "id": "c",
+     "text": "Equilibrato, vede vantaggi e rischi"
+    },
+    {
+     "id": "d",
+     "text": "Indifferente"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il testo conclude con il buon senso.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una lettera a un amico",
+   "passage": "Caro Luca,\ncome stai? Ti scrivo perché finalmente (1) ___ la data del mio viaggio a Roma. Arriverò il 3 maggio e (2) ___ fino al 10. Purtroppo non so ancora dove (3) ___ perché non ho trovato un albergo economico. Se tu (4) ___ un consiglio, sarei molto contento di ascoltarlo. Mi piacerebbe vedere il Colosseo e il Vaticano, e se (5) ___ tempo, anche qualche museo. Penso che (6) ___ bello incontrarci per una cena, se sei libero. Ieri ho (7) ___ con mia madre e lei mi ha detto di salutarti. Mi ha anche chiesto se (8) ___ ancora in quell'appartamento vicino alla stazione. Sai, Roma è una città che ho (9) ___ molto e che non vedo da anni. Rispondimi appena puoi, così (10) ___ i dettagli. Un abbraccio, Marco.",
+   "question_text": "Spazio 1",
+   "options": [
+    {
+     "id": "a",
+     "text": "deciso"
+    },
+    {
+     "id": "b",
+     "text": "ho decidere"
+    },
+    {
+     "id": "c",
+     "text": "decidendo"
+    },
+    {
+     "id": "d",
+     "text": "ho deciso"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Si usa il passato prossimo per un'azione appena compiuta.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una lettera a un amico",
+   "passage": "Caro Luca,\ncome stai? Ti scrivo perché finalmente (1) ___ la data del mio viaggio a Roma. Arriverò il 3 maggio e (2) ___ fino al 10. Purtroppo non so ancora dove (3) ___ perché non ho trovato un albergo economico. Se tu (4) ___ un consiglio, sarei molto contento di ascoltarlo. Mi piacerebbe vedere il Colosseo e il Vaticano, e se (5) ___ tempo, anche qualche museo. Penso che (6) ___ bello incontrarci per una cena, se sei libero. Ieri ho (7) ___ con mia madre e lei mi ha detto di salutarti. Mi ha anche chiesto se (8) ___ ancora in quell'appartamento vicino alla stazione. Sai, Roma è una città che ho (9) ___ molto e che non vedo da anni. Rispondimi appena puoi, così (10) ___ i dettagli. Un abbraccio, Marco.",
+   "question_text": "Spazio 2",
+   "options": [
+    {
+     "id": "a",
+     "text": "resterò"
+    },
+    {
+     "id": "b",
+     "text": "resto stato"
+    },
+    {
+     "id": "c",
+     "text": "restavo"
+    },
+    {
+     "id": "d",
+     "text": "resterei"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Si parla di un progetto futuro con il futuro semplice.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una lettera a un amico",
+   "passage": "Caro Luca,\ncome stai? Ti scrivo perché finalmente (1) ___ la data del mio viaggio a Roma. Arriverò il 3 maggio e (2) ___ fino al 10. Purtroppo non so ancora dove (3) ___ perché non ho trovato un albergo economico. Se tu (4) ___ un consiglio, sarei molto contento di ascoltarlo. Mi piacerebbe vedere il Colosseo e il Vaticano, e se (5) ___ tempo, anche qualche museo. Penso che (6) ___ bello incontrarci per una cena, se sei libero. Ieri ho (7) ___ con mia madre e lei mi ha detto di salutarti. Mi ha anche chiesto se (8) ___ ancora in quell'appartamento vicino alla stazione. Sai, Roma è una città che ho (9) ___ molto e che non vedo da anni. Rispondimi appena puoi, così (10) ___ i dettagli. Un abbraccio, Marco.",
+   "question_text": "Spazio 3",
+   "options": [
+    {
+     "id": "a",
+     "text": "dormito"
+    },
+    {
+     "id": "b",
+     "text": "dormire"
+    },
+    {
+     "id": "c",
+     "text": "dormendo"
+    },
+    {
+     "id": "d",
+     "text": "dormo"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Dopo dove serve l'infinito.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una lettera a un amico",
+   "passage": "Caro Luca,\ncome stai? Ti scrivo perché finalmente (1) ___ la data del mio viaggio a Roma. Arriverò il 3 maggio e (2) ___ fino al 10. Purtroppo non so ancora dove (3) ___ perché non ho trovato un albergo economico. Se tu (4) ___ un consiglio, sarei molto contento di ascoltarlo. Mi piacerebbe vedere il Colosseo e il Vaticano, e se (5) ___ tempo, anche qualche museo. Penso che (6) ___ bello incontrarci per una cena, se sei libero. Ieri ho (7) ___ con mia madre e lei mi ha detto di salutarti. Mi ha anche chiesto se (8) ___ ancora in quell'appartamento vicino alla stazione. Sai, Roma è una città che ho (9) ___ molto e che non vedo da anni. Rispondimi appena puoi, così (10) ___ i dettagli. Un abbraccio, Marco.",
+   "question_text": "Spazio 4",
+   "options": [
+    {
+     "id": "a",
+     "text": "avrai"
+    },
+    {
+     "id": "b",
+     "text": "hai"
+    },
+    {
+     "id": "c",
+     "text": "avessi"
+    },
+    {
+     "id": "d",
+     "text": "abbia"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Dopo se si usa il congiuntivo imperfetto.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una lettera a un amico",
+   "passage": "Caro Luca,\ncome stai? Ti scrivo perché finalmente (1) ___ la data del mio viaggio a Roma. Arriverò il 3 maggio e (2) ___ fino al 10. Purtroppo non so ancora dove (3) ___ perché non ho trovato un albergo economico. Se tu (4) ___ un consiglio, sarei molto contento di ascoltarlo. Mi piacerebbe vedere il Colosseo e il Vaticano, e se (5) ___ tempo, anche qualche museo. Penso che (6) ___ bello incontrarci per una cena, se sei libero. Ieri ho (7) ___ con mia madre e lei mi ha detto di salutarti. Mi ha anche chiesto se (8) ___ ancora in quell'appartamento vicino alla stazione. Sai, Roma è una città che ho (9) ___ molto e che non vedo da anni. Rispondimi appena puoi, così (10) ___ i dettagli. Un abbraccio, Marco.",
+   "question_text": "Spazio 5",
+   "options": [
+    {
+     "id": "a",
+     "text": "avessi"
+    },
+    {
+     "id": "b",
+     "text": "ho"
+    },
+    {
+     "id": "c",
+     "text": "avevo"
+    },
+    {
+     "id": "d",
+     "text": "avrò"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Dopo se con il futuro si usa il futuro semplice.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una lettera a un amico",
+   "passage": "Caro Luca,\ncome stai? Ti scrivo perché finalmente (1) ___ la data del mio viaggio a Roma. Arriverò il 3 maggio e (2) ___ fino al 10. Purtroppo non so ancora dove (3) ___ perché non ho trovato un albergo economico. Se tu (4) ___ un consiglio, sarei molto contento di ascoltarlo. Mi piacerebbe vedere il Colosseo e il Vaticano, e se (5) ___ tempo, anche qualche museo. Penso che (6) ___ bello incontrarci per una cena, se sei libero. Ieri ho (7) ___ con mia madre e lei mi ha detto di salutarti. Mi ha anche chiesto se (8) ___ ancora in quell'appartamento vicino alla stazione. Sai, Roma è una città che ho (9) ___ molto e che non vedo da anni. Rispondimi appena puoi, così (10) ___ i dettagli. Un abbraccio, Marco.",
+   "question_text": "Spazio 6",
+   "options": [
+    {
+     "id": "a",
+     "text": "sarebbe"
+    },
+    {
+     "id": "b",
+     "text": "è"
+    },
+    {
+     "id": "c",
+     "text": "era stato"
+    },
+    {
+     "id": "d",
+     "text": "fosse"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Si esprime un'ipotesi gentile con il condizionale.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una lettera a un amico",
+   "passage": "Caro Luca,\ncome stai? Ti scrivo perché finalmente (1) ___ la data del mio viaggio a Roma. Arriverò il 3 maggio e (2) ___ fino al 10. Purtroppo non so ancora dove (3) ___ perché non ho trovato un albergo economico. Se tu (4) ___ un consiglio, sarei molto contento di ascoltarlo. Mi piacerebbe vedere il Colosseo e il Vaticano, e se (5) ___ tempo, anche qualche museo. Penso che (6) ___ bello incontrarci per una cena, se sei libero. Ieri ho (7) ___ con mia madre e lei mi ha detto di salutarti. Mi ha anche chiesto se (8) ___ ancora in quell'appartamento vicino alla stazione. Sai, Roma è una città che ho (9) ___ molto e che non vedo da anni. Rispondimi appena puoi, così (10) ___ i dettagli. Un abbraccio, Marco.",
+   "question_text": "Spazio 7",
+   "options": [
+    {
+     "id": "a",
+     "text": "parlare"
+    },
+    {
+     "id": "b",
+     "text": "parlato"
+    },
+    {
+     "id": "c",
+     "text": "parlando"
+    },
+    {
+     "id": "d",
+     "text": "parla"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Con il verbo ausiliare ho serve il participio.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una lettera a un amico",
+   "passage": "Caro Luca,\ncome stai? Ti scrivo perché finalmente (1) ___ la data del mio viaggio a Roma. Arriverò il 3 maggio e (2) ___ fino al 10. Purtroppo non so ancora dove (3) ___ perché non ho trovato un albergo economico. Se tu (4) ___ un consiglio, sarei molto contento di ascoltarlo. Mi piacerebbe vedere il Colosseo e il Vaticano, e se (5) ___ tempo, anche qualche museo. Penso che (6) ___ bello incontrarci per una cena, se sei libero. Ieri ho (7) ___ con mia madre e lei mi ha detto di salutarti. Mi ha anche chiesto se (8) ___ ancora in quell'appartamento vicino alla stazione. Sai, Roma è una città che ho (9) ___ molto e che non vedo da anni. Rispondimi appena puoi, così (10) ___ i dettagli. Un abbraccio, Marco.",
+   "question_text": "Spazio 8",
+   "options": [
+    {
+     "id": "a",
+     "text": "abitasti"
+    },
+    {
+     "id": "b",
+     "text": "abitavi stato"
+    },
+    {
+     "id": "c",
+     "text": "abiti"
+    },
+    {
+     "id": "d",
+     "text": "abitare"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Dopo se in una domanda indiretta si usa il presente.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una lettera a un amico",
+   "passage": "Caro Luca,\ncome stai? Ti scrivo perché finalmente (1) ___ la data del mio viaggio a Roma. Arriverò il 3 maggio e (2) ___ fino al 10. Purtroppo non so ancora dove (3) ___ perché non ho trovato un albergo economico. Se tu (4) ___ un consiglio, sarei molto contento di ascoltarlo. Mi piacerebbe vedere il Colosseo e il Vaticano, e se (5) ___ tempo, anche qualche museo. Penso che (6) ___ bello incontrarci per una cena, se sei libero. Ieri ho (7) ___ con mia madre e lei mi ha detto di salutarti. Mi ha anche chiesto se (8) ___ ancora in quell'appartamento vicino alla stazione. Sai, Roma è una città che ho (9) ___ molto e che non vedo da anni. Rispondimi appena puoi, così (10) ___ i dettagli. Un abbraccio, Marco.",
+   "question_text": "Spazio 9",
+   "options": [
+    {
+     "id": "a",
+     "text": "amata"
+    },
+    {
+     "id": "b",
+     "text": "sempre amare"
+    },
+    {
+     "id": "c",
+     "text": "sempre amando"
+    },
+    {
+     "id": "d",
+     "text": "sempre amato"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Con ho serve il participio passato maschile.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "A3 — Completamento: Una lettera a un amico",
+   "passage": "Caro Luca,\ncome stai? Ti scrivo perché finalmente (1) ___ la data del mio viaggio a Roma. Arriverò il 3 maggio e (2) ___ fino al 10. Purtroppo non so ancora dove (3) ___ perché non ho trovato un albergo economico. Se tu (4) ___ un consiglio, sarei molto contento di ascoltarlo. Mi piacerebbe vedere il Colosseo e il Vaticano, e se (5) ___ tempo, anche qualche museo. Penso che (6) ___ bello incontrarci per una cena, se sei libero. Ieri ho (7) ___ con mia madre e lei mi ha detto di salutarti. Mi ha anche chiesto se (8) ___ ancora in quell'appartamento vicino alla stazione. Sai, Roma è una città che ho (9) ___ molto e che non vedo da anni. Rispondimi appena puoi, così (10) ___ i dettagli. Un abbraccio, Marco.",
+   "question_text": "Spazio 10",
+   "options": [
+    {
+     "id": "a",
+     "text": "organizzo"
+    },
+    {
+     "id": "b",
+     "text": "organizzassi"
+    },
+    {
+     "id": "c",
+     "text": "organizzando"
+    },
+    {
+     "id": "d",
+     "text": "organizzato"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Si indica un'azione che si farà subito dopo la risposta.",
+   "topic_tag": "sentence_completion"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una recensione",
+   "passage": "Sono stato la settimana scorsa nel ristorante «Il Girasole», in centro, per festeggiare il compleanno di mia moglie. Il locale è piccolo ma accogliente, con tavoli di legno e luci morbide. Il servizio è stato cordiale, anche se abbiamo aspettato quasi venti minuti prima di ordinare. Gli antipasti erano ottimi, soprattutto la zuppa di verdure, mentre la pasta era un po' troppo salata. Il dolce della casa, una torta di mele con gelato alla vaniglia, è stato la parte migliore della cena. I prezzi sono onesti: abbiamo speso circa quaranta euro a testa. Consiglio di prenotare, perché nel fine settimana il ristorante è sempre pieno.",
+   "question_text": "Qual è lo scopo del testo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Chiedere un lavoro"
+    },
+    {
+     "id": "b",
+     "text": "Raccontare un'esperienza al ristorante"
+    },
+    {
+     "id": "c",
+     "text": "Annunciare un evento"
+    },
+    {
+     "id": "d",
+     "text": "Vendere un locale"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'autore racconta una cena di compleanno.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una recensione",
+   "passage": "Sono stato la settimana scorsa nel ristorante «Il Girasole», in centro, per festeggiare il compleanno di mia moglie. Il locale è piccolo ma accogliente, con tavoli di legno e luci morbide. Il servizio è stato cordiale, anche se abbiamo aspettato quasi venti minuti prima di ordinare. Gli antipasti erano ottimi, soprattutto la zuppa di verdure, mentre la pasta era un po' troppo salata. Il dolce della casa, una torta di mele con gelato alla vaniglia, è stato la parte migliore della cena. I prezzi sono onesti: abbiamo speso circa quaranta euro a testa. Consiglio di prenotare, perché nel fine settimana il ristorante è sempre pieno.",
+   "question_text": "Perché l'autore è andato al ristorante?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per incontrare amici"
+    },
+    {
+     "id": "b",
+     "text": "Per lavoro"
+    },
+    {
+     "id": "c",
+     "text": "Per festeggiare il compleanno della moglie"
+    },
+    {
+     "id": "d",
+     "text": "Per cercare un cuoco"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Lo dice nella prima frase.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una recensione",
+   "passage": "Sono stato la settimana scorsa nel ristorante «Il Girasole», in centro, per festeggiare il compleanno di mia moglie. Il locale è piccolo ma accogliente, con tavoli di legno e luci morbide. Il servizio è stato cordiale, anche se abbiamo aspettato quasi venti minuti prima di ordinare. Gli antipasti erano ottimi, soprattutto la zuppa di verdure, mentre la pasta era un po' troppo salata. Il dolce della casa, una torta di mele con gelato alla vaniglia, è stato la parte migliore della cena. I prezzi sono onesti: abbiamo speso circa quaranta euro a testa. Consiglio di prenotare, perché nel fine settimana il ristorante è sempre pieno.",
+   "question_text": "Che cosa non è piaciuto?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il locale"
+    },
+    {
+     "id": "b",
+     "text": "Il servizio"
+    },
+    {
+     "id": "c",
+     "text": "I dolci"
+    },
+    {
+     "id": "d",
+     "text": "La pasta era troppo salata"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Gli antipasti erano ottimi.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una recensione",
+   "passage": "Sono stato la settimana scorsa nel ristorante «Il Girasole», in centro, per festeggiare il compleanno di mia moglie. Il locale è piccolo ma accogliente, con tavoli di legno e luci morbide. Il servizio è stato cordiale, anche se abbiamo aspettato quasi venti minuti prima di ordinare. Gli antipasti erano ottimi, soprattutto la zuppa di verdure, mentre la pasta era un po' troppo salata. Il dolce della casa, una torta di mele con gelato alla vaniglia, è stato la parte migliore della cena. I prezzi sono onesti: abbiamo speso circa quaranta euro a testa. Consiglio di prenotare, perché nel fine settimana il ristorante è sempre pieno.",
+   "question_text": "Qual è stata la parte migliore della cena?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La torta di mele con gelato"
+    },
+    {
+     "id": "b",
+     "text": "La zuppa"
+    },
+    {
+     "id": "c",
+     "text": "La pasta"
+    },
+    {
+     "id": "d",
+     "text": "Il caffè"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il dolce della casa è giudicato il meglio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 30,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "A4 — Lettura: Una recensione",
+   "passage": "Sono stato la settimana scorsa nel ristorante «Il Girasole», in centro, per festeggiare il compleanno di mia moglie. Il locale è piccolo ma accogliente, con tavoli di legno e luci morbide. Il servizio è stato cordiale, anche se abbiamo aspettato quasi venti minuti prima di ordinare. Gli antipasti erano ottimi, soprattutto la zuppa di verdure, mentre la pasta era un po' troppo salata. Il dolce della casa, una torta di mele con gelato alla vaniglia, è stato la parte migliore della cena. I prezzi sono onesti: abbiamo speso circa quaranta euro a testa. Consiglio di prenotare, perché nel fine settimana il ristorante è sempre pieno.",
+   "question_text": "Perché l'autore consiglia di prenotare?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il ristorante è grande"
+    },
+    {
+     "id": "b",
+     "text": "Nel fine settimana il locale è sempre pieno"
+    },
+    {
+     "id": "c",
+     "text": "I tavoli sono pochi nei giorni feriali"
+    },
+    {
+     "id": "d",
+     "text": "Costa meno"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Lo dice nell'ultima frase.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Marta, sono Pino. Il corso di yoga di domani è spostato alle sette di sera, nella palestra grande. Porta il tuo tappetino. »\nMessaggio 2 : « Gentile signor Neri, la sua ordinazione di libri è arrivata. Può ritirarla in libreria fino a sabato. »\nMessaggio 3 : « Attenzione, passeggeri per Napoli: il treno parte dal binario 5 e non dal binario 3. Grazie. »\nMessaggio 4 : « Ciao, sono Anna. Stasera non vengo al cinema perché ho mal di testa. Andate senza di me e divertitevi! »\nMessaggio 5 : « Buongiorno, la riunione di domani è stata anticipata alle nove. Vi prego di portare i documenti sul nuovo progetto. »",
+   "question_text": "Messaggio 1: A che ora è il corso di yoga?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alle sette di sera"
+    },
+    {
+     "id": "b",
+     "text": "Alle sette di mattina"
+    },
+    {
+     "id": "c",
+     "text": "Alle otto"
+    },
+    {
+     "id": "d",
+     "text": "Alle cinque"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Il corso si svolge nella palestra grande.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Marta, sono Pino. Il corso di yoga di domani è spostato alle sette di sera, nella palestra grande. Porta il tuo tappetino. »\nMessaggio 2 : « Gentile signor Neri, la sua ordinazione di libri è arrivata. Può ritirarla in libreria fino a sabato. »\nMessaggio 3 : « Attenzione, passeggeri per Napoli: il treno parte dal binario 5 e non dal binario 3. Grazie. »\nMessaggio 4 : « Ciao, sono Anna. Stasera non vengo al cinema perché ho mal di testa. Andate senza di me e divertitevi! »\nMessaggio 5 : « Buongiorno, la riunione di domani è stata anticipata alle nove. Vi prego di portare i documenti sul nuovo progetto. »",
+   "question_text": "Messaggio 2: Fino a quando si può ritirare l'ordinazione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fino a lunedì"
+    },
+    {
+     "id": "b",
+     "text": "Fino a sabato"
+    },
+    {
+     "id": "c",
+     "text": "Fino a domani"
+    },
+    {
+     "id": "d",
+     "text": "Fino a venerdì"
+    }
+   ],
+   "correct": "b",
+   "explanation": "La comunicazione è per il signor Neri.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Marta, sono Pino. Il corso di yoga di domani è spostato alle sette di sera, nella palestra grande. Porta il tuo tappetino. »\nMessaggio 2 : « Gentile signor Neri, la sua ordinazione di libri è arrivata. Può ritirarla in libreria fino a sabato. »\nMessaggio 3 : « Attenzione, passeggeri per Napoli: il treno parte dal binario 5 e non dal binario 3. Grazie. »\nMessaggio 4 : « Ciao, sono Anna. Stasera non vengo al cinema perché ho mal di testa. Andate senza di me e divertitevi! »\nMessaggio 5 : « Buongiorno, la riunione di domani è stata anticipata alle nove. Vi prego di portare i documenti sul nuovo progetto. »",
+   "question_text": "Messaggio 3: Da quale binario parte il treno per Napoli?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dal binario due"
+    },
+    {
+     "id": "b",
+     "text": "Dal binario tre"
+    },
+    {
+     "id": "c",
+     "text": "Dal binario cinque"
+    },
+    {
+     "id": "d",
+     "text": "Dal binario sette"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il binario è stato cambiato.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Marta, sono Pino. Il corso di yoga di domani è spostato alle sette di sera, nella palestra grande. Porta il tuo tappetino. »\nMessaggio 2 : « Gentile signor Neri, la sua ordinazione di libri è arrivata. Può ritirarla in libreria fino a sabato. »\nMessaggio 3 : « Attenzione, passeggeri per Napoli: il treno parte dal binario 5 e non dal binario 3. Grazie. »\nMessaggio 4 : « Ciao, sono Anna. Stasera non vengo al cinema perché ho mal di testa. Andate senza di me e divertitevi! »\nMessaggio 5 : « Buongiorno, la riunione di domani è stata anticipata alle nove. Vi prego di portare i documenti sul nuovo progetto. »",
+   "question_text": "Messaggio 4: Perché Anna non va al cinema?",
+   "options": [
+    {
+     "id": "a",
+     "text": "È in viaggio"
+    },
+    {
+     "id": "b",
+     "text": "Deve lavorare"
+    },
+    {
+     "id": "c",
+     "text": "Ha un esame"
+    },
+    {
+     "id": "d",
+     "text": "Ha mal di testa"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Anna invita gli amici ad andare senza di lei.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Marta, sono Pino. Il corso di yoga di domani è spostato alle sette di sera, nella palestra grande. Porta il tuo tappetino. »\nMessaggio 2 : « Gentile signor Neri, la sua ordinazione di libri è arrivata. Può ritirarla in libreria fino a sabato. »\nMessaggio 3 : « Attenzione, passeggeri per Napoli: il treno parte dal binario 5 e non dal binario 3. Grazie. »\nMessaggio 4 : « Ciao, sono Anna. Stasera non vengo al cinema perché ho mal di testa. Andate senza di me e divertitevi! »\nMessaggio 5 : « Buongiorno, la riunione di domani è stata anticipata alle nove. Vi prego di portare i documenti sul nuovo progetto. »",
+   "question_text": "Messaggio 5: Che cosa devono portare i partecipanti?",
+   "options": [
+    {
+     "id": "a",
+     "text": "I documenti sul nuovo progetto"
+    },
+    {
+     "id": "b",
+     "text": "Il computer"
+    },
+    {
+     "id": "c",
+     "text": "Il pranzo"
+    },
+    {
+     "id": "d",
+     "text": "Una penna"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La riunione è stata anticipata alle nove.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Silvia: Ciao Marco, che cosa fai di bello nel fine settimana? Marco: Penso di andare in montagna con degli amici. Faremo un'escursione di sei ore fino a un rifugio. Silvia: Che bello! Dormite lì? Marco: Sì, il rifugio ha dei letti a castello e si mangia benissimo. Silvia: Avete già prenotato? Marco: Sì, ho prenotato io la settimana scorsa. Dobbiamo portare solo il sacco a pelo e i vestiti caldi, perché la notte fa freddo. Silvia: Se il tempo è bello, vengo anch'io un'altra volta! Marco: Volentieri, ti avviso la prossima volta.\nDialogo 2 — Cliente: Buongiorno, vorrei comprare un regalo per mia nipote, che compie dodici anni. Commessa: Certo. Che cosa le piace? Cliente: Le piace molto leggere, soprattutto i romanzi fantastici. Commessa: Allora le consiglio questo libro: è il primo di una serie di tre, e costa quindici euro. Cliente: Mi sembra perfetto. Avete anche una confezione regalo? Commessa: Sì, costa due euro. Può scegliere il colore della carta. Cliente: La prendo rossa, grazie. Posso pagare con la carta? Commessa: Certo, ecco il terminale.",
+   "question_text": "Dialogo 1: Che cosa farà Marco nel fine settimana?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Andrà al mare"
+    },
+    {
+     "id": "b",
+     "text": "Un'escursione in montagna"
+    },
+    {
+     "id": "c",
+     "text": "Resterà a casa"
+    },
+    {
+     "id": "d",
+     "text": "Visiterà una città"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Farà un cammino di sei ore.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Silvia: Ciao Marco, che cosa fai di bello nel fine settimana? Marco: Penso di andare in montagna con degli amici. Faremo un'escursione di sei ore fino a un rifugio. Silvia: Che bello! Dormite lì? Marco: Sì, il rifugio ha dei letti a castello e si mangia benissimo. Silvia: Avete già prenotato? Marco: Sì, ho prenotato io la settimana scorsa. Dobbiamo portare solo il sacco a pelo e i vestiti caldi, perché la notte fa freddo. Silvia: Se il tempo è bello, vengo anch'io un'altra volta! Marco: Volentieri, ti avviso la prossima volta.\nDialogo 2 — Cliente: Buongiorno, vorrei comprare un regalo per mia nipote, che compie dodici anni. Commessa: Certo. Che cosa le piace? Cliente: Le piace molto leggere, soprattutto i romanzi fantastici. Commessa: Allora le consiglio questo libro: è il primo di una serie di tre, e costa quindici euro. Cliente: Mi sembra perfetto. Avete anche una confezione regalo? Commessa: Sì, costa due euro. Può scegliere il colore della carta. Cliente: La prendo rossa, grazie. Posso pagare con la carta? Commessa: Certo, ecco il terminale.",
+   "question_text": "Dialogo 1: Quanto dura l'escursione?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un giorno intero"
+    },
+    {
+     "id": "b",
+     "text": "Due ore"
+    },
+    {
+     "id": "c",
+     "text": "Sei ore"
+    },
+    {
+     "id": "d",
+     "text": "Tre ore"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Si cammina fino a un rifugio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Silvia: Ciao Marco, che cosa fai di bello nel fine settimana? Marco: Penso di andare in montagna con degli amici. Faremo un'escursione di sei ore fino a un rifugio. Silvia: Che bello! Dormite lì? Marco: Sì, il rifugio ha dei letti a castello e si mangia benissimo. Silvia: Avete già prenotato? Marco: Sì, ho prenotato io la settimana scorsa. Dobbiamo portare solo il sacco a pelo e i vestiti caldi, perché la notte fa freddo. Silvia: Se il tempo è bello, vengo anch'io un'altra volta! Marco: Volentieri, ti avviso la prossima volta.\nDialogo 2 — Cliente: Buongiorno, vorrei comprare un regalo per mia nipote, che compie dodici anni. Commessa: Certo. Che cosa le piace? Cliente: Le piace molto leggere, soprattutto i romanzi fantastici. Commessa: Allora le consiglio questo libro: è il primo di una serie di tre, e costa quindici euro. Cliente: Mi sembra perfetto. Avete anche una confezione regalo? Commessa: Sì, costa due euro. Può scegliere il colore della carta. Cliente: La prendo rossa, grazie. Posso pagare con la carta? Commessa: Certo, ecco il terminale.",
+   "question_text": "Dialogo 1: Dove dormiranno?",
+   "options": [
+    {
+     "id": "a",
+     "text": "In una casa"
+    },
+    {
+     "id": "b",
+     "text": "In una tenda"
+    },
+    {
+     "id": "c",
+     "text": "In un albergo"
+    },
+    {
+     "id": "d",
+     "text": "In un rifugio"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il rifugio ha dei letti a castello.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Silvia: Ciao Marco, che cosa fai di bello nel fine settimana? Marco: Penso di andare in montagna con degli amici. Faremo un'escursione di sei ore fino a un rifugio. Silvia: Che bello! Dormite lì? Marco: Sì, il rifugio ha dei letti a castello e si mangia benissimo. Silvia: Avete già prenotato? Marco: Sì, ho prenotato io la settimana scorsa. Dobbiamo portare solo il sacco a pelo e i vestiti caldi, perché la notte fa freddo. Silvia: Se il tempo è bello, vengo anch'io un'altra volta! Marco: Volentieri, ti avviso la prossima volta.\nDialogo 2 — Cliente: Buongiorno, vorrei comprare un regalo per mia nipote, che compie dodici anni. Commessa: Certo. Che cosa le piace? Cliente: Le piace molto leggere, soprattutto i romanzi fantastici. Commessa: Allora le consiglio questo libro: è il primo di una serie di tre, e costa quindici euro. Cliente: Mi sembra perfetto. Avete anche una confezione regalo? Commessa: Sì, costa due euro. Può scegliere il colore della carta. Cliente: La prendo rossa, grazie. Posso pagare con la carta? Commessa: Certo, ecco il terminale.",
+   "question_text": "Dialogo 1: Che cosa devono portare?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il sacco a pelo e vestiti caldi"
+    },
+    {
+     "id": "b",
+     "text": "La tenda"
+    },
+    {
+     "id": "c",
+     "text": "Il cibo"
+    },
+    {
+     "id": "d",
+     "text": "Una bicicletta"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La notte in montagna fa freddo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Silvia: Ciao Marco, che cosa fai di bello nel fine settimana? Marco: Penso di andare in montagna con degli amici. Faremo un'escursione di sei ore fino a un rifugio. Silvia: Che bello! Dormite lì? Marco: Sì, il rifugio ha dei letti a castello e si mangia benissimo. Silvia: Avete già prenotato? Marco: Sì, ho prenotato io la settimana scorsa. Dobbiamo portare solo il sacco a pelo e i vestiti caldi, perché la notte fa freddo. Silvia: Se il tempo è bello, vengo anch'io un'altra volta! Marco: Volentieri, ti avviso la prossima volta.\nDialogo 2 — Cliente: Buongiorno, vorrei comprare un regalo per mia nipote, che compie dodici anni. Commessa: Certo. Che cosa le piace? Cliente: Le piace molto leggere, soprattutto i romanzi fantastici. Commessa: Allora le consiglio questo libro: è il primo di una serie di tre, e costa quindici euro. Cliente: Mi sembra perfetto. Avete anche una confezione regalo? Commessa: Sì, costa due euro. Può scegliere il colore della carta. Cliente: La prendo rossa, grazie. Posso pagare con la carta? Commessa: Certo, ecco il terminale.",
+   "question_text": "Dialogo 1: Chi ha prenotato?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Silvia"
+    },
+    {
+     "id": "b",
+     "text": "Marco"
+    },
+    {
+     "id": "c",
+     "text": "Un amico"
+    },
+    {
+     "id": "d",
+     "text": "La guida"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Marco ha prenotato la settimana scorsa.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Silvia: Ciao Marco, che cosa fai di bello nel fine settimana? Marco: Penso di andare in montagna con degli amici. Faremo un'escursione di sei ore fino a un rifugio. Silvia: Che bello! Dormite lì? Marco: Sì, il rifugio ha dei letti a castello e si mangia benissimo. Silvia: Avete già prenotato? Marco: Sì, ho prenotato io la settimana scorsa. Dobbiamo portare solo il sacco a pelo e i vestiti caldi, perché la notte fa freddo. Silvia: Se il tempo è bello, vengo anch'io un'altra volta! Marco: Volentieri, ti avviso la prossima volta.\nDialogo 2 — Cliente: Buongiorno, vorrei comprare un regalo per mia nipote, che compie dodici anni. Commessa: Certo. Che cosa le piace? Cliente: Le piace molto leggere, soprattutto i romanzi fantastici. Commessa: Allora le consiglio questo libro: è il primo di una serie di tre, e costa quindici euro. Cliente: Mi sembra perfetto. Avete anche una confezione regalo? Commessa: Sì, costa due euro. Può scegliere il colore della carta. Cliente: La prendo rossa, grazie. Posso pagare con la carta? Commessa: Certo, ecco il terminale.",
+   "question_text": "Dialogo 2: Per chi è il regalo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Per la moglie"
+    },
+    {
+     "id": "b",
+     "text": "Per un amico"
+    },
+    {
+     "id": "c",
+     "text": "Per la nipote che compie dodici anni"
+    },
+    {
+     "id": "d",
+     "text": "Per la mamma"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il cliente cerca un regalo di compleanno.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Silvia: Ciao Marco, che cosa fai di bello nel fine settimana? Marco: Penso di andare in montagna con degli amici. Faremo un'escursione di sei ore fino a un rifugio. Silvia: Che bello! Dormite lì? Marco: Sì, il rifugio ha dei letti a castello e si mangia benissimo. Silvia: Avete già prenotato? Marco: Sì, ho prenotato io la settimana scorsa. Dobbiamo portare solo il sacco a pelo e i vestiti caldi, perché la notte fa freddo. Silvia: Se il tempo è bello, vengo anch'io un'altra volta! Marco: Volentieri, ti avviso la prossima volta.\nDialogo 2 — Cliente: Buongiorno, vorrei comprare un regalo per mia nipote, che compie dodici anni. Commessa: Certo. Che cosa le piace? Cliente: Le piace molto leggere, soprattutto i romanzi fantastici. Commessa: Allora le consiglio questo libro: è il primo di una serie di tre, e costa quindici euro. Cliente: Mi sembra perfetto. Avete anche una confezione regalo? Commessa: Sì, costa due euro. Può scegliere il colore della carta. Cliente: La prendo rossa, grazie. Posso pagare con la carta? Commessa: Certo, ecco il terminale.",
+   "question_text": "Dialogo 2: Che cosa piace alla ragazza?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Disegnare"
+    },
+    {
+     "id": "b",
+     "text": "Cucinare"
+    },
+    {
+     "id": "c",
+     "text": "Giocare a pallone"
+    },
+    {
+     "id": "d",
+     "text": "Leggere romanzi fantastici"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La commessa consiglia quindi un libro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Silvia: Ciao Marco, che cosa fai di bello nel fine settimana? Marco: Penso di andare in montagna con degli amici. Faremo un'escursione di sei ore fino a un rifugio. Silvia: Che bello! Dormite lì? Marco: Sì, il rifugio ha dei letti a castello e si mangia benissimo. Silvia: Avete già prenotato? Marco: Sì, ho prenotato io la settimana scorsa. Dobbiamo portare solo il sacco a pelo e i vestiti caldi, perché la notte fa freddo. Silvia: Se il tempo è bello, vengo anch'io un'altra volta! Marco: Volentieri, ti avviso la prossima volta.\nDialogo 2 — Cliente: Buongiorno, vorrei comprare un regalo per mia nipote, che compie dodici anni. Commessa: Certo. Che cosa le piace? Cliente: Le piace molto leggere, soprattutto i romanzi fantastici. Commessa: Allora le consiglio questo libro: è il primo di una serie di tre, e costa quindici euro. Cliente: Mi sembra perfetto. Avete anche una confezione regalo? Commessa: Sì, costa due euro. Può scegliere il colore della carta. Cliente: La prendo rossa, grazie. Posso pagare con la carta? Commessa: Certo, ecco il terminale.",
+   "question_text": "Dialogo 2: Quanto costa il libro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quindici euro"
+    },
+    {
+     "id": "b",
+     "text": "Dodici euro"
+    },
+    {
+     "id": "c",
+     "text": "Venti euro"
+    },
+    {
+     "id": "d",
+     "text": "Due euro"
+    }
+   ],
+   "correct": "a",
+   "explanation": "È il primo di una serie di tre.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Silvia: Ciao Marco, che cosa fai di bello nel fine settimana? Marco: Penso di andare in montagna con degli amici. Faremo un'escursione di sei ore fino a un rifugio. Silvia: Che bello! Dormite lì? Marco: Sì, il rifugio ha dei letti a castello e si mangia benissimo. Silvia: Avete già prenotato? Marco: Sì, ho prenotato io la settimana scorsa. Dobbiamo portare solo il sacco a pelo e i vestiti caldi, perché la notte fa freddo. Silvia: Se il tempo è bello, vengo anch'io un'altra volta! Marco: Volentieri, ti avviso la prossima volta.\nDialogo 2 — Cliente: Buongiorno, vorrei comprare un regalo per mia nipote, che compie dodici anni. Commessa: Certo. Che cosa le piace? Cliente: Le piace molto leggere, soprattutto i romanzi fantastici. Commessa: Allora le consiglio questo libro: è il primo di una serie di tre, e costa quindici euro. Cliente: Mi sembra perfetto. Avete anche una confezione regalo? Commessa: Sì, costa due euro. Può scegliere il colore della carta. Cliente: La prendo rossa, grazie. Posso pagare con la carta? Commessa: Certo, ecco il terminale.",
+   "question_text": "Dialogo 2: Quanto costa la confezione regalo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cinque euro"
+    },
+    {
+     "id": "b",
+     "text": "Due euro"
+    },
+    {
+     "id": "c",
+     "text": "Un euro"
+    },
+    {
+     "id": "d",
+     "text": "Dieci euro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il cliente può scegliere il colore della carta.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Silvia: Ciao Marco, che cosa fai di bello nel fine settimana? Marco: Penso di andare in montagna con degli amici. Faremo un'escursione di sei ore fino a un rifugio. Silvia: Che bello! Dormite lì? Marco: Sì, il rifugio ha dei letti a castello e si mangia benissimo. Silvia: Avete già prenotato? Marco: Sì, ho prenotato io la settimana scorsa. Dobbiamo portare solo il sacco a pelo e i vestiti caldi, perché la notte fa freddo. Silvia: Se il tempo è bello, vengo anch'io un'altra volta! Marco: Volentieri, ti avviso la prossima volta.\nDialogo 2 — Cliente: Buongiorno, vorrei comprare un regalo per mia nipote, che compie dodici anni. Commessa: Certo. Che cosa le piace? Cliente: Le piace molto leggere, soprattutto i romanzi fantastici. Commessa: Allora le consiglio questo libro: è il primo di una serie di tre, e costa quindici euro. Cliente: Mi sembra perfetto. Avete anche una confezione regalo? Commessa: Sì, costa due euro. Può scegliere il colore della carta. Cliente: La prendo rossa, grazie. Posso pagare con la carta? Commessa: Certo, ecco il terminale.",
+   "question_text": "Dialogo 2: Come paga il cliente?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Con un assegno"
+    },
+    {
+     "id": "b",
+     "text": "In contanti"
+    },
+    {
+     "id": "c",
+     "text": "Con la carta"
+    },
+    {
+     "id": "d",
+     "text": "Con un buono"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La commessa gli porge il terminale.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una guida turistica",
+   "passage": "Guida: Benvenuti a Siena! Siamo in Piazza del Campo, una delle piazze più belle d'Italia. Ha la forma di una conchiglia ed è famosa per il Palio, la corsa di cavalli che si svolge due volte all'anno, il 2 luglio e il 16 agosto. Davanti a voi vedete il Palazzo Pubblico, con la Torre del Mangia alta ottantasette metri. Chi vuole può salire i quattrocentoquattro gradini per ammirare il panorama, ma il biglietto costa dieci euro. Dopo la visita, vi consiglio di assaggiare il panforte, un dolce tipico fatto di frutta secca e miele. Ci rivediamo qui alle quattro per andare insieme al Duomo. Ricordate di portare con voi una bottiglia d'acqua, perché fa molto caldo.",
+   "question_text": "Quale forma ha Piazza del Campo?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quella di una stella"
+    },
+    {
+     "id": "b",
+     "text": "Quella di un cerchio"
+    },
+    {
+     "id": "c",
+     "text": "Quella di un quadrato"
+    },
+    {
+     "id": "d",
+     "text": "Quella di una conchiglia"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La guida la descrive all'inizio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una guida turistica",
+   "passage": "Guida: Benvenuti a Siena! Siamo in Piazza del Campo, una delle piazze più belle d'Italia. Ha la forma di una conchiglia ed è famosa per il Palio, la corsa di cavalli che si svolge due volte all'anno, il 2 luglio e il 16 agosto. Davanti a voi vedete il Palazzo Pubblico, con la Torre del Mangia alta ottantasette metri. Chi vuole può salire i quattrocentoquattro gradini per ammirare il panorama, ma il biglietto costa dieci euro. Dopo la visita, vi consiglio di assaggiare il panforte, un dolce tipico fatto di frutta secca e miele. Ci rivediamo qui alle quattro per andare insieme al Duomo. Ricordate di portare con voi una bottiglia d'acqua, perché fa molto caldo.",
+   "question_text": "Quante volte all'anno si svolge il Palio?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Due volte"
+    },
+    {
+     "id": "b",
+     "text": "Una volta"
+    },
+    {
+     "id": "c",
+     "text": "Tre volte"
+    },
+    {
+     "id": "d",
+     "text": "Quattro volte"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Si corre il due luglio e il sedici agosto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una guida turistica",
+   "passage": "Guida: Benvenuti a Siena! Siamo in Piazza del Campo, una delle piazze più belle d'Italia. Ha la forma di una conchiglia ed è famosa per il Palio, la corsa di cavalli che si svolge due volte all'anno, il 2 luglio e il 16 agosto. Davanti a voi vedete il Palazzo Pubblico, con la Torre del Mangia alta ottantasette metri. Chi vuole può salire i quattrocentoquattro gradini per ammirare il panorama, ma il biglietto costa dieci euro. Dopo la visita, vi consiglio di assaggiare il panforte, un dolce tipico fatto di frutta secca e miele. Ci rivediamo qui alle quattro per andare insieme al Duomo. Ricordate di portare con voi una bottiglia d'acqua, perché fa molto caldo.",
+   "question_text": "Quanto costa il biglietto per la torre?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cinque euro"
+    },
+    {
+     "id": "b",
+     "text": "Dieci euro"
+    },
+    {
+     "id": "c",
+     "text": "Venti euro"
+    },
+    {
+     "id": "d",
+     "text": "È gratuito"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Bisogna salire quattrocentoquattro gradini.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una guida turistica",
+   "passage": "Guida: Benvenuti a Siena! Siamo in Piazza del Campo, una delle piazze più belle d'Italia. Ha la forma di una conchiglia ed è famosa per il Palio, la corsa di cavalli che si svolge due volte all'anno, il 2 luglio e il 16 agosto. Davanti a voi vedete il Palazzo Pubblico, con la Torre del Mangia alta ottantasette metri. Chi vuole può salire i quattrocentoquattro gradini per ammirare il panorama, ma il biglietto costa dieci euro. Dopo la visita, vi consiglio di assaggiare il panforte, un dolce tipico fatto di frutta secca e miele. Ci rivediamo qui alle quattro per andare insieme al Duomo. Ricordate di portare con voi una bottiglia d'acqua, perché fa molto caldo.",
+   "question_text": "Che cos'è il panforte?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Una pasta"
+    },
+    {
+     "id": "b",
+     "text": "Un formaggio"
+    },
+    {
+     "id": "c",
+     "text": "Un dolce di frutta secca e miele"
+    },
+    {
+     "id": "d",
+     "text": "Una bevanda"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La guida lo consiglia come assaggio.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "C3 — Monologo: Una guida turistica",
+   "passage": "Guida: Benvenuti a Siena! Siamo in Piazza del Campo, una delle piazze più belle d'Italia. Ha la forma di una conchiglia ed è famosa per il Palio, la corsa di cavalli che si svolge due volte all'anno, il 2 luglio e il 16 agosto. Davanti a voi vedete il Palazzo Pubblico, con la Torre del Mangia alta ottantasette metri. Chi vuole può salire i quattrocentoquattro gradini per ammirare il panorama, ma il biglietto costa dieci euro. Dopo la visita, vi consiglio di assaggiare il panforte, un dolce tipico fatto di frutta secca e miele. Ci rivediamo qui alle quattro per andare insieme al Duomo. Ricordate di portare con voi una bottiglia d'acqua, perché fa molto caldo.",
+   "question_text": "Che cosa faranno alle quattro?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Torneranno in albergo"
+    },
+    {
+     "id": "b",
+     "text": "Visiteranno la torre"
+    },
+    {
+     "id": "c",
+     "text": "Mangeranno"
+    },
+    {
+     "id": "d",
+     "text": "Andranno al Duomo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Si rivedranno nello stesso punto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 51,
+   "category": "writing",
+   "group": "w51",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 1. Un tuo amico italiano ti ha invitato al suo matrimonio, ma non puoi andare. Scrivigli un'e-mail: ringrazialo per l'invito, spiega perché non puoi venire e proponi di vedervi in un'altra occasione. (almeno 60 parole)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Rispettare la consegna (ringraziamento, motivo, proposta)",
+     "Usare un registro amichevole ma educato",
+     "Scrivere frasi corrette",
+     "Usare formule di apertura e chiusura"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Caro Davide,\n\ngrazie di cuore per l'invito al tuo matrimonio! Sono molto felice per te e per Chiara.\n\nPurtroppo non potrò venire, perché in quei giorni dovrò lavorare fuori città e non riesco a cambiare gli impegni. Mi dispiace tantissimo.\n\nChe ne dici di vederci dopo il viaggio di nozze? Potremmo andare a cena insieme e mi racconterai tutto. Vi auguro una giornata bellissima!\n\nUn grande abbraccio,\nOmar",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 52,
+   "category": "writing",
+   "group": "w52",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Prova 2. Scrivi un testo di circa 100 parole sul tema: «Come passo il mio tempo libero». Racconta che cosa ti piace fare, con chi lo fai e perché è importante per te. (almeno 100 parole)",
+   "options": {
+    "min_words": 100,
+    "minutes": 30,
+    "rubric": [
+     "Descrivere le attività del tempo libero",
+     "Indicare con chi si svolgono e quando",
+     "Spiegare l'importanza personale",
+     "Usare connettivi e lessico adatto"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Il mio tempo libero\n\nNel tempo libero mi piace fare molte cose diverse. Durante la settimana, quando torno dal lavoro, leggo un libro o ascolto musica per rilassarmi. Il sabato mattina vado a correre al parco con un amico: corriamo per un'ora e poi facciamo colazione insieme in un bar.\n\nLa domenica, invece, mi piace stare con la famiglia. Spesso prepariamo un pranzo lungo e poi facciamo una passeggiata o guardiamo un film. Qualche volta andiamo a trovare i nonni, che abitano in campagna.\n\nPer me il tempo libero è molto importante perché mi aiuta a staccare dalla stanchezza del lavoro e a stare con le persone che amo. Inoltre, quando faccio sport mi sento più energico e di buon umore.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

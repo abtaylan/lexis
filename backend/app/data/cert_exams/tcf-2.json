@@ -1,0 +1,2276 @@
+{
+ "exam_type": "tcf",
+ "lang": "fr",
+ "field": null,
+ "mock_no": 2,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Panneau sur une porte : « Pharmacie fermée pour congés du 1er au 15 août. Pharmacie de garde : 12 rue des Lilas. »\nDocument 2 — Message : « Maman, j'ai oublié mes clés. Je suis chez mamie jusqu'à 18 h. Appelle-moi si tu rentres avant. Julie »\nDocument 3 — Affiche : « Grande vente de livres d'occasion à la médiathèque, samedi de 10 h à 17 h. Tous les livres à 2 euros. »\nDocument 4 — Courriel : « Bonjour, votre rendez-vous chez le dentiste est confirmé le mardi 12 à 14 h 30. Merci d'arriver dix minutes avant. »\nDocument 5 — Annonce : « Recherche colocataire pour grand appartement près du métro. Chambre meublée, 380 euros par mois, charges comprises. »",
+   "question_text": "Document 1 : Où peut-on aller pendant les congés de la pharmacie ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À la pharmacie de garde, rue des Lilas"
+    },
+    {
+     "id": "b",
+     "text": "À la médiathèque"
+    },
+    {
+     "id": "c",
+     "text": "Chez le médecin"
+    },
+    {
+     "id": "d",
+     "text": "À l'hôpital"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le panneau donne l'adresse d'une pharmacie de garde.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Panneau sur une porte : « Pharmacie fermée pour congés du 1er au 15 août. Pharmacie de garde : 12 rue des Lilas. »\nDocument 2 — Message : « Maman, j'ai oublié mes clés. Je suis chez mamie jusqu'à 18 h. Appelle-moi si tu rentres avant. Julie »\nDocument 3 — Affiche : « Grande vente de livres d'occasion à la médiathèque, samedi de 10 h à 17 h. Tous les livres à 2 euros. »\nDocument 4 — Courriel : « Bonjour, votre rendez-vous chez le dentiste est confirmé le mardi 12 à 14 h 30. Merci d'arriver dix minutes avant. »\nDocument 5 — Annonce : « Recherche colocataire pour grand appartement près du métro. Chambre meublée, 380 euros par mois, charges comprises. »",
+   "question_text": "Document 2 : Pourquoi Julie écrit-elle à sa mère ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle est malade"
+    },
+    {
+     "id": "b",
+     "text": "Elle a oublié ses clés et est chez sa grand-mère"
+    },
+    {
+     "id": "c",
+     "text": "Elle est en retard à l'école"
+    },
+    {
+     "id": "d",
+     "text": "Elle a perdu son téléphone"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Julie précise qu'elle est chez mamie jusqu'à dix-huit heures.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Panneau sur une porte : « Pharmacie fermée pour congés du 1er au 15 août. Pharmacie de garde : 12 rue des Lilas. »\nDocument 2 — Message : « Maman, j'ai oublié mes clés. Je suis chez mamie jusqu'à 18 h. Appelle-moi si tu rentres avant. Julie »\nDocument 3 — Affiche : « Grande vente de livres d'occasion à la médiathèque, samedi de 10 h à 17 h. Tous les livres à 2 euros. »\nDocument 4 — Courriel : « Bonjour, votre rendez-vous chez le dentiste est confirmé le mardi 12 à 14 h 30. Merci d'arriver dix minutes avant. »\nDocument 5 — Annonce : « Recherche colocataire pour grand appartement près du métro. Chambre meublée, 380 euros par mois, charges comprises. »",
+   "question_text": "Document 3 : Combien coûte chaque livre ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un euro"
+    },
+    {
+     "id": "b",
+     "text": "Dix euros"
+    },
+    {
+     "id": "c",
+     "text": "Deux euros"
+    },
+    {
+     "id": "d",
+     "text": "Cinq euros"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'affiche annonce tous les livres à deux euros.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Panneau sur une porte : « Pharmacie fermée pour congés du 1er au 15 août. Pharmacie de garde : 12 rue des Lilas. »\nDocument 2 — Message : « Maman, j'ai oublié mes clés. Je suis chez mamie jusqu'à 18 h. Appelle-moi si tu rentres avant. Julie »\nDocument 3 — Affiche : « Grande vente de livres d'occasion à la médiathèque, samedi de 10 h à 17 h. Tous les livres à 2 euros. »\nDocument 4 — Courriel : « Bonjour, votre rendez-vous chez le dentiste est confirmé le mardi 12 à 14 h 30. Merci d'arriver dix minutes avant. »\nDocument 5 — Annonce : « Recherche colocataire pour grand appartement près du métro. Chambre meublée, 380 euros par mois, charges comprises. »",
+   "question_text": "Document 4 : Que demande-t-on au patient ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Apporter des radios"
+    },
+    {
+     "id": "b",
+     "text": "Venir avec un ami"
+    },
+    {
+     "id": "c",
+     "text": "Payer à l'avance"
+    },
+    {
+     "id": "d",
+     "text": "Arriver dix minutes avant le rendez-vous"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le courriel donne cette consigne explicite.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Documents 1 à 5 (A1–A2)",
+   "passage": "Document 1 — Panneau sur une porte : « Pharmacie fermée pour congés du 1er au 15 août. Pharmacie de garde : 12 rue des Lilas. »\nDocument 2 — Message : « Maman, j'ai oublié mes clés. Je suis chez mamie jusqu'à 18 h. Appelle-moi si tu rentres avant. Julie »\nDocument 3 — Affiche : « Grande vente de livres d'occasion à la médiathèque, samedi de 10 h à 17 h. Tous les livres à 2 euros. »\nDocument 4 — Courriel : « Bonjour, votre rendez-vous chez le dentiste est confirmé le mardi 12 à 14 h 30. Merci d'arriver dix minutes avant. »\nDocument 5 — Annonce : « Recherche colocataire pour grand appartement près du métro. Chambre meublée, 380 euros par mois, charges comprises. »",
+   "question_text": "Document 5 : Qu'est-ce qui est compris dans le loyer ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les charges"
+    },
+    {
+     "id": "b",
+     "text": "Les repas"
+    },
+    {
+     "id": "c",
+     "text": "Le ménage"
+    },
+    {
+     "id": "d",
+     "text": "Internet seulement"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le loyer est de trois cent quatre-vingts euros, charges comprises.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Annonce de la mairie : « Les inscriptions à la piscine municipale pour l'année prochaine auront lieu le samedi 7 septembre à la mairie, de 9 h à 12 h. Apportez un justificatif de domicile. »\nDocument 7 — Courriel : « Suite à votre réclamation, nous vous remboursons la somme de 45 euros. Le virement sera effectué sous dix jours. »\nDocument 8 — Message d'un ami : « Je ne peux pas t'accompagner à la randonnée dimanche, il y a un risque d'orage. On peut la reporter à la semaine prochaine ? »\nDocument 9 — Règlement d'une résidence : « Les poubelles doivent être sorties le soir avant vingt heures. Le tri sélectif est obligatoire. »\nDocument 10 — Offre d'emploi : « Restaurant cherche serveur ou serveuse pour l'été. Expérience souhaitée mais non obligatoire. Contrat de deux mois. »",
+   "question_text": "Document 6 : Que faut-il apporter pour s'inscrire ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un maillot de bain"
+    },
+    {
+     "id": "b",
+     "text": "Un justificatif de domicile"
+    },
+    {
+     "id": "c",
+     "text": "Une photo"
+    },
+    {
+     "id": "d",
+     "text": "Un certificat médical"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'annonce précise qu'il faut apporter un justificatif de domicile.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Annonce de la mairie : « Les inscriptions à la piscine municipale pour l'année prochaine auront lieu le samedi 7 septembre à la mairie, de 9 h à 12 h. Apportez un justificatif de domicile. »\nDocument 7 — Courriel : « Suite à votre réclamation, nous vous remboursons la somme de 45 euros. Le virement sera effectué sous dix jours. »\nDocument 8 — Message d'un ami : « Je ne peux pas t'accompagner à la randonnée dimanche, il y a un risque d'orage. On peut la reporter à la semaine prochaine ? »\nDocument 9 — Règlement d'une résidence : « Les poubelles doivent être sorties le soir avant vingt heures. Le tri sélectif est obligatoire. »\nDocument 10 — Offre d'emploi : « Restaurant cherche serveur ou serveuse pour l'été. Expérience souhaitée mais non obligatoire. Contrat de deux mois. »",
+   "question_text": "Document 7 : Quand le virement sera-t-il effectué ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dans un mois"
+    },
+    {
+     "id": "b",
+     "text": "Demain"
+    },
+    {
+     "id": "c",
+     "text": "Sous dix jours"
+    },
+    {
+     "id": "d",
+     "text": "Aujourd'hui"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le courriel donne un délai de dix jours.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Annonce de la mairie : « Les inscriptions à la piscine municipale pour l'année prochaine auront lieu le samedi 7 septembre à la mairie, de 9 h à 12 h. Apportez un justificatif de domicile. »\nDocument 7 — Courriel : « Suite à votre réclamation, nous vous remboursons la somme de 45 euros. Le virement sera effectué sous dix jours. »\nDocument 8 — Message d'un ami : « Je ne peux pas t'accompagner à la randonnée dimanche, il y a un risque d'orage. On peut la reporter à la semaine prochaine ? »\nDocument 9 — Règlement d'une résidence : « Les poubelles doivent être sorties le soir avant vingt heures. Le tri sélectif est obligatoire. »\nDocument 10 — Offre d'emploi : « Restaurant cherche serveur ou serveuse pour l'été. Expérience souhaitée mais non obligatoire. Contrat de deux mois. »",
+   "question_text": "Document 8 : Pourquoi l'ami ne peut-il pas venir dimanche ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il est en voyage"
+    },
+    {
+     "id": "b",
+     "text": "Il travaille"
+    },
+    {
+     "id": "c",
+     "text": "Il est malade"
+    },
+    {
+     "id": "d",
+     "text": "Il craint un orage"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il propose de reporter la randonnée.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Annonce de la mairie : « Les inscriptions à la piscine municipale pour l'année prochaine auront lieu le samedi 7 septembre à la mairie, de 9 h à 12 h. Apportez un justificatif de domicile. »\nDocument 7 — Courriel : « Suite à votre réclamation, nous vous remboursons la somme de 45 euros. Le virement sera effectué sous dix jours. »\nDocument 8 — Message d'un ami : « Je ne peux pas t'accompagner à la randonnée dimanche, il y a un risque d'orage. On peut la reporter à la semaine prochaine ? »\nDocument 9 — Règlement d'une résidence : « Les poubelles doivent être sorties le soir avant vingt heures. Le tri sélectif est obligatoire. »\nDocument 10 — Offre d'emploi : « Restaurant cherche serveur ou serveuse pour l'été. Expérience souhaitée mais non obligatoire. Contrat de deux mois. »",
+   "question_text": "Document 9 : Que doivent faire les habitants avec les poubelles ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les sortir le soir avant vingt heures"
+    },
+    {
+     "id": "b",
+     "text": "Les sortir le matin"
+    },
+    {
+     "id": "c",
+     "text": "Les laisser dans l'escalier"
+    },
+    {
+     "id": "d",
+     "text": "Les vider chaque semaine"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le règlement donne l'horaire et le tri obligatoire.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Documents 6 à 10 (A2–B1)",
+   "passage": "Document 6 — Annonce de la mairie : « Les inscriptions à la piscine municipale pour l'année prochaine auront lieu le samedi 7 septembre à la mairie, de 9 h à 12 h. Apportez un justificatif de domicile. »\nDocument 7 — Courriel : « Suite à votre réclamation, nous vous remboursons la somme de 45 euros. Le virement sera effectué sous dix jours. »\nDocument 8 — Message d'un ami : « Je ne peux pas t'accompagner à la randonnée dimanche, il y a un risque d'orage. On peut la reporter à la semaine prochaine ? »\nDocument 9 — Règlement d'une résidence : « Les poubelles doivent être sorties le soir avant vingt heures. Le tri sélectif est obligatoire. »\nDocument 10 — Offre d'emploi : « Restaurant cherche serveur ou serveuse pour l'été. Expérience souhaitée mais non obligatoire. Contrat de deux mois. »",
+   "question_text": "Document 10 : Quelle condition est demandée pour l'emploi ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un diplôme de cuisine"
+    },
+    {
+     "id": "b",
+     "text": "Une expérience souhaitée mais non obligatoire"
+    },
+    {
+     "id": "c",
+     "text": "Dix ans d'expérience"
+    },
+    {
+     "id": "d",
+     "text": "Parler trois langues"
+    }
+   ],
+   "correct": "b",
+   "explanation": "L'offre précise que l'expérience n'est pas obligatoire.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les jeux de société reviennent (B1)",
+   "passage": "Depuis quelques années, les jeux de société connaissent un grand succès en France. Les cafés spécialisés se multiplient dans les grandes villes : on y vient entre amis, on commande une boisson et on choisit un jeu parmi plusieurs centaines. Les éditeurs sortent chaque année des milliers de nouveautés, dont beaucoup sont créées par des auteurs français.\nSelon les spécialistes, cette popularité s'explique par le besoin de se retrouver en vrai après de longues heures passées devant des écrans. Les parties permettent de rire ensemble, de discuter et de coopérer. De plus, les jeux sont adaptés à tous les âges, ce qui permet de réunir plusieurs générations autour d'une table.\nCertains jeux sont aussi utilisés à l'école pour faire travailler les mathématiques ou le vocabulaire de façon plus amusante. Les enseignants constatent que les élèves y participent avec plaisir.",
+   "question_text": "Quel est le sujet du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les écoles de commerce"
+    },
+    {
+     "id": "b",
+     "text": "Les jeux vidéo"
+    },
+    {
+     "id": "c",
+     "text": "Le succès des jeux de société"
+    },
+    {
+     "id": "d",
+     "text": "Les cafés en ligne"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte décrit un retour de popularité.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les jeux de société reviennent (B1)",
+   "passage": "Depuis quelques années, les jeux de société connaissent un grand succès en France. Les cafés spécialisés se multiplient dans les grandes villes : on y vient entre amis, on commande une boisson et on choisit un jeu parmi plusieurs centaines. Les éditeurs sortent chaque année des milliers de nouveautés, dont beaucoup sont créées par des auteurs français.\nSelon les spécialistes, cette popularité s'explique par le besoin de se retrouver en vrai après de longues heures passées devant des écrans. Les parties permettent de rire ensemble, de discuter et de coopérer. De plus, les jeux sont adaptés à tous les âges, ce qui permet de réunir plusieurs générations autour d'une table.\nCertains jeux sont aussi utilisés à l'école pour faire travailler les mathématiques ou le vocabulaire de façon plus amusante. Les enseignants constatent que les élèves y participent avec plaisir.",
+   "question_text": "Que peut-on faire dans un café spécialisé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Travailler sur ordinateur"
+    },
+    {
+     "id": "b",
+     "text": "Seulement acheter des jeux"
+    },
+    {
+     "id": "c",
+     "text": "Regarder des films"
+    },
+    {
+     "id": "d",
+     "text": "Choisir un jeu parmi plusieurs centaines en buvant une boisson"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le texte décrit cette pratique des cafés spécialisés.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 13,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les jeux de société reviennent (B1)",
+   "passage": "Depuis quelques années, les jeux de société connaissent un grand succès en France. Les cafés spécialisés se multiplient dans les grandes villes : on y vient entre amis, on commande une boisson et on choisit un jeu parmi plusieurs centaines. Les éditeurs sortent chaque année des milliers de nouveautés, dont beaucoup sont créées par des auteurs français.\nSelon les spécialistes, cette popularité s'explique par le besoin de se retrouver en vrai après de longues heures passées devant des écrans. Les parties permettent de rire ensemble, de discuter et de coopérer. De plus, les jeux sont adaptés à tous les âges, ce qui permet de réunir plusieurs générations autour d'une table.\nCertains jeux sont aussi utilisés à l'école pour faire travailler les mathématiques ou le vocabulaire de façon plus amusante. Les enseignants constatent que les élèves y participent avec plaisir.",
+   "question_text": "Comment les spécialistes expliquent-ils ce succès ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Par le besoin de se retrouver en vrai après les écrans"
+    },
+    {
+     "id": "b",
+     "text": "Par la baisse des prix"
+    },
+    {
+     "id": "c",
+     "text": "Par la publicité"
+    },
+    {
+     "id": "d",
+     "text": "Par un manque de loisirs"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ils parlent de rire, discuter et coopérer.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 14,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les jeux de société reviennent (B1)",
+   "passage": "Depuis quelques années, les jeux de société connaissent un grand succès en France. Les cafés spécialisés se multiplient dans les grandes villes : on y vient entre amis, on commande une boisson et on choisit un jeu parmi plusieurs centaines. Les éditeurs sortent chaque année des milliers de nouveautés, dont beaucoup sont créées par des auteurs français.\nSelon les spécialistes, cette popularité s'explique par le besoin de se retrouver en vrai après de longues heures passées devant des écrans. Les parties permettent de rire ensemble, de discuter et de coopérer. De plus, les jeux sont adaptés à tous les âges, ce qui permet de réunir plusieurs générations autour d'une table.\nCertains jeux sont aussi utilisés à l'école pour faire travailler les mathématiques ou le vocabulaire de façon plus amusante. Les enseignants constatent que les élèves y participent avec plaisir.",
+   "question_text": "Quel avantage des jeux est cité ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils sont gratuits"
+    },
+    {
+     "id": "b",
+     "text": "Ils réunissent plusieurs générations"
+    },
+    {
+     "id": "c",
+     "text": "Ils sont courts"
+    },
+    {
+     "id": "d",
+     "text": "Ils sont silencieux"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ils sont adaptés à tous les âges.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 15,
+   "category": "reading",
+   "group": "r3",
+   "group_title": "Texte 1 : Les jeux de société reviennent (B1)",
+   "passage": "Depuis quelques années, les jeux de société connaissent un grand succès en France. Les cafés spécialisés se multiplient dans les grandes villes : on y vient entre amis, on commande une boisson et on choisit un jeu parmi plusieurs centaines. Les éditeurs sortent chaque année des milliers de nouveautés, dont beaucoup sont créées par des auteurs français.\nSelon les spécialistes, cette popularité s'explique par le besoin de se retrouver en vrai après de longues heures passées devant des écrans. Les parties permettent de rire ensemble, de discuter et de coopérer. De plus, les jeux sont adaptés à tous les âges, ce qui permet de réunir plusieurs générations autour d'une table.\nCertains jeux sont aussi utilisés à l'école pour faire travailler les mathématiques ou le vocabulaire de façon plus amusante. Les enseignants constatent que les élèves y participent avec plaisir.",
+   "question_text": "Comment certains jeux sont-ils utilisés à l'école ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pour remplacer les enseignants"
+    },
+    {
+     "id": "b",
+     "text": "Pour punir les élèves"
+    },
+    {
+     "id": "c",
+     "text": "Pour travailler les mathématiques ou le vocabulaire de façon amusante"
+    },
+    {
+     "id": "d",
+     "text": "Pour passer des examens"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Les élèves y participent avec plaisir.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 16,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le recyclage des vêtements (B2)",
+   "passage": "Chaque année, les Français achètent en moyenne une quarantaine de vêtements neufs, dont une partie ne sera presque jamais portée. Cette surconsommation, encouragée par la mode rapide, a un coût écologique élevé : l'industrie textile est l'une des plus polluantes au monde, en raison de la consommation d'eau et des produits chimiques utilisés.\nPour limiter cet impact, des initiatives se développent. Des bornes de collecte permettent de déposer les vêtements usagés, qui sont ensuite triés : les mieux conservés sont revendus en friperie, d'autres sont transformés en chiffons ou en isolants pour le bâtiment. Toutefois, seule une petite part des textiles collectés est réellement recyclée en nouveaux vêtements, car les mélanges de fibres sont difficiles à séparer.\nLes experts estiment donc que le recyclage ne suffira pas. Ils appellent à acheter moins, mieux, et à réparer plus. Certaines marques proposent désormais des services de retouche gratuits, une manière de prolonger la vie des vêtements.",
+   "question_text": "Quelle idée défend le texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les Français achètent peu"
+    },
+    {
+     "id": "b",
+     "text": "Le recyclage résout tout"
+    },
+    {
+     "id": "c",
+     "text": "La mode rapide est écologique"
+    },
+    {
+     "id": "d",
+     "text": "Le recyclage seul ne suffit pas, il faut consommer moins"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La conclusion appelle à acheter moins et réparer plus.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 17,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le recyclage des vêtements (B2)",
+   "passage": "Chaque année, les Français achètent en moyenne une quarantaine de vêtements neufs, dont une partie ne sera presque jamais portée. Cette surconsommation, encouragée par la mode rapide, a un coût écologique élevé : l'industrie textile est l'une des plus polluantes au monde, en raison de la consommation d'eau et des produits chimiques utilisés.\nPour limiter cet impact, des initiatives se développent. Des bornes de collecte permettent de déposer les vêtements usagés, qui sont ensuite triés : les mieux conservés sont revendus en friperie, d'autres sont transformés en chiffons ou en isolants pour le bâtiment. Toutefois, seule une petite part des textiles collectés est réellement recyclée en nouveaux vêtements, car les mélanges de fibres sont difficiles à séparer.\nLes experts estiment donc que le recyclage ne suffira pas. Ils appellent à acheter moins, mieux, et à réparer plus. Certaines marques proposent désormais des services de retouche gratuits, une manière de prolonger la vie des vêtements.",
+   "question_text": "Pourquoi l'industrie textile est-elle polluante ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À cause de la consommation d'eau et des produits chimiques"
+    },
+    {
+     "id": "b",
+     "text": "À cause du transport"
+    },
+    {
+     "id": "c",
+     "text": "À cause des boutiques"
+    },
+    {
+     "id": "d",
+     "text": "À cause de la publicité"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le texte donne ces deux raisons.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 18,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le recyclage des vêtements (B2)",
+   "passage": "Chaque année, les Français achètent en moyenne une quarantaine de vêtements neufs, dont une partie ne sera presque jamais portée. Cette surconsommation, encouragée par la mode rapide, a un coût écologique élevé : l'industrie textile est l'une des plus polluantes au monde, en raison de la consommation d'eau et des produits chimiques utilisés.\nPour limiter cet impact, des initiatives se développent. Des bornes de collecte permettent de déposer les vêtements usagés, qui sont ensuite triés : les mieux conservés sont revendus en friperie, d'autres sont transformés en chiffons ou en isolants pour le bâtiment. Toutefois, seule une petite part des textiles collectés est réellement recyclée en nouveaux vêtements, car les mélanges de fibres sont difficiles à séparer.\nLes experts estiment donc que le recyclage ne suffira pas. Ils appellent à acheter moins, mieux, et à réparer plus. Certaines marques proposent désormais des services de retouche gratuits, une manière de prolonger la vie des vêtements.",
+   "question_text": "Que deviennent les vêtements les mieux conservés ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils sont brûlés"
+    },
+    {
+     "id": "b",
+     "text": "Ils sont revendus en friperie"
+    },
+    {
+     "id": "c",
+     "text": "Ils sont jetés"
+    },
+    {
+     "id": "d",
+     "text": "Ils sont exportés"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Les autres deviennent chiffons ou isolants.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 19,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le recyclage des vêtements (B2)",
+   "passage": "Chaque année, les Français achètent en moyenne une quarantaine de vêtements neufs, dont une partie ne sera presque jamais portée. Cette surconsommation, encouragée par la mode rapide, a un coût écologique élevé : l'industrie textile est l'une des plus polluantes au monde, en raison de la consommation d'eau et des produits chimiques utilisés.\nPour limiter cet impact, des initiatives se développent. Des bornes de collecte permettent de déposer les vêtements usagés, qui sont ensuite triés : les mieux conservés sont revendus en friperie, d'autres sont transformés en chiffons ou en isolants pour le bâtiment. Toutefois, seule une petite part des textiles collectés est réellement recyclée en nouveaux vêtements, car les mélanges de fibres sont difficiles à séparer.\nLes experts estiment donc que le recyclage ne suffira pas. Ils appellent à acheter moins, mieux, et à réparer plus. Certaines marques proposent désormais des services de retouche gratuits, une manière de prolonger la vie des vêtements.",
+   "question_text": "Pourquoi peu de textiles sont-ils recyclés en nouveaux vêtements ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ils sont trop chers"
+    },
+    {
+     "id": "b",
+     "text": "Personne ne les collecte"
+    },
+    {
+     "id": "c",
+     "text": "Les mélanges de fibres sont difficiles à séparer"
+    },
+    {
+     "id": "d",
+     "text": "C'est interdit"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le texte explique cette difficulté technique.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 20,
+   "category": "reading",
+   "group": "r4",
+   "group_title": "Texte 2 : Le recyclage des vêtements (B2)",
+   "passage": "Chaque année, les Français achètent en moyenne une quarantaine de vêtements neufs, dont une partie ne sera presque jamais portée. Cette surconsommation, encouragée par la mode rapide, a un coût écologique élevé : l'industrie textile est l'une des plus polluantes au monde, en raison de la consommation d'eau et des produits chimiques utilisés.\nPour limiter cet impact, des initiatives se développent. Des bornes de collecte permettent de déposer les vêtements usagés, qui sont ensuite triés : les mieux conservés sont revendus en friperie, d'autres sont transformés en chiffons ou en isolants pour le bâtiment. Toutefois, seule une petite part des textiles collectés est réellement recyclée en nouveaux vêtements, car les mélanges de fibres sont difficiles à séparer.\nLes experts estiment donc que le recyclage ne suffira pas. Ils appellent à acheter moins, mieux, et à réparer plus. Certaines marques proposent désormais des services de retouche gratuits, une manière de prolonger la vie des vêtements.",
+   "question_text": "Que proposent certaines marques ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Des abonnements"
+    },
+    {
+     "id": "b",
+     "text": "Des vêtements gratuits"
+    },
+    {
+     "id": "c",
+     "text": "Des cours de couture"
+    },
+    {
+     "id": "d",
+     "text": "Des services de retouche gratuits"
+    }
+   ],
+   "correct": "d",
+   "explanation": "C'est une manière de prolonger la vie des vêtements.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 21,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : La traduction automatique (B2–C1)",
+   "passage": "Les progrès de la traduction automatique ont été spectaculaires. En quelques secondes, un outil peut traduire un article entier avec une qualité souvent acceptable, ce qui facilite l'accès à l'information et les échanges internationaux. Pour les voyageurs, les étudiants ou les petites entreprises, ces outils sont devenus indispensables.\nPourtant, les traducteurs professionnels restent sceptiques sur l'idée d'un remplacement complet. Les machines excellent dans les textes techniques et répétitifs, mais elles peinent avec l'humour, les jeux de mots, les références culturelles ou les nuances de ton. Une phrase correcte du point de vue grammatical peut ainsi être maladroite, voire trompeuse, dans son contexte.\nLe métier évolue donc plutôt qu'il ne disparaît : de nombreux traducteurs se spécialisent dans la révision de textes produits par des machines, ou dans des domaines où la précision est cruciale, comme le droit ou la médecine. Le risque principal, selon eux, est que les utilisateurs accordent une confiance excessive à des résultats qu'ils ne peuvent pas vérifier.",
+   "question_text": "Quelle est l'idée centrale du texte ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La traduction automatique progresse mais ne remplace pas totalement l'humain"
+    },
+    {
+     "id": "b",
+     "text": "Les traducteurs vont disparaître"
+    },
+    {
+     "id": "c",
+     "text": "Les machines sont parfaites"
+    },
+    {
+     "id": "d",
+     "text": "La traduction est inutile"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le texte nuance l'enthousiasme.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 22,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : La traduction automatique (B2–C1)",
+   "passage": "Les progrès de la traduction automatique ont été spectaculaires. En quelques secondes, un outil peut traduire un article entier avec une qualité souvent acceptable, ce qui facilite l'accès à l'information et les échanges internationaux. Pour les voyageurs, les étudiants ou les petites entreprises, ces outils sont devenus indispensables.\nPourtant, les traducteurs professionnels restent sceptiques sur l'idée d'un remplacement complet. Les machines excellent dans les textes techniques et répétitifs, mais elles peinent avec l'humour, les jeux de mots, les références culturelles ou les nuances de ton. Une phrase correcte du point de vue grammatical peut ainsi être maladroite, voire trompeuse, dans son contexte.\nLe métier évolue donc plutôt qu'il ne disparaît : de nombreux traducteurs se spécialisent dans la révision de textes produits par des machines, ou dans des domaines où la précision est cruciale, comme le droit ou la médecine. Le risque principal, selon eux, est que les utilisateurs accordent une confiance excessive à des résultats qu'ils ne peuvent pas vérifier.",
+   "question_text": "Pour qui ces outils sont-ils devenus indispensables ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seulement les traducteurs"
+    },
+    {
+     "id": "b",
+     "text": "Voyageurs, étudiants et petites entreprises"
+    },
+    {
+     "id": "c",
+     "text": "Seulement les juristes"
+    },
+    {
+     "id": "d",
+     "text": "Seulement les enfants"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le texte cite ces trois publics.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 23,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : La traduction automatique (B2–C1)",
+   "passage": "Les progrès de la traduction automatique ont été spectaculaires. En quelques secondes, un outil peut traduire un article entier avec une qualité souvent acceptable, ce qui facilite l'accès à l'information et les échanges internationaux. Pour les voyageurs, les étudiants ou les petites entreprises, ces outils sont devenus indispensables.\nPourtant, les traducteurs professionnels restent sceptiques sur l'idée d'un remplacement complet. Les machines excellent dans les textes techniques et répétitifs, mais elles peinent avec l'humour, les jeux de mots, les références culturelles ou les nuances de ton. Une phrase correcte du point de vue grammatical peut ainsi être maladroite, voire trompeuse, dans son contexte.\nLe métier évolue donc plutôt qu'il ne disparaît : de nombreux traducteurs se spécialisent dans la révision de textes produits par des machines, ou dans des domaines où la précision est cruciale, comme le droit ou la médecine. Le risque principal, selon eux, est que les utilisateurs accordent une confiance excessive à des résultats qu'ils ne peuvent pas vérifier.",
+   "question_text": "Avec quoi les machines ont-elles des difficultés ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les listes"
+    },
+    {
+     "id": "b",
+     "text": "Les chiffres"
+    },
+    {
+     "id": "c",
+     "text": "L'humour, les jeux de mots et les références culturelles"
+    },
+    {
+     "id": "d",
+     "text": "Les titres"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Elles excellent dans les textes techniques.",
+   "topic_tag": "mcq_detail"
+  },
+  {
+   "position": 24,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : La traduction automatique (B2–C1)",
+   "passage": "Les progrès de la traduction automatique ont été spectaculaires. En quelques secondes, un outil peut traduire un article entier avec une qualité souvent acceptable, ce qui facilite l'accès à l'information et les échanges internationaux. Pour les voyageurs, les étudiants ou les petites entreprises, ces outils sont devenus indispensables.\nPourtant, les traducteurs professionnels restent sceptiques sur l'idée d'un remplacement complet. Les machines excellent dans les textes techniques et répétitifs, mais elles peinent avec l'humour, les jeux de mots, les références culturelles ou les nuances de ton. Une phrase correcte du point de vue grammatical peut ainsi être maladroite, voire trompeuse, dans son contexte.\nLe métier évolue donc plutôt qu'il ne disparaît : de nombreux traducteurs se spécialisent dans la révision de textes produits par des machines, ou dans des domaines où la précision est cruciale, comme le droit ou la médecine. Le risque principal, selon eux, est que les utilisateurs accordent une confiance excessive à des résultats qu'ils ne peuvent pas vérifier.",
+   "question_text": "Que montre l'exemple d'une phrase grammaticalement correcte mais maladroite ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que les machines sont fiables"
+    },
+    {
+     "id": "b",
+     "text": "Que la grammaire est inutile"
+    },
+    {
+     "id": "c",
+     "text": "Que les traducteurs se trompent"
+    },
+    {
+     "id": "d",
+     "text": "Que le contexte peut rendre une traduction trompeuse"
+    }
+   ],
+   "correct": "d",
+   "explanation": "La correction grammaticale ne suffit pas.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 25,
+   "category": "reading",
+   "group": "r5",
+   "group_title": "Texte 3 : La traduction automatique (B2–C1)",
+   "passage": "Les progrès de la traduction automatique ont été spectaculaires. En quelques secondes, un outil peut traduire un article entier avec une qualité souvent acceptable, ce qui facilite l'accès à l'information et les échanges internationaux. Pour les voyageurs, les étudiants ou les petites entreprises, ces outils sont devenus indispensables.\nPourtant, les traducteurs professionnels restent sceptiques sur l'idée d'un remplacement complet. Les machines excellent dans les textes techniques et répétitifs, mais elles peinent avec l'humour, les jeux de mots, les références culturelles ou les nuances de ton. Une phrase correcte du point de vue grammatical peut ainsi être maladroite, voire trompeuse, dans son contexte.\nLe métier évolue donc plutôt qu'il ne disparaît : de nombreux traducteurs se spécialisent dans la révision de textes produits par des machines, ou dans des domaines où la précision est cruciale, comme le droit ou la médecine. Le risque principal, selon eux, est que les utilisateurs accordent une confiance excessive à des résultats qu'ils ne peuvent pas vérifier.",
+   "question_text": "Quel est le risque principal selon les traducteurs ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une confiance excessive dans des résultats non vérifiables"
+    },
+    {
+     "id": "b",
+     "text": "Le manque de logiciels"
+    },
+    {
+     "id": "c",
+     "text": "Le prix des outils"
+    },
+    {
+     "id": "d",
+     "text": "La lenteur des machines"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Les utilisateurs ne peuvent pas contrôler la qualité.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 26,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Peut-on mesurer le bonheur ? (C1–C2)",
+   "passage": "Depuis quelques décennies, des économistes proposent de compléter le produit intérieur brut par des indicateurs de bien-être. L'idée est simple : la richesse produite ne dit rien de la qualité de vie réelle. Un pays peut croître tout en voyant augmenter les inégalités, le stress ou la pollution. Plusieurs gouvernements ont ainsi commencé à publier des enquêtes de satisfaction, des mesures de santé mentale ou de confiance sociale.\nLes sceptiques répondent que le bonheur est trop subjectif pour être mesuré avec rigueur : deux personnes placées dans des circonstances identiques peuvent déclarer des niveaux de satisfaction très différents, en fonction de leurs attentes ou de leur culture. De plus, ces indicateurs pourraient être utilisés de manière politique, pour justifier des choix discutables.\nLes défenseurs de la démarche reconnaissent ces limites, mais soulignent que mesurer imparfaitement vaut mieux que ne rien mesurer. Ce qui compte, disent-ils, c'est moins le chiffre lui-même que le débat public qu'il suscite sur les priorités collectives.",
+   "question_text": "Quelle est l'idée de départ des économistes ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le PIB est parfait"
+    },
+    {
+     "id": "b",
+     "text": "Le PIB ne reflète pas la qualité de vie réelle"
+    },
+    {
+     "id": "c",
+     "text": "Le bonheur est facile à mesurer"
+    },
+    {
+     "id": "d",
+     "text": "Les inégalités ont disparu"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ils proposent des indicateurs complémentaires.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 27,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Peut-on mesurer le bonheur ? (C1–C2)",
+   "passage": "Depuis quelques décennies, des économistes proposent de compléter le produit intérieur brut par des indicateurs de bien-être. L'idée est simple : la richesse produite ne dit rien de la qualité de vie réelle. Un pays peut croître tout en voyant augmenter les inégalités, le stress ou la pollution. Plusieurs gouvernements ont ainsi commencé à publier des enquêtes de satisfaction, des mesures de santé mentale ou de confiance sociale.\nLes sceptiques répondent que le bonheur est trop subjectif pour être mesuré avec rigueur : deux personnes placées dans des circonstances identiques peuvent déclarer des niveaux de satisfaction très différents, en fonction de leurs attentes ou de leur culture. De plus, ces indicateurs pourraient être utilisés de manière politique, pour justifier des choix discutables.\nLes défenseurs de la démarche reconnaissent ces limites, mais soulignent que mesurer imparfaitement vaut mieux que ne rien mesurer. Ce qui compte, disent-ils, c'est moins le chiffre lui-même que le débat public qu'il suscite sur les priorités collectives.",
+   "question_text": "Pourquoi les sceptiques doutent-ils de cette mesure ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les gouvernements refusent"
+    },
+    {
+     "id": "b",
+     "text": "Les enquêtes sont trop chères"
+    },
+    {
+     "id": "c",
+     "text": "Le bonheur est trop subjectif pour être mesuré avec rigueur"
+    },
+    {
+     "id": "d",
+     "text": "Les chiffres sont trop précis"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Les attentes et la culture varient.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 28,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Peut-on mesurer le bonheur ? (C1–C2)",
+   "passage": "Depuis quelques décennies, des économistes proposent de compléter le produit intérieur brut par des indicateurs de bien-être. L'idée est simple : la richesse produite ne dit rien de la qualité de vie réelle. Un pays peut croître tout en voyant augmenter les inégalités, le stress ou la pollution. Plusieurs gouvernements ont ainsi commencé à publier des enquêtes de satisfaction, des mesures de santé mentale ou de confiance sociale.\nLes sceptiques répondent que le bonheur est trop subjectif pour être mesuré avec rigueur : deux personnes placées dans des circonstances identiques peuvent déclarer des niveaux de satisfaction très différents, en fonction de leurs attentes ou de leur culture. De plus, ces indicateurs pourraient être utilisés de manière politique, pour justifier des choix discutables.\nLes défenseurs de la démarche reconnaissent ces limites, mais soulignent que mesurer imparfaitement vaut mieux que ne rien mesurer. Ce qui compte, disent-ils, c'est moins le chiffre lui-même que le débat public qu'il suscite sur les priorités collectives.",
+   "question_text": "Quel risque est évoqué à propos de ces indicateurs ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Une hausse des impôts"
+    },
+    {
+     "id": "b",
+     "text": "Un manque de données"
+    },
+    {
+     "id": "c",
+     "text": "Une baisse du PIB"
+    },
+    {
+     "id": "d",
+     "text": "Une utilisation politique pour justifier des choix discutables"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Les sceptiques s'en inquiètent.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 29,
+   "category": "reading",
+   "group": "r6",
+   "group_title": "Texte 4 : Peut-on mesurer le bonheur ? (C1–C2)",
+   "passage": "Depuis quelques décennies, des économistes proposent de compléter le produit intérieur brut par des indicateurs de bien-être. L'idée est simple : la richesse produite ne dit rien de la qualité de vie réelle. Un pays peut croître tout en voyant augmenter les inégalités, le stress ou la pollution. Plusieurs gouvernements ont ainsi commencé à publier des enquêtes de satisfaction, des mesures de santé mentale ou de confiance sociale.\nLes sceptiques répondent que le bonheur est trop subjectif pour être mesuré avec rigueur : deux personnes placées dans des circonstances identiques peuvent déclarer des niveaux de satisfaction très différents, en fonction de leurs attentes ou de leur culture. De plus, ces indicateurs pourraient être utilisés de manière politique, pour justifier des choix discutables.\nLes défenseurs de la démarche reconnaissent ces limites, mais soulignent que mesurer imparfaitement vaut mieux que ne rien mesurer. Ce qui compte, disent-ils, c'est moins le chiffre lui-même que le débat public qu'il suscite sur les priorités collectives.",
+   "question_text": "Que soulignent les défenseurs de la démarche ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que le débat public suscité compte plus que le chiffre"
+    },
+    {
+     "id": "b",
+     "text": "Que les chiffres sont exacts"
+    },
+    {
+     "id": "c",
+     "text": "Que le PIB doit disparaître"
+    },
+    {
+     "id": "d",
+     "text": "Que le bonheur est universel"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ils acceptent les limites tout en défendant l'usage.",
+   "topic_tag": "author_purpose"
+  },
+  {
+   "position": 30,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Nous avons réservé une table pour quatre personnes à vingt heures. »\nPhrase 2 : « Il pleut, prends ton parapluie. »\nPhrase 3 : « Le musée est ouvert tous les jours sauf le mardi. »\nPhrase 4 : « Je m'appelle Anna, j'ai vingt-cinq ans, je suis étudiante. »\nPhrase 5 : « Pour aller à la poste, tournez à droite et continuez tout droit. »",
+   "question_text": "Phrase 1 : Où se trouve probablement la personne ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Au restaurant"
+    },
+    {
+     "id": "b",
+     "text": "À l'école"
+    },
+    {
+     "id": "c",
+     "text": "À la gare"
+    },
+    {
+     "id": "d",
+     "text": "Chez le médecin"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Elle parle d'une réservation de table.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 31,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Nous avons réservé une table pour quatre personnes à vingt heures. »\nPhrase 2 : « Il pleut, prends ton parapluie. »\nPhrase 3 : « Le musée est ouvert tous les jours sauf le mardi. »\nPhrase 4 : « Je m'appelle Anna, j'ai vingt-cinq ans, je suis étudiante. »\nPhrase 5 : « Pour aller à la poste, tournez à droite et continuez tout droit. »",
+   "question_text": "Phrase 2 : Quel temps fait-il ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il neige"
+    },
+    {
+     "id": "b",
+     "text": "Il pleut"
+    },
+    {
+     "id": "c",
+     "text": "Il fait chaud"
+    },
+    {
+     "id": "d",
+     "text": "Il y a du soleil"
+    }
+   ],
+   "correct": "b",
+   "explanation": "On conseille de prendre un parapluie.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 32,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Nous avons réservé une table pour quatre personnes à vingt heures. »\nPhrase 2 : « Il pleut, prends ton parapluie. »\nPhrase 3 : « Le musée est ouvert tous les jours sauf le mardi. »\nPhrase 4 : « Je m'appelle Anna, j'ai vingt-cinq ans, je suis étudiante. »\nPhrase 5 : « Pour aller à la poste, tournez à droite et continuez tout droit. »",
+   "question_text": "Phrase 3 : Quel jour le musée est-il fermé ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le dimanche"
+    },
+    {
+     "id": "b",
+     "text": "Le lundi"
+    },
+    {
+     "id": "c",
+     "text": "Le mardi"
+    },
+    {
+     "id": "d",
+     "text": "Le samedi"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Il est ouvert tous les jours sauf ce jour-là.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 33,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Nous avons réservé une table pour quatre personnes à vingt heures. »\nPhrase 2 : « Il pleut, prends ton parapluie. »\nPhrase 3 : « Le musée est ouvert tous les jours sauf le mardi. »\nPhrase 4 : « Je m'appelle Anna, j'ai vingt-cinq ans, je suis étudiante. »\nPhrase 5 : « Pour aller à la poste, tournez à droite et continuez tout droit. »",
+   "question_text": "Phrase 4 : Que fait Anna dans la vie ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elle est vendeuse"
+    },
+    {
+     "id": "b",
+     "text": "Elle est professeure"
+    },
+    {
+     "id": "c",
+     "text": "Elle est médecin"
+    },
+    {
+     "id": "d",
+     "text": "Elle est étudiante"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Elle donne son âge et sa profession.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 34,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Phrases courtes (A1)",
+   "passage": "Phrase 1 : « Nous avons réservé une table pour quatre personnes à vingt heures. »\nPhrase 2 : « Il pleut, prends ton parapluie. »\nPhrase 3 : « Le musée est ouvert tous les jours sauf le mardi. »\nPhrase 4 : « Je m'appelle Anna, j'ai vingt-cinq ans, je suis étudiante. »\nPhrase 5 : « Pour aller à la poste, tournez à droite et continuez tout droit. »",
+   "question_text": "Phrase 5 : Que doit faire la personne pour aller à la poste ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tourner à droite puis continuer tout droit"
+    },
+    {
+     "id": "b",
+     "text": "Tourner à gauche"
+    },
+    {
+     "id": "c",
+     "text": "Prendre le bus"
+    },
+    {
+     "id": "d",
+     "text": "Revenir en arrière"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ce sont les indications données.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 35,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as vu mon portable ? Lui : Oui, il est sur la table de la cuisine, à côté du pain.\nDialogue 7 — Client : Je voudrais changer ce pantalon, il est trop grand. Vendeur : Vous avez le ticket de caisse ? Sans ticket, je ne peux pas.\nDialogue 8 — Elle : Quel est ton sport préféré ? Lui : J'adore la natation, mais je n'ai pas le temps d'y aller en semaine.\nDialogue 9 — Elle : Il y a un bus pour l'aéroport ? Lui : Oui, toutes les vingt minutes, devant la gare.\nDialogue 10 — Lui : On se retrouve où ? Elle : Devant le cinéma, à sept heures moins le quart.",
+   "question_text": "Dialogue 6 : Où est le portable ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dans le sac"
+    },
+    {
+     "id": "b",
+     "text": "Sur la table de la cuisine"
+    },
+    {
+     "id": "c",
+     "text": "Sur le canapé"
+    },
+    {
+     "id": "d",
+     "text": "Dans la voiture"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Le portable est sur la table, à côté du pain, dans la cuisine.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 36,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as vu mon portable ? Lui : Oui, il est sur la table de la cuisine, à côté du pain.\nDialogue 7 — Client : Je voudrais changer ce pantalon, il est trop grand. Vendeur : Vous avez le ticket de caisse ? Sans ticket, je ne peux pas.\nDialogue 8 — Elle : Quel est ton sport préféré ? Lui : J'adore la natation, mais je n'ai pas le temps d'y aller en semaine.\nDialogue 9 — Elle : Il y a un bus pour l'aéroport ? Lui : Oui, toutes les vingt minutes, devant la gare.\nDialogue 10 — Lui : On se retrouve où ? Elle : Devant le cinéma, à sept heures moins le quart.",
+   "question_text": "Dialogue 7 : Que demande le vendeur ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Un autre pantalon"
+    },
+    {
+     "id": "b",
+     "text": "Une pièce d'identité"
+    },
+    {
+     "id": "c",
+     "text": "Le ticket de caisse"
+    },
+    {
+     "id": "d",
+     "text": "De l'argent"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Sans ticket, l'échange est impossible.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 37,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as vu mon portable ? Lui : Oui, il est sur la table de la cuisine, à côté du pain.\nDialogue 7 — Client : Je voudrais changer ce pantalon, il est trop grand. Vendeur : Vous avez le ticket de caisse ? Sans ticket, je ne peux pas.\nDialogue 8 — Elle : Quel est ton sport préféré ? Lui : J'adore la natation, mais je n'ai pas le temps d'y aller en semaine.\nDialogue 9 — Elle : Il y a un bus pour l'aéroport ? Lui : Oui, toutes les vingt minutes, devant la gare.\nDialogue 10 — Lui : On se retrouve où ? Elle : Devant le cinéma, à sept heures moins le quart.",
+   "question_text": "Dialogue 8 : Pourquoi l'homme ne va-t-il pas à la piscine en semaine ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il est malade"
+    },
+    {
+     "id": "b",
+     "text": "Il n'aime pas l'eau"
+    },
+    {
+     "id": "c",
+     "text": "C'est trop cher"
+    },
+    {
+     "id": "d",
+     "text": "Il n'a pas le temps"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il adore pourtant la natation.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 38,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as vu mon portable ? Lui : Oui, il est sur la table de la cuisine, à côté du pain.\nDialogue 7 — Client : Je voudrais changer ce pantalon, il est trop grand. Vendeur : Vous avez le ticket de caisse ? Sans ticket, je ne peux pas.\nDialogue 8 — Elle : Quel est ton sport préféré ? Lui : J'adore la natation, mais je n'ai pas le temps d'y aller en semaine.\nDialogue 9 — Elle : Il y a un bus pour l'aéroport ? Lui : Oui, toutes les vingt minutes, devant la gare.\nDialogue 10 — Lui : On se retrouve où ? Elle : Devant le cinéma, à sept heures moins le quart.",
+   "question_text": "Dialogue 9 : À quelle fréquence passe le bus ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Toutes les vingt minutes"
+    },
+    {
+     "id": "b",
+     "text": "Toutes les heures"
+    },
+    {
+     "id": "c",
+     "text": "Tous les jours"
+    },
+    {
+     "id": "d",
+     "text": "Deux fois par jour"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'homme précise où prendre le bus.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 39,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Dialogues brefs (A2)",
+   "passage": "Dialogue 6 — Elle : Tu as vu mon portable ? Lui : Oui, il est sur la table de la cuisine, à côté du pain.\nDialogue 7 — Client : Je voudrais changer ce pantalon, il est trop grand. Vendeur : Vous avez le ticket de caisse ? Sans ticket, je ne peux pas.\nDialogue 8 — Elle : Quel est ton sport préféré ? Lui : J'adore la natation, mais je n'ai pas le temps d'y aller en semaine.\nDialogue 9 — Elle : Il y a un bus pour l'aéroport ? Lui : Oui, toutes les vingt minutes, devant la gare.\nDialogue 10 — Lui : On se retrouve où ? Elle : Devant le cinéma, à sept heures moins le quart.",
+   "question_text": "Dialogue 10 : À quelle heure ont-ils rendez-vous ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À sept heures"
+    },
+    {
+     "id": "b",
+     "text": "À sept heures moins le quart"
+    },
+    {
+     "id": "c",
+     "text": "À sept heures et quart"
+    },
+    {
+     "id": "d",
+     "text": "À huit heures"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Sept heures moins le quart correspond à six heures quarante-cinq.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 40,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans le train : « Mesdames et messieurs, en raison d'un incident sur la voie, notre train aura vingt minutes de retard. Nous vous prions de nous excuser. »\nÉchange 12 — Message sur répondeur : « Bonjour, ici le garage Dupont. Votre voiture est réparée. Vous pouvez venir la récupérer demain avant midi. »\nÉchange 13 — Elle : Tu as aimé le film ? Lui : Pas vraiment, l'histoire était trop lente, mais les acteurs étaient excellents.\nÉchange 14 — Collègue A : Je pars en vacances demain. Collègue B : Déjà ! Tu peux me laisser le dossier du client, je m'en occuperai.\nÉchange 15 — Conseillère : Vous pouvez payer en trois fois sans frais si vous le souhaitez. Client : Parfait, je préfère cette solution.",
+   "question_text": "Échange 11 : Pourquoi le train a-t-il du retard ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "À cause d'une grève"
+    },
+    {
+     "id": "b",
+     "text": "À cause de la neige"
+    },
+    {
+     "id": "c",
+     "text": "À cause d'un incident sur la voie"
+    },
+    {
+     "id": "d",
+     "text": "À cause d'un contrôle"
+    }
+   ],
+   "correct": "c",
+   "explanation": "L'annonce fait part de vingt minutes de retard.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 41,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans le train : « Mesdames et messieurs, en raison d'un incident sur la voie, notre train aura vingt minutes de retard. Nous vous prions de nous excuser. »\nÉchange 12 — Message sur répondeur : « Bonjour, ici le garage Dupont. Votre voiture est réparée. Vous pouvez venir la récupérer demain avant midi. »\nÉchange 13 — Elle : Tu as aimé le film ? Lui : Pas vraiment, l'histoire était trop lente, mais les acteurs étaient excellents.\nÉchange 14 — Collègue A : Je pars en vacances demain. Collègue B : Déjà ! Tu peux me laisser le dossier du client, je m'en occuperai.\nÉchange 15 — Conseillère : Vous pouvez payer en trois fois sans frais si vous le souhaitez. Client : Parfait, je préfère cette solution.",
+   "question_text": "Échange 12 : Quand peut-on récupérer la voiture ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dans une semaine"
+    },
+    {
+     "id": "b",
+     "text": "Aujourd'hui"
+    },
+    {
+     "id": "c",
+     "text": "Cet après-midi"
+    },
+    {
+     "id": "d",
+     "text": "Demain avant midi"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le garage a terminé la réparation.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 42,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans le train : « Mesdames et messieurs, en raison d'un incident sur la voie, notre train aura vingt minutes de retard. Nous vous prions de nous excuser. »\nÉchange 12 — Message sur répondeur : « Bonjour, ici le garage Dupont. Votre voiture est réparée. Vous pouvez venir la récupérer demain avant midi. »\nÉchange 13 — Elle : Tu as aimé le film ? Lui : Pas vraiment, l'histoire était trop lente, mais les acteurs étaient excellents.\nÉchange 14 — Collègue A : Je pars en vacances demain. Collègue B : Déjà ! Tu peux me laisser le dossier du client, je m'en occuperai.\nÉchange 15 — Conseillère : Vous pouvez payer en trois fois sans frais si vous le souhaitez. Client : Parfait, je préfère cette solution.",
+   "question_text": "Échange 13 : Qu'a pensé l'homme du film ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'histoire était lente mais les acteurs excellents"
+    },
+    {
+     "id": "b",
+     "text": "Il a tout aimé"
+    },
+    {
+     "id": "c",
+     "text": "Il a détesté les acteurs"
+    },
+    {
+     "id": "d",
+     "text": "Il l'a trouvé trop court"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Son avis est nuancé : l'histoire est lente mais le jeu d'acteurs est bon.",
+   "topic_tag": "opinion"
+  },
+  {
+   "position": 43,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans le train : « Mesdames et messieurs, en raison d'un incident sur la voie, notre train aura vingt minutes de retard. Nous vous prions de nous excuser. »\nÉchange 12 — Message sur répondeur : « Bonjour, ici le garage Dupont. Votre voiture est réparée. Vous pouvez venir la récupérer demain avant midi. »\nÉchange 13 — Elle : Tu as aimé le film ? Lui : Pas vraiment, l'histoire était trop lente, mais les acteurs étaient excellents.\nÉchange 14 — Collègue A : Je pars en vacances demain. Collègue B : Déjà ! Tu peux me laisser le dossier du client, je m'en occuperai.\nÉchange 15 — Conseillère : Vous pouvez payer en trois fois sans frais si vous le souhaitez. Client : Parfait, je préfère cette solution.",
+   "question_text": "Échange 14 : Que propose le collègue B ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De partir aussi"
+    },
+    {
+     "id": "b",
+     "text": "De s'occuper du dossier du client"
+    },
+    {
+     "id": "c",
+     "text": "D'annuler les vacances"
+    },
+    {
+     "id": "d",
+     "text": "De prévenir le directeur"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il offre son aide pendant l'absence.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 44,
+   "category": "listening",
+   "group": "l3",
+   "group_title": "Échanges et messages (B1)",
+   "passage": "Échange 11 — Annonce dans le train : « Mesdames et messieurs, en raison d'un incident sur la voie, notre train aura vingt minutes de retard. Nous vous prions de nous excuser. »\nÉchange 12 — Message sur répondeur : « Bonjour, ici le garage Dupont. Votre voiture est réparée. Vous pouvez venir la récupérer demain avant midi. »\nÉchange 13 — Elle : Tu as aimé le film ? Lui : Pas vraiment, l'histoire était trop lente, mais les acteurs étaient excellents.\nÉchange 14 — Collègue A : Je pars en vacances demain. Collègue B : Déjà ! Tu peux me laisser le dossier du client, je m'en occuperai.\nÉchange 15 — Conseillère : Vous pouvez payer en trois fois sans frais si vous le souhaitez. Client : Parfait, je préfère cette solution.",
+   "question_text": "Échange 15 : Quel mode de paiement choisit le client ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le chèque"
+    },
+    {
+     "id": "b",
+     "text": "Le paiement comptant"
+    },
+    {
+     "id": "c",
+     "text": "Le paiement en trois fois sans frais"
+    },
+    {
+     "id": "d",
+     "text": "Le virement"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le client dit préférer cette solution.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 45,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers clients, à partir du premier juin, notre magasin sera ouvert jusqu'à vingt et une heures du lundi au samedi. Le dimanche, nous ouvrirons de dix heures à treize heures. Profitez aussi de nos soldes jusqu'à la fin du mois. »\nInterview : Journaliste : Vous êtes professeur de yoga. Que recommandez-vous aux débutants ? Professeur : De commencer doucement, vingt minutes par jour suffisent. Il faut surtout être régulier et écouter son corps. Journaliste : Et pour ceux qui manquent de temps ? Professeur : Même cinq minutes le matin peuvent aider à mieux gérer le stress.",
+   "question_text": "Quel changement est annoncé à partir du premier juin ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le magasin change de nom"
+    },
+    {
+     "id": "b",
+     "text": "Le magasin ferme le samedi"
+    },
+    {
+     "id": "c",
+     "text": "Le magasin déménage"
+    },
+    {
+     "id": "d",
+     "text": "Le magasin ferme plus tard en semaine"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il est ouvert jusqu'à vingt et une heures.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 46,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers clients, à partir du premier juin, notre magasin sera ouvert jusqu'à vingt et une heures du lundi au samedi. Le dimanche, nous ouvrirons de dix heures à treize heures. Profitez aussi de nos soldes jusqu'à la fin du mois. »\nInterview : Journaliste : Vous êtes professeur de yoga. Que recommandez-vous aux débutants ? Professeur : De commencer doucement, vingt minutes par jour suffisent. Il faut surtout être régulier et écouter son corps. Journaliste : Et pour ceux qui manquent de temps ? Professeur : Même cinq minutes le matin peuvent aider à mieux gérer le stress.",
+   "question_text": "Quel est l'horaire du dimanche ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De dix heures à treize heures"
+    },
+    {
+     "id": "b",
+     "text": "Toute la journée"
+    },
+    {
+     "id": "c",
+     "text": "Fermé"
+    },
+    {
+     "id": "d",
+     "text": "De huit heures à midi"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le dimanche, l'ouverture est limitée.",
+   "topic_tag": "announcement"
+  },
+  {
+   "position": 47,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers clients, à partir du premier juin, notre magasin sera ouvert jusqu'à vingt et une heures du lundi au samedi. Le dimanche, nous ouvrirons de dix heures à treize heures. Profitez aussi de nos soldes jusqu'à la fin du mois. »\nInterview : Journaliste : Vous êtes professeur de yoga. Que recommandez-vous aux débutants ? Professeur : De commencer doucement, vingt minutes par jour suffisent. Il faut surtout être régulier et écouter son corps. Journaliste : Et pour ceux qui manquent de temps ? Professeur : Même cinq minutes le matin peuvent aider à mieux gérer le stress.",
+   "question_text": "Que recommande le professeur aux débutants ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pratiquer trois heures"
+    },
+    {
+     "id": "b",
+     "text": "Commencer doucement, vingt minutes par jour"
+    },
+    {
+     "id": "c",
+     "text": "Pratiquer le soir seulement"
+    },
+    {
+     "id": "d",
+     "text": "Éviter la régularité"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il insiste sur l'écoute du corps.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 48,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers clients, à partir du premier juin, notre magasin sera ouvert jusqu'à vingt et une heures du lundi au samedi. Le dimanche, nous ouvrirons de dix heures à treize heures. Profitez aussi de nos soldes jusqu'à la fin du mois. »\nInterview : Journaliste : Vous êtes professeur de yoga. Que recommandez-vous aux débutants ? Professeur : De commencer doucement, vingt minutes par jour suffisent. Il faut surtout être régulier et écouter son corps. Journaliste : Et pour ceux qui manquent de temps ? Professeur : Même cinq minutes le matin peuvent aider à mieux gérer le stress.",
+   "question_text": "Que conseille-t-il à ceux qui manquent de temps ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Arrêter le yoga"
+    },
+    {
+     "id": "b",
+     "text": "Ne rien faire"
+    },
+    {
+     "id": "c",
+     "text": "Pratiquer cinq minutes le matin"
+    },
+    {
+     "id": "d",
+     "text": "Pratiquer le week-end seulement"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Cela aide à gérer le stress.",
+   "topic_tag": "opinion"
+  },
+  {
+   "position": 49,
+   "category": "listening",
+   "group": "l4",
+   "group_title": "Annonce et interview courte (B1–B2)",
+   "passage": "Annonce : « Chers clients, à partir du premier juin, notre magasin sera ouvert jusqu'à vingt et une heures du lundi au samedi. Le dimanche, nous ouvrirons de dix heures à treize heures. Profitez aussi de nos soldes jusqu'à la fin du mois. »\nInterview : Journaliste : Vous êtes professeur de yoga. Que recommandez-vous aux débutants ? Professeur : De commencer doucement, vingt minutes par jour suffisent. Il faut surtout être régulier et écouter son corps. Journaliste : Et pour ceux qui manquent de temps ? Professeur : Même cinq minutes le matin peuvent aider à mieux gérer le stress.",
+   "question_text": "Qu'est-ce qui est le plus important selon lui ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pratiquer en groupe"
+    },
+    {
+     "id": "b",
+     "text": "Acheter du matériel"
+    },
+    {
+     "id": "c",
+     "text": "Pratiquer vite"
+    },
+    {
+     "id": "d",
+     "text": "Être régulier et écouter son corps"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Le professeur le dit explicitement : régularité et écoute du corps.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 50,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un spécialiste du sommeil des adolescents (B2)",
+   "passage": "Journaliste : Vous proposez de retarder les horaires de début des cours au lycée. Pourquoi ?\nSpécialiste : Parce que l'horloge biologique des adolescents se décale naturellement : ils s'endorment plus tard et ont besoin de dormir plus longtemps. Pourtant, ils doivent souvent se lever très tôt, ce qui crée une dette de sommeil.\nJournaliste : Quelles en sont les conséquences ?\nSpécialiste : Une baisse de l'attention en classe, une irritabilité plus forte et un risque accru de troubles de l'humeur. Dans les lycées qui ont retardé la rentrée d'une heure, on observe de meilleurs résultats et moins de retards.\nJournaliste : Y a-t-il des obstacles ?\nSpécialiste : Oui, d'ordre pratique : l'organisation des transports scolaires, les horaires de travail des parents, les activités sportives en fin de journée. Mais ces difficultés ne sont pas insurmontables si on y réfléchit collectivement.\nJournaliste : Et les écrans ?\nSpécialiste : Ils aggravent le problème, car la lumière retarde l'endormissement. Je recommande de les éteindre une heure avant le coucher.",
+   "question_text": "Pourquoi le spécialiste propose-t-il de retarder les cours ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'horloge biologique des adolescents se décale"
+    },
+    {
+     "id": "b",
+     "text": "Les cours sont trop longs"
+    },
+    {
+     "id": "c",
+     "text": "Les professeurs sont fatigués"
+    },
+    {
+     "id": "d",
+     "text": "Les lycées sont fermés"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Ils s'endorment plus tard et ont besoin de dormir plus.",
+   "topic_tag": "rhetorical_purpose"
+  },
+  {
+   "position": 51,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un spécialiste du sommeil des adolescents (B2)",
+   "passage": "Journaliste : Vous proposez de retarder les horaires de début des cours au lycée. Pourquoi ?\nSpécialiste : Parce que l'horloge biologique des adolescents se décale naturellement : ils s'endorment plus tard et ont besoin de dormir plus longtemps. Pourtant, ils doivent souvent se lever très tôt, ce qui crée une dette de sommeil.\nJournaliste : Quelles en sont les conséquences ?\nSpécialiste : Une baisse de l'attention en classe, une irritabilité plus forte et un risque accru de troubles de l'humeur. Dans les lycées qui ont retardé la rentrée d'une heure, on observe de meilleurs résultats et moins de retards.\nJournaliste : Y a-t-il des obstacles ?\nSpécialiste : Oui, d'ordre pratique : l'organisation des transports scolaires, les horaires de travail des parents, les activités sportives en fin de journée. Mais ces difficultés ne sont pas insurmontables si on y réfléchit collectivement.\nJournaliste : Et les écrans ?\nSpécialiste : Ils aggravent le problème, car la lumière retarde l'endormissement. Je recommande de les éteindre une heure avant le coucher.",
+   "question_text": "Quelles conséquences d'un manque de sommeil sont citées ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Meilleurs résultats"
+    },
+    {
+     "id": "b",
+     "text": "Baisse d'attention, irritabilité et risque de troubles de l'humeur"
+    },
+    {
+     "id": "c",
+     "text": "Plus d'énergie"
+    },
+    {
+     "id": "d",
+     "text": "Moins de stress"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il décrit la dette de sommeil.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 52,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un spécialiste du sommeil des adolescents (B2)",
+   "passage": "Journaliste : Vous proposez de retarder les horaires de début des cours au lycée. Pourquoi ?\nSpécialiste : Parce que l'horloge biologique des adolescents se décale naturellement : ils s'endorment plus tard et ont besoin de dormir plus longtemps. Pourtant, ils doivent souvent se lever très tôt, ce qui crée une dette de sommeil.\nJournaliste : Quelles en sont les conséquences ?\nSpécialiste : Une baisse de l'attention en classe, une irritabilité plus forte et un risque accru de troubles de l'humeur. Dans les lycées qui ont retardé la rentrée d'une heure, on observe de meilleurs résultats et moins de retards.\nJournaliste : Y a-t-il des obstacles ?\nSpécialiste : Oui, d'ordre pratique : l'organisation des transports scolaires, les horaires de travail des parents, les activités sportives en fin de journée. Mais ces difficultés ne sont pas insurmontables si on y réfléchit collectivement.\nJournaliste : Et les écrans ?\nSpécialiste : Ils aggravent le problème, car la lumière retarde l'endormissement. Je recommande de les éteindre une heure avant le coucher.",
+   "question_text": "Que constate-t-on dans les lycées qui ont retardé la rentrée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aucun changement"
+    },
+    {
+     "id": "b",
+     "text": "Plus d'absences"
+    },
+    {
+     "id": "c",
+     "text": "De meilleurs résultats et moins de retards"
+    },
+    {
+     "id": "d",
+     "text": "Des résultats plus faibles"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Ces établissements ont retardé d'une heure.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 53,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un spécialiste du sommeil des adolescents (B2)",
+   "passage": "Journaliste : Vous proposez de retarder les horaires de début des cours au lycée. Pourquoi ?\nSpécialiste : Parce que l'horloge biologique des adolescents se décale naturellement : ils s'endorment plus tard et ont besoin de dormir plus longtemps. Pourtant, ils doivent souvent se lever très tôt, ce qui crée une dette de sommeil.\nJournaliste : Quelles en sont les conséquences ?\nSpécialiste : Une baisse de l'attention en classe, une irritabilité plus forte et un risque accru de troubles de l'humeur. Dans les lycées qui ont retardé la rentrée d'une heure, on observe de meilleurs résultats et moins de retards.\nJournaliste : Y a-t-il des obstacles ?\nSpécialiste : Oui, d'ordre pratique : l'organisation des transports scolaires, les horaires de travail des parents, les activités sportives en fin de journée. Mais ces difficultés ne sont pas insurmontables si on y réfléchit collectivement.\nJournaliste : Et les écrans ?\nSpécialiste : Ils aggravent le problème, car la lumière retarde l'endormissement. Je recommande de les éteindre une heure avant le coucher.",
+   "question_text": "Quels obstacles pratiques sont mentionnés ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Le bruit"
+    },
+    {
+     "id": "b",
+     "text": "Le prix des livres"
+    },
+    {
+     "id": "c",
+     "text": "Le nombre de professeurs"
+    },
+    {
+     "id": "d",
+     "text": "Transports scolaires, horaires des parents, sport en fin de journée"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Il pense qu'ils sont surmontables.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 54,
+   "category": "listening",
+   "group": "l5",
+   "group_title": "Interview d'un spécialiste du sommeil des adolescents (B2)",
+   "passage": "Journaliste : Vous proposez de retarder les horaires de début des cours au lycée. Pourquoi ?\nSpécialiste : Parce que l'horloge biologique des adolescents se décale naturellement : ils s'endorment plus tard et ont besoin de dormir plus longtemps. Pourtant, ils doivent souvent se lever très tôt, ce qui crée une dette de sommeil.\nJournaliste : Quelles en sont les conséquences ?\nSpécialiste : Une baisse de l'attention en classe, une irritabilité plus forte et un risque accru de troubles de l'humeur. Dans les lycées qui ont retardé la rentrée d'une heure, on observe de meilleurs résultats et moins de retards.\nJournaliste : Y a-t-il des obstacles ?\nSpécialiste : Oui, d'ordre pratique : l'organisation des transports scolaires, les horaires de travail des parents, les activités sportives en fin de journée. Mais ces difficultés ne sont pas insurmontables si on y réfléchit collectivement.\nJournaliste : Et les écrans ?\nSpécialiste : Ils aggravent le problème, car la lumière retarde l'endormissement. Je recommande de les éteindre une heure avant le coucher.",
+   "question_text": "Quel conseil donne-t-il sur les écrans ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Les éteindre une heure avant le coucher"
+    },
+    {
+     "id": "b",
+     "text": "Les utiliser plus tard"
+    },
+    {
+     "id": "c",
+     "text": "Les supprimer"
+    },
+    {
+     "id": "d",
+     "text": "Les utiliser au lit"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La lumière retarde l'endormissement.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 55,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur l'eau (C1)",
+   "passage": "Conférencier : L'eau douce représente moins de trois pour cent de l'eau de la planète, et la majeure partie est piégée dans les glaciers. Or la demande ne cesse d'augmenter, sous l'effet de la croissance démographique, de l'agriculture irriguée et de l'industrie. L'agriculture représente à elle seule environ soixante-dix pour cent des prélèvements. Le changement climatique aggrave la situation : les périodes de sécheresse sont plus fréquentes et plus longues dans plusieurs régions. Face à ce défi, les solutions existent : réduire les fuites dans les réseaux, qui peuvent atteindre vingt pour cent dans certaines villes, adopter des techniques d'irrigation plus économes, et réutiliser les eaux usées traitées. Mais ces solutions supposent des investissements importants et une gestion coordonnée entre les pays qui partagent un même fleuve. L'eau, conclut-il, est donc autant une question politique que technique.",
+   "question_text": "Quelle est la conclusion du conférencier ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "L'eau est abondante"
+    },
+    {
+     "id": "b",
+     "text": "L'eau est autant une question politique que technique"
+    },
+    {
+     "id": "c",
+     "text": "L'eau est un problème résolu"
+    },
+    {
+     "id": "d",
+     "text": "L'eau est gratuite"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Il insiste sur la gestion coordonnée.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 56,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur l'eau (C1)",
+   "passage": "Conférencier : L'eau douce représente moins de trois pour cent de l'eau de la planète, et la majeure partie est piégée dans les glaciers. Or la demande ne cesse d'augmenter, sous l'effet de la croissance démographique, de l'agriculture irriguée et de l'industrie. L'agriculture représente à elle seule environ soixante-dix pour cent des prélèvements. Le changement climatique aggrave la situation : les périodes de sécheresse sont plus fréquentes et plus longues dans plusieurs régions. Face à ce défi, les solutions existent : réduire les fuites dans les réseaux, qui peuvent atteindre vingt pour cent dans certaines villes, adopter des techniques d'irrigation plus économes, et réutiliser les eaux usées traitées. Mais ces solutions supposent des investissements importants et une gestion coordonnée entre les pays qui partagent un même fleuve. L'eau, conclut-il, est donc autant une question politique que technique.",
+   "question_text": "Quelle part des prélèvements représente l'agriculture ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "La moitié"
+    },
+    {
+     "id": "b",
+     "text": "Dix pour cent"
+    },
+    {
+     "id": "c",
+     "text": "Environ soixante-dix pour cent"
+    },
+    {
+     "id": "d",
+     "text": "Trois pour cent"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Elle est le premier consommateur d'eau.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 57,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur l'eau (C1)",
+   "passage": "Conférencier : L'eau douce représente moins de trois pour cent de l'eau de la planète, et la majeure partie est piégée dans les glaciers. Or la demande ne cesse d'augmenter, sous l'effet de la croissance démographique, de l'agriculture irriguée et de l'industrie. L'agriculture représente à elle seule environ soixante-dix pour cent des prélèvements. Le changement climatique aggrave la situation : les périodes de sécheresse sont plus fréquentes et plus longues dans plusieurs régions. Face à ce défi, les solutions existent : réduire les fuites dans les réseaux, qui peuvent atteindre vingt pour cent dans certaines villes, adopter des techniques d'irrigation plus économes, et réutiliser les eaux usées traitées. Mais ces solutions supposent des investissements importants et une gestion coordonnée entre les pays qui partagent un même fleuve. L'eau, conclut-il, est donc autant une question politique que technique.",
+   "question_text": "Comment le changement climatique aggrave-t-il la situation ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Il baisse la demande"
+    },
+    {
+     "id": "b",
+     "text": "Il augmente la pluie"
+    },
+    {
+     "id": "c",
+     "text": "Il supprime les glaciers"
+    },
+    {
+     "id": "d",
+     "text": "Les sécheresses sont plus fréquentes et plus longues"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Cela touche plusieurs régions.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 58,
+   "category": "listening",
+   "group": "l6",
+   "group_title": "Conférence sur l'eau (C1)",
+   "passage": "Conférencier : L'eau douce représente moins de trois pour cent de l'eau de la planète, et la majeure partie est piégée dans les glaciers. Or la demande ne cesse d'augmenter, sous l'effet de la croissance démographique, de l'agriculture irriguée et de l'industrie. L'agriculture représente à elle seule environ soixante-dix pour cent des prélèvements. Le changement climatique aggrave la situation : les périodes de sécheresse sont plus fréquentes et plus longues dans plusieurs régions. Face à ce défi, les solutions existent : réduire les fuites dans les réseaux, qui peuvent atteindre vingt pour cent dans certaines villes, adopter des techniques d'irrigation plus économes, et réutiliser les eaux usées traitées. Mais ces solutions supposent des investissements importants et une gestion coordonnée entre les pays qui partagent un même fleuve. L'eau, conclut-il, est donc autant une question politique que technique.",
+   "question_text": "Quelle solution est citée ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Réduire les fuites dans les réseaux"
+    },
+    {
+     "id": "b",
+     "text": "Importer de l'eau"
+    },
+    {
+     "id": "c",
+     "text": "Construire des routes"
+    },
+    {
+     "id": "d",
+     "text": "Taxer les ménages"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Les fuites peuvent atteindre vingt pour cent.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 59,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Nous ___ à la mer l'été dernier.",
+   "options": [
+    {
+     "id": "a",
+     "text": "sommes allés"
+    },
+    {
+     "id": "b",
+     "text": "allons"
+    },
+    {
+     "id": "c",
+     "text": "irions"
+    },
+    {
+     "id": "d",
+     "text": "allions"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Le passé composé de « aller » utilise « être » : nous sommes allés.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 60,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je doute qu'il ___ à l'heure.",
+   "options": [
+    {
+     "id": "a",
+     "text": "arrivera"
+    },
+    {
+     "id": "b",
+     "text": "arrive"
+    },
+    {
+     "id": "c",
+     "text": "arrivait"
+    },
+    {
+     "id": "d",
+     "text": "arrive-t-il"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Après « douter que », on emploie le subjonctif présent.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 61,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "C'est le livre ___ je t'ai parlé.",
+   "options": [
+    {
+     "id": "a",
+     "text": "qui"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "c",
+   "explanation": "On dit « parler de quelque chose », donc « dont ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 62,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Si tu ___ demain, nous irons au marché.",
+   "options": [
+    {
+     "id": "a",
+     "text": "venais"
+    },
+    {
+     "id": "b",
+     "text": "viendrais"
+    },
+    {
+     "id": "c",
+     "text": "viendras"
+    },
+    {
+     "id": "d",
+     "text": "viens"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Après « si » + présent, la proposition principale est au futur.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 63,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle a acheté ___ robes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "deux jolies"
+    },
+    {
+     "id": "b",
+     "text": "deux joli"
+    },
+    {
+     "id": "c",
+     "text": "deux jolis"
+    },
+    {
+     "id": "d",
+     "text": "deux jolies de"
+    }
+   ],
+   "correct": "a",
+   "explanation": "L'adjectif s'accorde avec le nom pluriel féminin : jolies.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 64,
+   "category": "structure",
+   "group": "s1",
+   "group_title": "Maîtrise des structures de la langue (1)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je ne sais pas ___ elle est partie.",
+   "options": [
+    {
+     "id": "a",
+     "text": "parce que"
+    },
+    {
+     "id": "b",
+     "text": "pourquoi"
+    },
+    {
+     "id": "c",
+     "text": "car"
+    },
+    {
+     "id": "d",
+     "text": "donc"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Pourquoi » introduit une question indirecte sur la cause.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 65,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Les fleurs ___ tu m'as offertes sont magnifiques.",
+   "options": [
+    {
+     "id": "a",
+     "text": "dont"
+    },
+    {
+     "id": "b",
+     "text": "qui"
+    },
+    {
+     "id": "c",
+     "text": "que"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Le pronom « que » est COD du verbe « offertes ».",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 66,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Quand il était petit, il ___ souvent au parc.",
+   "options": [
+    {
+     "id": "a",
+     "text": "irait"
+    },
+    {
+     "id": "b",
+     "text": "est allé"
+    },
+    {
+     "id": "c",
+     "text": "ira"
+    },
+    {
+     "id": "d",
+     "text": "allait"
+    }
+   ],
+   "correct": "d",
+   "explanation": "L'imparfait exprime une habitude passée.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 67,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il parle comme s'il ___ tout.",
+   "options": [
+    {
+     "id": "a",
+     "text": "savait"
+    },
+    {
+     "id": "b",
+     "text": "sait"
+    },
+    {
+     "id": "c",
+     "text": "saura"
+    },
+    {
+     "id": "d",
+     "text": "saurait"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Après « comme si », on emploie l'imparfait.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 68,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je lui ai donné les clés, ___ il puisse entrer.",
+   "options": [
+    {
+     "id": "a",
+     "text": "parce qu'"
+    },
+    {
+     "id": "b",
+     "text": "pour qu'"
+    },
+    {
+     "id": "c",
+     "text": "sans qu'"
+    },
+    {
+     "id": "d",
+     "text": "pendant qu'"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Pour que » exprime le but et exige le subjonctif.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 69,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Elle est ___ intelligente que sa sœur.",
+   "options": [
+    {
+     "id": "a",
+     "text": "si"
+    },
+    {
+     "id": "b",
+     "text": "autant"
+    },
+    {
+     "id": "c",
+     "text": "aussi"
+    },
+    {
+     "id": "d",
+     "text": "tellement"
+    }
+   ],
+   "correct": "c",
+   "explanation": "La comparaison d'égalité avec un adjectif : aussi... que.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 70,
+   "category": "structure",
+   "group": "s2",
+   "group_title": "Maîtrise des structures de la langue (2)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "On ___ dit que le directeur partira bientôt.",
+   "options": [
+    {
+     "id": "a",
+     "text": "nous aura"
+    },
+    {
+     "id": "b",
+     "text": "nous ont"
+    },
+    {
+     "id": "c",
+     "text": "nous est"
+    },
+    {
+     "id": "d",
+     "text": "nous a"
+    }
+   ],
+   "correct": "d",
+   "explanation": "« On » est le sujet et se conjugue à la troisième personne du singulier.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 71,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Nous aurions réussi si nous ___ plus tôt.",
+   "options": [
+    {
+     "id": "a",
+     "text": "étions partis"
+    },
+    {
+     "id": "b",
+     "text": "partirions"
+    },
+    {
+     "id": "c",
+     "text": "partons"
+    },
+    {
+     "id": "d",
+     "text": "partions"
+    }
+   ],
+   "correct": "a",
+   "explanation": "La condition irréelle du passé : si + plus-que-parfait.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 72,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il se demande ___ elle a dit.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ce qui"
+    },
+    {
+     "id": "b",
+     "text": "ce qu'"
+    },
+    {
+     "id": "c",
+     "text": "qu'"
+    },
+    {
+     "id": "d",
+     "text": "quoi"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Ce que » est un pronom interrogatif indirect COD.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 73,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Les étudiants, ___ la plupart travaillent, sont fatigués.",
+   "options": [
+    {
+     "id": "a",
+     "text": "qui"
+    },
+    {
+     "id": "b",
+     "text": "que"
+    },
+    {
+     "id": "c",
+     "text": "dont"
+    },
+    {
+     "id": "d",
+     "text": "où"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Dans « la plupart des étudiants », « dont » exprime l'appartenance.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 74,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Je regrette de ne pas ___ plus tôt.",
+   "options": [
+    {
+     "id": "a",
+     "text": "venant"
+    },
+    {
+     "id": "b",
+     "text": "venir"
+    },
+    {
+     "id": "c",
+     "text": "venu"
+    },
+    {
+     "id": "d",
+     "text": "être venu"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Après « regretter de ne pas », on emploie l'infinitif passé.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 75,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Pendant qu'elle ___, il a préparé le dîner.",
+   "options": [
+    {
+     "id": "a",
+     "text": "travaillait"
+    },
+    {
+     "id": "b",
+     "text": "travaillera"
+    },
+    {
+     "id": "c",
+     "text": "travaillé"
+    },
+    {
+     "id": "d",
+     "text": "travaille"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Deux actions simultanées au passé, la première à l'imparfait.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 76,
+   "category": "structure",
+   "group": "s3",
+   "group_title": "Maîtrise des structures de la langue (3)",
+   "passage": "Choisissez la forme ou l'expression qui complète correctement la phrase.",
+   "question_text": "Il est parti sans que personne ne le ___.",
+   "options": [
+    {
+     "id": "a",
+     "text": "voit"
+    },
+    {
+     "id": "b",
+     "text": "voie"
+    },
+    {
+     "id": "c",
+     "text": "verra"
+    },
+    {
+     "id": "d",
+     "text": "voyait"
+    }
+   ],
+   "correct": "b",
+   "explanation": "« Sans que » est suivi du subjonctif : voie.",
+   "topic_tag": "complete_words"
+  },
+  {
+   "position": 77,
+   "category": "writing",
+   "group": "w77",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 1. Vous avez reçu un courriel d'un ami qui vous propose de passer le week-end chez lui. Vous répondez pour accepter, lui demander ce qu'il faut apporter et lui dire à quelle heure vous arriverez. (60 mots minimum)",
+   "options": {
+    "min_words": 60,
+    "minutes": 15,
+    "rubric": [
+     "Respecter la consigne et le registre amical",
+     "Accepter l'invitation et remercier",
+     "Poser la question sur ce qu'il faut apporter et donner l'heure d'arrivée",
+     "Écrire des phrases simples et correctes"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Salut Thomas,\n\nMerci beaucoup pour ton invitation, je suis très content de passer le week-end chez toi ! J'accepte avec plaisir. Est-ce que je dois apporter quelque chose, par exemple des boissons ou un jeu de société ? Dis-moi ce qui te ferait plaisir.\n\nJ'arriverai samedi vers onze heures, en train. Peux-tu venir me chercher à la gare ? Sinon, je prendrai un taxi.\n\nÀ très vite !\nMarc",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 78,
+   "category": "writing",
+   "group": "w78",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 2. Vous écrivez un article pour le blog de votre université pour présenter un lieu de votre ville que vous recommandez aux nouveaux étudiants. Vous le décrivez et vous expliquez pourquoi vous l'aimez. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 20,
+    "rubric": [
+     "Respecter la consigne (article de blog)",
+     "Décrire le lieu avec précision",
+     "Expliquer ses raisons avec des exemples",
+     "Utiliser des connecteurs et un vocabulaire varié"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Un coin de calme au cœur de la ville\n\nSi vous cherchez un endroit pour étudier ou vous détendre, je vous conseille la bibliothèque municipale, située à dix minutes à pied du campus. C'est un grand bâtiment moderne, avec de larges fenêtres et beaucoup de lumière.\n\nCe que j'aime le plus, c'est l'ambiance : on y travaille dans le silence, mais il y a aussi un petit café où l'on peut discuter entre amis. Les chaises sont confortables, le wifi est gratuit et les horaires sont longs, car la bibliothèque ferme à vingt-deux heures.\n\nPendant les examens, j'y passe presque tous mes après-midi. Les bibliothécaires sont très gentils et m'ont aidé à trouver des livres pour mes cours. De plus, l'inscription est gratuite pour les étudiants.\n\nBref, c'est un lieu agréable et pratique que je recommande à tous les nouveaux arrivants !",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 79,
+   "category": "writing",
+   "group": "w79",
+   "group_title": null,
+   "passage": null,
+   "question_text": "Tâche 3. Document 1 : « Le télétravail améliore la qualité de vie des salariés. » Document 2 : « Le télétravail isole les salariés et nuit à l'esprit d'équipe. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "options": {
+    "min_words": 120,
+    "minutes": 25,
+    "rubric": [
+     "Présenter correctement les deux points de vue",
+     "Donner une opinion personnelle argumentée",
+     "Structurer le texte avec une introduction, un développement et une conclusion",
+     "Utiliser des connecteurs logiques et un lexique varié"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Télétravail : avantage ou inconvénient ?\n\nLes deux documents présentent des avis opposés sur le télétravail. Le premier affirme qu'il améliore la qualité de vie des salariés : on évite les trajets, on gagne du temps et on peut mieux organiser sa journée. Le second, au contraire, estime qu'il isole les employés et affaiblit l'esprit d'équipe, car on ne voit plus ses collègues.\n\nÀ mon avis, les deux arguments sont vrais, mais ils dépendent de la façon dont le télétravail est organisé. Si un salarié travaille chez lui cinq jours par semaine, il risque de se sentir seul. En revanche, deux ou trois jours à la maison permettent de profiter des avantages sans perdre le contact avec l'équipe.\n\nJe pense donc qu'une solution mixte est la meilleure : alterner le travail à distance et la présence au bureau, avec des réunions régulières pour garder un esprit collectif.",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

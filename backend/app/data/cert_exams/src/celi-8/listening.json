@@ -1,0 +1,265 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Ciao Marta, sono Pino. Il corso di yoga di domani è spostato alle sette di sera, nella palestra grande. Porta il tuo tappetino. »\nMessaggio 2 : « Gentile signor Neri, la sua ordinazione di libri è arrivata. Può ritirarla in libreria fino a sabato. »\nMessaggio 3 : « Attenzione, passeggeri per Napoli: il treno parte dal binario 5 e non dal binario 3. Grazie. »\nMessaggio 4 : « Ciao, sono Anna. Stasera non vengo al cinema perché ho mal di testa. Andate senza di me e divertitevi! »\nMessaggio 5 : « Buongiorno, la riunione di domani è stata anticipata alle nove. Vi prego di portare i documenti sul nuovo progetto. »",
+   "qs": [
+    {
+     "q": "Messaggio 1: A che ora è il corso di yoga?",
+     "o": [
+      "Alle sette di sera",
+      "Alle sette di mattina",
+      "Alle otto",
+      "Alle cinque"
+     ],
+     "c": "a",
+     "e": "Il corso si svolge nella palestra grande.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 2: Fino a quando si può ritirare l'ordinazione?",
+     "o": [
+      "Fino a sabato",
+      "Fino a lunedì",
+      "Fino a domani",
+      "Fino a venerdì"
+     ],
+     "c": "a",
+     "e": "La comunicazione è per il signor Neri.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 3: Da quale binario parte il treno per Napoli?",
+     "o": [
+      "Dal binario cinque",
+      "Dal binario tre",
+      "Dal binario due",
+      "Dal binario sette"
+     ],
+     "c": "a",
+     "e": "Il binario è stato cambiato.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 4: Perché Anna non va al cinema?",
+     "o": [
+      "Ha mal di testa",
+      "Deve lavorare",
+      "Ha un esame",
+      "È in viaggio"
+     ],
+     "c": "a",
+     "e": "Anna invita gli amici ad andare senza di lei.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 5: Che cosa devono portare i partecipanti?",
+     "o": [
+      "I documenti sul nuovo progetto",
+      "Il computer",
+      "Il pranzo",
+      "Una penna"
+     ],
+     "c": "a",
+     "e": "La riunione è stata anticipata alle nove.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Silvia: Ciao Marco, che cosa fai di bello nel fine settimana? Marco: Penso di andare in montagna con degli amici. Faremo un'escursione di sei ore fino a un rifugio. Silvia: Che bello! Dormite lì? Marco: Sì, il rifugio ha dei letti a castello e si mangia benissimo. Silvia: Avete già prenotato? Marco: Sì, ho prenotato io la settimana scorsa. Dobbiamo portare solo il sacco a pelo e i vestiti caldi, perché la notte fa freddo. Silvia: Se il tempo è bello, vengo anch'io un'altra volta! Marco: Volentieri, ti avviso la prossima volta.\nDialogo 2 — Cliente: Buongiorno, vorrei comprare un regalo per mia nipote, che compie dodici anni. Commessa: Certo. Che cosa le piace? Cliente: Le piace molto leggere, soprattutto i romanzi fantastici. Commessa: Allora le consiglio questo libro: è il primo di una serie di tre, e costa quindici euro. Cliente: Mi sembra perfetto. Avete anche una confezione regalo? Commessa: Sì, costa due euro. Può scegliere il colore della carta. Cliente: La prendo rossa, grazie. Posso pagare con la carta? Commessa: Certo, ecco il terminale.",
+   "qs": [
+    {
+     "q": "Dialogo 1: Che cosa farà Marco nel fine settimana?",
+     "o": [
+      "Un'escursione in montagna",
+      "Andrà al mare",
+      "Resterà a casa",
+      "Visiterà una città"
+     ],
+     "c": "a",
+     "e": "Farà un cammino di sei ore.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Quanto dura l'escursione?",
+     "o": [
+      "Sei ore",
+      "Due ore",
+      "Un giorno intero",
+      "Tre ore"
+     ],
+     "c": "a",
+     "e": "Si cammina fino a un rifugio.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Dove dormiranno?",
+     "o": [
+      "In un rifugio",
+      "In una tenda",
+      "In un albergo",
+      "In una casa"
+     ],
+     "c": "a",
+     "e": "Il rifugio ha dei letti a castello.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Che cosa devono portare?",
+     "o": [
+      "Il sacco a pelo e vestiti caldi",
+      "La tenda",
+      "Il cibo",
+      "Una bicicletta"
+     ],
+     "c": "a",
+     "e": "La notte in montagna fa freddo.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Chi ha prenotato?",
+     "o": [
+      "Marco",
+      "Silvia",
+      "Un amico",
+      "La guida"
+     ],
+     "c": "a",
+     "e": "Marco ha prenotato la settimana scorsa.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Per chi è il regalo?",
+     "o": [
+      "Per la nipote che compie dodici anni",
+      "Per un amico",
+      "Per la moglie",
+      "Per la mamma"
+     ],
+     "c": "a",
+     "e": "Il cliente cerca un regalo di compleanno.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che cosa piace alla ragazza?",
+     "o": [
+      "Leggere romanzi fantastici",
+      "Cucinare",
+      "Giocare a pallone",
+      "Disegnare"
+     ],
+     "c": "a",
+     "e": "La commessa consiglia quindi un libro.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Quanto costa il libro?",
+     "o": [
+      "Quindici euro",
+      "Dodici euro",
+      "Venti euro",
+      "Due euro"
+     ],
+     "c": "a",
+     "e": "È il primo di una serie di tre.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Quanto costa la confezione regalo?",
+     "o": [
+      "Due euro",
+      "Cinque euro",
+      "Un euro",
+      "Dieci euro"
+     ],
+     "c": "a",
+     "e": "Il cliente può scegliere il colore della carta.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Come paga il cliente?",
+     "o": [
+      "Con la carta",
+      "In contanti",
+      "Con un assegno",
+      "Con un buono"
+     ],
+     "c": "a",
+     "e": "La commessa gli porge il terminale.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "C3 — Monologo: Una guida turistica",
+   "passage": "Guida: Benvenuti a Siena! Siamo in Piazza del Campo, una delle piazze più belle d'Italia. Ha la forma di una conchiglia ed è famosa per il Palio, la corsa di cavalli che si svolge due volte all'anno, il 2 luglio e il 16 agosto. Davanti a voi vedete il Palazzo Pubblico, con la Torre del Mangia alta ottantasette metri. Chi vuole può salire i quattrocentoquattro gradini per ammirare il panorama, ma il biglietto costa dieci euro. Dopo la visita, vi consiglio di assaggiare il panforte, un dolce tipico fatto di frutta secca e miele. Ci rivediamo qui alle quattro per andare insieme al Duomo. Ricordate di portare con voi una bottiglia d'acqua, perché fa molto caldo.",
+   "qs": [
+    {
+     "q": "Quale forma ha Piazza del Campo?",
+     "o": [
+      "Quella di una conchiglia",
+      "Quella di un cerchio",
+      "Quella di un quadrato",
+      "Quella di una stella"
+     ],
+     "c": "a",
+     "e": "La guida la descrive all'inizio.",
+     "t": "detail"
+    },
+    {
+     "q": "Quante volte all'anno si svolge il Palio?",
+     "o": [
+      "Due volte",
+      "Una volta",
+      "Tre volte",
+      "Quattro volte"
+     ],
+     "c": "a",
+     "e": "Si corre il due luglio e il sedici agosto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto costa il biglietto per la torre?",
+     "o": [
+      "Dieci euro",
+      "Cinque euro",
+      "Venti euro",
+      "È gratuito"
+     ],
+     "c": "a",
+     "e": "Bisogna salire quattrocentoquattro gradini.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cos'è il panforte?",
+     "o": [
+      "Un dolce di frutta secca e miele",
+      "Un formaggio",
+      "Una pasta",
+      "Una bevanda"
+     ],
+     "c": "a",
+     "e": "La guida lo consiglia come assaggio.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa faranno alle quattro?",
+     "o": [
+      "Andranno al Duomo",
+      "Visiteranno la torre",
+      "Mangeranno",
+      "Torneranno in albergo"
+     ],
+     "c": "a",
+     "e": "Si rivedranno nello stesso punto.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

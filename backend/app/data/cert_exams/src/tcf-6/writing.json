@@ -1,0 +1,43 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tâche 1. Votre ami vous a prêté un livre. Vous lui écrivez un message pour le remercier, lui dire ce que vous en avez pensé et lui proposer de se voir pour le rendre. (60 mots minimum)",
+   "data": null,
+   "min_words": 60,
+   "minutes": 15,
+   "rubric": [
+    "Respecter la consigne et le registre amical",
+    "Remercier et donner son avis sur le livre",
+    "Proposer un rendez-vous précis",
+    "Écrire des phrases simples et correctes"
+   ],
+   "model": "Salut Camille,\n\nMerci beaucoup de m'avoir prêté ton livre ! Je l'ai terminé hier soir et je l'ai trouvé passionnant : l'histoire est bien construite et les personnages sont très attachants. Je comprends pourquoi tu me l'avais recommandé.\n\nOn pourrait se voir samedi après-midi pour que je te le rende ? On pourrait aussi prendre un café et en discuter. Dis-moi si tu es libre !\n\nÀ bientôt,\nNora"
+  },
+  {
+   "prompt": "Tâche 2. Vous écrivez un article pour le journal de votre entreprise pour présenter un collègue qui vient d'arriver dans l'équipe. Vous décrivez son parcours et ce qu'il apporte à l'équipe. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 20,
+   "rubric": [
+    "Respecter la consigne (article de présentation)",
+    "Présenter le parcours du collègue avec des détails",
+    "Expliquer ce qu'il apporte à l'équipe",
+    "Utiliser des connecteurs et un vocabulaire varié"
+   ],
+   "model": "Bienvenue à Karim !\n\nDepuis lundi, notre équipe compte un nouveau membre : Karim Benali, ingénieur informatique. Il a fait ses études à Lyon, puis a travaillé pendant cinq ans dans une entreprise de logiciels à Montréal, où il a dirigé plusieurs projets.\n\nKarim apporte à l'équipe une grande expérience en gestion de projets et une vraie curiosité pour les nouvelles technologies. Dès sa première semaine, il a proposé une méthode pour mieux organiser les réunions, ce qui nous a fait gagner du temps.\n\nLes collègues apprécient aussi sa bonne humeur et sa disponibilité. En dehors du travail, il aime la photographie et la randonnée. N'hésitez pas à venir le saluer au deuxième étage ! Nous sommes ravis de l'accueillir."
+  },
+  {
+   "prompt": "Tâche 3. Document 1 : « Il faut limiter le nombre de touristes dans les sites naturels fragiles. » Document 2 : « Le tourisme est une ressource vitale pour les habitants des régions touristiques. » Vous écrivez un texte pour présenter les deux points de vue et donner votre opinion personnelle. (120 mots minimum)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 25,
+   "rubric": [
+    "Présenter correctement les deux points de vue",
+    "Donner une opinion personnelle argumentée",
+    "Structurer le texte avec une introduction, un développement et une conclusion",
+    "Utiliser des connecteurs logiques et un lexique varié"
+   ],
+   "model": "Tourisme et protection de la nature\n\nLes deux documents abordent le tourisme sous des angles opposés. Le premier insiste sur la nécessité de limiter le nombre de visiteurs dans les sites naturels fragiles, afin d'éviter leur dégradation. Le second rappelle que, pour de nombreux habitants, le tourisme est une source de revenus essentielle.\n\nJe pense que les deux préoccupations sont légitimes et qu'il faut chercher un équilibre. On peut par exemple instaurer des quotas journaliers et un système de réservation, ce qui protège la nature tout en permettant aux habitants de continuer à vivre du tourisme.\n\nDe plus, il serait utile d'encourager les visites en dehors de la haute saison, de façon à répartir les touristes sur toute l'année. Ainsi, on préserverait les sites sans priver les régions de leurs ressources."
+  }
+ ]
+}

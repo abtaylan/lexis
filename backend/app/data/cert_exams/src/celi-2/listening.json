@@ -1,0 +1,265 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "C1 — Cinque brevi messaggi",
+   "passage": "Messaggio 1 : « Buonasera, la sua prenotazione al ristorante «Da Gino» è confermata per sabato alle venti, per quattro persone. »\nMessaggio 2 : « Ciao Elisa, sono Franco. Ho trovato il tuo libro in macchina. Te lo porto domani, se sei a casa nel pomeriggio. »\nMessaggio 3 : « Passeggeri del volo per Madrid: l'imbarco avviene all'uscita numero otto. Il volo parte con venti minuti di ritardo. »\nMessaggio 4 : « Buongiorno, sono la dottoressa Bianchi. Il suo esame del sangue è pronto. Può ritirarlo dalle 9 alle 12. »\nMessaggio 5 : « Ciao mamma, non preoccuparti, il corso finisce alle sette. Torno a casa in autobus e cenerò con voi. »",
+   "qs": [
+    {
+     "q": "Messaggio 1: Per quante persone è la prenotazione?",
+     "o": [
+      "Per quattro persone",
+      "Per due persone",
+      "Per sei persone",
+      "Per otto persone"
+     ],
+     "c": "a",
+     "e": "Il messaggio conferma giorno, ora e numero di persone.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 2: Che cosa propone Franco?",
+     "o": [
+      "Di portare il libro domani",
+      "Di tenere il libro",
+      "Di vedersi al bar",
+      "Di comprare un libro"
+     ],
+     "c": "a",
+     "e": "Franco ha trovato il libro in macchina.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 3: Che cosa succede al volo per Madrid?",
+     "o": [
+      "Parte con venti minuti di ritardo",
+      "È cancellato",
+      "Parte in anticipo",
+      "Cambia aeroporto"
+     ],
+     "c": "a",
+     "e": "L'annuncio indica anche l'uscita numero otto.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 4: Quando si può ritirare l'esame?",
+     "o": [
+      "Dalle nove alle dodici",
+      "Dalle due alle cinque",
+      "Solo di sera",
+      "Il sabato"
+     ],
+     "c": "a",
+     "e": "La dottoressa indica l'orario di ritiro.",
+     "t": "detail"
+    },
+    {
+     "q": "Messaggio 5: Come torna a casa la ragazza?",
+     "o": [
+      "In autobus",
+      "In macchina",
+      "A piedi",
+      "In treno"
+     ],
+     "c": "a",
+     "e": "Dice che il corso finisce alle sette.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "C2 — Due dialoghi",
+   "passage": "Dialogo 1 — Anna: Ciao Roberto, come va la nuova casa? Roberto: Bene, ma c'è ancora molto da fare. Abbiamo comprato il divano e il tavolo, ma mancano gli armadi. Anna: Quando arrivano? Roberto: Il negozio dice tra due settimane. Intanto dormiamo con i vestiti in valigia! Anna: Che scomodo. E il quartiere com'è? Roberto: Molto tranquillo. C'è un parco vicino e il supermercato è a cinque minuti a piedi. L'unico problema è il parcheggio, perché la sera è difficile trovare posto. Anna: Allora vengo a trovarvi domenica? Roberto: Certo, ti aspettiamo a pranzo!\nDialogo 2 — Cliente: Buongiorno, vorrei prenotare una camera per due notti, dal 14 al 16 aprile. Receptionist: Certamente. Una camera doppia o due singole? Cliente: Una doppia, possibilmente con vista sul lago. Receptionist: Abbiamo una camera con vista a 110 euro a notte, colazione inclusa. Cliente: Va bene. C'è il parcheggio? Receptionist: Sì, ma costa 10 euro al giorno. Cliente: D'accordo. A che ora si può fare il check-in? Receptionist: Dalle 14. Se arriva prima, può lasciare i bagagli alla reception.",
+   "qs": [
+    {
+     "q": "Dialogo 1: Che cosa manca nella nuova casa di Roberto?",
+     "o": [
+      "Gli armadi",
+      "Il divano",
+      "Il tavolo",
+      "La cucina"
+     ],
+     "c": "a",
+     "e": "Roberto dice che hanno già comprato divano e tavolo.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Quando arriveranno gli armadi?",
+     "o": [
+      "Tra due settimane",
+      "Domani",
+      "Tra due mesi",
+      "Domenica"
+     ],
+     "c": "a",
+     "e": "Il negozio ha comunicato i tempi di consegna.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Com'è il quartiere?",
+     "o": [
+      "Tranquillo, con un parco vicino",
+      "Rumoroso",
+      "Molto caro",
+      "Lontano dal centro"
+     ],
+     "c": "a",
+     "e": "Roberto lo descrive subito dopo la domanda di Anna.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Qual è l'unico problema del quartiere?",
+     "o": [
+      "Trovare parcheggio la sera",
+      "Il supermercato",
+      "Il parco",
+      "Il rumore"
+     ],
+     "c": "a",
+     "e": "Roberto lo dice esplicitamente.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 1: Che cosa farà Anna domenica?",
+     "o": [
+      "Andrà a pranzo da Roberto",
+      "Andrà al parco",
+      "Comprerà un armadio",
+      "Partirà per un viaggio"
+     ],
+     "c": "a",
+     "e": "Roberto la invita a pranzo.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Per quante notti prenota il cliente?",
+     "o": [
+      "Per due notti",
+      "Per una notte",
+      "Per tre notti",
+      "Per una settimana"
+     ],
+     "c": "a",
+     "e": "Le date vanno dal quattordici al sedici aprile.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che tipo di camera vuole?",
+     "o": [
+      "Doppia con vista sul lago",
+      "Singola",
+      "Con balcone",
+      "Senza colazione"
+     ],
+     "c": "a",
+     "e": "Il cliente lo specifica nella richiesta.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Quanto costa la camera per notte?",
+     "o": [
+      "Centodieci euro con colazione",
+      "Cento euro senza colazione",
+      "Duecento euro",
+      "Cinquanta euro"
+     ],
+     "c": "a",
+     "e": "Il prezzo comprende la colazione.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Quanto costa il parcheggio?",
+     "o": [
+      "Dieci euro al giorno",
+      "È gratuito",
+      "Venti euro al giorno",
+      "Cinque euro all'ora"
+     ],
+     "c": "a",
+     "e": "Il receptionist lo dice rispondendo alla domanda.",
+     "t": "detail"
+    },
+    {
+     "q": "Dialogo 2: Che cosa può fare il cliente se arriva prima delle 14?",
+     "o": [
+      "Lasciare i bagagli alla reception",
+      "Entrare subito in camera",
+      "Aspettare fuori",
+      "Cambiare hotel"
+     ],
+     "c": "a",
+     "e": "Il receptionist offre questa soluzione.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "C3 — Monologo: Una trasmissione radiofonica sul riciclo",
+   "passage": "Conduttore: Oggi parliamo di riciclo con l'ingegnere ambientale Marco Villa. Marco, perché è così importante? Marco: Perché ogni anno produciamo una quantità enorme di rifiuti. In Italia il riciclo funziona abbastanza bene: circa la metà dei rifiuti urbani viene riciclata. Conduttore: Ma ci sono differenze tra le regioni? Marco: Sì, molte. Al Nord si ricicla di più, mentre in alcune zone del Sud la raccolta differenziata è ancora in difficoltà. Conduttore: Che cosa può fare un cittadino? Marco: Prima di tutto, separare bene i rifiuti: carta, plastica, vetro, organico. Spesso la gente sbaglia, e un solo oggetto sbagliato può rovinare un intero sacco. Poi è importante ridurre i rifiuti, per esempio evitando gli imballaggi inutili. Conduttore: C'è qualcosa di positivo che possiamo ricordare? Marco: Certo: oggi molti oggetti di uso quotidiano, come le magliette o gli zaini, vengono prodotti con la plastica riciclata.",
+   "qs": [
+    {
+     "q": "Chi è Marco Villa?",
+     "o": [
+      "Un ingegnere ambientale",
+      "Un giornalista",
+      "Un insegnante",
+      "Un politico"
+     ],
+     "c": "a",
+     "e": "Il conduttore lo presenta all'inizio.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanti rifiuti urbani si riciclano in Italia?",
+     "o": [
+      "Circa la metà",
+      "Quasi nessuno",
+      "Tutti",
+      "Un decimo"
+     ],
+     "c": "a",
+     "e": "Marco dice che il riciclo funziona abbastanza bene.",
+     "t": "detail"
+    },
+    {
+     "q": "Dove si ricicla di più?",
+     "o": [
+      "Al Nord",
+      "Al Sud",
+      "Al centro",
+      "Nelle isole"
+     ],
+     "c": "a",
+     "e": "Marco confronta le diverse regioni italiane.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché è importante separare bene i rifiuti?",
+     "o": [
+      "Un solo oggetto sbagliato può rovinare un sacco intero",
+      "Costa meno",
+      "Occupa meno spazio",
+      "È obbligatorio dalla scuola"
+     ],
+     "c": "a",
+     "e": "Marco spiega l'errore più comune.",
+     "t": "detail"
+    },
+    {
+     "q": "Quale esempio positivo cita Marco?",
+     "o": [
+      "Oggetti prodotti con plastica riciclata",
+      "Nuove discariche",
+      "Meno plastica nel mare",
+      "Più auto elettriche"
+     ],
+     "c": "a",
+     "e": "Cita magliette e zaini come esempio.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

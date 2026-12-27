@@ -1,0 +1,392 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "A1 — Cinque brevi testi",
+   "passage": "Testo 1 — Cartello: « Vietato fumare in tutto l'edificio. Si può fumare solo nel cortile. »\nTesto 2 — Messaggio: « Ciao Elena, il tuo libro è in cucina sul tavolo. Puoi passare a prenderlo quando vuoi. Giorgio »\nTesto 3 — Annuncio: « Vendo bicicletta da città in ottime condizioni, con cestino e luci. Prezzo: 90 euro. Telefonare dopo le 18. »\nTesto 4 — Avviso: « Il museo è chiuso il lunedì. Dal martedì alla domenica è aperto dalle 9 alle 19. »\nTesto 5 — E-mail: « Gentile cliente, il suo pacco è stato spedito oggi e arriverà entro tre giorni lavorativi. Può controllare la consegna con il codice allegato. »",
+   "qs": [
+    {
+     "q": "Testo 1: Dove si può fumare?",
+     "o": [
+      "Solo nel cortile",
+      "In tutto l'edificio",
+      "Alla reception",
+      "Nelle sale"
+     ],
+     "c": "a",
+     "e": "Il cartello vieta di fumare dentro l'edificio.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 2: Dove si trova il libro di Elena?",
+     "o": [
+      "Sul tavolo della cucina",
+      "In ufficio",
+      "Nella borsa",
+      "In camera"
+     ],
+     "c": "a",
+     "e": "Giorgio invita Elena a passare quando vuole.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 3: Quanto costa la bicicletta?",
+     "o": [
+      "Novanta euro",
+      "Nove euro",
+      "Centonovanta euro",
+      "Cinquanta euro"
+     ],
+     "c": "a",
+     "e": "L'annuncio dice di telefonare dopo le diciotto.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 4: Quando è chiuso il museo?",
+     "o": [
+      "Il lunedì",
+      "La domenica",
+      "Il martedì",
+      "Il sabato"
+     ],
+     "c": "a",
+     "e": "Negli altri giorni è aperto dalle nove alle diciannove.",
+     "t": "detail"
+    },
+    {
+     "q": "Testo 5: Quando arriverà il pacco?",
+     "o": [
+      "Entro tre giorni lavorativi",
+      "Domani mattina",
+      "Tra due settimane",
+      "Oggi stesso"
+     ],
+     "c": "a",
+     "e": "Il pacco è stato spedito oggi.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "A2 — Lettura: Imparare con i videogiochi",
+   "passage": "Per molto tempo i videogiochi sono stati considerati una semplice perdita di tempo, soprattutto dai genitori. Oggi però molti insegnanti pensano che, usati nel modo giusto, possano aiutare a imparare. Esistono giochi che insegnano la storia, la geografia, la matematica o le lingue straniere, e che trasformano lo studio in una sfida divertente.\nSecondo alcune ricerche, i videogiochi possono migliorare la concentrazione e la capacità di risolvere problemi. Inoltre, molti giochi si fanno in gruppo: i ragazzi devono comunicare, collaborare e prendere decisioni insieme, e questo sviluppa le competenze sociali. In alcune scuole italiane gli studenti creano perfino i propri videogiochi, imparando così anche un po' di programmazione.\nGli esperti, però, ricordano che bisogna usare il buon senso. Giocare per molte ore senza pause può causare stanchezza, problemi agli occhi e mancanza di sonno. Per questo consigliano di limitare il tempo davanti allo schermo a una o due ore al giorno e di scegliere giochi adatti all'età. I genitori dovrebbero giocare insieme ai figli, almeno ogni tanto, per capire che cosa piace loro.",
+   "qs": [
+    {
+     "q": "Di che cosa parla il testo?",
+     "o": [
+      "Del valore educativo dei videogiochi",
+      "Della storia dei computer",
+      "Di come costruire un gioco",
+      "Dei problemi della scuola"
+     ],
+     "c": "a",
+     "e": "Il testo descrive vantaggi e limiti dei videogiochi.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Come erano considerati i videogiochi in passato?",
+     "o": [
+      "Una perdita di tempo",
+      "Uno sport",
+      "Un lavoro",
+      "Un'arte"
+     ],
+     "c": "a",
+     "e": "Lo pensavano soprattutto i genitori.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa insegnano alcuni giochi?",
+     "o": [
+      "Storia, geografia, matematica e lingue",
+      "Soltanto la musica",
+      "Soltanto lo sport",
+      "La cucina"
+     ],
+     "c": "a",
+     "e": "Gli insegnanti li considerano utili per imparare.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quali capacità possono migliorare i videogiochi?",
+     "o": [
+      "Concentrazione e capacità di risolvere problemi",
+      "Solo la forza",
+      "La memoria dei numeri di telefono",
+      "La velocità di corsa"
+     ],
+     "c": "a",
+     "e": "Lo dicono alcune ricerche citate nel testo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Perché i giochi di gruppo sono utili?",
+     "o": [
+      "Sviluppano le competenze sociali",
+      "Costano meno",
+      "Durano poco",
+      "Sono più facili"
+     ],
+     "c": "a",
+     "e": "I ragazzi devono comunicare e collaborare.",
+     "t": "inference"
+    },
+    {
+     "q": "Che cosa fanno gli studenti in alcune scuole?",
+     "o": [
+      "Creano i propri videogiochi",
+      "Vietano i videogiochi",
+      "Vendono videogiochi",
+      "Giocano tutto il giorno"
+     ],
+     "c": "a",
+     "e": "Così imparano un po' di programmazione.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quali problemi può causare il gioco eccessivo?",
+     "o": [
+      "Stanchezza, problemi agli occhi e poco sonno",
+      "Mal di denti",
+      "Mal di schiena soltanto",
+      "Raffreddore"
+     ],
+     "c": "a",
+     "e": "Il testo parla di molte ore senza pause.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Quanto tempo al giorno consigliano gli esperti?",
+     "o": [
+      "Una o due ore",
+      "Cinque ore",
+      "Mezz'ora",
+      "Dieci ore"
+     ],
+     "c": "a",
+     "e": "Il tempo va limitato davanti allo schermo.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Che cosa dovrebbero fare i genitori?",
+     "o": [
+      "Giocare ogni tanto insieme ai figli",
+      "Vietare i giochi",
+      "Comprare più giochi",
+      "Restare lontani"
+     ],
+     "c": "a",
+     "e": "Così capiscono che cosa piace ai figli.",
+     "t": "inference"
+    },
+    {
+     "q": "Qual è l'atteggiamento dell'autore?",
+     "o": [
+      "Equilibrato, vede vantaggi e rischi",
+      "Del tutto contrario",
+      "Entusiasta senza riserve",
+      "Indifferente"
+     ],
+     "c": "a",
+     "e": "Il testo conclude con il buon senso.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "A3 — Completamento: Una lettera a un amico",
+   "passage": "Caro Luca,\ncome stai? Ti scrivo perché finalmente (1) ___ la data del mio viaggio a Roma. Arriverò il 3 maggio e (2) ___ fino al 10. Purtroppo non so ancora dove (3) ___ perché non ho trovato un albergo economico. Se tu (4) ___ un consiglio, sarei molto contento di ascoltarlo. Mi piacerebbe vedere il Colosseo e il Vaticano, e se (5) ___ tempo, anche qualche museo. Penso che (6) ___ bello incontrarci per una cena, se sei libero. Ieri ho (7) ___ con mia madre e lei mi ha detto di salutarti. Mi ha anche chiesto se (8) ___ ancora in quell'appartamento vicino alla stazione. Sai, Roma è una città che ho (9) ___ molto e che non vedo da anni. Rispondimi appena puoi, così (10) ___ i dettagli. Un abbraccio, Marco.",
+   "qs": [
+    {
+     "q": "Spazio 1",
+     "o": [
+      "ho deciso",
+      "ho decidere",
+      "decidendo",
+      "deciso"
+     ],
+     "c": "a",
+     "e": "Si usa il passato prossimo per un'azione appena compiuta.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 2",
+     "o": [
+      "resterò",
+      "resto stato",
+      "restavo",
+      "resterei"
+     ],
+     "c": "a",
+     "e": "Si parla di un progetto futuro con il futuro semplice.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 3",
+     "o": [
+      "dormire",
+      "dormito",
+      "dormendo",
+      "dormo"
+     ],
+     "c": "a",
+     "e": "Dopo dove serve l'infinito.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 4",
+     "o": [
+      "avessi",
+      "hai",
+      "avrai",
+      "abbia"
+     ],
+     "c": "a",
+     "e": "Dopo se si usa il congiuntivo imperfetto.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 5",
+     "o": [
+      "avrò",
+      "ho",
+      "avevo",
+      "avessi"
+     ],
+     "c": "a",
+     "e": "Dopo se con il futuro si usa il futuro semplice.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 6",
+     "o": [
+      "sarebbe",
+      "è",
+      "era stato",
+      "fosse"
+     ],
+     "c": "a",
+     "e": "Si esprime un'ipotesi gentile con il condizionale.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 7",
+     "o": [
+      "parlato",
+      "parlare",
+      "parlando",
+      "parla"
+     ],
+     "c": "a",
+     "e": "Con il verbo ausiliare ho serve il participio.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 8",
+     "o": [
+      "abiti",
+      "abitavi stato",
+      "abitasti",
+      "abitare"
+     ],
+     "c": "a",
+     "e": "Dopo se in una domanda indiretta si usa il presente.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 9",
+     "o": [
+      "sempre amato",
+      "sempre amare",
+      "sempre amando",
+      "amata"
+     ],
+     "c": "a",
+     "e": "Con ho serve il participio passato maschile.",
+     "t": "sentence_completion"
+    },
+    {
+     "q": "Spazio 10",
+     "o": [
+      "organizzo",
+      "organizzassi",
+      "organizzando",
+      "organizzato"
+     ],
+     "c": "a",
+     "e": "Si indica un'azione che si farà subito dopo la risposta.",
+     "t": "sentence_completion"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "A4 — Lettura: Una recensione",
+   "passage": "Sono stato la settimana scorsa nel ristorante «Il Girasole», in centro, per festeggiare il compleanno di mia moglie. Il locale è piccolo ma accogliente, con tavoli di legno e luci morbide. Il servizio è stato cordiale, anche se abbiamo aspettato quasi venti minuti prima di ordinare. Gli antipasti erano ottimi, soprattutto la zuppa di verdure, mentre la pasta era un po' troppo salata. Il dolce della casa, una torta di mele con gelato alla vaniglia, è stato la parte migliore della cena. I prezzi sono onesti: abbiamo speso circa quaranta euro a testa. Consiglio di prenotare, perché nel fine settimana il ristorante è sempre pieno.",
+   "qs": [
+    {
+     "q": "Qual è lo scopo del testo?",
+     "o": [
+      "Raccontare un'esperienza al ristorante",
+      "Chiedere un lavoro",
+      "Annunciare un evento",
+      "Vendere un locale"
+     ],
+     "c": "a",
+     "e": "L'autore racconta una cena di compleanno.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Perché l'autore è andato al ristorante?",
+     "o": [
+      "Per festeggiare il compleanno della moglie",
+      "Per lavoro",
+      "Per incontrare amici",
+      "Per cercare un cuoco"
+     ],
+     "c": "a",
+     "e": "Lo dice nella prima frase.",
+     "t": "detail"
+    },
+    {
+     "q": "Che cosa non è piaciuto?",
+     "o": [
+      "La pasta era troppo salata",
+      "Il servizio",
+      "I dolci",
+      "Il locale"
+     ],
+     "c": "a",
+     "e": "Gli antipasti erano ottimi.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual è stata la parte migliore della cena?",
+     "o": [
+      "La torta di mele con gelato",
+      "La zuppa",
+      "La pasta",
+      "Il caffè"
+     ],
+     "c": "a",
+     "e": "Il dolce della casa è giudicato il meglio.",
+     "t": "detail"
+    },
+    {
+     "q": "Perché l'autore consiglia di prenotare?",
+     "o": [
+      "Nel fine settimana il locale è sempre pieno",
+      "Il ristorante è grande",
+      "I tavoli sono pochi nei giorni feriali",
+      "Costa meno"
+     ],
+     "c": "a",
+     "e": "Lo dice nell'ultima frase.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}
