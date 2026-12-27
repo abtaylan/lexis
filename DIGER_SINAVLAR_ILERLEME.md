@@ -97,3 +97,10 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - Çince yazma sözcük sayacı karakter bazlı (web, mobil, backend, builder).
 - Yükleme: backend klasöründen `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/hsk-$i.json --yaz }`
 - NOT: Çince içerik anadil uzmanı kontrolü gerektirir (özellikle cümle sıralama maddeleri).
+
+## TOPIK II (Korece) — 10 mock hazır (28 Aralık 2026)
+- Format: Dinleme 50 (60 dk) + Okuma 50 (70 dk) + Yazma 4 görev (50 dk: 51/52 boşluk, 53 grafik 200–300 karakter, 54 kompozisyon 600–700 karakter) = 104 madde.
+- Dosyalar: `backend/app/data/cert_exams/topik-1.json … topik-10.json` (kaynak: `src/topik-N/`). Mock 1 ücretsiz, 2–10 premium.
+- Ön yüz: web + mobil CERT_LANG `topik: 'ko'`, ExamFlow hasMock listesine eklendi.
+- Yükleme (backend klasöründen): `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/topik-$i.json --yaz }`
+- Not: Korece içerik yerli uzman incelemesinden geçmedi; yazma Q51/52 modelleri kısa.
