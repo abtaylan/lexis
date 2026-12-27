@@ -7,6 +7,7 @@ import { teachApi, type TeachWordItem } from '@/api/teach';
 import { radius, spacing } from '@/constants/theme';
 import { Btn, Card, ProgressBar, useWS } from '@/components/wordsets/ws';
 import { TEACH_TYPE_KEY, TeachShell, teachDate, useTeachT } from '@/components/teach/shell';
+import { teachClassT } from '@/i18n/teachClassStrings';
 
 // Web ödev hedefleri → mobil ekranlar (web/src/lib/teachTypes.ts ile aynı liste).
 const ROUTES: Record<string, string> = {
@@ -109,6 +110,12 @@ function Detail({ id }: { id: string }) {
       {a ? (
         <View style={{ gap: spacing.md }}>
           {a.instructions ? <Text style={{ color: th.text }}>{a.instructions}</Text> : null}
+          {a.feedback ? (
+            <Card>
+              <Text style={{ color: th.muted, fontSize: 12 }}>{teachClassT(locale).note}</Text>
+              <Text style={{ color: th.text }}>{a.feedback}</Text>
+            </Card>
+          ) : null}
           {last !== null || a.score !== null ? (
             <Card accent>
               <Text style={{ color: th.muted, fontSize: 12 }}>{t.result}</Text>

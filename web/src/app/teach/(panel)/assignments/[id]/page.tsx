@@ -5,6 +5,8 @@ import { useCallback, useState } from 'react';
 import { useParams, useRouter } from 'next/navigation';
 import { teachApi } from '@/lib/teachApi';
 import { TYPE_KEY } from '@/lib/teachTypes';
+import { useLocale } from '@/lib/i18n';
+import { teachClassT } from '@/lib/teachClassStrings';
 import { getErrorMessage } from '@/lib/errors';
 import { ErrorNote, Kpi, Note, Panel, fmtDate, ghostBtn, useLoad, useTeachT } from '@/components/teach/ui';
 
@@ -15,6 +17,8 @@ export default function TeachResultsPage() {
   const load = useCallback(() => teachApi.results(id), [id]);
   const { data, error } = useLoad(load, t.error);
   const [actionError, setActionError] = useState('');
+  const c = teachClassT(useLocale().locale);
+  const [templated, setTemplated] = useState(false);
 
   if (error) return <ErrorNote>{error}</ErrorNote>;
   if (!data) return <Note>{t.loading}</Note>;
@@ -66,7 +70,13 @@ export default function TeachResultsPage() {
         )}
       </Panel>
       <ErrorNote>{actionError}</ErrorNote>
-      <button type="button" className={ghostBtn} onClick={remove}>{t.delete}</button>
+      <div className="flex flex-wrap gap-2">
+        <button type="button" className={ghostBtn} disabled={templated}
+          onClick={() => teachApi.saveTemplate(id).then(() => setTemplated(true)).catch((e: unknown) => setActionError(getErrorMessage(e, t.error)))}>
+          {templated ? c.templateSaved : c.saveTemplate}
+        </button>
+        <button type="button" className={ghostBtn} onClick={remove}>{t.delete}</button>
+      </div>
     </div>
   );
 }

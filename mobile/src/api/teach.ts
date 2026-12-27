@@ -12,7 +12,7 @@ export interface TeachClassDetail extends TeachClass { students: TeachStudent[];
 export interface TeachAssignment { id: string; class_id: string; type: TeachType; title: string; instructions: string | null; due_at: string | null; targeted: boolean; created_at: string }
 export interface TeachAssignmentRow extends TeachAssignment { class_name: string; target_count: number; completed_count: number }
 export interface TeachResultRow { user_id: string; username: string | null; status: TeachStatus; score: number | null; correct: number | null; total: number | null; duration_sec: number | null; attempts: number; finished_at: string | null; late: boolean }
-export interface TeachMyAssignment extends TeachAssignment { class_name?: string; status: TeachStatus; score: number | null; attempts: number; finished_at: string | null; late: boolean }
+export interface TeachMyAssignment extends TeachAssignment { class_name?: string; status: TeachStatus; score: number | null; attempts: number; finished_at: string | null; late: boolean; feedback?: string | null }
 export interface TeachWordItem { term: string; meaning: string; example?: string | null }
 export interface TeachPayload { items?: TeachWordItem[]; name?: string; path?: string }
 export interface TeachJoinPreview { class_name: string; org_name: string | null; teacher_username: string | null; target_language: string; already_joined: boolean }

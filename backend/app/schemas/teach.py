@@ -122,3 +122,12 @@ class GroupMember(BaseModel):
 
 class ReportNote(BaseModel):
     note: str = Field(max_length=1000)
+
+
+class GradeSave(BaseModel):
+    score: int | None = Field(default=None, ge=0, le=100)
+    feedback: str | None = Field(default=None, max_length=1000)
+
+
+class TemplateCreate(BaseModel):
+    assignment_id: UUID

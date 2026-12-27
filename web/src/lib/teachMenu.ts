@@ -8,7 +8,7 @@ export interface TeachSection { key: TeachKey; color: string; subs: TeachSub[]; 
 export const TEACH_MENU: TeachSection[] = [
   { key: 'today', color: '#3B5BDB', subs: [{ key: 'overview', href: '/teach' }] },
   { key: 'classes', color: '#0F766E', subs: [{ key: 'classList', href: '/teach/classes' }, { key: 'students', href: '/teach/students' }, { key: 'groups', href: '/teach/groups' }, { key: 'attendance', href: '/teach/attendance' }, { key: 'invites', href: '/teach/invites' }] },
-  { key: 'assignments', color: '#B45309', subs: [{ key: 'newAssignment', href: '/teach/assignments/new' }, { key: 'allAssignments', href: '/teach/assignments' }, { key: 'grading' }, { key: 'templates' }, { key: 'rubrics' }] },
+  { key: 'assignments', color: '#B45309', subs: [{ key: 'newAssignment', href: '/teach/assignments/new' }, { key: 'allAssignments', href: '/teach/assignments' }, { key: 'grading', href: '/teach/grading' }, { key: 'templates', href: '/teach/templates' }, { key: 'rubrics' }] },
   { key: 'library', color: '#7C3AED', subs: [{ key: 'wordSets', href: '/word-lab/sets', external: true }, { key: 'questionBank' }, { key: 'files' }, { key: 'lessonPlans' }] },
   { key: 'live', color: '#BE185D', subs: [{ key: 'liveQuiz' }, { key: 'exitTicket' }, { key: 'board' }] },
   { key: 'calendar', color: '#0369A1', subs: [{ key: 'timetable', href: '/teach/timetable' }, { key: 'examDates', href: '/teach/exams' }, { key: 'studyPlan', href: '/teach/study-plans' }] },

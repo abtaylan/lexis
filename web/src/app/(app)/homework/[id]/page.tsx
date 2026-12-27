@@ -6,6 +6,8 @@ import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { teachApi, type TeachWordItem } from '@/lib/teachApi';
 import { TYPE_KEY, isKnownTarget } from '@/lib/teachTypes';
+import { useLocale } from '@/lib/i18n';
+import { teachClassT } from '@/lib/teachClassStrings';
 import { getErrorMessage } from '@/lib/errors';
 import { ErrorNote, Note, Panel, Progress, fmtDate, ghostBtn, primaryBtn, useLoad, useTeachT } from '@/components/teach/ui';
 
@@ -73,6 +75,7 @@ function Quiz({ items, onFinish }: { items: TeachWordItem[]; onFinish: (correct:
 export default function HomeworkDetailPage() {
   const { id } = useParams<{ id: string }>();
   const { t, locale } = useTeachT();
+  const lang = useLocale().locale;
   const load = useCallback(() => teachApi.myAssignment(id), [id]);
   const { data: a, error, reload } = useLoad(load, t.error);
   const [sendError, setSendError] = useState('');
@@ -101,6 +104,11 @@ export default function HomeworkDetailPage() {
             <p className="text-xs text-slate-400">{t[TYPE_KEY[a.type]]} · {t.due}: {fmtDate(a.due_at, locale)} · {a.status === 'completed' ? t.done : t.pending}</p>
             {a.instructions && <p className="mt-2 whitespace-pre-line text-sm text-slate-600 dark:text-slate-300">{a.instructions}</p>}
           </div>
+          {a.feedback && (
+            <Panel title={teachClassT(lang).note}>
+              <p className="whitespace-pre-line text-sm text-slate-700 dark:text-slate-300">{a.feedback}</p>
+            </Panel>
+          )}
           {(last !== null || a.score !== null) && (
             <Panel title={t.result}>
               <p className="text-3xl font-extrabold text-[#3B5BDB]">%{Math.round(last ?? a.score ?? 0)}</p>

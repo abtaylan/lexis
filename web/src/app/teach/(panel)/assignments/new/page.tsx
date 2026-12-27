@@ -16,12 +16,6 @@ const TYPES = Object.keys(TYPE_KEY) as TeachType[];
 export default function TeachNewAssignmentPage() {
   const router = useRouter();
   const { t } = useTeachT();
-  const load = useCallback(async () => {
-    const [classes, sets] = await Promise.all([teachApi.classes(), wordSetsApi.list()]);
-    return { classes: classes.filter((c) => !c.archived), sets: sets.sets.filter((s) => s.count > 0) };
-  }, []);
-  const { data, error } = useLoad(load, t.error);
-
   const [step, setStep] = useState(0);
   const [type, setType] = useState<TeachType>('word_set');
   const [setId, setSetId] = useState('');
@@ -36,6 +30,25 @@ export default function TeachNewAssignmentPage() {
   const [due, setDue] = useState('');
   const [busy, setBusy] = useState(false);
   const [sendError, setSendError] = useState('');
+
+  const load = useCallback(async () => {
+    const [classes, sets] = await Promise.all([teachApi.classes(), wordSetsApi.list()]);
+    const usable = sets.sets.filter((s) => s.count > 0);
+    const wanted = new URLSearchParams(window.location.search).get('template');
+    const tpl = wanted ? (await teachApi.templates()).find((x) => x.id === wanted) : undefined;
+    if (tpl) {
+      const hasSet = usable.some((s) => s.id === tpl.payload.set_id);
+      setType(tpl.type);
+      setSetId(hasSet ? tpl.payload.set_id! : '');
+      setPath(tpl.payload.path ?? '');
+      setTitle(tpl.title);
+      setInstructions(tpl.instructions ?? '');
+      // Şablonun kelime seti silinmişse öğretmen yeni set seçsin.
+      setStep(tpl.type === 'word_set' && !hasSet ? 1 : 2);
+    }
+    return { classes: classes.filter((c) => !c.archived), sets: usable };
+  }, []);
+  const { data, error } = useLoad(load, t.error);
 
   const chosenClass = classId || data?.classes[0]?.id || '';
   useEffect(() => {

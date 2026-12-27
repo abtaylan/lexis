@@ -12,7 +12,7 @@ export interface TeachClassDetail extends TeachClass { students: TeachStudent[];
 export interface TeachAssignment { id: string; class_id: string; type: TeachType; title: string; instructions: string | null; due_at: string | null; targeted: boolean; created_at: string }
 export interface TeachAssignmentRow extends TeachAssignment { class_name: string; target_count: number; completed_count: number }
 export interface TeachResultRow { user_id: string; username: string | null; status: TeachStatus; score: number | null; correct: number | null; total: number | null; duration_sec: number | null; attempts: number; finished_at: string | null; late: boolean }
-export interface TeachMyAssignment extends TeachAssignment { class_name?: string; status: TeachStatus; score: number | null; attempts: number; finished_at: string | null; late: boolean }
+export interface TeachMyAssignment extends TeachAssignment { class_name?: string; status: TeachStatus; score: number | null; attempts: number; finished_at: string | null; late: boolean; feedback?: string | null }
 export interface TeachWordItem { term: string; meaning: string; example?: string | null }
 export interface TeachPayload { items?: TeachWordItem[]; name?: string; path?: string }
 export interface TeachJoinPreview { class_name: string; org_name: string | null; teacher_username: string | null; target_language: string; already_joined: boolean }
@@ -48,7 +48,15 @@ export interface TeachAnalytics {
   hard_words: { term: string; meaning: string; wrong: number; attempted: number }[];
 }
 
+export interface TeachGradingRow { assignment_id: string; user_id: string; title: string; class_name: string; username: string | null; finished_at: string | null; late: boolean; score: number | null; teacher_score: number | null; feedback: string | null; graded: boolean }
+export interface TeachTemplate { id: string; title: string; type: TeachType; instructions: string | null; payload: { set_id?: string; path?: string; name?: string } }
+
 export const teachApi = {
+  grading: async () => (await api.get<{ items: TeachGradingRow[] }>('/teach/grading')).data.items,
+  grade: async (assignmentId: string, userId: string, score: number | null, feedback: string | null) => { await api.put(`/teach/assignments/${assignmentId}/submissions/${userId}/grade`, { score, feedback }); },
+  templates: async () => (await api.get<{ items: TeachTemplate[] }>('/teach/templates')).data.items,
+  saveTemplate: async (assignmentId: string) => { await api.post('/teach/templates', { assignment_id: assignmentId }); },
+  removeTemplate: async (id: string) => { await api.delete(`/teach/templates/${id}`); },
   analytics: async (classId: string) => (await api.get<TeachAnalytics>(`/teach/reports/analytics/${classId}`)).data,
   groups: async (classId: string) => (await api.get<TeachGroups>('/teach/groups', { params: { class_id: classId } })).data,
   createGroup: async (classId: string, name: string) => { await api.post('/teach/groups', { class_id: classId, name }); },

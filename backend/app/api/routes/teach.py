@@ -41,6 +41,7 @@ from app.schemas.teach import (
     AttendanceSave,
     ClassCreate,
     ClassUpdate,
+    GradeSave,
     GroupCreate,
     GroupMember,
     InviteCreate,
@@ -48,6 +49,7 @@ from app.schemas.teach import (
     ReportNote,
     StudyPlanSave,
     SubmissionCreate,
+    TemplateCreate,
     TimetableSave,
 )
 
@@ -189,6 +191,12 @@ def _active_invite(class_id: str) -> dict | None:
 
 def _assignment_summary(a: dict) -> dict:
     return {k: a.get(k) for k in ("id", "class_id", "type", "title", "instructions", "due_at", "targeted", "created_at")}
+
+
+def _score(sub: dict) -> int | None:
+    """Öğretmen puan verdiyse o, vermediyse otomatik puan."""
+    teacher = sub.get("teacher_score")
+    return teacher if teacher is not None else sub.get("score")
 
 
 def _target_ids(assignment: dict, student_ids: list[str]) -> list[str]:
@@ -492,7 +500,7 @@ async def assignment_results(assignment_id: UUID, current_user=Depends(get_curre
             "user_id": uid,
             "username": names.get(uid),
             "status": s.get("status", "pending"),
-            "score": s.get("score"),
+            "score": _score(s),
             "correct": s.get("correct"),
             "total": s.get("total"),
             "duration_sec": s.get("duration_sec"),
@@ -573,7 +581,8 @@ def _my_view(assignment: dict, submission: dict | None) -> dict:
     return {
         **_assignment_summary(assignment),
         "status": s.get("status", "pending"),
-        "score": s.get("score"),
+        "score": _score(s),
+        "feedback": s.get("feedback"),
         "attempts": s.get("attempts", 0),
         "finished_at": s.get("finished_at"),
         "late": _is_late(assignment.get("due_at"), s.get("finished_at")),
@@ -628,6 +637,7 @@ async def submit_assignment(assignment_id: UUID, body: SubmissionCreate, current
         row = {**previous, "attempts": previous["attempts"] + 1}
     else:
         row = {
+            **(previous or {}),
             "assignment_id": assignment["id"],
             "user_id": current_user.id,
             "status": "completed",
@@ -758,7 +768,7 @@ async def class_report(class_id: UUID, days: int = Query(default=0, ge=0, le=730
         rows = [a for a in rows if datetime.fromisoformat(a["created_at"]) >= since]
     subs = {
         (s["assignment_id"], s["user_id"]): s
-        for s in _in("teach_submissions", "assignment_id,user_id,status,score,finished_at", "assignment_id", [a["id"] for a in rows])
+        for s in _in("teach_submissions", "assignment_id,user_id,status,score,teacher_score,finished_at", "assignment_id", [a["id"] for a in rows])
     }
     stats = {uid: {"assigned": 0, "completed": 0, "late": 0, "scores": []} for uid in student_ids}
     for a in rows:
@@ -769,8 +779,8 @@ async def class_report(class_id: UUID, days: int = Query(default=0, ge=0, le=730
             st["assigned"] += 1
             st["completed"] += int(done)
             st["late"] += int(_is_late(a.get("due_at"), sub.get("finished_at") if done else None))
-            if done and sub.get("score") is not None:
-                st["scores"].append(sub["score"])
+            if done and _score(sub) is not None:
+                st["scores"].append(_score(sub))
 
     def avg(values: list[int]) -> int | None:
         return round(sum(values) / len(values)) if values else None
@@ -960,7 +970,7 @@ def _report_card(cls: dict, user_id: str) -> dict:
         s["assignment_id"]: s
         for s in _all(
             lambda: supabase_admin.table("teach_submissions")
-            .select("assignment_id,status,score,finished_at")
+            .select("assignment_id,status,score,teacher_score,finished_at")
             .eq("user_id", user_id)
         )
     }
@@ -975,7 +985,7 @@ def _report_card(cls: dict, user_id: str) -> dict:
                 "due_at": a.get("due_at"),
                 "done": done,
                 "late": _is_late(a.get("due_at"), sub.get("finished_at") if done else None),
-                "score": sub.get("score") if done else None,
+                "score": _score(sub) if done else None,
             }
         )
     scores = [i["score"] for i in items if i["score"] is not None]
@@ -1058,7 +1068,7 @@ async def class_analytics(class_id: UUID, current_user=Depends(get_current_user)
         (s["assignment_id"], s["user_id"]): s
         for s in _in(
             "teach_submissions",
-            "assignment_id,user_id,status,score,finished_at,detail",
+            "assignment_id,user_id,status,score,teacher_score,finished_at,detail",
             "assignment_id",
             [a["id"] for a in rows],
         )
@@ -1083,7 +1093,7 @@ async def class_analytics(class_id: UUID, current_user=Depends(get_current_user)
         for uid in _target_ids(a, student_ids):
             sub = subs.get((a["id"], uid)) or {}
             done = sub.get("status") == "completed"
-            score = sub.get("score") if done else None
+            score = _score(sub) if done else None
             assigned[uid] += 1
             done_count[uid] += int(done)
             overdue = not done and _is_late(a.get("due_at"), None)
@@ -1163,3 +1173,102 @@ async def class_analytics(class_id: UUID, current_user=Depends(get_current_user)
         "groups": groups,
         "hard_words": hard[:50],
     }
+
+
+# ---------- değerlendirme ----------
+@router.get("/grading")
+async def grading_list(current_user=Depends(get_current_user)):
+    """Yönettiğim sınıflardaki teslimler; en yeni 200."""
+    classes = {c["id"]: c["name"] for c in _managed_classes(current_user.id, False)}
+    assignments = {a["id"]: a for a in _in("teach_assignments", "*", "class_id", list(classes))}
+    subs = [
+        s
+        for s in _in(
+            "teach_submissions",
+            "assignment_id,user_id,status,score,teacher_score,feedback,graded_at,finished_at",
+            "assignment_id",
+            list(assignments),
+        )
+        if s["status"] == "completed"
+    ]
+    subs.sort(key=lambda s: s.get("finished_at") or "", reverse=True)
+    subs = subs[:200]
+    names = _usernames(list({s["user_id"] for s in subs}))
+    items = []
+    for s in subs:
+        a = assignments[s["assignment_id"]]
+        items.append(
+            {
+                "assignment_id": a["id"],
+                "user_id": s["user_id"],
+                "title": a["title"],
+                "class_name": classes[a["class_id"]],
+                "username": names.get(s["user_id"]),
+                "finished_at": s.get("finished_at"),
+                "late": _is_late(a.get("due_at"), s.get("finished_at")),
+                "score": s.get("score"),
+                "teacher_score": s.get("teacher_score"),
+                "feedback": s.get("feedback"),
+                "graded": s.get("graded_at") is not None,
+            }
+        )
+    return {"items": items}
+
+
+@router.put("/assignments/{assignment_id}/submissions/{user_id}/grade", status_code=204)
+async def grade_submission(assignment_id: UUID, user_id: UUID, body: GradeSave, current_user=Depends(get_current_user)):
+    assignment = _managed_assignment(str(assignment_id), current_user.id)
+    _writable_class(assignment["class_id"], current_user.id)
+    feedback = (body.feedback or "").strip() or None
+    graded = body.score is not None or feedback is not None
+    updated = (
+        supabase_admin.table("teach_submissions")
+        .update(
+            {
+                "teacher_score": body.score,
+                "feedback": feedback,
+                "graded_at": datetime.now(UTC).isoformat() if graded else None,
+            }
+        )
+        .eq("assignment_id", assignment["id"])
+        .eq("user_id", str(user_id))
+        .eq("status", "completed")
+        .execute()
+        .data
+    )
+    if not updated:
+        raise HTTPException(status_code=404, detail="Teslim bulunamadı.")
+
+
+# ---------- ödev şablonları ----------
+@router.get("/templates")
+async def list_templates(current_user=Depends(get_current_user)):
+    rows = _all(
+        lambda: supabase_admin.table("teach_templates")
+        .select("id,title,type,instructions,payload")
+        .eq("owner_id", current_user.id)
+        .order("created_at", desc=True)
+    )
+    return {"items": rows}
+
+
+@router.post("/templates", status_code=201)
+async def create_template(body: TemplateCreate, current_user=Depends(get_current_user)):
+    a = _managed_assignment(str(body.assignment_id), current_user.id)
+    source = a.get("payload") or {}
+    # Kelime kartları kopyalanmaz: yeni ödevde setin güncel hali alınır.
+    payload = {k: source[k] for k in ("set_id", "path", "name") if k in source}
+    return supabase_admin.table("teach_templates").insert(
+        {
+            "owner_id": current_user.id,
+            "title": a["title"],
+            "type": a["type"],
+            "instructions": a.get("instructions"),
+            "payload": payload,
+        }
+    ).execute().data[0]
+
+
+@router.delete("/templates/{template_id}", status_code=204)
+async def delete_template(template_id: UUID, current_user=Depends(get_current_user)):
+    supabase_admin.table("teach_templates").delete().eq("id", str(template_id)).eq("owner_id", current_user.id).execute()
