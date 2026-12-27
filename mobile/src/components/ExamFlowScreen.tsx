@@ -341,29 +341,22 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
             </>
           );
         })()}
-        {variant === 'resources' && (<>
-        <Link href="/exam-grammar" asChild>
-          <Pressable style={{ marginTop: spacing.lg, alignSelf: 'center' }}>
-            <Text style={{ color: c.primary, fontWeight: '600', fontSize: 14 }}>{et.grammarEntryLabel}</Text>
-          </Pressable>
-        </Link>
-        {/* 23 Kasım 2026 -- "Sınav Taktikleri" (Behçet'in kullanıcı isteği) */}
-        <Link href="/exam-tactics" asChild>
-          <Pressable style={{ marginTop: spacing.md, alignSelf: 'center' }}>
-            <Text style={{ color: c.primary, fontWeight: '600', fontSize: 14 }}>{et.examTacticsEntryLabel}</Text>
-          </Pressable>
-        </Link>
-        <Link href="/essay-home" asChild>
-          <Pressable style={{ marginTop: spacing.md, alignSelf: 'center' }}>
-            <Text style={{ color: c.primary, fontWeight: '600', fontSize: 14 }}>{essayT(uiLocale).title}</Text>
-          </Pressable>
-        </Link>
-        <Link href="/exam-suggest" asChild>
-          <Pressable style={{ marginTop: spacing.lg, alignSelf: 'center' }}>
-            <Text style={{ color: c.primary, fontWeight: '600', fontSize: 14 }}>{et.suggestEntryLabel}</Text>
-          </Pressable>
-        </Link>
-        </>)}
+        {variant === 'resources' && (
+          <View style={{ marginTop: spacing.lg, flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm }}>
+            {([
+              { href: '/essay-home', label: essayT(uiLocale).title },
+              { href: '/exam-grammar', label: et.grammarEntryLabel },
+              { href: '/exam-tactics', label: et.examTacticsEntryLabel },
+              { href: '/exam-suggest', label: et.suggestEntryLabel },
+            ] as const).map((it) => (
+              <Pressable key={it.href} onPress={() => router.push(it.href as never)} style={{ width: '48.5%' }}>
+                <Card style={{ minHeight: 76, justifyContent: 'center' }}>
+                  <Text style={{ color: c.primary, fontWeight: '700', fontSize: 13 }}>{it.label}</Text>
+                </Card>
+              </Pressable>
+            ))}
+          </View>
+        )}
       </ScreenContainer>
     );
   }

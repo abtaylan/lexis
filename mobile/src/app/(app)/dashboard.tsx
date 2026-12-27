@@ -611,9 +611,10 @@ export default function DashboardScreen() {
       mk('friends', Users, fs.title, '/(app)/friends', 'accentSoft', 'accent'),
     ] },
     { key: 'exam', title: L('Sınava hazırlan', 'Exam prep'), mascots: [{ who: 'lexo', pose: 'bekliyor' }], items: [
-      mk('tactics', Lightbulb, et.examTacticsPageTitle, '/(app)/exam-tactics', 'successSoft', 'success'),
       mk('examPrep', GradCap, L('Sınav Hazırlık', 'Exam Prep'), '/(app)/exam-prep', 'primarySoft', 'primary'),
+      mk('examProgram', CalendarDays, L('Program', 'Schedule'), '/(app)/schedule', 'dangerSoft', 'danger'),
       mk('essay', NotebookPen, essayT(uiLocale).title, '/(app)/essay-home', 'accentSoft', 'accent'),
+      mk('tactics', Lightbulb, et.examTacticsPageTitle, '/(app)/exam-tactics', 'successSoft', 'success'),
     ] },
     { key: 'exams', title: L('Sınavlar', 'Exams'), mascots: [{ who: 'lexa', pose: 'dusunuyor' }], items: [
       mk('liveExams', Radio, L('Canlı Sınavlar', `Live Exams${soonTag}`), '/(app)/live-exams', 'dangerSoft', 'danger'),

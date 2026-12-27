@@ -11,8 +11,8 @@ import {
 import { router } from 'expo-router';
 import { useLocale, upperT } from '@/i18n';
 import { scheduleApi } from '@/api/schedule';
-import { examReminderApi } from '@/api/examReminders';
-import type { ScheduleCreate, ScheduleItem, ScheduleTemplate, ExamReminder, ScheduleMiss } from '@/api/types';
+import { ExamPlanner } from '@/components/schedule/ExamPlanner';
+import type { ScheduleCreate, ScheduleItem, ScheduleTemplate, ScheduleMiss } from '@/api/types';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { useThemeMode } from '@/store/theme';
 import { radius, spacing } from '@/constants/theme';
@@ -216,13 +216,6 @@ const TEMPLATES: Template[] = [
 // Native bir tarih seçici (DateTimePicker) proje bağımlılıklarında henüz
 // yok — yeni bir native modül eklemek yeni bir native build gerektirir,
 // bu yüzden bilinçli olarak basit metin girişi (YYYY-AA-GG) kullanıldı.
-function daysUntilExam(dateStr: string): number {
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  const target = new Date(`${dateStr}T00:00:00`);
-  return Math.round((target.getTime() - today.getTime()) / 86400000);
-}
-
 function MissedThisWeekCard() {
   const c = useThemeColors();
   const qc = useQueryClient();
@@ -271,121 +264,6 @@ function MissedThisWeekCard() {
           </View>
         ))}
       </View>
-    </Card>
-  );
-}
-
-function ExamRemindersCard() {
-  const c = useThemeColors();
-  const qc = useQueryClient();
-  const [showAdd, setShowAdd] = useState(false);
-  const [name, setName] = useState('');
-  const [dateVal, setDateVal] = useState('');
-  const [error, setError] = useState('');
-
-  const { data: exams, isLoading } = useQuery({
-    queryKey: ['exam-reminders'],
-    queryFn: examReminderApi.getAll,
-  });
-
-  const createMutation = useMutation({
-    mutationFn: examReminderApi.create,
-    onSuccess: () => {
-      qc.invalidateQueries({ queryKey: ['exam-reminders'] });
-      setName(''); setDateVal(''); setShowAdd(false); setError('');
-    },
-    onError: () => setError('Sınav hatırlatıcısı eklenemedi. Tarihi YYYY-AA-GG biçiminde girdiğinden emin ol.'),
-  });
-
-  const deleteMutation = useMutation({
-    mutationFn: (id: string) => examReminderApi.delete(id),
-    onSuccess: () => qc.invalidateQueries({ queryKey: ['exam-reminders'] }),
-  });
-
-  const handleAdd = () => {
-    if (!name.trim() || !/^\d{4}-\d{2}-\d{2}$/.test(dateVal)) {
-      setError('Sınav adı ve tarihi (YYYY-AA-GG) gerekli.');
-      return;
-    }
-    createMutation.mutate({ exam_name: name.trim(), exam_date: dateVal });
-  };
-
-  return (
-    <Card style={{ marginBottom: spacing.lg }}>
-      <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: spacing.sm }}>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm, flex: 1 }}>
-          <View style={{ width: 34, height: 34, borderRadius: radius.md, backgroundColor: c.dangerSoft, alignItems: 'center', justifyContent: 'center' }}>
-            <CalendarClock color={c.danger} size={18} />
-          </View>
-          <View style={{ flex: 1 }}>
-            <Text style={{ color: c.text, fontSize: 14, fontWeight: '700' }}>Sınav Hatırlatıcıları</Text>
-            <Text style={{ color: c.textMuted, fontSize: 11 }}>YDS, YÖKDİL, TOEFL, IELTS — herhangi bir sınav</Text>
-          </View>
-        </View>
-        <Pressable onPress={() => setShowAdd((s) => !s)} style={[styles.pillBtn, { backgroundColor: c.dangerSoft }]}>
-          <Plus color={c.danger} size={14} />
-          <Text style={{ color: c.danger, fontWeight: '700', fontSize: 12 }}>Ekle</Text>
-        </Pressable>
-      </View>
-
-      <Pressable onPress={() => Linking.openURL('https://www.osym.gov.tr')}>
-        <Text style={{ color: c.textMuted, fontSize: 11, textDecorationLine: 'underline', marginBottom: spacing.sm }}>
-          ÖSYM sınav takvimini görüntüle ↗
-        </Text>
-      </Pressable>
-
-      {showAdd && (
-        <View style={{ marginBottom: spacing.sm, gap: spacing.xs }}>
-          <TextField placeholder="Sınav adı (Örn. YDS, YÖKDİL, TOEFL)" value={name} onChangeText={setName} />
-          <TextField placeholder="Sınav tarihi (YYYY-AA-GG)" value={dateVal} onChangeText={setDateVal} keyboardType="numbers-and-punctuation" />
-          {!!error && <Text style={{ color: c.danger, fontSize: 11 }}>{error}</Text>}
-          <View style={{ flexDirection: 'row', gap: spacing.sm }}>
-            <View style={{ flex: 1 }}>
-              <Button title={createMutation.isPending ? '...' : 'Kaydet'} onPress={handleAdd} loading={createMutation.isPending} />
-            </View>
-            <Pressable onPress={() => { setShowAdd(false); setError(''); }} style={{ paddingHorizontal: spacing.md, justifyContent: 'center' }}>
-              <Text style={{ color: c.textMuted, fontSize: 13 }}>Vazgeç</Text>
-            </Pressable>
-          </View>
-        </View>
-      )}
-
-      {isLoading ? (
-        <Text style={{ color: c.textMuted, fontSize: 12 }}>Yükleniyor…</Text>
-      ) : !exams || exams.length === 0 ? (
-        <Text style={{ color: c.textMuted, fontSize: 12 }}>
-          Henüz eklenmiş bir sınav yok. Sınav tarihini eklersen 30/14/7/3/1 gün kala ve sınav günü hatırlatma alırsın.
-        </Text>
-      ) : (
-        <View style={{ gap: spacing.xs }}>
-          {exams.map((exam: ExamReminder) => {
-            const days = daysUntilExam(exam.exam_date);
-            const urgent = days <= 7;
-            return (
-              <View
-                key={exam.id}
-                style={{
-                  flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between',
-                  backgroundColor: urgent ? c.dangerSoft : 'transparent',
-                  borderWidth: urgent ? 0 : 1, borderColor: c.border, borderRadius: radius.md,
-                  paddingVertical: spacing.xs + 2, paddingHorizontal: spacing.sm,
-                }}
-              >
-                <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.xs, flex: 1 }}>
-                  <Text style={{ color: urgent ? c.danger : c.text, fontWeight: '700', fontSize: 12 }}>{exam.exam_name}</Text>
-                  <Text style={{ color: c.textMuted, fontSize: 11 }}>{exam.exam_date.split('-').reverse().join('.')}</Text>
-                  <Text style={{ color: urgent ? c.danger : c.textSecondary, fontSize: 11, fontWeight: '600' }}>
-                    {days > 0 ? `${days} gün kaldı` : days === 0 ? 'Bugün!' : 'Geçti'}
-                  </Text>
-                </View>
-                <Pressable onPress={() => deleteMutation.mutate(exam.id)} hitSlop={6}>
-                  <X color={c.textMuted} size={14} />
-                </Pressable>
-              </View>
-            );
-          })}
-        </View>
-      )}
     </Card>
   );
 }
@@ -640,7 +518,7 @@ export default function ScheduleScreen() {
           </Card>
         )}
 
-        <ExamRemindersCard />
+        <ExamPlanner templates={TEMPLATES.map((tp) => ({ id: tp.id, name: tp.name, desc: tp.desc, accent: tp.accent, items: tp.items }))} />
         <MissedThisWeekCard />
 
         {!isLoading && !hasItems && (
@@ -904,6 +782,7 @@ function TemplateModal({
   const c = useThemeColors();
   const { scheme } = useThemeMode();
   const isDark = scheme === 'dark';
+  const [tab, setTab] = useState<'ready' | 'mine'>('ready');
   const [replace, setReplace] = useState(true);
   const [applyingId, setApplyingId] = useState<string | null>(null);
   const [customTemplates, setCustomTemplates] = useState<ScheduleTemplate[]>([]);
@@ -975,7 +854,17 @@ function TemplateModal({
             </View>
           )}
 
-          {TEMPLATES.map((tpl) => {
+          <View style={{ flexDirection: 'row', gap: spacing.xs, marginBottom: spacing.sm }}>
+            {(['ready', 'mine'] as const).map((k) => (
+              <Pressable key={k} onPress={() => setTab(k)} style={{ paddingHorizontal: 14, paddingVertical: 6, borderRadius: 999, backgroundColor: tab === k ? c.primary : c.border }}>
+                <Text style={{ color: tab === k ? '#fff' : c.textSecondary, fontSize: 12, fontWeight: '700' }}>
+                  {k === 'ready' ? `Hazır (${TEMPLATES.length})` : `Benim (${customTemplates.length})`}
+                </Text>
+              </Pressable>
+            ))}
+          </View>
+
+          {tab === 'ready' && TEMPLATES.map((tpl) => {
             const activeAccent = isDark ? (DARK_ACCENTS[tpl.id] ?? tpl.accent) : tpl.accent;
             return (
               <View key={tpl.id} style={[styles.templateCard, { borderColor: c.border }]}>
@@ -1005,7 +894,7 @@ function TemplateModal({
             );
           })}
 
-          <View style={{ marginTop: spacing.md }}>
+          {tab === 'mine' && <View style={{ marginTop: spacing.md }}>
             <View style={styles.customHeader}>
               <UserIcon color={c.textMuted} size={14} />
               <Text style={{ color: c.textMuted, fontSize: 11, fontWeight: '700', textTransform: upperT(), letterSpacing: 0.4 }}>
@@ -1053,7 +942,7 @@ function TemplateModal({
                 </View>
               ))
             )}
-          </View>
+          </View>}
         </ScrollView>
       </View>
     </Modal>

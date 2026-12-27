@@ -1762,3 +1762,47 @@ export interface CrosswordAttemptResult {
   example?: string;
   definition?: string;
 }
+
+export interface ExamCalendarItem {
+  id: string;
+  code: 'yds' | 'yokdil' | 'e-yds' | 'e-yokdil' | 'e-tep' | string;
+  name: string;
+  language: string | null;
+  exam_at: string; // ISO, Europe/Istanbul
+  time_approx: boolean;
+  apply_start: string | null;
+  apply_end: string | null;
+  late_apply: string | null;
+  result_date: string | null;
+  source_name: string;
+  source_url: string;
+  verified: boolean;
+}
+
+export interface ExamPlanItem {
+  day_of_week: number;
+  time_slot: string;
+  activity: string;
+  duration_min: number;
+  link_url?: string;
+}
+
+export interface ExamPlan {
+  id: string;
+  exam_calendar_id: string | null;
+  exam_name: string;
+  exam_at: string;
+  start_date: string; // YYYY-MM-DD
+  template_kind: 'ready' | 'custom';
+  template_name: string;
+  items: ExamPlanItem[];
+  created_at: string;
+}
+
+export interface ExamPlanCreate {
+  exam_calendar_id: string;
+  start_date: string;
+  template_kind: 'ready' | 'custom';
+  template_name: string;
+  items: ExamPlanItem[];
+}
