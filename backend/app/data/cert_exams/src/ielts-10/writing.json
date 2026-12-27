@@ -1,0 +1,34 @@
+{
+ "tasks": [
+  {
+   "prompt": "WRITING TASK 1\nThe table shows how the average household in one country divided its spending among six categories in 1990 and in 2020, as a percentage of total spending.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "data": "Household spending by category (%)\n\nCategory | 1990 | 2020\nHousing | 28 | 33\nFood | 24 | 16\nTransport | 14 | 15\nClothing | 10 | 5\nLeisure | 12 | 15\nOther | 12 | 16",
+   "min_words": 150,
+   "minutes": 20,
+   "rubric": [
+    "Task Achievement: you wrote an overview stating that housing was the largest share in both years and that food and clothing fell",
+    "Task Achievement: you used accurate figures, for example food falling from 24 to 16 per cent",
+    "Task Achievement: you compared categories, noting which rose and which declined",
+    "Coherence and Cohesion: your paragraphs are logical, with a clear introduction, overview and details",
+    "Lexical Resource: you used varied vocabulary for proportion, rise and fall",
+    "Grammatical Range: you wrote at least 150 words and used past tenses and comparatives correctly"
+   ],
+   "model": "The table compares the way that households divided their spending between six categories in 1990 and 2020. Overall, housing took the largest share in both years, while the proportions spent on food and clothing declined and the other categories rose.\n\nIn 1990, food was the second largest item after housing, accounting for 24 per cent of spending, compared with 28 per cent for housing. Transport made up 14 per cent, leisure and other items each took 12 per cent, and clothing took 10 per cent.\n\nBy 2020, housing had grown to 33 per cent, which was the biggest change among the rising categories. Food, in contrast, fell sharply to 16 per cent, so that it was no longer a major item, and spending on clothing was halved from 10 to 5 per cent. Leisure rose by three percentage points to 15 per cent, and transport increased very slightly, to 15 per cent. The category labelled other rose from 12 to 16 per cent, which meant that it overtook food as the third largest share."
+  },
+  {
+   "prompt": "WRITING TASK 2\nSome people think that museums and art galleries should be free for everyone. Others believe that visitors should pay an entrance fee.\nDiscuss both views and give your own opinion.\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\nWrite at least 250 words.",
+   "data": null,
+   "min_words": 250,
+   "minutes": 40,
+   "rubric": [
+    "Task Response: you discussed both views and gave a clear opinion throughout the essay",
+    "Task Response: you supported each main idea with explanation or an example",
+    "Coherence and Cohesion: your paragraphs are logically ordered with clear topic sentences",
+    "Lexical Resource: you used precise vocabulary such as admission fee, public funding, cultural heritage, accessible, revenue",
+    "Grammatical Range and Accuracy: you used a range of complex sentences and kept errors to a minimum",
+    "Length: you wrote at least 250 words"
+   ],
+   "model": "Museums and galleries preserve a nation's cultural heritage, but there is disagreement about how they should be paid for. Some people argue that entry should be free for all, while others believe that visitors ought to pay. In my opinion, public museums should be free, although special exhibitions can reasonably charge a fee.\n\nThose who support admission fees make a practical argument. Museums are expensive to run, because they must care for fragile objects, employ specialists and maintain large buildings. Fees provide a regular source of revenue, and they reduce the need for public funding, which could be spent on hospitals or schools. It is also claimed that people value what they pay for, and that charging may discourage casual visitors who damage exhibits.\n\nHowever, free entry has important advantages. First, it makes culture accessible to everyone, including families on low incomes and students, who would otherwise be unable to afford the cost. When Britain abolished charges for national museums in 2001, visitor numbers rose sharply, and many of the new visitors were first-time or young people. Second, free museums are able to educate the whole population, which benefits society as a whole in the long term.\n\nMoreover, the loss of income can be offset in other ways. Museums can earn money through shops, cafes and donations, and they can charge for temporary exhibitions that attract large crowds. Visitors who are not asked to pay on entry often spend more on these services.\n\nIn conclusion, although running a museum is costly, I believe that permanent collections should be free so that everybody can enjoy their shared heritage. Charges for special exhibitions and voluntary donations provide a fair balance."
+  }
+ ]
+}

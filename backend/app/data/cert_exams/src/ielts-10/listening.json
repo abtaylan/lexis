@@ -1,0 +1,512 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Section 1: Registering at a library",
+   "passage": "Librarian: Good afternoon, City Library.\nCaller: Hello. I've just moved to the area and would like to join the library.\nLibrarian: Of course. Membership is free for residents. I'll need to take a few details. First, your name?\nCaller: Fatima Rahman, R-A-H-M-A-N.\nLibrarian: And your address?\nCaller: Flat six, twenty-three Elm Street.\nLibrarian: What's the postcode?\nCaller: It's N-W-four, seven-J-F.\nLibrarian: Thank you. Do you have proof of address with you?\nCaller: I have a bank statement and a gas bill.\nLibrarian: Either is fine. How many books can I borrow?\nCaller: Is it twelve at a time?\nLibrarian: Twelve books and four DVDs, for three weeks. You can renew twice online.\nCaller: Do you have any services for students? I'm studying part-time.\nLibrarian: Yes. There's a quiet study room which you can book for up to three hours, and free wireless internet.\nCaller: What are the opening hours?\nLibrarian: Nine to eight on weekdays, nine to five on Saturdays, and closed on Sundays.\nCaller: Is there a charge for late returns?\nLibrarian: Twenty pence a day for each item, up to a maximum of five pounds.\nCaller: That's reasonable. Can I collect the card today?\nLibrarian: Yes, bring your documents to the main desk.",
+   "qs": [
+    {
+     "q": "How is the caller's surname spelled?",
+     "o": [
+      "R-A-H-M-A-N",
+      "R-A-H-M-A-M",
+      "R-U-H-M-A-N",
+      "R-A-H-N-A-N"
+     ],
+     "c": "a",
+     "e": "The caller spells it R-A-H-M-A-N.",
+     "t": "form_completion"
+    },
+    {
+     "q": "What is the caller's flat number?",
+     "o": [
+      "5",
+      "6",
+      "16",
+      "26"
+     ],
+     "c": "b",
+     "e": "The caller says flat six.",
+     "t": "form_completion"
+    },
+    {
+     "q": "Which document does the library accept as proof of address?",
+     "o": [
+      "a passport",
+      "a student card",
+      "a bank statement or gas bill",
+      "a driving licence only"
+     ],
+     "c": "c",
+     "e": "Either a bank statement or a gas bill is fine.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How many books can a member borrow at a time?",
+     "o": [
+      "4",
+      "10",
+      "3",
+      "12"
+     ],
+     "c": "d",
+     "e": "Members can borrow twelve books.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "For how long can items be borrowed?",
+     "o": [
+      "three weeks",
+      "two weeks",
+      "one month",
+      "ten days"
+     ],
+     "c": "a",
+     "e": "Items are borrowed for three weeks.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How long can the study room be booked for?",
+     "o": [
+      "2 hours",
+      "3 hours",
+      "4 hours",
+      "a whole day"
+     ],
+     "c": "b",
+     "e": "The room can be booked for up to three hours.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What time does the library close on weekdays?",
+     "o": [
+      "5 pm",
+      "6 pm",
+      "8 pm",
+      "9 pm"
+     ],
+     "c": "c",
+     "e": "It is open nine to eight on weekdays.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What is the late charge per item per day?",
+     "o": [
+      "20 pence",
+      "2 pounds",
+      "5 pence",
+      "50 pence"
+     ],
+     "c": "a",
+     "e": "The charge is twenty pence a day for each item.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What is the maximum late charge?",
+     "o": [
+      "1 pound",
+      "2 pounds",
+      "10 pounds",
+      "5 pounds"
+     ],
+     "c": "d",
+     "e": "The maximum is five pounds.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Where should the caller take her documents?",
+     "o": [
+      "to the study room",
+      "to the main desk",
+      "to the council office",
+      "to the bank"
+     ],
+     "c": "b",
+     "e": "The librarian says to bring them to the main desk.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Section 2: An orientation talk at a language school",
+   "passage": "Coordinator: Good morning, and welcome to Westbridge Language School. I'd like to explain how things work during your first week.\nClasses run from nine to twelve thirty, Monday to Friday. There is a fifteen-minute break at half past ten, and coffee is available in the common room on the second floor. The common room also has a noticeboard, where you can find social activities, and a computer area, which is open until six.\nToday you'll take a placement test, which lasts about an hour. It has a written part and a short interview, and the results will decide which class you join. Tomorrow, you'll receive a timetable and a student card. You need the card to borrow books from the school library, which is on the first floor and open until five.\nIn the afternoons, the school organises optional activities. On Monday there is a city walk, on Wednesday a film evening, and on Friday a trip, which is usually to somewhere outside the city. Most trips cost between ten and twenty pounds, and you can sign up at reception.\nPlease note the rules about attendance. If you miss more than three classes in a month, you may not receive your certificate. If you are ill, ring reception before nine and tell them.\nFor those living in host families, remember that dinner is normally at half past six, and you should tell your family if you won't be back. If you have any problems, please come to my office, which is next to the reception, and I'll try to help.\nFinally, the school fire exit is at the end of the corridor, and the assembly point is in the car park.",
+   "qs": [
+    {
+     "q": "What time do classes finish?",
+     "o": [
+      "11.30",
+      "12.00",
+      "12.30",
+      "1.30"
+     ],
+     "c": "c",
+     "e": "Classes run from nine to twelve thirty.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Where is the common room?",
+     "o": [
+      "on the ground floor",
+      "on the second floor",
+      "on the first floor",
+      "in the car park"
+     ],
+     "c": "b",
+     "e": "The common room is on the second floor.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "How long is the placement test?",
+     "o": [
+      "15 minutes",
+      "30 minutes",
+      "2 hours",
+      "about an hour"
+     ],
+     "c": "d",
+     "e": "The placement test lasts about an hour.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What will students receive tomorrow?",
+     "o": [
+      "a timetable and a student card",
+      "a certificate",
+      "a textbook",
+      "their results only"
+     ],
+     "c": "a",
+     "e": "Tomorrow they receive a timetable and a student card.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "Where is the school library?",
+     "o": [
+      "on the second floor",
+      "on the ground floor",
+      "on the first floor",
+      "beside the reception"
+     ],
+     "c": "c",
+     "e": "The library is on the first floor.",
+     "t": "map_labeling"
+    },
+    {
+     "q": "Which activity takes place on Wednesday?",
+     "o": [
+      "a city walk",
+      "a film evening",
+      "a trip",
+      "a quiz"
+     ],
+     "c": "b",
+     "e": "On Wednesday there is a film evening.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How much do most trips cost?",
+     "o": [
+      "10 to 20 pounds",
+      "1 to 2 pounds",
+      "50 pounds",
+      "100 pounds"
+     ],
+     "c": "a",
+     "e": "Most trips cost between ten and twenty pounds.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How many classes can a student miss in a month without risking the certificate?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "3"
+     ],
+     "c": "d",
+     "e": "Missing more than three classes may affect the certificate.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "By what time must a sick student call reception?",
+     "o": [
+      "8 am",
+      "9 am",
+      "10 am",
+      "noon"
+     ],
+     "c": "b",
+     "e": "Students should ring reception before nine.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Where is the assembly point in case of fire?",
+     "o": [
+      "in the common room",
+      "at reception",
+      "in the car park",
+      "in the library"
+     ],
+     "c": "c",
+     "e": "The assembly point is in the car park.",
+     "t": "mcq_detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Section 3: Students plan a business project",
+   "passage": "Anna: Jack, we need to decide on the business idea for our assignment.\nJack: I've been thinking about a café that also sells second-hand books.\nAnna: That's attractive. What would make it different from other cafés?\nJack: The customers could borrow books and leave others in exchange, and we could hold a weekly reading group.\nAnna: I like it. What about the location?\nJack: Near the university. I counted eight cafés on the main street but none that focus on books.\nAnna: Good market research. How would we finance it?\nJack: The tutor said we should assume a loan of fifty thousand pounds and show how long it would take to repay.\nAnna: We'll need figures for rent. I found that a small shop costs about two thousand pounds a month.\nJack: And the equipment, such as the coffee machine, would cost about eight thousand.\nAnna: Then wages. Two part-time staff, I think.\nJack: Yes. And I'd like to include a social media plan.\nAnna: Agreed, but we should also include a risk analysis, for example the risk of rising rents.\nJack: Good point. Shall we split the work? I'll do finance and marketing.\nAnna: Then I'll do the concept, the location and the risks. We have to hand in the written plan by the third of May.\nJack: And give a ten-minute presentation the week after.",
+   "qs": [
+    {
+     "q": "What is Jack's business idea?",
+     "o": [
+      "a bookshop",
+      "a bakery",
+      "a café that sells second-hand books",
+      "a library"
+     ],
+     "c": "c",
+     "e": "Jack suggests a café that also sells second-hand books.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What would customers be able to do?",
+     "o": [
+      "borrow books and swap them",
+      "buy new books only",
+      "use computers",
+      "attend lectures"
+     ],
+     "c": "a",
+     "e": "Customers could borrow books and leave others in exchange.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How many cafés are there on the main street?",
+     "o": [
+      "6",
+      "8",
+      "10",
+      "18"
+     ],
+     "c": "b",
+     "e": "Jack counted eight cafés.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What loan amount should they assume?",
+     "o": [
+      "5,000 pounds",
+      "15,000 pounds",
+      "500,000 pounds",
+      "50,000 pounds"
+     ],
+     "c": "d",
+     "e": "The tutor said to assume fifty thousand pounds.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What is the monthly rent of a small shop?",
+     "o": [
+      "about 2,000 pounds",
+      "about 8,000 pounds",
+      "about 200 pounds",
+      "about 20,000 pounds"
+     ],
+     "c": "a",
+     "e": "A small shop costs about two thousand pounds a month.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How much would the equipment cost?",
+     "o": [
+      "about 800 pounds",
+      "about 80,000 pounds",
+      "about 8,000 pounds",
+      "about 18,000 pounds"
+     ],
+     "c": "c",
+     "e": "The equipment would cost about eight thousand pounds.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What do they agree to include in addition to the marketing plan?",
+     "o": [
+      "a customer survey",
+      "a risk analysis",
+      "a menu",
+      "a film"
+     ],
+     "c": "b",
+     "e": "Anna says they should include a risk analysis.",
+     "t": "opinion"
+    },
+    {
+     "q": "Which parts will Jack do?",
+     "o": [
+      "the concept and location",
+      "the risks",
+      "the presentation",
+      "finance and marketing"
+     ],
+     "c": "d",
+     "e": "Jack says he will do finance and marketing.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "When must the written plan be handed in?",
+     "o": [
+      "3 May",
+      "13 May",
+      "30 May",
+      "23 May"
+     ],
+     "c": "a",
+     "e": "The plan is due on the third of May.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "How long will the presentation be?",
+     "o": [
+      "2 minutes",
+      "5 minutes",
+      "10 minutes",
+      "20 minutes"
+     ],
+     "c": "c",
+     "e": "Jack says it is a ten-minute presentation.",
+     "t": "numbers_dates"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Section 4: A lecture on the invention of the telephone",
+   "passage": "Lecturer: Today we are considering one of the most significant inventions of the nineteenth century, the telephone, and the dispute about who invented it.\nAlexander Graham Bell, a Scottish-born teacher of deaf students, was working in Boston in the 1870s on a device for sending several telegraph messages along one wire. In June 1875 he noticed that a metal reed vibrating near a magnet produced a sound at the other end of the wire, and he realised that speech might be sent in the same way.\nOn the tenth of March 1876, Bell spoke the first complete sentence to his assistant in another room, asking him to come. Only a few months later, he demonstrated the device at an exhibition in Philadelphia, where the emperor of Brazil famously exclaimed in surprise.\nThe patent was filed on the same day as a rival application by another inventor, Elisha Gray. Whether Bell's lawyer submitted it a few hours earlier remains a subject of dispute, and some historians argue that Bell borrowed ideas from Gray. The courts ruled in favour of Bell, and the company which grew out of his patent became one of the largest in the world.\nThe telephone spread quickly in the United States, but more slowly in Europe. By 1900, there were nearly one and a half million telephones in America. The first exchanges used operators to connect calls by hand, and the invention of the automatic exchange in the 1890s reduced the need for them.\nIn the twentieth century, undersea cables made international calls possible, and later satellites replaced them for many routes. Today, mobile phones have outnumbered landlines in most countries, and many people have never used a fixed telephone.",
+   "qs": [
+    {
+     "q": "What was Bell's job?",
+     "o": [
+      "an engineer",
+      "a teacher of deaf students",
+      "a doctor",
+      "a lawyer"
+     ],
+     "c": "b",
+     "e": "Bell was a teacher of deaf students.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What was Bell originally trying to develop?",
+     "o": [
+      "a way of sending several telegraph messages on one wire",
+      "a hearing aid",
+      "a camera",
+      "a radio"
+     ],
+     "c": "a",
+     "e": "He worked on sending several telegraph messages along one wire.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "On what date was the first sentence spoken?",
+     "o": [
+      "3 October 1875",
+      "10 June 1875",
+      "10 March 1876",
+      "14 February 1876"
+     ],
+     "c": "c",
+     "e": "The first complete sentence was spoken on the tenth of March 1876.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "Who reacted with surprise at the exhibition in Philadelphia?",
+     "o": [
+      "a king",
+      "a scientist",
+      "Bell's assistant",
+      "the emperor of Brazil"
+     ],
+     "c": "d",
+     "e": "The emperor of Brazil exclaimed in surprise.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What is disputed about the patent?",
+     "o": [
+      "which inventor submitted first",
+      "its cost",
+      "its language",
+      "its inventor's age"
+     ],
+     "c": "a",
+     "e": "The dispute is about who submitted a few hours earlier.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How did the courts rule?",
+     "o": [
+      "in favour of Gray",
+      "against both",
+      "in favour of Bell",
+      "they did not rule"
+     ],
+     "c": "c",
+     "e": "The courts ruled in favour of Bell.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "How many telephones were there in America by 1900?",
+     "o": [
+      "about 150 thousand",
+      "about 1.5 million",
+      "about 15 million",
+      "about 150 million"
+     ],
+     "c": "b",
+     "e": "There were nearly one and a half million.",
+     "t": "numbers_dates"
+    },
+    {
+     "q": "What reduced the need for operators?",
+     "o": [
+      "undersea cables",
+      "satellites",
+      "mobile phones",
+      "the automatic exchange"
+     ],
+     "c": "d",
+     "e": "The automatic exchange in the 1890s reduced the need for operators.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What made international calls possible?",
+     "o": [
+      "radio",
+      "undersea cables",
+      "automatic exchanges",
+      "fax machines"
+     ],
+     "c": "b",
+     "e": "Undersea cables made international calls possible.",
+     "t": "mcq_detail"
+    },
+    {
+     "q": "What is true of mobile phones today?",
+     "o": [
+      "They outnumber landlines in most countries.",
+      "They are rare.",
+      "They are older than telephones.",
+      "They are used only by the young."
+     ],
+     "c": "a",
+     "e": "Mobile phones have outnumbered landlines in most countries.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}
