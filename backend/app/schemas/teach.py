@@ -92,3 +92,19 @@ class StudyPlanSave(BaseModel):
     exam_date: date | None = None
     start_date: date
     items: list[StudyPlanItem] = Field(min_length=1, max_length=80)
+
+
+class AttendanceMark(BaseModel):
+    user_id: UUID
+    status: Literal["present", "absent", "late", "excused"]
+
+
+class AttendanceSave(BaseModel):
+    day: date
+    items: list[AttendanceMark] = Field(max_length=500)
+
+
+class AnnouncementCreate(BaseModel):
+    class_id: UUID
+    title: str = Field(min_length=2, max_length=120)
+    body: str = Field(min_length=1, max_length=2000)

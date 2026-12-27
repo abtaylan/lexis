@@ -7,13 +7,13 @@ export interface TeachSection { key: TeachKey; color: string; subs: TeachSub[]; 
 
 export const TEACH_MENU: TeachSection[] = [
   { key: 'today', color: '#3B5BDB', subs: [{ key: 'overview', href: '/teach' }] },
-  { key: 'classes', color: '#0F766E', subs: [{ key: 'classList', href: '/teach/classes' }, { key: 'students' }, { key: 'groups' }, { key: 'attendance' }, { key: 'invites' }] },
+  { key: 'classes', color: '#0F766E', subs: [{ key: 'classList', href: '/teach/classes' }, { key: 'students', href: '/teach/students' }, { key: 'groups' }, { key: 'attendance', href: '/teach/attendance' }, { key: 'invites', href: '/teach/invites' }] },
   { key: 'assignments', color: '#B45309', subs: [{ key: 'newAssignment', href: '/teach/assignments/new' }, { key: 'allAssignments', href: '/teach/assignments' }, { key: 'grading' }, { key: 'templates' }, { key: 'rubrics' }] },
   { key: 'library', color: '#7C3AED', subs: [{ key: 'wordSets', href: '/word-lab/sets', external: true }, { key: 'questionBank' }, { key: 'files' }, { key: 'lessonPlans' }] },
   { key: 'live', color: '#BE185D', subs: [{ key: 'liveQuiz' }, { key: 'exitTicket' }, { key: 'board' }] },
   { key: 'calendar', color: '#0369A1', subs: [{ key: 'timetable', href: '/teach/timetable' }, { key: 'examDates', href: '/teach/exams' }, { key: 'studyPlan', href: '/teach/study-plans' }] },
   { key: 'analytics', color: '#4D7C0F', subs: [{ key: 'classStats' }, { key: 'heatmap' }, { key: 'hardWords' }, { key: 'reportCard' }, { key: 'reports', href: '/teach/reports' }] },
-  { key: 'messages', color: '#C2410C', subs: [{ key: 'announcements' }, { key: 'questions' }, { key: 'parents' }] },
+  { key: 'messages', color: '#C2410C', subs: [{ key: 'announcements', href: '/teach/announcements' }, { key: 'questions' }, { key: 'parents' }] },
   { key: 'motivation', color: '#A21CAF', subs: [{ key: 'classLeague' }, { key: 'badges' }, { key: 'classGoal' }] },
   { key: 'org', color: '#334155', managersOnly: true, subs: [{ key: 'teachers', href: '/teach/team' }, { key: 'orgStats' }, { key: 'agreement' }] },
   { key: 'settings', color: '#475569', subs: [{ key: 'profile', href: '/profile', external: true }, { key: 'notifications' }] },

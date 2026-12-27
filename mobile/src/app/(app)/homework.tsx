@@ -8,6 +8,7 @@ import { useKidMode } from '@/store/kidMode';
 import { spacing } from '@/constants/theme';
 import { Btn, Card, Input, Label, useWS } from '@/components/wordsets/ws';
 import { ClassProgram } from '@/components/teach/ClassProgram';
+import { Announcements } from '@/components/teach/Announcements';
 import { TEACH_TYPE_KEY, TeachShell, teachDate, useTeachT } from '@/components/teach/shell';
 
 export default function Homework() {
@@ -60,6 +61,7 @@ export default function Homework() {
             </Card>
           ))}
 
+          <Announcements />
           <ClassProgram />
           {d.classes.length > 0 ? <Label>{t.myClasses}</Label> : null}
           {d.classes.map((c) => (

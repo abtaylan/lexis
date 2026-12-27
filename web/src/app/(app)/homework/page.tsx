@@ -7,6 +7,7 @@ import { useRouter } from 'next/navigation';
 import { teachApi } from '@/lib/teachApi';
 import { TYPE_KEY } from '@/lib/teachTypes';
 import { ClassProgram } from '@/components/teach/ClassProgram';
+import { Announcements } from '@/components/teach/Announcements';
 import { ErrorNote, Note, Panel, fieldClass, fmtDate, primaryBtn, useLoad, useTeachT } from '@/components/teach/ui';
 
 const load = async () => {
@@ -49,6 +50,7 @@ export default function HomeworkPage() {
           )}
         </Panel>
       )}
+      <Announcements />
       <ClassProgram />
       {data && data.classes.length > 0 && (
         <Panel title={t.myClasses}>

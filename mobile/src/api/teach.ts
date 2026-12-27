@@ -25,7 +25,10 @@ export interface TeachStudyPlanIn { exam_calendar_id: string | null; exam_name: 
 
 export interface TeachReport { class_name: string; students: { user_id: string; username: string | null; last_seen_at: string | null; assigned: number; completed: number; late: number; avg_score: number | null }[]; totals: { assignments: number; completion_rate: number; avg_score: number | null } }
 
+export interface TeachAnnouncement { id: string; class_id: string; class_name?: string; title: string; body: string; created_at: string }
+
 export const teachApi = {
+  myAnnouncements: async () => (await api.get<{ items: TeachAnnouncement[] }>('/teach/my/announcements')).data.items,
   classReport: async (classId: string, days: number) => (await api.get<TeachReport>(`/teach/reports/class/${classId}`, { params: { days } })).data,
   timetable: async (classId: string) => (await api.get<{ items: TeachLesson[] }>('/teach/timetable', { params: { class_id: classId } })).data.items,
   saveTimetable: async (classId: string, entries: TeachLesson[]) => (await api.put<{ items: TeachLesson[] }>(`/teach/timetable/${classId}`, { entries })).data.items,

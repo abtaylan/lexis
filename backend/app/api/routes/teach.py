@@ -28,7 +28,7 @@ döndürmez.
 
 import json
 import secrets
-from datetime import UTC, datetime, timedelta, timezone
+from datetime import UTC, date, datetime, timedelta, timezone
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, HTTPException, Query
@@ -36,7 +36,9 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
 from app.schemas.teach import (
+    AnnouncementCreate,
     AssignmentCreate,
+    AttendanceSave,
     ClassCreate,
     ClassUpdate,
     InviteCreate,
@@ -788,3 +790,101 @@ async def class_report(class_id: UUID, days: int = Query(default=0, ge=0, le=730
             "avg_score": avg([x for st in stats.values() for x in st["scores"]]),
         },
     }
+
+
+# ---------- yoklama ----------
+@router.get("/attendance/{class_id}")
+async def get_attendance(class_id: UUID, day: date, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    student_ids = _student_ids(cls["id"])
+    rows = _all(
+        lambda: supabase_admin.table("teach_attendance").select("user_id,day,status").eq("class_id", cls["id"])
+    )
+    names = _usernames(student_ids)
+    today = {r["user_id"]: r["status"] for r in rows if r["day"] == day.isoformat()}
+    items = [
+        {
+            "user_id": s,
+            "username": names.get(s),
+            "status": today.get(s),
+            "absent_total": sum(1 for r in rows if r["user_id"] == s and r["status"] == "absent"),
+            "late_total": sum(1 for r in rows if r["user_id"] == s and r["status"] == "late"),
+        }
+        for s in student_ids
+    ]
+    items.sort(key=lambda i: (i["username"] or "").lower())
+    return {"items": items}
+
+
+@router.put("/attendance/{class_id}", status_code=204)
+async def save_attendance(class_id: UUID, body: AttendanceSave, current_user=Depends(get_current_user)):
+    cls = _writable_class(str(class_id), current_user.id)
+    students = set(_student_ids(cls["id"]))
+    marked_at = datetime.now(UTC).isoformat()
+    # Sınıftan bu arada ayrılan öğrenci sessizce atlanır.
+    rows = {
+        str(i.user_id): {
+            "class_id": cls["id"],
+            "user_id": str(i.user_id),
+            "day": body.day.isoformat(),
+            "status": i.status,
+            "marked_at": marked_at,
+        }
+        for i in body.items
+        if str(i.user_id) in students
+    }
+    if rows:
+        supabase_admin.table("teach_attendance").upsert(list(rows.values()), on_conflict="class_id,user_id,day").execute()
+
+
+# ---------- duyurular ----------
+@router.get("/announcements")
+async def list_announcements(class_id: UUID, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    rows = (
+        supabase_admin.table("teach_announcements")
+        .select("id,class_id,title,body,created_at")
+        .eq("class_id", cls["id"])
+        .order("created_at", desc=True)
+        .limit(50)
+        .execute()
+        .data
+    ) or []
+    return {"items": rows}
+
+
+@router.post("/announcements", status_code=201)
+async def create_announcement(body: AnnouncementCreate, current_user=Depends(get_current_user)):
+    cls = _writable_class(str(body.class_id), current_user.id)
+    title, text = body.title.strip(), body.body.strip()
+    if len(title) < 2 or not text:
+        raise HTTPException(status_code=400, detail="Başlık ve mesaj boş olamaz.")
+    return supabase_admin.table("teach_announcements").insert(
+        {"class_id": cls["id"], "author_id": current_user.id, "title": title, "body": text}
+    ).execute().data[0]
+
+
+@router.delete("/announcements/{announcement_id}", status_code=204)
+async def delete_announcement(announcement_id: UUID, current_user=Depends(get_current_user)):
+    row = _one("teach_announcements", "id", str(announcement_id))
+    if not row:
+        raise HTTPException(status_code=404, detail="Duyuru bulunamadı.")
+    _managed_class(row["class_id"], current_user.id)
+    supabase_admin.table("teach_announcements").delete().eq("id", row["id"]).execute()
+
+
+@router.get("/my/announcements")
+async def my_announcements(current_user=Depends(get_current_user)):
+    classes = _my_active_classes(current_user.id)
+    if not classes:
+        return {"items": []}
+    rows = (
+        supabase_admin.table("teach_announcements")
+        .select("id,class_id,title,body,created_at")
+        .in_("class_id", list(classes))
+        .order("created_at", desc=True)
+        .limit(20)
+        .execute()
+        .data
+    ) or []
+    return {"items": [{**r, "class_name": classes[r["class_id"]]} for r in rows]}
