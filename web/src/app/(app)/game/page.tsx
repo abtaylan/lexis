@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useCallback, useEffect, useRef, type ComponentType } from 'react';
+import { useState, useCallback, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useBackHandler } from '@/lib/navBack';
@@ -9,7 +9,6 @@ import { fishStrings } from '@/lib/fishingStrings';
 import { EXAM_POOL_STR, EXAM_UNSUPPORTED_MODES } from '@/lib/examPoolStrings';
 import { examDisplayName } from '@/lib/examLabels';
 import {
-  CircleDot,
   CheckCircle2,
   XCircle,
   Loader2,
@@ -17,24 +16,11 @@ import {
   Gamepad2,
   Sparkles,
   Heart,
-  ListChecks,
-  Keyboard,
   ArrowLeftRight,
-  Type as TypeIcon,
-  Ear,
   Zap,
-  Shuffle,
   Volume2,
-  Rows3,
   Lightbulb,
   PencilLine,
-  Scale,
-  Link2,
-  Grid3x3,
-  AudioLines,
-  Music2,
-  Fish,
-  
 } from 'lucide-react';
 import {
   gamesApi,
@@ -49,11 +35,9 @@ import {
 } from '@/lib/api';
 import { useLocale, type Locale } from '@/lib/i18n';
 import { useAuth } from '@/store/auth';
-import { gamesT } from '@/lib/lexoGames';
-import { GameStyles } from '@/components/lexo/GameStyles';
+import { GameHub, type HubSection } from '@/components/game/GameHub';
 import { Mascot } from '@/components/Mascot';
 import { bluffT } from '@/lib/bluffStrings';
-import { VenetianMask } from 'lucide-react';
 import { useKidMode } from '@/store/kidMode';
 import { matchT } from '@/lib/matchStrings';
 import { arenaT } from '@/lib/arenaStrings';
@@ -63,7 +47,6 @@ import { goldT } from '@/lib/goldStrings';
 import { teamliveT } from '@/lib/teamliveStrings';
 import { lavaT } from '@/lib/lavaStrings';
 import { escapeT } from '@/lib/escapeStrings';
-import { Languages, Swords } from 'lucide-react';
 
 type Strings = {
   pageTitle: string;
@@ -1727,26 +1710,6 @@ const ARABIC_DIACRITICS_RE = /[\u064B-\u065F\u0670\u06D6-\u06ED\u08D4-\u08E1\u08
 // typed/correct karşılaştırmasında — DB'deki/ekrandaki asıl yazım
 // değişmiyor, kullanıcı hâlâ doğru haliyle ة görür).
 const ARABIC_TEH_VARIANTS_RE = /[ةت]/g;
-function LingoTilesIcon({ className }: { className?: string }) {
-  return (
-    <svg
-      width="1em"
-      height="1em"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={2}
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className={className}
-    >
-      <rect x="1.5" y="9" width="4.5" height="6" rx="1.2" fill="currentColor" stroke="none" />
-      <rect x="7" y="9" width="4.5" height="6" rx="1.2" />
-      <rect x="12.5" y="9" width="4.5" height="6" rx="1.2" fill="currentColor" stroke="none" />
-      <rect x="18" y="9" width="4.5" height="6" rx="1.2" />
-    </svg>
-  );
-}
 
 function normalizeTypedAnswer(s: string): string {
   return s
@@ -1867,6 +1830,7 @@ export default function GamePage() {
   const challengeSubmittedRef = useRef(false);
 
   const [stage, setStage] = useState<Stage>('mode');
+  const [openSection, setOpenSection] = useState<string | null>(null);
   const [gameMode, setGameMode] = useState<GameMode>('multiple_choice');
   const [direction, setDirection] = useState<Direction>('word_to_meaning');
   const [poolSource, setPoolSource] = useState<PoolSource>('general');
@@ -2887,7 +2851,11 @@ export default function GamePage() {
       router.push('/friends');
       return true;
     }
-    if (stage === 'mode') return false;
+    if (stage === 'mode') {
+      if (openSection === null) return false;
+      setOpenSection(null);
+      return true;
+    }
     if (stage === 'direction' || stage === 'fillvariant') {
       setStage('mode');
       return true;
@@ -2926,9 +2894,6 @@ export default function GamePage() {
     // kategorilere ayrılmış kart ızgarası; her kartın ikonu, adı ve kısa açıklaması var.
     type ModeCard = {
       key: string;
-      icon: ComponentType<{ className?: string }>;
-      tint: string; // ikon kutusu arka planı
-      fg: string; // ikon rengi
       label: string;
       desc: string;
       onClick: () => void;
@@ -2945,130 +2910,73 @@ export default function GamePage() {
         key: 'core',
         title: MODE_SECTION_TITLE.core[locale] ?? MODE_SECTION_TITLE.core.en,
         cards: [
-          { key: 'multiple_choice', icon: ListChecks, tint: '#E6F1FB', fg: '#378ADD', label: t.modeMultipleLabel, desc: t.modeMultipleDesc, onClick: pick('multiple_choice', direction, 'direction') },
-          { key: 'typing', icon: TypeIcon, tint: '#FDEAF0', fg: '#9F1D53', label: t.modeTypingLabel, desc: t.modeTypingDesc, onClick: pick('typing', 'meaning_to_word') },
-          { key: 'listening', icon: Ear, tint: '#E6F1FB', fg: '#378ADD', label: t.modeListeningLabel, desc: t.modeListeningDesc, onClick: pick('listening', 'meaning_to_word') },
-          { key: 'matching', icon: Shuffle, tint: '#E4F5EA', fg: '#1D7A46', label: t.modeMatchingLabel, desc: t.modeMatchingDesc, onClick: pick('matching', 'meaning_to_word') },
+          { key: 'multiple_choice', label: t.modeMultipleLabel, desc: t.modeMultipleDesc, onClick: pick('multiple_choice', direction, 'direction') },
+          { key: 'typing', label: t.modeTypingLabel, desc: t.modeTypingDesc, onClick: pick('typing', 'meaning_to_word') },
+          { key: 'listening', label: t.modeListeningLabel, desc: t.modeListeningDesc, onClick: pick('listening', 'meaning_to_word') },
+          { key: 'matching', label: t.modeMatchingLabel, desc: t.modeMatchingDesc, onClick: pick('matching', 'meaning_to_word') },
         ],
       },
       {
         key: 'puzzle',
         title: MODE_SECTION_TITLE.puzzle[locale] ?? MODE_SECTION_TITLE.puzzle.en,
         cards: [
-          { key: 'wordle', icon: Keyboard, tint: '#FAEEDA', fg: '#854F0B', label: t.modeWordleLabel, desc: t.modeWordleDesc, onClick: pick('wordle', 'meaning_to_word') },
-          { key: 'lingo', icon: LingoTilesIcon, tint: '#FDEAF0', fg: '#9F1D53', label: t.modeLingoLabel, desc: t.modeLingoDesc, onClick: pick('lingo', 'meaning_to_word') },
-          { key: 'crossword', icon: Grid3x3, tint: '#FFF1D6', fg: '#9A6400', label: t.modeCrosswordLabel, desc: t.modeCrosswordDesc, onClick: () => router.push('/crossword') },
-          { key: 'harf', icon: CircleDot, tint: '#E1F5EE', fg: '#0F9D58', label: HARF_STRINGS[locale]?.nav ?? HARF_STRINGS.en.nav, desc: MODE_DESC.harf[locale] ?? MODE_DESC.harf.en, onClick: () => router.push('/harf') },
-          { key: 'word_chain', icon: Link2, tint: '#EEEDFE', fg: '#534AB7', label: t.modeChainLabel, desc: t.modeChainDesc, onClick: pick('word_chain', 'word_to_meaning') },
+          { key: 'wordle', label: t.modeWordleLabel, desc: t.modeWordleDesc, onClick: pick('wordle', 'meaning_to_word') },
+          { key: 'lingo', label: t.modeLingoLabel, desc: t.modeLingoDesc, onClick: pick('lingo', 'meaning_to_word') },
+          { key: 'crossword', label: t.modeCrosswordLabel, desc: t.modeCrosswordDesc, onClick: () => router.push('/crossword') },
+          { key: 'harf', label: HARF_STRINGS[locale]?.nav ?? HARF_STRINGS.en.nav, desc: MODE_DESC.harf[locale] ?? MODE_DESC.harf.en, onClick: () => router.push('/harf') },
+          { key: 'word_chain', label: t.modeChainLabel, desc: t.modeChainDesc, onClick: pick('word_chain', 'word_to_meaning') },
         ],
       },
       {
         key: 'sentence',
         title: MODE_SECTION_TITLE.sentence[locale] ?? MODE_SECTION_TITLE.sentence.en,
         cards: [
-          { key: 'sentence_building', icon: Rows3, tint: '#FDEAF0', fg: '#9F1D53', label: t.modeSentenceLabel, desc: t.modeSentenceDesc, onClick: pick('sentence_building', 'meaning_to_word') },
-          { key: 'fill_blank', icon: PencilLine, tint: '#E4F5EA', fg: '#1D7A46', label: t.modeFillBlankLabel, desc: t.modeFillBlankDesc, onClick: pick('fill_blank', 'meaning_to_word', 'fillvariant') },
-          { key: 'true_false', icon: Scale, tint: '#FDECEC', fg: '#C0392B', label: t.modeTrueFalseLabel, desc: t.modeTrueFalseDesc, onClick: pick('true_false', 'word_to_meaning') },
+          { key: 'sentence_building', label: t.modeSentenceLabel, desc: t.modeSentenceDesc, onClick: pick('sentence_building', 'meaning_to_word') },
+          { key: 'fill_blank', label: t.modeFillBlankLabel, desc: t.modeFillBlankDesc, onClick: pick('fill_blank', 'meaning_to_word', 'fillvariant') },
+          { key: 'true_false', label: t.modeTrueFalseLabel, desc: t.modeTrueFalseDesc, onClick: pick('true_false', 'word_to_meaning') },
         ],
       },
       {
         key: 'speed',
         title: MODE_SECTION_TITLE.speed[locale] ?? MODE_SECTION_TITLE.speed.en,
         cards: [
-          { key: 'sprint', icon: Zap, tint: '#FFF1D6', fg: '#9A6400', label: t.modeSprintLabel, desc: t.modeSprintDesc, onClick: pick('sprint', 'meaning_to_word', 'setup', () => setSprintSecondsLeft(SPRINT_DURATION_SECS)) },
-          { key: 'fishing', icon: Fish, tint: '#E0F4FB', fg: '#0284C7', label: fish.title, desc: fish.subtitle, onClick: () => router.push('/fishing') },
-          { key: 'match', icon: Shuffle, tint: '#E4F5EA', fg: '#1D7A46', label: matchT(locale).title, desc: matchT(locale).subtitle, onClick: () => router.push('/match') },
-          ...(isKid ? [] : [{ key: 'arena', icon: Swords, tint: '#FDECEC', fg: '#C0392B', label: arenaT(locale).title, desc: arenaT(locale).subtitle, onClick: () => router.push('/arena') }]),
-          ...(isKid ? [] : [{ key: 'babel', icon: Languages, tint: '#E8F0FE', fg: '#1D4ED8', label: babelT(locale).title, desc: babelT(locale).subtitle, onClick: () => router.push('/babel') }]),
-          ...(isKid ? [] : [{ key: 'teamlive', icon: Swords, tint: '#E6F7F2', fg: '#0F766E', label: teamliveT(locale).title, desc: teamliveT(locale).subtitle, onClick: () => router.push('/team-live') }]),
-          ...(isKid ? [] : [{ key: 'lava', icon: Swords, tint: '#FFEDD5', fg: '#C2410C', label: lavaT(locale).title, desc: lavaT(locale).subtitle, onClick: () => router.push('/lava') }]),
-          ...(isKid ? [] : [{ key: 'escape', icon: Swords, tint: '#EDE9FE', fg: '#6D28D9', label: escapeT(locale).title, desc: escapeT(locale).subtitle, onClick: () => router.push('/escape') }]),
-          ...(isKid ? [] : [{ key: 'gold', icon: Swords, tint: '#FEF7E0', fg: '#A16207', label: goldT(locale).title, desc: goldT(locale).subtitle, onClick: () => router.push('/gold') }]),
-          ...(isKid ? [] : [{ key: 'phone', icon: Languages, tint: '#FFF1E0', fg: '#B45309', label: phoneT(locale).title, desc: phoneT(locale).subtitle, onClick: () => router.push('/phone') }]),
+          { key: 'sprint', label: t.modeSprintLabel, desc: t.modeSprintDesc, onClick: pick('sprint', 'meaning_to_word', 'setup', () => setSprintSecondsLeft(SPRINT_DURATION_SECS)) },
+          { key: 'fishing', label: fish.title, desc: fish.subtitle, onClick: () => router.push('/fishing') },
+          { key: 'match', label: matchT(locale).title, desc: matchT(locale).subtitle, onClick: () => router.push('/match') },
+          ...(isKid ? [] : [{ key: 'arena', label: arenaT(locale).title, desc: arenaT(locale).subtitle, onClick: () => router.push('/arena') }]),
+          ...(isKid ? [] : [{ key: 'babel', label: babelT(locale).title, desc: babelT(locale).subtitle, onClick: () => router.push('/babel') }]),
+          ...(isKid ? [] : [{ key: 'teamlive', label: teamliveT(locale).title, desc: teamliveT(locale).subtitle, onClick: () => router.push('/team-live') }]),
+          ...(isKid ? [] : [{ key: 'lava', label: lavaT(locale).title, desc: lavaT(locale).subtitle, onClick: () => router.push('/lava') }]),
+          ...(isKid ? [] : [{ key: 'escape', label: escapeT(locale).title, desc: escapeT(locale).subtitle, onClick: () => router.push('/escape') }]),
+          ...(isKid ? [] : [{ key: 'gold', label: goldT(locale).title, desc: goldT(locale).subtitle, onClick: () => router.push('/gold') }]),
+          ...(isKid ? [] : [{ key: 'phone', label: phoneT(locale).title, desc: phoneT(locale).subtitle, onClick: () => router.push('/phone') }]),
           // Kandır Beni (B1): oyuncular serbest metin yazdığı için çocuk modunda gösterilmez.
-          ...(isKid ? [] : [{ key: 'bluff', icon: VenetianMask, tint: '#EEEDFE', fg: '#534AB7', label: bluffT(locale).title, desc: bluffT(locale).subtitle, onClick: () => router.push('/bluff') }]),
+          ...(isKid ? [] : [{ key: 'bluff', label: bluffT(locale).title, desc: bluffT(locale).subtitle, onClick: () => router.push('/bluff') }]),
         ],
       },
       {
         key: 'audio',
         title: MODE_SECTION_TITLE.audio[locale] ?? MODE_SECTION_TITLE.audio.en,
         cards: [
-          { key: 'telaffuz', icon: AudioLines, tint: '#E6F1FB', fg: '#378ADD', label: TELAFFUZ_LABEL[locale] ?? TELAFFUZ_LABEL.en, desc: MODE_DESC.telaffuz[locale] ?? MODE_DESC.telaffuz.en, onClick: () => router.push('/telaffuz') },
-          { key: 'clip', icon: Music2, tint: '#EEEDFE', fg: '#534AB7', label: CLIP_LABEL[locale] ?? CLIP_LABEL.en, desc: MODE_DESC.clip[locale] ?? MODE_DESC.clip.en, onClick: () => router.push('/clip') },
+          { key: 'telaffuz', label: TELAFFUZ_LABEL[locale] ?? TELAFFUZ_LABEL.en, desc: MODE_DESC.telaffuz[locale] ?? MODE_DESC.telaffuz.en, onClick: () => router.push('/telaffuz') },
+          { key: 'clip', label: CLIP_LABEL[locale] ?? CLIP_LABEL.en, desc: MODE_DESC.clip[locale] ?? MODE_DESC.clip.en, onClick: () => router.push('/clip') },
         ],
       },
     ];
 
-    // Her oyunun kart rengi / maskotu / emojisi (Lexo & Lexa oyunlar sayfasıyla aynı görünüm — 16 Aralık 2026).
-    const LOOK: Record<string, { emoji: string; from: string; to: string; who: 'lexo' | 'lexa'; pose: 'merhaba' | 'mutlu' | 'dusunuyor' | 'bekliyor' }> = {
-      multiple_choice: { emoji: '✅', from: '#3B82F6', to: '#1D4ED8', who: 'lexo', pose: 'merhaba' },
-      typing: { emoji: '⌨️', from: '#EC4899', to: '#BE185D', who: 'lexa', pose: 'merhaba' },
-      listening: { emoji: '🎧', from: '#0EA5E9', to: '#0369A1', who: 'lexo', pose: 'dusunuyor' },
-      matching: { emoji: '🔀', from: '#10B981', to: '#047857', who: 'lexa', pose: 'mutlu' },
-      wordle: { emoji: '🔡', from: '#F59E0B', to: '#D97706', who: 'lexo', pose: 'merhaba' },
-      lingo: { emoji: '🟩', from: '#F43F5E', to: '#E11D48', who: 'lexa', pose: 'mutlu' },
-      crossword: { emoji: '🧩', from: '#F97316', to: '#EA580C', who: 'lexo', pose: 'dusunuyor' },
-      harf: { emoji: '🔤', from: '#06B6D4', to: '#0E7490', who: 'lexa', pose: 'merhaba' },
-      word_chain: { emoji: '🔗', from: '#8B5CF6', to: '#6D28D9', who: 'lexo', pose: 'mutlu' },
-      sentence_building: { emoji: '🧱', from: '#84CC16', to: '#4D7C0F', who: 'lexa', pose: 'dusunuyor' },
-      fill_blank: { emoji: '✏️', from: '#2FB8A8', to: '#1F8C80', who: 'lexo', pose: 'merhaba' },
-      true_false: { emoji: '⚖️', from: '#7B5CD6', to: '#534AB7', who: 'lexa', pose: 'mutlu' },
-      sprint: { emoji: '⚡', from: '#EF4444', to: '#B91C1C', who: 'lexo', pose: 'bekliyor' },
-      fishing: { emoji: '🎣', from: '#0EA5E9', to: '#1D4ED8', who: 'lexa', pose: 'mutlu' },
-      match: { emoji: '🧲', from: '#14B8A6', to: '#0F766E', who: 'lexa', pose: 'mutlu' },
-      arena: { emoji: '⚔️', from: '#DC2626', to: '#7F1D1D', who: 'lexo', pose: 'bekliyor' },
-      babel: { emoji: '🗼', from: '#2563EB', to: '#1E3A8A', who: 'lexa', pose: 'mutlu' },
-      teamlive: { emoji: '🤝', from: '#10B981', to: '#0F766E', who: 'lexa', pose: 'mutlu' },
-      lava: { emoji: '🌋', from: '#F97316', to: '#B91C1C', who: 'lexo', pose: 'mutlu' },
-      escape: { emoji: '🔐', from: '#8B5CF6', to: '#4C1D95', who: 'lexa', pose: 'mutlu' },
-      gold: { emoji: '🪙', from: '#EAB308', to: '#A16207', who: 'lexa', pose: 'mutlu' },
-      phone: { emoji: '📞', from: '#F59E0B', to: '#92400E', who: 'lexo', pose: 'mutlu' },
-      bluff: { emoji: '🎭', from: '#6366F1', to: '#7E22CE', who: 'lexo', pose: 'dusunuyor' },
-      telaffuz: { emoji: '🎙️', from: '#64748B', to: '#334155', who: 'lexo', pose: 'bekliyor' },
-      clip: { emoji: '🎵', from: '#A855F7', to: '#7E22CE', who: 'lexa', pose: 'merhaba' },
-    };
-    const SEC_EMOJI: Record<string, string> = { core: '🎯', puzzle: '🧩', sentence: '💬', speed: '⚡', audio: '🎧' };
-    const playLabel = gamesT(locale).play;
+    const hubSections: HubSection[] = sections.map((sec) => ({
+      key: sec.key,
+      title: sec.title,
+      cards: sec.cards.map((c) => ({ key: c.key, title: c.label, desc: c.desc, onClick: c.onClick })),
+    }));
 
     return (
       <div className="mx-auto w-full max-w-4xl p-4 md:p-8 space-y-6 pb-10">
-        <GameStyles />
         <div className="text-center">
-          <div className="flex justify-center -space-x-3">
-            <Mascot who="lexo" pose="merhaba" size={72} className="lx-float" />
-            <Mascot who="lexa" pose="mutlu" size={72} className="lx-float" />
-          </div>
-          <h1 className="mt-1 text-2xl font-extrabold text-gray-900 dark:text-white">{t.pageTitle}</h1>
+          <h1 className="text-2xl font-extrabold text-gray-900 dark:text-white">{t.pageTitle}</h1>
           <p className="text-sm text-gray-500 dark:text-slate-400">{t.pageSubtitle}</p>
         </div>
-
-        {sections.map((sec) => (
-          <section key={sec.key} aria-label={sec.title} className="space-y-3">
-            <h2 className="text-xs font-extrabold tracking-wider uppercase text-gray-400 dark:text-slate-500">{SEC_EMOJI[sec.key] ?? '🎮'} {sec.title}</h2>
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-              {sec.cards.map((c) => {
-                const k = LOOK[c.key] ?? { emoji: '🎮', from: '#6366F1', to: '#4338CA', who: 'lexo' as const, pose: 'merhaba' as const };
-                return (
-                  <button
-                    key={c.key}
-                    type="button"
-                    onClick={c.onClick}
-                    className="group text-left rounded-2xl p-3.5 text-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80"
-                    style={{ background: `linear-gradient(135deg,${k.from},${k.to})` }}
-                  >
-                    <span className="flex items-start justify-between">
-                      <Mascot who={k.who} pose={k.pose} size={44} />
-                      <span className="text-2xl leading-none">{k.emoji}</span>
-                    </span>
-                    <span className="mt-2 block text-sm font-extrabold leading-tight">{c.label}</span>
-                    <span className="mt-0.5 block text-[11px] leading-snug text-white/85 line-clamp-2">{c.desc}</span>
-                    <span className="mt-2 inline-block rounded-full bg-white/95 px-3 py-0.5 text-[11px] font-bold" style={{ color: '#2D2A6E' }}>{playLabel} ▶</span>
-                  </button>
-                );
-              })}
-            </div>
-          </section>
-        ))}
+        <GameHub sections={hubSections} locale={locale} openSection={openSection} onOpenSection={setOpenSection} />
       </div>
     );
   }

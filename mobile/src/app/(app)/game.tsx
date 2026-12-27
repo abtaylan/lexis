@@ -2,9 +2,10 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import * as Speech from 'expo-speech';
-import { Volume2, CheckSquare, Puzzle, Type, Timer, Shuffle, AlignLeft, PencilLine, Scale, Link2, Gamepad2, Grid3x3, AudioLines, Music2, CircleDot, Fish } from 'lucide-react-native';
+import { GameHub, type HubCard, type HubSection } from '@/components/games/GameHub';
+import { gameHubT } from '@/i18n/gameHubStrings';
+import { Volume2, Gamepad2 } from 'lucide-react-native';
 import { useScreenBack } from '@/lib/navBack';
-import Svg, { Rect } from 'react-native-svg';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useQueryClient } from '@tanstack/react-query';
 import { useLocale, upperT } from '@/i18n';
@@ -29,7 +30,6 @@ import { LexoLexaMascot } from '@/components/LexoLexaMascot';
 import { onRoundCompleted } from '@/lib/adsManager';
 import { ARABIC_KEYBOARD_ROWS, getKeyboardRowsForLanguage, isLetterGuessSupported } from '@/constants/keyboards';
 import { bluffT } from '@/i18n/bluffStrings';
-import { VenetianMask } from 'lucide-react-native';
 import { matchT } from '@/i18n/matchStrings';
 import { useIsKidMode } from '@/store/kidMode';
 import { arenaT } from '@/i18n/arenaStrings';
@@ -39,7 +39,6 @@ import { goldT } from '@/i18n/goldStrings';
 import { teamliveT } from '@/i18n/teamliveStrings';
 import { lavaT } from '@/i18n/lavaStrings';
 import { escapeT } from '@/i18n/escapeStrings';
-import { Languages, Swords } from 'lucide-react-native';
 
 type Stage = 'mode' | 'direction' | 'fillvariant' | 'setup' | 'loading' | 'playing' | 'error' | 'done';
 
@@ -184,6 +183,7 @@ export default function GameScreen() {
   const { gt, locale } = useLocale();
   const fb = getFillBlankStrings(locale);
   const c = useThemeColors();
+  const [openSection, setOpenSection] = useState<string | null>(null);
   const queryClient = useQueryClient();
   const { user } = useAuth();
   // Görev Haritası v2 (10 Eylül 2026) — quests.tsx'ten
@@ -1204,9 +1204,13 @@ export default function GameScreen() {
   // Geri kuralı (12 Aralık 2026): alttaki mavi Geri çubuğu bir ÜST aşamaya döner.
   // Oyun (mod listesi) → yön/havuz → oyun. Mod listesi sekme kökü: Geri çubuğu yok.
   useScreenBack({
-    visible: stage !== 'mode',
+    visible: stage !== 'mode' || openSection !== null,
     handler: () => {
-      if (stage === 'mode') return false;
+      if (stage === 'mode') {
+        if (openSection === null) return false;
+        setOpenSection(null);
+        return true;
+      }
       if (stage === 'direction' || stage === 'fillvariant') { setStage('mode'); return true; }
       if (stage === 'setup') {
         setStage(gameMode === 'multiple_choice' ? 'direction' : gameMode === 'fill_blank' ? 'fillvariant' : 'mode');
@@ -1239,6 +1243,52 @@ export default function GameScreen() {
 
   // ── Mod seçimi ──
   if (stage === 'mode') {
+    const hub = gameHubT(locale);
+    const title = (map: Record<string, string>) => map[locale] ?? map.en;
+    const go = (path: string) => () => router.push(path as never);
+    const speed: HubCard[] = [
+      { key: 'sprint', title: gt.modeSprintLabel, desc: gt.modeSprintDesc, onPress: () => { setGameMode('sprint'); setDirection('meaning_to_word'); setSprintSecondsLeft(SPRINT_DURATION_SECS); setStage('setup'); } },
+      { key: 'fishing', title: fishStrings(locale).title, desc: fishStrings(locale).subtitle, onPress: go('/(app)/fishing') },
+      { key: 'match', title: matchT(locale).title, desc: matchT(locale).subtitle, onPress: go('/(app)/match') },
+    ];
+    // Çocuk modunda canlı/serbest metinli oyunlar gösterilmez.
+    if (!isKid) {
+      speed.push(
+        { key: 'arena', title: arenaT(locale).title, desc: arenaT(locale).subtitle, onPress: go('/(app)/arena') },
+        { key: 'babel', title: babelT(locale).title, desc: babelT(locale).subtitle, onPress: go('/(app)/babel') },
+        { key: 'teamlive', title: teamliveT(locale).title, desc: teamliveT(locale).subtitle, onPress: go('/(app)/team-live') },
+        { key: 'lava', title: lavaT(locale).title, desc: lavaT(locale).subtitle, onPress: go('/(app)/lava') },
+        { key: 'escape', title: escapeT(locale).title, desc: escapeT(locale).subtitle, onPress: go('/(app)/escape') },
+        { key: 'gold', title: goldT(locale).title, desc: goldT(locale).subtitle, onPress: go('/(app)/gold') },
+        { key: 'phone', title: phoneT(locale).title, desc: phoneT(locale).subtitle, onPress: go('/(app)/phone') },
+        { key: 'bluff', title: bluffT(locale).title, desc: bluffT(locale).subtitle, onPress: go('/(app)/bluff') },
+      );
+    }
+    const hubSections: HubSection[] = [
+      { key: 'core', title: title(MODE_SECTION_TITLE.core), cards: [
+        { key: 'multiple_choice', title: gt.modeMultipleLabel, desc: gt.modeMultipleDesc, onPress: () => { setGameMode('multiple_choice'); setStage('direction'); } },
+        { key: 'typing', title: gt.modeTypingLabel, desc: gt.modeTypingDesc, onPress: () => { setGameMode('typing'); setDirection('meaning_to_word'); setStage('setup'); } },
+        { key: 'listening', title: gt.modeListeningLabel, desc: gt.modeListeningDesc, onPress: () => { setGameMode('listening'); setDirection('meaning_to_word'); setStage('setup'); } },
+        { key: 'matching', title: gt.modeMatchingLabel, desc: gt.modeMatchingDesc, onPress: () => { setGameMode('matching'); setDirection('meaning_to_word'); setStage('setup'); } },
+      ] },
+      { key: 'puzzle', title: title(MODE_SECTION_TITLE.puzzle), cards: [
+        { key: 'wordle', title: gt.modeWordleLabel, desc: gt.modeWordleDesc, onPress: () => { setGameMode('wordle'); setDirection('meaning_to_word'); setStage('setup'); } },
+        { key: 'lingo', title: gt.modeLingoLabel, desc: gt.modeLingoDesc, onPress: () => { setGameMode('lingo'); setDirection('meaning_to_word'); setStage('setup'); } },
+        { key: 'crossword', title: gt.modeCrosswordLabel, desc: hub.crossword, onPress: go('/(app)/crossword') },
+        { key: 'harf', title: HARF_STRINGS[locale]?.nav ?? HARF_STRINGS.en.nav, desc: hub.harf, onPress: go('/(app)/harf') },
+        { key: 'word_chain', title: gt.modeChainLabel, desc: gt.modeChainDesc, onPress: () => { setGameMode('word_chain'); setDirection('word_to_meaning'); setStage('setup'); } },
+      ] },
+      { key: 'sentence', title: title(MODE_SECTION_TITLE.sentence), cards: [
+        { key: 'sentence_building', title: gt.modeSentenceLabel, desc: gt.modeSentenceDesc, onPress: () => { setGameMode('sentence_building'); setDirection('meaning_to_word'); setStage('setup'); } },
+        { key: 'fill_blank', title: gt.modeFillBlankLabel, desc: gt.modeFillBlankDesc, onPress: () => { setGameMode('fill_blank'); setDirection('meaning_to_word'); setStage('fillvariant'); } },
+        { key: 'true_false', title: gt.modeTrueFalseLabel, desc: gt.modeTrueFalseDesc, onPress: () => { setGameMode('true_false'); setDirection('word_to_meaning'); setStage('setup'); } },
+      ] },
+      { key: 'speed', title: title(MODE_SECTION_TITLE.speed), cards: speed },
+      { key: 'audio', title: title(MODE_SECTION_TITLE.audio), cards: [
+        { key: 'telaffuz', title: title(TELAFFUZ_LABEL), desc: hub.telaffuz, onPress: go('/(app)/telaffuz') },
+        { key: 'clip', title: title(CLIP_LABEL), desc: hub.clip, onPress: go('/(app)/clip') },
+      ] },
+    ];
     return (
       <ScreenContainer padded={false}>
         {/* 28 Eylül 2026 -- kullanıcı isteği ("bu sayfanın da tasarımını
@@ -1260,208 +1310,7 @@ export default function GameScreen() {
         </LinearGradient>
 
         <View style={gmStyles.listWrap}>
-          <Text style={[gmStyles.sectionLabel, { color: c.textMuted }]}>{gt.chooseModeTitle}</Text>
-
-          {/* 28 Eylul 2026 -- kullanici istegi: mod sayisi 10'a cikinca tam-genislik
-              satir listesi cok fazla kaydirma gerektiriyordu -- aciklama satirlari
-              kaldirilip kare kutucuklara cevrildi, 2 sutun x 5 satir izgara. */}
-          <View style={gmStyles.modeGrid}>
-          <Text style={[gmStyles.sectionLabel, { color: c.textMuted, width: '100%', marginTop: spacing.sm }]}>{MODE_SECTION_TITLE.core[locale] ?? MODE_SECTION_TITLE.core.en}</Text>
-          <ModeCard
-            title={gt.modeMultipleLabel}
-            icon={CheckSquare}
-            bg={c.primarySoft}
-            fg={c.primary}
-            onPress={() => {
-              setGameMode('multiple_choice');
-              setStage('direction');
-            }}
-          />
-          <ModeCard
-            title={gt.modeTypingLabel}
-            icon={Type}
-            bg={c.successSoft}
-            fg={c.success}
-            onPress={() => {
-              setGameMode('typing');
-              setDirection('meaning_to_word');
-              setStage('setup');
-            }}
-          />
-          <ModeCard
-            title={gt.modeListeningLabel}
-            icon={Volume2}
-            bg={c.warningSoft}
-            fg={c.warning}
-            onPress={() => {
-              setGameMode('listening');
-              setDirection('meaning_to_word');
-              setStage('setup');
-            }}
-          />
-          <ModeCard
-            title={gt.modeMatchingLabel}
-            icon={Shuffle}
-            bg={c.primarySoft}
-            fg={c.primary}
-            onPress={() => {
-              setGameMode('matching');
-              setDirection('meaning_to_word');
-              setStage('setup');
-            }}
-          />
-          <Text style={[gmStyles.sectionLabel, { color: c.textMuted, width: '100%', marginTop: spacing.sm }]}>{MODE_SECTION_TITLE.puzzle[locale] ?? MODE_SECTION_TITLE.puzzle.en}</Text>
-          <ModeCard
-            title={gt.modeWordleLabel}
-            icon={Puzzle}
-            bg={c.accentSoft}
-            fg={c.accent}
-            onPress={() => {
-              setGameMode('wordle');
-              setDirection('meaning_to_word');
-              setStage('setup');
-            }}
-          />
-          <ModeCard
-            title={gt.modeLingoLabel}
-            icon={LingoTilesIcon}
-            bg="#FDEAF0"
-            fg="#9F1D53"
-            onPress={() => {
-              setGameMode('lingo');
-              setDirection('meaning_to_word');
-              setStage('setup');
-            }}
-          />
-          <ModeCard
-            title={gt.modeCrosswordLabel}
-            icon={Grid3x3}
-            bg={c.accentSoft}
-            fg={c.accent}
-            onPress={() => router.push('/(app)/crossword')}
-          />
-          <ModeCard
-            title={HARF_STRINGS[locale]?.nav ?? HARF_STRINGS.en.nav}
-            icon={CircleDot}
-            bg={c.accentSoft}
-            fg={c.accent}
-            onPress={() => router.push('/(app)/harf' as never)}
-          />
-          <ModeCard
-            title={gt.modeChainLabel}
-            icon={Link2}
-            bg={c.primarySoft}
-            fg={c.primary}
-            onPress={() => {
-              setGameMode('word_chain');
-              setDirection('word_to_meaning');
-              setStage('setup');
-            }}
-          />
-          <Text style={[gmStyles.sectionLabel, { color: c.textMuted, width: '100%', marginTop: spacing.sm }]}>{MODE_SECTION_TITLE.sentence[locale] ?? MODE_SECTION_TITLE.sentence.en}</Text>
-          <ModeCard
-            title={gt.modeSentenceLabel}
-            icon={AlignLeft}
-            bg={c.accentSoft}
-            fg={c.accent}
-            onPress={() => {
-              setGameMode('sentence_building');
-              setDirection('meaning_to_word');
-              setStage('setup');
-            }}
-          />
-          <ModeCard
-            title={gt.modeFillBlankLabel}
-            icon={PencilLine}
-            bg={c.successSoft}
-            fg={c.success}
-            onPress={() => {
-              setGameMode('fill_blank');
-              setDirection('meaning_to_word');
-              setStage('fillvariant');
-            }}
-          />
-          <ModeCard
-            title={gt.modeTrueFalseLabel}
-            icon={Scale}
-            bg={c.dangerSoft}
-            fg={c.danger}
-            onPress={() => {
-              setGameMode('true_false');
-              setDirection('word_to_meaning');
-              setStage('setup');
-            }}
-          />
-          <Text style={[gmStyles.sectionLabel, { color: c.textMuted, width: '100%', marginTop: spacing.sm }]}>{MODE_SECTION_TITLE.speed[locale] ?? MODE_SECTION_TITLE.speed.en}</Text>
-          <ModeCard
-            title={gt.modeSprintLabel}
-            icon={Timer}
-            bg={c.dangerSoft}
-            fg={c.danger}
-            onPress={() => {
-              setGameMode('sprint');
-              setDirection('meaning_to_word');
-              setSprintSecondsLeft(SPRINT_DURATION_SECS);
-              setStage('setup');
-            }}
-          />
-          {/* "Olta Düellosu" (15 Aralık 2026) -- kendi ekranına (fishing.tsx) yönlendirir: yol haritası + sisteme/kişiye karşı balık tutma. */}
-          <ModeCard
-            title={fishStrings(locale).title}
-            icon={Fish}
-            bg="#E0F7FA"
-            fg="#0E7490"
-            onPress={() => router.push('/(app)/fishing' as never)}
-          />
-          <ModeCard title={matchT(locale).title} icon={Shuffle} bg={c.successSoft ?? c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/match' as never)} />
-          {!isKid ? (
-            <ModeCard title={arenaT(locale).title} icon={Swords} bg={c.dangerSoft} fg={c.danger} onPress={() => router.push('/(app)/arena' as never)} />
-          ) : null}
-          {!isKid ? (
-            <ModeCard title={babelT(locale).title} icon={Languages} bg={c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/babel' as never)} />
-          ) : null}
-          {!isKid ? (
-            <ModeCard title={teamliveT(locale).title} icon={Swords} bg={c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/team-live' as never)} />
-          ) : null}
-          {!isKid ? (
-            <ModeCard title={lavaT(locale).title} icon={Swords} bg={c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/lava' as never)} />
-          ) : null}
-          {!isKid ? (
-            <ModeCard title={escapeT(locale).title} icon={Swords} bg={c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/escape' as never)} />
-          ) : null}
-          {!isKid ? (
-            <ModeCard title={goldT(locale).title} icon={Swords} bg={c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/gold' as never)} />
-          ) : null}
-          {!isKid ? (
-            <ModeCard title={phoneT(locale).title} icon={Languages} bg={c.primarySoft} fg={c.primary} onPress={() => router.push('/(app)/phone' as never)} />
-          ) : null}
-          {/* "Kandır Beni" (B1) -- oyuncular serbest metin yazdığı için çocuk modunda gösterilmez. */}
-          {!isKid ? (
-            <ModeCard
-              title={bluffT(locale).title}
-              icon={VenetianMask}
-              bg={c.primarySoft}
-              fg={c.primary}
-              onPress={() => router.push('/(app)/bluff' as never)}
-            />
-          ) : null}
-          <Text style={[gmStyles.sectionLabel, { color: c.textMuted, width: '100%', marginTop: spacing.sm }]}>{MODE_SECTION_TITLE.audio[locale] ?? MODE_SECTION_TITLE.audio.en}</Text>
-          <ModeCard
-            title={TELAFFUZ_LABEL[locale] ?? TELAFFUZ_LABEL.en}
-            icon={AudioLines}
-            bg={c.primarySoft}
-            fg={c.primary}
-            onPress={() => router.push('/(app)/telaffuz')}
-          />
-          <ModeCard
-            title={CLIP_LABEL[locale] ?? CLIP_LABEL.en}
-            icon={Music2}
-            bg={c.primarySoft}
-            fg={c.primary}
-            onPress={() => router.push('/(app)/clip' as never)}
-          />
-        
-</View>
+          <GameHub sections={hubSections} locale={locale} openSection={openSection} onOpenSection={setOpenSection} />
         </View>
       </ScreenContainer>
     );
@@ -2651,46 +2500,6 @@ function SectionLabel({ children, c }: { children: React.ReactNode; c: ReturnTyp
 // eklendi (icon/bg/fg verilmezse eskisi gibi düz metin satırı olarak
 // kalıyor -- bu bileşen mod seçimi DIŞINDA yön/havuz seçiminde de
 // kullanılıyor, oralarda hiçbir şey değişmedi).
-// 28 Eylül 2026 -- mod seçim ekranının hero+kart tasarımı için OptionButton'DAN
-// AYRI bir bileşen (OptionButton yön/havuz seçiminde DEĞİŞMEDEN kullanılmaya
-// devam ediyor). Sol kenarda mod rengini tekrar eden ince bir şerit + git oku.
-function LingoTilesIcon({ size = 22, color = '#fff' }: { size?: number; color?: string }) {
-  return (
-    <Svg width={size} height={size} viewBox="0 0 24 24">
-      <Rect x={1.5} y={9} width={4.5} height={6} rx={1.2} fill={color} />
-      <Rect x={7} y={9} width={4.5} height={6} rx={1.2} fill="none" stroke={color} strokeWidth={2} />
-      <Rect x={12.5} y={9} width={4.5} height={6} rx={1.2} fill={color} />
-      <Rect x={18} y={9} width={4.5} height={6} rx={1.2} fill="none" stroke={color} strokeWidth={2} />
-    </Svg>
-  );
-}
-
-function ModeCard({
-  title,
-  icon: Icon,
-  bg,
-  fg,
-  onPress,
-}: {
-  title: string;
-  icon: React.ComponentType<{ color?: string; size?: number }>;
-  bg: string;
-  fg: string;
-  onPress: () => void;
-}) {
-  const c = useThemeColors();
-  return (
-    <Pressable onPress={onPress} style={[gmStyles.modeTile, { backgroundColor: c.surface, shadowColor: '#000000' }]}>
-      <View style={[gmStyles.modeTileIconBadge, { backgroundColor: bg }]}>
-        <Icon color={fg} size={24} />
-      </View>
-      <Text style={{ color: c.text, fontWeight: '700', fontSize: 13, textAlign: 'center', marginTop: spacing.sm }} numberOfLines={2}>
-        {title}
-      </Text>
-    </Pressable>
-  );
-}
-
 function OptionButton({
   title,
   desc,
@@ -2746,22 +2555,6 @@ const gmStyles = StyleSheet.create({
   heroTitle: { fontSize: 20, fontWeight: '800', color: '#FFFFFF' },
   heroSubtitle: { fontSize: 12, color: 'rgba(255,255,255,0.85)', marginTop: 2, fontWeight: '600' },
   listWrap: { paddingHorizontal: spacing.lg, paddingTop: spacing.lg, paddingBottom: spacing.xxl },
-  sectionLabel: { fontSize: 11, fontWeight: '700', textTransform: 'uppercase', letterSpacing: 0.4, marginBottom: spacing.sm },
-  modeGrid: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' },
-  modeTile: {
-    width: '48%',
-    aspectRatio: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-    paddingHorizontal: spacing.sm,
-    marginBottom: spacing.sm + 2,
-    borderRadius: radius.lg,
-    shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.09,
-    shadowRadius: 10,
-    elevation: 2,
-  },
-  modeTileIconBadge: { width: 52, height: 52, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center' },
 });
 
 const styles = StyleSheet.create({
