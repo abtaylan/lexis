@@ -12,6 +12,9 @@ on:
         type: choice
         options: [deneme, yukle]
         default: deneme
+      dil:
+        description: tr, de, fr, es, it, pt, nl, ru, ar, ja, ko, zh
+        default: tr
       seri:
         description: hepsi ya da seri adi
         default: hepsi
@@ -53,6 +56,7 @@ jobs:
           EVENT: ${{ github.event_name }}
           IN_MOD: ${{ inputs.mod }}
           IN_SERI: ${{ inputs.seri }}
+          IN_DIL: ${{ inputs.dil }}
           IN_SEZON: ${{ inputs.sezon }}
           IN_BOLUM: ${{ inputs.bolum }}
           IN_YENIDEN: ${{ inputs.yeniden }}
@@ -61,8 +65,9 @@ jobs:
             IN_MOD=$(jq -r .mod ses_istek.json); IN_SERI=$(jq -r .seri ses_istek.json)
             IN_SEZON=$(jq -r '.sezon // ""' ses_istek.json); IN_BOLUM=$(jq -r '.bolum // ""' ses_istek.json)
             IN_YENIDEN=$(jq -r '.yeniden // false' ses_istek.json)
+            IN_DIL=$(jq -r '.dil // "tr"' ses_istek.json)
           fi
-          args=(--seri "$IN_SERI")
+          args=(--seri "$IN_SERI" --dil "${IN_DIL:-tr}")
           [ -n "$IN_SEZON" ] && args+=(--sezon "$IN_SEZON")
           [ -n "$IN_BOLUM" ] && args+=(--bolum "$IN_BOLUM")
           [ "$IN_MOD" = deneme ] && args+=(--deneme)

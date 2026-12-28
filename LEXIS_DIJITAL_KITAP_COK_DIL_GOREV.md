@@ -33,30 +33,30 @@ Başlangıç: 28 Aralık 2026.
 ## Plan
 
 ### Faz 0: Hazırlık
-- [ ] Madde 4'ü doğrula ve düzelt (sayfalama).
+- [x] Madde 4'ü doğrula ve düzelt (sayfalama).
 
 ### Faz 1: Türkçe metni görünür yap
-- [ ] Web + mobil: dil seçici ses olmasa da görünsün; ses yoksa oynatıcı gizlensin ve "Türkçe ses yakında" yazsın.
+- [x] Web + mobil: dil seçici ses olmasa da görünsün; ses yoksa oynatıcı gizlensin ve "Türkçe ses yakında" yazsın.
 - [ ] İlk açılışta arayüz dili TR ise TR seçili gelsin mi: karar bekliyor (varsayılan: evet).
 - [ ] Mobil yayın: OTA veya yeni sürüm.
 
 ### Faz 2: Ses hattı
-- [ ] Tek ortak betik: `content/lexo-lexa/kitap_ses.py --hikaye --sezon --dil` (üret + yükle, kaldığı yerden devam).
-- [ ] GitHub Actions iş akışı (elle tetiklenen): PC'de komut çalıştırmaya gerek kalmaz. `SUPABASE_SERVICE_KEY` GitHub secret olarak Behçet tarafından eklenir.
-- [ ] Tek bölümlük deneme (Edge TTS'in GitHub sunucusunda çalıştığı ve telaffuz: Lexo/Lexa, yer adları). Çalışmazsa PC'de çift tıkla çalışan betik.
+- [x] Tek ortak betik: `content/lexo-lexa/kitap_ses.py --hikaye --sezon --dil` (üret + yükle, kaldığı yerden devam).
+- [x] GitHub Actions iş akışı (elle tetiklenen): PC'de komut çalıştırmaya gerek kalmaz. `SUPABASE_SERVICE_KEY` GitHub secret olarak Behçet tarafından eklenir.
+- [x] Tek bölümlük deneme (Edge TTS'in GitHub sunucusunda çalıştığı ve telaffuz: Lexo/Lexa, yer adları). Çalışmazsa PC'de çift tıkla çalışan betik.
 - [ ] Hazır 180 sesi yükle (önce yerel JSON = DB metni kontrolü; yükleme metni de üstüne yazar).
 - [ ] Kalan 900 bölümü üret (KY S10 dahil hepsi Emel sesiyle).
 - [ ] Doğrulama SQL: hikâye başına `count(audio_path_tr)` = 90, zaman çizelgesi cümle sayısı = metin.
 
 ### Faz 3: Hikâye 1 Türkçesi
-- [ ] 90 bölüm TR metin (EN ile cümle cümle hizalı), kelime tanımı, quiz; `title_tr`.
+- [x] 90 bölüm TR metin (EN ile cümle cümle hizalı), kelime tanımı, quiz; `title_tr`.
 - [ ] Ses + yükleme.
 
 ### Faz 4: Çok dilli altyapı
-- [ ] Yeni tablo `cartoon_book_chapter_translations` (chapter_id, lang, title, paragraphs, words, quiz, timeline, audio_path, audio_duration_ms, is_published) + RLS.
-- [ ] TR verisi tabloya taşınır; `*_tr` sütunları eski mobil sürümler için korunur.
-- [ ] API ve okuyucular `lang` parametresiyle çalışır; dil listesi bölümde var olan çevirilerden gelir; olmayan dilde "yakında".
-- [ ] Arapça için sağdan sola düzen; Japonca/Çince için sayfalama ve kelime vurgusu (boşluksuz metin).
+- [x] Yeni tablo `cartoon_book_chapter_translations` (chapter_id, lang, title, paragraphs, words, quiz, timeline, audio_path, audio_duration_ms, is_published) + RLS.
+- [x] Karar değişti (28 Aralık): TR `*_tr` sütunlarında kalır, tablo yalnız diğer 11 dil için.
+- [x] API ve okuyucular `lang` parametresiyle çalışır; dil listesi bölümde var olan çevirilerden gelir; olmayan dilde "yakında".
+- [x] Arapça için sağdan sola düzen; Japonca/Çince için sayfalama ve kelime vurgusu (boşluksuz metin).
 
 ### Faz 5: Diğer diller
 Önerilen sıra: de, fr, es, it, pt, nl, ru, ar, ja, ko, zh. Her dil: çeviri -> kontrol -> tek bölüm ses denemesi -> toplu ses -> yayın.
@@ -68,5 +68,8 @@ Başlangıç: 28 Aralık 2026.
 ## Risk
 - `edge-tts` Microsoft'un resmi bir API'si değil; kısıtlanabilir veya kesilebilir, ticari kullanım koşulları net değil. Üretilen mp3'ler bizde kaldığı için yayındaki sesler etkilenmez.
 
-## Açık karar
+## Karar (28 Aralık)
+- Diğer diller TR ile aynı yapıda: çeviri metin, İngilizce hedef kelimeler + o dilde tür/tanım, o dilde quiz.
+
+## Eski açık karar
 - Diğer dillerde metin "o dili öğrenme" sürümü mü (5 hedef kelime o dilde vurgulu), yoksa yalnız çeviri + dinleme mi? Faz 4'ten önce netleşmeli.

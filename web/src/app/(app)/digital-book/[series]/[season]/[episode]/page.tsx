@@ -12,7 +12,7 @@ import { Scene } from '@/components/BookScene';
 import { useLocale } from '@/lib/i18n';
 import {
   AUDIO_BASE, SERIES, bookT, fetchBook, fetchChapter, fetchChapters, getNarrationPref, lang2, markRead, readKey,
-  setNarrationPref,
+  setNarrationPref, NARRATIONS, NARRATION_NAMES, fetchTranslation,
   type BookWord, type Narration, type QuizQ, type Sentence, type Strings,
 } from '@/lib/bookApi';
 
@@ -89,16 +89,22 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   useEffect(() => { window.scrollTo({ top: 0 }); }, []);
 
   // Çift dilli bölüm (Kutsal Yolculuk): EN veya TR anlatım. Türkçe katmanı olmayan bölümler hep EN.
-  // TR düğmesi Türkçe metni olan her bölümde görünür; TR sesi henüz yoksa metin okunur, "yakında" notu çıkar.
-  const hasTr = !!ch?.paragraphs_tr;
-  const mode: Narration = hasTr ? narr : 'en';
+  // Tüm diller her bölümde görünür. Çevirisi olmayan dilde İngilizce metin kalır, "yakında gelecek" notu çıkar.
+  const mode: Narration = narr;
+  const other = mode !== 'en' && mode !== 'tr';
+  const tq = useQuery({ queryKey: ['book-translation', ch?.id, mode], queryFn: () => fetchTranslation(ch!.id, mode), enabled: !!ch && other });
+  const tl = other ? tq.data ?? null : null;
+  const missingText = mode === 'tr' ? !!ch && !ch.paragraphs_tr : other && !tq.isLoading && !tl;
   const view = useMemo(() => {
     if (!ch) return null;
     if (mode === 'tr' && ch.paragraphs_tr) {
       return { title: ch.title_tr ?? ch.title, paragraphs: ch.paragraphs_tr, words: ch.words_tr ?? ch.words, quiz: ch.quiz_tr ?? ch.quiz, timeline: ch.timeline_tr, audio: ch.audio_path_tr, ms: ch.audio_duration_ms_tr };
     }
+    if (tl) {
+      return { title: tl.title, paragraphs: tl.paragraphs, words: tl.words, quiz: tl.quiz, timeline: tl.timeline, audio: tl.audio_path, ms: tl.audio_duration_ms };
+    }
     return { title: ch.title, paragraphs: ch.paragraphs, words: ch.words, quiz: ch.quiz, timeline: ch.timeline, audio: ch.audio_path, ms: ch.audio_duration_ms };
-  }, [ch, mode]);
+  }, [ch, mode, tl]);
 
   const sentenceTimes = useMemo(() => (view?.timeline ?? []).filter((t) => t.kind === 'sentence'), [view]);
   const wordMap = useMemo(() => new Map((view?.words ?? []).map((w) => [w.word.toLowerCase(), w])), [view]);
@@ -151,14 +157,19 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   if (book.isLoading || chapter.isLoading) return <div className="max-w-2xl mx-auto flex items-center gap-2 text-sm text-gray-400"><Loader2 className="animate-spin" size={16} /> {s.loading}</div>;
   if (book.isError || chapter.isError || !ch || !view) return <div className="max-w-2xl mx-auto"><p className="text-sm text-red-500">{s.error}</p></div>;
 
-  const narrBar = hasTr ? (
+  const soonNote = missingText
+    ? (lg === 'tr' ? `${NARRATION_NAMES[mode]}: metin ve seslendirme yakında gelecek.` : `${NARRATION_NAMES[mode]}: text and narration coming soon.`)
+    : mode !== 'en' && !view.audio && !(other && tq.isLoading)
+      ? (lg === 'tr' ? `${NARRATION_NAMES[mode]} seslendirme yakında gelecek.` : `${NARRATION_NAMES[mode]} narration is coming soon.`)
+      : null;
+  const narrBar = (
     <div className="space-y-1.5">
       <NarrationBar mode={mode} s={s} onMode={changeMode} />
-      {mode === 'tr' && !view.audio && (
-        <p className="text-xs text-gray-400">{lg === 'tr' ? 'Türkçe seslendirme yakında.' : 'Turkish narration is coming soon.'}</p>
-      )}
+      {soonNote && <p className="text-xs text-gray-400">{soonNote}</p>}
     </div>
-  ) : null;
+  );
+  // Arapça metin sağdan sola dizilir.
+  const textDir = tl && mode === 'ar' ? 'rtl' : 'ltr';
 
   const audioEl = view.audio ? (
     <audio key={mode} ref={audioRef} src={AUDIO_BASE + view.audio} preload="metadata" onTimeUpdate={onTime}
@@ -241,10 +252,10 @@ function Reader({ series, season, episode }: { series: string; season: string; e
       {narrBar && <div className="rounded-2xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-4 py-2.5 shadow-sm">{narrBar}</div>}
       <p className="text-xs text-gray-400 px-1">{s.tapHint}</p>
 
-      <Book series={series} pages={pages} left={leftIdx} wide={wide} size={size} active={active} season={seasonNo} episode={ep}
+      <div dir={textDir}><Book series={series} pages={pages} left={leftIdx} wide={wide} size={size} active={active} season={seasonNo} episode={ep}
         chapterText={`${view.title} ${view.words.map((w) => w.word).join(' ')}`}
         onSeek={seekSentence} onWord={(w) => setWordOpen(wordMap.get(w.toLowerCase()) ?? null)}
-        onGo={(i) => setCur(i)} s={s} />
+        onGo={(i) => setCur(i)} s={s} /></div>
 
       {/* Oynatıcı: kitabın sayfa düğmelerinin hemen altında, sayfa akışında durur (hiçbir şeyi kapatmaz). */}
       {view.audio && (
@@ -319,10 +330,10 @@ function NarrationBar({ mode, s, onMode }: { mode: Narration; s: Strings; onMode
   return (
     <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
       <span className="text-gray-400">{s.narration}</span>
-      {(['en', 'tr'] as const).map((m) => (
+      {NARRATIONS.map((m) => (
         <button key={m} type="button" onClick={() => onMode(m)} aria-pressed={mode === m}
           className={`rounded-full px-3 py-1 ${mode === m ? 'bg-sky-500 text-white' : 'bg-gray-100 text-gray-600 dark:bg-slate-700 dark:text-slate-200'}`}>
-          {m === 'en' ? s.narrEn : s.narrTr}
+          {NARRATION_NAMES[m]}
         </button>
       ))}
     </div>

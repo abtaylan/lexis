@@ -12,6 +12,7 @@ import { useQuery } from '@tanstack/react-query';
 import { useLocale } from '@/i18n';
 import {
   SERIES, bookT, booksApi, getNarrationPref, lang2, levelColors, markRead, readKey, setNarrationPref,
+  NARRATIONS, NARRATION_NAMES,
   type BookStrings, type BookWord, type Narration, type QuizQ, type Sentence, type TimelineItem,
 } from '@/api/books';
 import { useThemeColors } from '@/hooks/useThemeColors';
@@ -104,16 +105,22 @@ function Reader({ series, seasonNo, ep, bookId }: { series: string; seasonNo: nu
 
   useEffect(() => { void getNarrationPref().then(setNarr); }, []);
 
-  // TR düğmesi Türkçe metni olan her bölümde görünür; TR sesi henüz yoksa metin okunur, "yakında" notu çıkar.
-  const hasTr = !!ch?.paragraphs_tr;
-  const mode: Narration = hasTr ? narr : 'en';
+  // Tüm diller her bölümde görünür. Çevirisi olmayan dilde İngilizce metin kalır, "yakında gelecek" notu çıkar.
+  const mode: Narration = narr;
+  const other = mode !== 'en' && mode !== 'tr';
+  const tq = useQuery({ queryKey: ['book-translation', bookId, ep, mode], queryFn: () => booksApi.translation(bookId, ep, mode), enabled: !!bookId && other, retry: false });
+  const tl = other ? tq.data ?? null : null;
+  const missingText = mode === 'tr' ? !!ch && !ch.paragraphs_tr : other && !tq.isLoading && !tl;
   const view = useMemo(() => {
     if (!ch) return null;
     if (mode === 'tr' && ch.paragraphs_tr) {
       return { title: ch.title_tr ?? ch.title, paragraphs: ch.paragraphs_tr, words: ch.words_tr ?? ch.words, quiz: ch.quiz_tr ?? ch.quiz, timeline: ch.timeline_tr, audio: ch.audio_path_tr, ms: ch.audio_duration_ms_tr };
     }
+    if (tl) {
+      return { title: tl.title, paragraphs: tl.paragraphs, words: tl.words, quiz: tl.quiz, timeline: tl.timeline, audio: tl.audio_path, ms: tl.audio_duration_ms };
+    }
     return { title: ch.title, paragraphs: ch.paragraphs, words: ch.words, quiz: ch.quiz, timeline: ch.timeline, audio: ch.audio_path, ms: ch.audio_duration_ms };
-  }, [ch, mode]);
+  }, [ch, mode, tl]);
 
   const sentenceTimes = useMemo<TimelineItem[]>(() => (view?.timeline ?? []).filter((t) => t.kind === 'sentence'), [view]);
   const wordMap = useMemo(() => new Map((view?.words ?? []).map((w) => [w.word.toLowerCase(), w])), [view]);
@@ -199,9 +206,14 @@ function Reader({ series, seasonNo, ep, bookId }: { series: string; seasonNo: nu
   if (chapterQ.isError || !ch || !view) return <ScreenContainer><Text style={{ color: c.danger, marginTop: spacing.lg }}>{s.error}</Text><BackBar fallback={listHref} /></ScreenContainer>;
 
   // ── Bölüm açılış kartı ──
-  const trSoon = mode === 'tr' && !view.audio ? (
-    <Text style={{ color: '#8A7F6A', fontSize: 12, marginTop: spacing.xs }}>{lg === 'tr' ? 'Türkçe seslendirme yakında.' : 'Turkish narration is coming soon.'}</Text>
-  ) : null;
+  const soonNote = missingText
+    ? (lg === 'tr' ? `${NARRATION_NAMES[mode]}: metin ve seslendirme yakında gelecek.` : `${NARRATION_NAMES[mode]}: text and narration coming soon.`)
+    : mode !== 'en' && !view.audio && !(other && tq.isLoading)
+      ? (lg === 'tr' ? `${NARRATION_NAMES[mode]} seslendirme yakında gelecek.` : `${NARRATION_NAMES[mode]} narration is coming soon.`)
+      : null;
+  const trSoon = soonNote ? <Text style={{ color: '#8A7F6A', fontSize: 12, marginTop: spacing.xs }}>{soonNote}</Text> : null;
+  // Arapça metin sağdan sola dizilir.
+  const rtl = tl && mode === 'ar' ? ({ writingDirection: 'rtl', textAlign: 'right' } as const) : null;
 
   if (!started) {
     const intro = (view.paragraphs[0] ?? []).slice(0, 2).map((x) => x.text).join(' ');
@@ -234,7 +246,7 @@ function Reader({ series, seasonNo, ep, bookId }: { series: string; seasonNo: nu
               </>
             ) : null}
             {intro ? <Text numberOfLines={4} style={{ marginTop: spacing.md, color: '#4A5068', fontSize: 15, lineHeight: 22 }}>{intro}</Text> : null}
-            {hasTr ? <NarrationBar mode={mode} s={s} onMode={changeMode} /> : null}
+            <NarrationBar mode={mode} s={s} onMode={changeMode} />
             {trSoon}
             <Pressable onPress={() => setStarted(true)} style={{ marginTop: spacing.lg, backgroundColor: '#0EA5E9', borderRadius: radius.lg, paddingVertical: 14, alignItems: 'center' }}>
               <Text style={{ color: '#fff', fontSize: 16, fontWeight: '800' }}>📖 {s.startRead}</Text>
@@ -284,14 +296,14 @@ function Reader({ series, seasonNo, ep, bookId }: { series: string; seasonNo: nu
           </View>
         </View>
 
-        {hasTr ? <View style={{ marginTop: spacing.sm }}><NarrationBar mode={mode} s={s} onMode={changeMode} /></View> : null}
+        <View style={{ marginTop: spacing.sm }}><NarrationBar mode={mode} s={s} onMode={changeMode} /></View>
         {trSoon}
         <Text style={{ color: c.textMuted, fontSize: 12, marginTop: spacing.sm }}>{s.tapHint}</Text>
 
         {/* Kitap sayfası */}
         <View style={{ marginTop: spacing.sm, borderRadius: radius.xl, backgroundColor: '#FBF6EC', borderWidth: 1, borderColor: '#F3E8CF', padding: spacing.lg, minHeight: 260 }}>
           {page.map((b) => (
-            <Text key={b.pi} style={{ color: '#2B2F42', fontSize: fs, lineHeight: fs * 1.55, marginBottom: spacing.md }}>
+            <Text key={b.pi} style={[{ color: '#2B2F42', fontSize: fs, lineHeight: fs * 1.55, marginBottom: spacing.md }, rtl]}>
               {b.sens.map(({ si, sen }) => {
                 const isActive = active === `${b.pi}-${si}`;
                 return (
@@ -404,12 +416,12 @@ function renderSentence(sen: Sentence, onWord: (w: string) => void): React.React
 function NarrationBar({ mode, s, onMode }: { mode: Narration; s: BookStrings; onMode: (m: Narration) => void }) {
   const c = useThemeColors();
   return (
-    <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm, marginTop: spacing.md }}>
+    <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: spacing.sm, marginTop: spacing.md }}>
       <Text style={{ color: c.textMuted, fontSize: 12, fontWeight: '700' }}>{s.narration}</Text>
-      {(['en', 'tr'] as const).map((m) => (
+      {NARRATIONS.map((m) => (
         <Pressable key={m} onPress={() => onMode(m)}
           style={{ paddingHorizontal: 14, paddingVertical: 6, borderRadius: 99, backgroundColor: mode === m ? c.primary : c.primarySoft }}>
-          <Text style={{ color: mode === m ? '#fff' : c.primary, fontWeight: '800', fontSize: 12 }}>{m === 'en' ? s.narrEn : s.narrTr}</Text>
+          <Text style={{ color: mode === m ? '#fff' : c.primary, fontWeight: '800', fontSize: 12 }}>{NARRATION_NAMES[m]}</Text>
         </Pressable>
       ))}
     </View>

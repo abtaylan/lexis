@@ -8,7 +8,9 @@ Kaldigi yerden devam eder: sesi olan bolum atlanir (--yeniden ile tekrar uretili
 Gerekli: ffmpeg, pip install edge-tts, ortam degiskenleri SUPABASE_URL ve SUPABASE_SERVICE_KEY.
   python kitap_ses.py --deneme --seri kutsal-yolculuk --sezon 11 --bolum 1   # yuklemez, ses_deneme/ altina yazar
   python kitap_ses.py --seri hepsi                                           # sirayla uret + yukle
-Telaffuz: telaffuz_tr.json yalniz sese giden metni degistirir.
+Telaffuz: telaffuz_tr.json yalniz sese giden metni degistirir (yalniz TR).
+Diger diller (--dil de, fr, ...): metin cartoon_book_chapter_translations tablosundan okunur,
+ses bilgisi oraya yazilir; yayinlama (is_published) ayrica yapilir.
 """
 import argparse, asyncio, json, os, pathlib, re, shutil, subprocess, sys, tempfile, time
 import urllib.error, urllib.request
@@ -20,6 +22,21 @@ VOICE, RATE = "tr-TR-EmelNeural", "-8%"
 GAP_SENT, GAP_PAR, GAP_TITLE = 0.30, 0.80, 1.00
 SR, BR, PARALLEL = 24000, "64k", 5
 BUCKET = "book-audio"
+T_TABLE = "/rest/v1/cartoon_book_chapter_translations"
+# dil: (Edge TTS sesi, bolum basligi kalibi)
+DILLER = {
+    "de": ("de-DE-KatjaNeural", "Staffel {s}, Kapitel {e}. {t}."),
+    "fr": ("fr-FR-DeniseNeural", "Saison {s}, chapitre {e}. {t}."),
+    "es": ("es-ES-ElviraNeural", "Temporada {s}, capítulo {e}. {t}."),
+    "it": ("it-IT-ElsaNeural", "Stagione {s}, capitolo {e}. {t}."),
+    "pt": ("pt-BR-FranciscaNeural", "Temporada {s}, capítulo {e}. {t}."),
+    "nl": ("nl-NL-ColetteNeural", "Seizoen {s}, hoofdstuk {e}. {t}."),
+    "ru": ("ru-RU-SvetlanaNeural", "Сезон {s}, глава {e}. {t}."),
+    "ar": ("ar-SA-ZariyahNeural", "الموسم {s}، الفصل {e}. {t}."),
+    "ja": ("ja-JP-NanamiNeural", "シーズン{s}、第{e}章。{t}。"),
+    "ko": ("ko-KR-SunHiNeural", "시즌 {s}, {e}장. {t}."),
+    "zh": ("zh-CN-XiaoxiaoNeural", "第{s}季，第{e}章。{t}。"),
+}
 
 SOZLUK = json.loads((HERE / "telaffuz_tr.json").read_text(encoding="utf-8"))
 SOZLUK_RE = re.compile(r"\b(" + "|".join(sorted(map(re.escape, SOZLUK), key=len, reverse=True)) + r")\b")
@@ -70,12 +87,13 @@ def silence(path, sec):
         "-c:a", "libmp3lame", "-b:a", BR, str(path))
 
 
-async def tts(text, path, sem):
+async def tts(text, path, sem, dil="tr"):
     import edge_tts
     async with sem:
         for attempt in range(6):
             try:
-                await edge_tts.Communicate(okunus(text), VOICE, rate=RATE).save(str(path))
+                ses = VOICE if dil == "tr" else DILLER[dil][0]
+                await edge_tts.Communicate(okunus(text) if dil == "tr" else text, ses, rate=RATE).save(str(path))
                 if path.stat().st_size == 0:
                     raise RuntimeError("bos ses")
                 return
@@ -85,15 +103,18 @@ async def tts(text, path, sem):
                 await asyncio.sleep(3 * (attempt + 1))
 
 
-async def make_chapter(season, episode, title, paragraphs, final, sem):
+async def make_chapter(season, episode, title, paragraphs, final, sem, dil="tr"):
     """Bolum mp3'unu uretir; (saniye, zaman cizelgesi) doner."""
     with tempfile.TemporaryDirectory() as d:
         tmp = pathlib.Path(d)
         sents = [(pi, si, s["text"], si == len(par) - 1)
                  for pi, par in enumerate(paragraphs) for si, s in enumerate(par)]
-        head = f"Sezon {sayi(season)}, bölüm {sayi(episode)}. {title}."
-        jobs = [tts(head, tmp / "title.mp3", sem)]
-        jobs += [tts(x[2], tmp / f"s{k}.mp3", sem) for k, x in enumerate(sents)]
+        if dil == "tr":
+            head = f"Sezon {sayi(season)}, bölüm {sayi(episode)}. {title}."
+        else:
+            head = DILLER[dil][1].format(s=season, e=episode, t=title)
+        jobs = [tts(head, tmp / "title.mp3", sem, dil)]
+        jobs += [tts(x[2], tmp / f"s{k}.mp3", sem, dil) for k, x in enumerate(sents)]
         await asyncio.gather(*jobs)
         gaps = {sec: tmp / f"g{i}.mp3" for i, sec in enumerate((GAP_SENT, GAP_PAR, GAP_TITLE))}
         for sec, p in gaps.items():
@@ -117,11 +138,21 @@ async def make_chapter(season, episode, title, paragraphs, final, sem):
     return dur(final), timeline
 
 
-def chapters(series, season=None, episode=None):
+def chapters(series, season=None, episode=None, dil="tr"):
     q = f"/rest/v1/cartoon_books?series=eq.{series}&select=id,season&order=season"
     books = api("GET", q + (f"&season=eq.{season}" if season else "")) or []
     out = []
     for b in books:
+        if dil != "tr":
+            q = (f"/rest/v1/cartoon_book_chapters?book_id=eq.{b['id']}&select=id,episode,"
+                 f"cartoon_book_chapter_translations!inner(title,paragraphs,audio_path)"
+                 f"&cartoon_book_chapter_translations.lang=eq.{dil}&order=episode")
+            for c in api("GET", q + (f"&episode=eq.{episode}" if episode else "")) or []:
+                t = c["cartoon_book_chapter_translations"]
+                t = t[0] if isinstance(t, list) else t
+                out.append(dict(id=c["id"], episode=c["episode"], season=b["season"], title=t["title"],
+                                title_tr=t["title"], paragraphs_tr=t["paragraphs"], audio_path_tr=t["audio_path"]))
+            continue
         q = (f"/rest/v1/cartoon_book_chapters?book_id=eq.{b['id']}&paragraphs_tr=not.is.null"
              "&select=id,episode,title,title_tr,paragraphs_tr,audio_path_tr&order=episode")
         for c in api("GET", q + (f"&episode=eq.{episode}" if episode else "")) or []:
@@ -136,6 +167,7 @@ async def main():
     ap.add_argument("--bolum", type=int)
     ap.add_argument("--yeniden", action="store_true")
     ap.add_argument("--deneme", action="store_true")
+    ap.add_argument("--dil", default="tr", choices=["tr", *DILLER])
     a = ap.parse_args()
     if not os.environ.get("SUPABASE_URL") or not os.environ.get("SUPABASE_SERVICE_KEY"):
         sys.exit("SUPABASE_URL ve SUPABASE_SERVICE_KEY gerekli.")
@@ -146,19 +178,19 @@ async def main():
     out = HERE / ("ses_deneme" if a.deneme else "ses_cikti")
     out.mkdir(exist_ok=True)
     yapilan, hatali = 0, []
-    if a.deneme:  # sozlukteki adlarin okunusunu tek dosyada dinlemek icin
+    if a.deneme and a.dil == "tr":  # sozlukteki adlarin okunusunu tek dosyada dinlemek icin
         import edge_tts
         adlar = ". ".join(dict.fromkeys(SOZLUK.values())) + "."
         await edge_tts.Communicate(adlar, VOICE, rate=RATE).save(str(out / "telaffuz_listesi.mp3"))
     for series in secim:
-        for c in chapters(series, a.sezon, a.bolum):
+        for c in chapters(series, a.sezon, a.bolum, a.dil):
             tag = f"s{c['season']:02d}e{c['episode']:02d}"
             if c["audio_path_tr"] and not (a.yeniden or a.deneme):
                 continue
             final = out / f"{series}_{tag}.mp3"
             try:
                 sec, timeline = await make_chapter(c["season"], c["episode"], c["title_tr"] or c["title"],
-                                                   c["paragraphs_tr"], final, sem)
+                                                   c["paragraphs_tr"], final, sem, a.dil)
             except Exception as e:
                 hatali.append(f"{series} {tag}: {e}")
                 print("HATA", hatali[-1], flush=True)
@@ -166,11 +198,15 @@ async def main():
                     sys.exit("5 bolum hata verdi, duruyorum:\n" + "\n".join(hatali))
                 continue
             if not a.deneme:
-                path = f"{series}/tr/{tag}.mp3"
+                path = f"{series}/{a.dil}/{tag}.mp3"
                 api("POST", f"/storage/v1/object/{BUCKET}/{path}", final.read_bytes(),
                     {"Content-Type": "audio/mpeg", "x-upsert": "true"}, raw=True)
-                api("PATCH", f"/rest/v1/cartoon_book_chapters?id=eq.{c['id']}",
-                    {"audio_path_tr": path, "audio_duration_ms_tr": int(sec * 1000), "timeline_tr": timeline})
+                if a.dil == "tr":
+                    api("PATCH", f"/rest/v1/cartoon_book_chapters?id=eq.{c['id']}",
+                        {"audio_path_tr": path, "audio_duration_ms_tr": int(sec * 1000), "timeline_tr": timeline})
+                else:
+                    api("PATCH", f"{T_TABLE}?chapter_id=eq.{c['id']}&lang=eq.{a.dil}",
+                        {"audio_path": path, "audio_duration_ms": int(sec * 1000), "timeline": timeline})
                 final.unlink()
             yapilan += 1
             print(f"ok {series} {tag} | {sec:.0f} sn", flush=True)

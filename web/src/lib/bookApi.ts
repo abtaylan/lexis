@@ -29,12 +29,22 @@ export interface Chapter extends ChapterRow {
 }
 
 /** Anlatım dili (EN/TR) ve altyazı tercihi — cihazda hatırlanır. */
-export type Narration = 'en' | 'tr';
+export const NARRATIONS = ['en', 'tr', 'de', 'fr', 'es', 'it', 'pt', 'nl', 'ru', 'ar', 'ja', 'ko', 'zh'] as const;
+export type Narration = (typeof NARRATIONS)[number];
+export const NARRATION_NAMES: Record<Narration, string> = {
+  en: 'English', tr: 'Türkçe', de: 'Deutsch', fr: 'Français', es: 'Español', it: 'Italiano', pt: 'Português',
+  nl: 'Nederlands', ru: 'Русский', ar: 'العربية', ja: '日本語', ko: '한국어', zh: '中文',
+};
+export const isNarration = (v: unknown): v is Narration => (NARRATIONS as readonly unknown[]).includes(v);
+export interface Translation {
+  title: string; paragraphs: Sentence[][]; words: BookWord[]; quiz: QuizQ[];
+  timeline: TimelineItem[] | null; audio_path: string | null; audio_duration_ms: number | null;
+}
 const NARR_KEY = 'lx_book_narr';
 const SUBS_KEY = 'lx_book_subs';
 export function getNarrationPref(): Narration {
   if (typeof window === 'undefined') return 'en';
-  try { return localStorage.getItem(NARR_KEY) === 'tr' ? 'tr' : 'en'; } catch { return 'en'; }
+  try { const v = localStorage.getItem(NARR_KEY); return isNarration(v) ? v : 'en'; } catch { return 'en'; }
 }
 export function setNarrationPref(n: Narration) {
   try { localStorage.setItem(NARR_KEY, n); } catch { /* tercih tutulamaz; okuma etkilenmez */ }
@@ -234,6 +244,15 @@ export async function fetchChapter(bookId: string, episode: number): Promise<Cha
     .eq('book_id', bookId).eq('episode', episode).single();
   if (error) throw error;
   return data as Chapter;
+}
+
+/** EN ve TR dışındaki diller; çeviri henüz yoksa null. */
+export async function fetchTranslation(chapterId: string, lang: Narration): Promise<Translation | null> {
+  const { data, error } = await supabase.from('cartoon_book_chapter_translations')
+    .select('title,paragraphs,words,quiz,timeline,audio_path,audio_duration_ms')
+    .eq('chapter_id', chapterId).eq('lang', lang).maybeSingle();
+  if (error) throw error;
+  return (data as Translation | null) ?? null;
 }
 
 // ── Okuma ilerlemesi (cihazda) ──────────────────────────────────────────────

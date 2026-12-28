@@ -35,9 +35,21 @@ export const booksApi = {
     (await api.get<{ book: Book; chapters: ChapterRow[] }>(`/books/${bookId}/chapters`)).data,
   chapter: async (bookId: string, episode: number) =>
     (await api.get<{ book: Book; chapter: Chapter; audio_base: string }>(`/books/${bookId}/chapters/${episode}`)).data,
+  translation: async (bookId: string, episode: number, lang: Narration) =>
+    (await api.get<{ translation: Translation | null }>(`/books/${bookId}/chapters/${episode}/translations/${lang}`)).data.translation,
 };
 
-export type Narration = 'en' | 'tr';
+export const NARRATIONS = ['en', 'tr', 'de', 'fr', 'es', 'it', 'pt', 'nl', 'ru', 'ar', 'ja', 'ko', 'zh'] as const;
+export type Narration = (typeof NARRATIONS)[number];
+export const NARRATION_NAMES: Record<Narration, string> = {
+  en: 'English', tr: 'Türkçe', de: 'Deutsch', fr: 'Français', es: 'Español', it: 'Italiano', pt: 'Português',
+  nl: 'Nederlands', ru: 'Русский', ar: 'العربية', ja: '日本語', ko: '한국어', zh: '中文',
+};
+export const isNarration = (v: unknown): v is Narration => (NARRATIONS as readonly unknown[]).includes(v);
+export interface Translation {
+  title: string; paragraphs: Sentence[][]; words: BookWord[]; quiz: QuizQ[];
+  timeline: TimelineItem[] | null; audio_path: string | null; audio_duration_ms: number | null;
+}
 
 export interface SeriesMeta {
   slug: string;
@@ -181,7 +193,7 @@ const NARR_KEY = 'lx_book_narr';
 const READ_KEY = 'lx_book_read';
 
 export async function getNarrationPref(): Promise<Narration> {
-  try { return (await AsyncStorage.getItem(NARR_KEY)) === 'tr' ? 'tr' : 'en'; } catch { return 'en'; }
+  try { const v = await AsyncStorage.getItem(NARR_KEY); return isNarration(v) ? v : 'en'; } catch { return 'en'; }
 }
 export async function setNarrationPref(n: Narration): Promise<void> {
   try { await AsyncStorage.setItem(NARR_KEY, n); } catch { /* tercih tutulamaz; okuma etkilenmez */ }

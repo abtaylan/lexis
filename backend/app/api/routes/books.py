@@ -10,6 +10,7 @@ ediliyor. Yalniz yayinlanmis kitap/bolumler doner.
   GET /books                              -> kitaplar + bolum indeksi + ses taban adresi
   GET /books/{book_id}/chapters           -> bolum listesi (hafif)
   GET /books/{book_id}/chapters/{episode} -> tek bolum (metin, kelimeler, quiz, zaman cizelgesi)
+  GET /books/{book_id}/chapters/{episode}/translations/{lang} -> EN/TR disi dil (yoksa translation=null)
 """
 
 from fastapi import APIRouter, Depends, HTTPException
@@ -111,3 +112,29 @@ async def get_chapter(book_id: str, episode: int, user=Depends(get_current_user)
     if not res.data:
         raise HTTPException(status_code=404, detail="Bölüm bulunamadı.")
     return {"book": book, "chapter": res.data[0], "audio_base": _audio_base()}
+
+
+@router.get("/{book_id}/chapters/{episode}/translations/{lang}")
+async def get_chapter_translation(book_id: str, episode: int, lang: str, user=Depends(get_current_user)):
+    _published_book(book_id)
+    chapter = (
+        supabase_admin.table("cartoon_book_chapters")
+        .select("id")
+        .eq("book_id", book_id)
+        .eq("episode", episode)
+        .eq("is_published", True)
+        .limit(1)
+        .execute()
+    )
+    if not chapter.data:
+        raise HTTPException(status_code=404, detail="Bölüm bulunamadı.")
+    res = (
+        supabase_admin.table("cartoon_book_chapter_translations")
+        .select("title,paragraphs,words,quiz,timeline,audio_path,audio_duration_ms")
+        .eq("chapter_id", chapter.data[0]["id"])
+        .eq("lang", lang)
+        .eq("is_published", True)
+        .limit(1)
+        .execute()
+    )
+    return {"translation": res.data[0] if res.data else None}
