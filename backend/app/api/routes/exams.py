@@ -326,8 +326,12 @@ async def exam_catalog(current_user=Depends(get_current_user)):
                 supabase_admin.table("exam_questions").select("id").eq("exam_type", code).eq("is_active", True)
                 .eq("status", "approved").eq("learning_lang", lang).limit(5000).execute().data or []
             )
+            mock_n = (
+                supabase_admin.table("mock_questions").select("id", count="exact").eq("exam_type", code)
+                .eq("lang", lang).eq("pool", "practice").eq("status", "verified").limit(1).execute().count or 0
+            )
             out.append({
-                "exam_type": code, "lang": lang, "question_count": len(rows),
+                "exam_type": code, "lang": lang, "question_count": len(rows) + mock_n,  # toplam: pratik + deneme
                 "your_language": lang == learning_lang, "playable": bool(enabled and lang == learning_lang and rows),
             })
     return {"learning_lang": learning_lang, "exams": out}
