@@ -7,7 +7,7 @@ import { useAuth } from '@/store/auth';
 import { AdBanner } from '@/components/ads/AdBanner';
 import { PremiumLimitModal } from '@/components/layout/PremiumLimitModal';
 import { BackHomeBar } from '@/components/layout/BackHomeBar';
-import { AnimatedSplash } from '@/components/AnimatedSplash';
+import { PageLoading } from '@/components/PageLoading';
 import { FeatureAnnounceModal } from '@/components/layout/FeatureAnnounceModal';
 import { ReviewPromptModal } from '@/components/layout/ReviewPromptModal';
 import { LexoLexaAnnounceModal } from '@/components/layout/LexoLexaAnnounceModal';
@@ -79,13 +79,8 @@ function AppLayoutInner({ children }: { children: React.ReactNode }) {
     prevPathnameRef.current = pathname;
   }, [pathname]);
 
-  // 4 Ekim 2026: auth durumu yüklenirken eski sade spinner yerine, mobil
-  // uygulamadaki açılış animasyonuyla aynı konsepti (Yıldız Tozu + Shimmer
-  // Sweep) gösteriyoruz -- böylece siteye her girişte (kök sayfa /dashboard'a
-  // yönlendiriyor, oradan da giriş yapılmamışsa /login'e) kısa bir an için
-  // de olsa markalı, profesyonel bir açılış görülüyor; boş spinner yerine.
   if (isLoading || (isAuthenticated && (!kidReady || kidBlocked || kidPageWithoutMode))) {
-    return <AnimatedSplash />;
+    return <PageLoading />;
   }
 
   if (!isAuthenticated) return null;

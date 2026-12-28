@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import './globals.css';
 import { LocaleProvider } from '@/lib/i18n';
 import { SITE_URL, SOCIAL_LINKS, CONTACT_EMAIL } from '@/lib/config';
-import { SplashGate } from '@/components/SplashGate';
 
 const TITLE = 'Lexis — Kelime, program ve oyunla dil öğren';
 // ≤155 karakter: Google arama sonucunda kesilmesin.
@@ -226,14 +225,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body>
-        {/* 4 Ekim 2026: siteye her girişte (hangi sayfadan olursa olsun,
-            kök layout tüm sayfaları sarıyor) kısa süreli markalı açılış
-            animasyonu -- mobil/web app'teki "Yıldız Tozu + Shimmer Sweep"
-            konseptinin statik pazarlama sitesi için zamanlayıcıya bağlı
-            hali (bkz. AnimatedSplash.tsx). İçerik DOM'da zaten mevcut
-            olduğundan (SSR) SEO/crawler'ı etkilemiyor, sadece görsel
-            olarak kısa bir an örtüyor. */}
-        <SplashGate />
         <LocaleProvider>{children}</LocaleProvider>
       </body>
     </html>

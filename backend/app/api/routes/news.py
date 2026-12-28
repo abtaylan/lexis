@@ -6,7 +6,7 @@ Herkese acik, giris gerektirmez: lexiswords.com/news. Admin: taslagi okuyup yayi
 content semasi: { "<dil>": { title, levels: { "1"|"2"|"3": { text:[..], words:[{w,d}], q } } } }
 """
 
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 from zoneinfo import ZoneInfo
 
 from fastapi import APIRouter, Depends, HTTPException, Query
@@ -48,6 +48,21 @@ def _published():
     )
 
 
+def _month_range(month: str | None) -> tuple[str, str] | None:
+    """'2026-12' -> ('2026-12-01', '2027-01-01'); gecersizse None."""
+    try:
+        first = date.fromisoformat(f"{month}-01")
+    except ValueError:
+        return None
+    nxt = first.replace(year=first.year + 1, month=1) if first.month == 12 else first.replace(month=first.month + 1)
+    return first.isoformat(), nxt.isoformat()
+
+
+def _search_term(q: str | None) -> str:
+    """ilike deseninde anlami olan karakterleri at."""
+    return " ".join("".join(c for c in (q or "")[:60] if c not in "%_*,()\\\"").split())
+
+
 def _summary(row: dict, lang: str, level: str) -> dict:
     """Liste karti. Istenen dilde icerik yoksa available=False (istemci 'yakinda' gosterir)."""
     body = (row.get("content") or {}).get(lang)
@@ -60,12 +75,23 @@ def _summary(row: dict, lang: str, level: str) -> dict:
 
 @router.get("/public")
 async def public_list(
-    lang: str = Query("en"), level: str = Query("1"), page: int = Query(1, ge=1, le=500), category: str | None = None
+    lang: str = Query("en"),
+    level: str = Query("1"),
+    page: int = Query(1, ge=1, le=500),
+    category: str | None = None,
+    month: str | None = None,
+    q: str | None = None,
 ):
     start = (page - 1) * PAGE_SIZE
     query = _published()
     if category in CATEGORIES:
         query = query.eq("category", category)
+    days = _month_range(month)
+    if days:
+        query = query.gte("publish_date", days[0]).lt("publish_date", days[1])
+    term = _search_term(q)
+    if term:  # secilen dildeki baslikta arama
+        query = query.ilike(f"content->{_lang(lang)}->>title", f"%{term}%")
     rows = (
         query
         .order("publish_date", desc=True)
@@ -78,6 +104,36 @@ async def public_list(
         "items": [_summary(r, lg, lv) for r in rows[:PAGE_SIZE]],
         "page": page,
         "has_more": len(rows) > PAGE_SIZE,
+    }
+
+
+@router.get("/public/facets")
+async def public_facets():
+    """Arsiv aylari ve alan basina haber sayisi (yalniz yayindakiler)."""
+    months: dict[str, int] = {}
+    categories: dict[str, int] = {}
+    start, step = 0, 1000
+    while True:
+        rows = (
+            supabase_admin.table("news_articles")
+            .select("publish_date, category")
+            .eq("status", "published")
+            .lte("publish_date", _today())
+            .order("publish_date", desc=True)
+            .order("slug")
+            .range(start, start + step - 1)
+            .execute()
+        ).data or []
+        for r in rows:
+            m = str(r["publish_date"])[:7]
+            months[m] = months.get(m, 0) + 1
+            categories[r["category"]] = categories.get(r["category"], 0) + 1
+        if len(rows) < step:
+            break
+        start += step
+    return {
+        "months": [{"month": m, "count": n} for m, n in sorted(months.items(), reverse=True)],
+        "categories": categories,
     }
 
 

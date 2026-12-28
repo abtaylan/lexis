@@ -17,6 +17,8 @@ import { Cta } from '@/components/Cta';
 import { Footer } from '@/components/Footer';
 import { SpotlightLayer } from '@/components/SpotlightLayer';
 import { LangMarquee } from '@/components/LangMarquee';
+import { NewsTeaser } from '@/components/news/NewsTeaser';
+import { NEWS_LANGS, fetchNewsList } from '@/lib/news';
 
 // Lexo & Lexa bölümündeki video, yayındaki en son bölüme otomatik güncellenir
 // (10 dk önbellek; backend'e ulaşılamazsa ilk bölüm gösterilir).
@@ -26,7 +28,11 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' },
 };
 
-export default function HomePage() {
+export default async function HomePage() {
+  // Son haberler (13 dil, 5 dk önbellek). Backend'e ulaşılamazsa veya yayında haber yoksa bölüm çizilmez.
+  const news = Object.fromEntries(
+    await Promise.all(NEWS_LANGS.map(async ({ code }) => [code, (await fetchNewsList(code, '1', 1, null))?.items.slice(0, 3) ?? []] as const)),
+  );
   return (
     <div className="dark-page">
       <SpotlightLayer />
@@ -34,6 +40,7 @@ export default function HomePage() {
       <main>
         <Hero />
         <LangMarquee />
+        <NewsTeaser items={news} />
         <Features />
         <Games />
         <WordLab />

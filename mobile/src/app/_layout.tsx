@@ -8,8 +8,7 @@ import { createAsyncStoragePersister } from '@tanstack/query-async-storage-persi
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { StatusBar } from 'expo-status-bar';
-import Animated, { FadeOut } from 'react-native-reanimated';
-import { StyleSheet } from 'react-native';
+import { ActivityIndicator, StyleSheet, View } from 'react-native';
 import { initAds } from '@/lib/adsInit';
 import { getAgeGateAnswer } from '@/lib/ageGate';
 import { AgeGateScreen } from '@/components/AgeGateScreen';
@@ -19,7 +18,6 @@ import { KidModeProvider, useIsKidMode } from '@/store/kidMode';
 import { LocaleProvider } from '@/i18n';
 import { ThemeProvider, useThemeMode } from '@/store/theme';
 import { AppErrorBoundary } from '@/components/AppErrorBoundary';
-import { AnimatedSplash } from '@/components/AnimatedSplash';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
@@ -49,15 +47,6 @@ const asyncStoragePersister = createAsyncStoragePersister({
   storage: AsyncStorage,
   key: 'lexis_query_cache_v2',
 });
-
-// Özel açılış animasyonu (4 Ekim 2026): native expo-splash-screen statik
-// logoyu gösterdikten sonra, uygulama içi ekranlar render olmadan önce
-// bu süre boyunca AnimatedSplash (Yıldız Tozu + Shimmer Sweep) gösteriliyor
-// -- hem "profesyonel" bir açılış hissi veriyor, hem de auth/tema gibi
-// başlangıç verisi henüz yüklenmemişken boş/beyaz bir ekran yerine marka
-// animasyonu oynatıyor. isLoading daha uzun sürerse animasyon o bitene
-// kadar devam eder; daha kısa sürerse bile en az bu süre gösterilir.
-const MIN_SPLASH_MS = 3800;
 
 export default function RootLayout() {
   // 14 Ekim 2026: uygulama on plana her geldiginde OTA guncellemesini
@@ -240,18 +229,10 @@ function RootNavigator() {
   const { isLoading, isAuthenticated } = useAuth();
   const { scheme } = useThemeMode();
   const kidTheme = useIsKidMode();
-  const [minTimeElapsed, setMinTimeElapsed] = useState(false);
-
   useEffect(() => {
-    // Native splash'i hemen kapatıp yerine JS seviyesindeki AnimatedSplash'i
-    // geçiriyoruz -- böylece "statik logo -> boş ekran -> uygulama" yerine
-    // "statik logo -> animasyonlu açılış -> uygulama" akışı oluyor.
+    // Açılış animasyonu yok (28 Aralık 2026): native logo ekranı kapanır, oturum okunurken çark döner.
     SplashScreen.hideAsync().catch(() => {});
-    const timer = setTimeout(() => setMinTimeElapsed(true), MIN_SPLASH_MS);
-    return () => clearTimeout(timer);
   }, []);
-
-  const showIntro = isLoading || !minTimeElapsed;
 
   return (
     <>
@@ -267,10 +248,10 @@ function RootNavigator() {
           </Stack.Protected>
         </Stack>
       )}
-      {showIntro && (
-        <Animated.View style={StyleSheet.absoluteFill} exiting={FadeOut.duration(450)}>
-          <AnimatedSplash />
-        </Animated.View>
+      {isLoading && (
+        <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}>
+          <ActivityIndicator size="large" color="#4c6fff" />
+        </View>
       )}
     </>
   );

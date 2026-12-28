@@ -38,7 +38,7 @@ export default function BluffPage() {
   const t = bluffT(locale);
   const qc = useQueryClient();
   const source = useGameSource();
-  // Sayfa yenilenirse odada kal. (Layout oturum hazır olana dek splash gösterdiği için sayfa istemcide kurulur.)
+  // Sayfa yenilenirse odada kal. (Layout oturum hazır olana dek yükleniyor gösterdiği için sayfa istemcide kurulur.)
   const [code, setCode] = useState<string | null>(() => {
     if (typeof window === 'undefined') return null;
     try { return window.sessionStorage.getItem(STORE); } catch { return null; }

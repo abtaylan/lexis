@@ -29,14 +29,41 @@ export function asCategory(v: unknown): NewsCategory | null {
   return CAT_ORDER.includes(v as NewsCategory) ? (v as NewsCategory) : null;
 }
 
-export async function fetchNewsList(lang: Locale, level: NewsLevel, page: number, cat: NewsCategory | null) {
+export async function fetchNewsList(
+  lang: Locale, level: NewsLevel, page: number, cat: NewsCategory | null, month: string | null = null, search = '',
+) {
   try {
-    const r = await fetch(`${API}/public?lang=${lang}&level=${level}&page=${page}${cat ? `&category=${cat}` : ''}`, { next: { revalidate: 300 } });
+    const p = new URLSearchParams({ lang, level, page: String(page) });
+    if (cat) p.set('category', cat);
+    if (month) p.set('month', month);
+    if (search) p.set('q', search);
+    const r = await fetch(`${API}/public?${p}`, { next: { revalidate: 300 } });
     if (!r.ok) return null;
     return (await r.json()) as { items: NewsSummary[]; page: number; has_more: boolean };
   } catch {
     return null;
   }
+}
+
+export interface NewsFacets { months: { month: string; count: number }[]; categories: Partial<Record<NewsCategory, number>> }
+
+export async function fetchNewsFacets() {
+  try {
+    const r = await fetch(`${API}/public/facets`, { next: { revalidate: 300 } });
+    if (!r.ok) return null;
+    return (await r.json()) as NewsFacets;
+  } catch {
+    return null;
+  }
+}
+
+export function asMonth(v: unknown): string | null {
+  return typeof v === 'string' && /^20\d{2}-(0[1-9]|1[0-2])$/.test(v) ? v : null;
+}
+
+export function formatMonth(month: string, locale: Locale) {
+  return new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric', timeZone: 'UTC' })
+    .format(new Date(`${month}-01T00:00:00Z`));
 }
 
 export async function fetchNewsArticle(slug: string, lang: Locale) {
@@ -102,4 +129,21 @@ export const NEWS_STRINGS: Record<Locale, S> = {
   zh: { tagline: '适合你水平的简短新闻。阅读、收听、学习新词。', newsLang: '新闻语言', level: '级别', levelHint: ['初级', '中级', '高级'], read: '阅读', listen: '收听', stop: '停止', translate: '用 Google 翻译', words: '生词', question: '想一想，答一答', sources: '来源', soon: '该语言版本即将推出。', empty: '新闻即将推出。', error: '新闻加载失败，请稍后再试。', back: '返回', newer: '较新', older: '较旧', cats: ['科学', '太空', '自然', '动物', '科技', '健康', '体育', '文化', '历史', '社会', '世界'], all: '全部' },
   ja: { tagline: 'レベル別の短いニュース。読んで、聞いて、単語を覚えよう。', newsLang: 'ニュースの言語', level: 'レベル', levelHint: ['初級', '中級', '上級'], read: '読む', listen: '聞く', stop: '停止', translate: 'Google翻訳で訳す', words: '難しい単語', question: '考えて答えよう', sources: '出典', soon: 'この言語は近日公開です。', empty: 'ニュースは近日公開です。', error: 'ニュースを読み込めませんでした。', back: '戻る', newer: '新しい記事', older: '古い記事', cats: ['科学', '宇宙', '自然', '動物', 'テクノロジー', '健康', 'スポーツ', '文化', '歴史', '社会', '世界'], all: 'すべて' },
   ko: { tagline: '내 수준에 맞는 짧은 뉴스. 읽고, 듣고, 새 단어를 배워요.', newsLang: '뉴스 언어', level: '레벨', levelHint: ['초급', '중급', '고급'], read: '읽기', listen: '듣기', stop: '정지', translate: 'Google 번역으로 보기', words: '어려운 단어', question: '생각하고 답해 보세요', sources: '출처', soon: '이 언어는 곧 제공됩니다.', empty: '뉴스가 곧 제공됩니다.', error: '뉴스를 불러오지 못했습니다.', back: '뒤로', newer: '최신', older: '이전', cats: ['과학', '우주', '자연', '동물', '기술', '건강', '스포츠', '문화', '역사', '사회', '세계'], all: '전체' },
+};
+
+/** Arşiv, arama ve diğer haberler metinleri. */
+export const NEWS_EXTRA: Record<Locale, { dates: string; search: string; more: string }> = {
+  tr: { dates: 'Tüm tarihler', search: 'Haberlerde ara', more: 'Diğer haberler' },
+  en: { dates: 'All dates', search: 'Search news', more: 'More news' },
+  de: { dates: 'Alle Daten', search: 'Nachrichten suchen', more: 'Weitere Nachrichten' },
+  fr: { dates: 'Toutes les dates', search: 'Rechercher', more: 'Autres actualités' },
+  es: { dates: 'Todas las fechas', search: 'Buscar noticias', more: 'Más noticias' },
+  it: { dates: 'Tutte le date', search: 'Cerca notizie', more: 'Altre notizie' },
+  pt: { dates: 'Todas as datas', search: 'Procurar notícias', more: 'Mais notícias' },
+  nl: { dates: 'Alle datums', search: 'Nieuws zoeken', more: 'Meer nieuws' },
+  ru: { dates: 'Все даты', search: 'Поиск новостей', more: 'Другие новости' },
+  ar: { dates: 'كل التواريخ', search: 'ابحث في الأخبار', more: 'أخبار أخرى' },
+  zh: { dates: '全部日期', search: '搜索新闻', more: '更多新闻' },
+  ja: { dates: 'すべての日付', search: 'ニュースを検索', more: 'ほかのニュース' },
+  ko: { dates: '전체 날짜', search: '뉴스 검색', more: '다른 뉴스' },
 };

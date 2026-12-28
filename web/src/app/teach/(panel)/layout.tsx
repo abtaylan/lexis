@@ -7,7 +7,7 @@ import { useAuth } from '@/store/auth';
 import { useKidMode } from '@/store/kidMode';
 import { teachApi, type TeachMe } from '@/lib/teachApi';
 import { activeTeach } from '@/lib/teachMenu';
-import { AnimatedSplash } from '@/components/AnimatedSplash';
+import { PageLoading } from '@/components/PageLoading';
 import { BackHomeBar } from '@/components/layout/BackHomeBar';
 import { TeachSidebar } from '@/components/teach/TeachSidebar';
 import { ErrorNote, useTeachT } from '@/components/teach/ui';
@@ -38,7 +38,7 @@ export default function TeachPanelLayout({ children }: { children: React.ReactNo
   }, [isAuthenticated, kidReady, kidMode, denied, router]);
 
   if (failed) return <div className="p-6"><ErrorNote>{t.error}</ErrorNote></div>;
-  if (isLoading || !isAuthenticated || !kidReady || kidMode || !me || denied) return <AnimatedSplash />;
+  if (isLoading || !isAuthenticated || !kidReady || kidMode || !me || denied) return <PageLoading />;
 
   const home = pathname === '/teach';
   const { section, sub } = activeTeach(pathname);

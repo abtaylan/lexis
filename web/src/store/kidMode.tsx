@@ -6,7 +6,7 @@
 // NOT: Bu bir "çocuk kilidi"dir, sertleştirilmiş güvenlik sınırı değil — tarayıcı verisini silen
 // biri modu kapatabilir. Amaç, 9+ yaş çocuğun kazara yetişkin alanına geçmesini engellemek.
 // useSyncExternalStore: sunucu/hydration anında 'ssr' döner, böylece localStorage okunurken
-// hydration uyuşmazlığı olmaz (kidReady=false iken layout splash gösterir).
+// hydration uyuşmazlığı olmaz (kidReady=false iken layout yükleniyor gösterir).
 import { useCallback, useSyncExternalStore } from 'react';
 import { useAuth } from '@/store/auth';
 
