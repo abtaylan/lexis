@@ -380,7 +380,9 @@ function PlanCard({ plan, now, onDelete }: { plan: ExamPlan; now: number; onDele
   );
 }
 
-export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
+// compact: çalışma programı zaten kuruluysa takvim tek satıra iner, istenirse açılır.
+export function ExamPlanner({ templates, compact = false, refreshKey = 0 }: { templates: PlanTemplate[]; compact?: boolean; refreshKey?: number }) {
+  const [expanded, setExpanded] = useState(false);
   const { locale } = useLocale();
   const L = STR_ALL[locale] ?? STR.en;
   const [exams, setExams] = useState<ExamCalendarItem[]>([]);
@@ -408,7 +410,7 @@ export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
   }, [L.loadErr]);
 
   // eslint-disable-next-line react-hooks/set-state-in-effect -- mount'ta veri çekme deseni (sayfadaki diğer bileşenlerle aynı)
-  useEffect(() => { load(); }, [load]);
+  useEffect(() => { load(); }, [load, refreshKey]);
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- canlı geri sayım saati
     setNow(Date.now());
@@ -432,8 +434,38 @@ export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
 
   const nextParts = next && now ? parts(new Date(next.exam_at).getTime() - now) : null;
 
+  const target = exams.find((e) => planned.has(e.id)) ?? next;
+  const targetDate = target ? new Date(target.exam_at).toLocaleDateString(L.locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Istanbul' }) : '';
+  const toggleRow = compact && (
+    <button
+      type="button"
+      onClick={() => setExpanded((v) => !v)}
+      aria-expanded={expanded}
+      className="w-full flex items-center justify-between gap-3 text-left bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm px-4 py-3"
+    >
+      <span className="flex items-center gap-2 min-w-0">
+        <CalendarClock className="w-5 h-5 text-[#9A3412] shrink-0" />
+        <span className="min-w-0">
+          <span className="block text-sm font-semibold text-gray-900 dark:text-slate-100">{L.title}</span>
+          {target && (
+            <span className="block text-xs text-gray-500 dark:text-slate-400 truncate">
+              {target.name} · {targetDate}
+              {now ? ` · ${parts(new Date(target.exam_at).getTime() - now).days} ${L.daysLeft}` : ''}
+            </span>
+          )}
+        </span>
+      </span>
+      <span className="flex items-center gap-2 shrink-0">
+        {target && planned.has(target.id) && <span className="text-[10px] font-medium text-[#0F6E56] bg-[#E1F5EE] rounded-md px-1.5 py-0.5">{L.hasPlan}</span>}
+        {expanded ? <ChevronUp className="w-4 h-4 text-gray-400" /> : <ChevronDown className="w-4 h-4 text-gray-400" />}
+      </span>
+    </button>
+  );
+  if (compact && !expanded) return <div>{toggleRow}</div>;
+
   return (
     <div className="space-y-4">
+      {toggleRow}
       <div className="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-5">
         <div className="flex items-start justify-between flex-wrap gap-3 mb-4">
           <div className="flex items-center gap-2">
@@ -511,8 +543,8 @@ export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
                           </p>
                         )}
                       </div>
-                      <div className={`w-5 h-5 rounded-md border flex items-center justify-center shrink-0 ${isSel ? 'bg-[#4C6FFF] border-[#4C6FFF]' : 'border-gray-300 dark:border-slate-600'}`}>
-                        {isSel && <Check className="w-3.5 h-3.5 text-white" />}
+                      <div className={`w-5 h-5 rounded-md border flex items-center justify-center shrink-0 ${isSel ? 'bg-[#4C6FFF] border-[#4C6FFF]' : planned.has(e.id) ? 'bg-[#0F6E56] border-[#0F6E56]' : 'border-gray-300 dark:border-slate-600'}`}>
+                        {(isSel || planned.has(e.id)) && <Check className="w-3.5 h-3.5 text-white" />}
                       </div>
                     </div>
                     <div className="mt-2 flex items-center justify-between gap-2">

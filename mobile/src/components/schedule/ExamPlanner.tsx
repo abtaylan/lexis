@@ -408,7 +408,9 @@ function PlanCard({ plan, now, onDelete }: { plan: ExamPlan; now: number; onDele
   );
 }
 
-export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
+// compact: çalışma programı zaten kuruluysa takvim tek satıra iner, istenirse açılır.
+export function ExamPlanner({ templates, compact = false }: { templates: PlanTemplate[]; compact?: boolean }) {
+  const [expanded, setExpanded] = useState(false);
   const { locale } = useLocale();
   const L = STR_ALL[locale] ?? STR.en;
   const c = useThemeColors();
@@ -451,8 +453,34 @@ export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
   const selectedExams = exams.filter((e) => selected.includes(e.id));
   const toggle = (id: string) => setSelected((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]));
 
+  const target = exams.find((e) => planned.has(e.id)) ?? next;
+  const toggleRow = compact && (
+    <Card style={{ marginBottom: spacing.md }}>
+      <Pressable
+        onPress={() => setExpanded((v) => !v)}
+        accessibilityRole="button"
+        accessibilityState={{ expanded }}
+        style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm }}
+      >
+        <CalendarClock color={c.danger} size={18} />
+        <View style={{ flex: 1 }}>
+          <Text style={{ color: c.text, fontSize: 14, fontWeight: '800' }}>{L.title}</Text>
+          {target && (
+            <Text style={{ color: c.textMuted, fontSize: 11, marginTop: 2 }}>
+              {target.name} · {fmt(istanbulDay(target.exam_at), L)} · {parts(new Date(target.exam_at).getTime() - now).days} {L.daysLeft}
+            </Text>
+          )}
+        </View>
+        {target && planned.has(target.id) && <Check color={c.success} size={16} />}
+        {expanded ? <ChevronUp color={c.textMuted} size={16} /> : <ChevronDown color={c.textMuted} size={16} />}
+      </Pressable>
+    </Card>
+  );
+  if (compact && !expanded) return <View style={{ marginBottom: spacing.sm }}>{toggleRow}</View>;
+
   return (
     <View style={{ marginBottom: spacing.lg }}>
+      {toggleRow}
       <Card style={{ marginBottom: spacing.md }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm, marginBottom: spacing.sm }}>
           <View style={{ width: 34, height: 34, borderRadius: radius.md, backgroundColor: c.dangerSoft, alignItems: 'center', justifyContent: 'center' }}>
@@ -525,8 +553,8 @@ export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
                           </Text>
                         ) : null}
                       </View>
-                      <View style={{ width: 22, height: 22, borderRadius: 6, borderWidth: 1, borderColor: isSel ? c.primary : c.border, backgroundColor: isSel ? c.primary : 'transparent', alignItems: 'center', justifyContent: 'center' }}>
-                        {isSel && <Check color="#fff" size={14} />}
+                      <View style={{ width: 22, height: 22, borderRadius: 6, borderWidth: 1, borderColor: isSel ? c.primary : planned.has(e.id) ? c.success : c.border, backgroundColor: isSel ? c.primary : planned.has(e.id) ? c.success : 'transparent', alignItems: 'center', justifyContent: 'center' }}>
+                        {(isSel || planned.has(e.id)) && <Check color="#fff" size={14} />}
                       </View>
                     </View>
                     <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginTop: 6 }}>

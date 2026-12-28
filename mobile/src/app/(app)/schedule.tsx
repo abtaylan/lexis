@@ -12,6 +12,7 @@ import { router } from 'expo-router';
 import { useLocale, upperT } from '@/i18n';
 import { scheduleApi } from '@/api/schedule';
 import { ExamPlanner } from '@/components/schedule/ExamPlanner';
+import { linkExamPlan } from '@/api/linkExamPlan';
 import { ClassProgram } from '@/components/teach/ClassProgram';
 import type { ScheduleCreate, ScheduleItem, ScheduleTemplate, ScheduleMiss } from '@/api/types';
 import { useThemeColors } from '@/hooks/useThemeColors';
@@ -357,7 +358,7 @@ export default function ScheduleScreen() {
   });
 
   const applyTemplateMutation = useMutation({
-    mutationFn: async ({ templateItems, replace }: { templateItems: ScheduleCreate[]; replace: boolean }) => {
+    mutationFn: async ({ templateItems, replace, name, kind }: { templateItems: ScheduleCreate[]; replace: boolean; name: string; kind: 'ready' | 'custom' }) => {
       if (replace && items && items.length > 0) {
         await Promise.all(items.map((it) => scheduleApi.delete(it.id).catch(() => {})));
       }
@@ -372,8 +373,12 @@ export default function ScheduleScreen() {
         // once hatirlatma ayarlaniyor.
         await scheduleApi.create({ ...it, reminder_lead: it.reminder_lead ?? '1hour' }).catch(() => {});
       }
+      await linkExamPlan(name, kind, templateItems);
     },
-    onSuccess: () => qc.invalidateQueries({ queryKey: ['schedule'] }),
+    onSuccess: () => {
+      qc.invalidateQueries({ queryKey: ['schedule'] });
+      qc.invalidateQueries({ queryKey: ['exam-plans'] });
+    },
   });
 
   const weekdays = t('weekdayLabels').split(',');
@@ -520,7 +525,7 @@ export default function ScheduleScreen() {
         )}
 
         <ClassProgram />
-        <ExamPlanner templates={TEMPLATES.map((tp) => ({ id: tp.id, name: tp.name, desc: tp.desc, accent: tp.accent, items: tp.items }))} />
+        <ExamPlanner compact={isLoading || (items?.length ?? 0) > 0} templates={TEMPLATES.map((tp) => ({ id: tp.id, name: tp.name, desc: tp.desc, accent: tp.accent, items: tp.items }))} />
         <MissedThisWeekCard />
 
         {!isLoading && !hasItems && (
@@ -654,9 +659,9 @@ export default function ScheduleScreen() {
         visible={templatesOpen}
         hasExisting={hasItems}
         applying={applyTemplateMutation.isPending}
-        onApply={(templateItems, replace) => {
+        onApply={(templateItems, replace, name, kind) => {
           applyTemplateMutation.mutate(
-            { templateItems, replace },
+            { templateItems, replace, name, kind },
             { onSuccess: () => setTemplatesOpen(false) }
           );
         }}
@@ -777,7 +782,7 @@ function TemplateModal({
   visible: boolean;
   hasExisting: boolean;
   applying: boolean;
-  onApply: (items: ScheduleCreate[], replace: boolean) => void;
+  onApply: (items: ScheduleCreate[], replace: boolean, name: string, kind: 'ready' | 'custom') => void;
   onClose: () => void;
 }) {
   const { t } = useLocale();
@@ -801,9 +806,9 @@ function TemplateModal({
       .finally(() => setLoadingCustom(false));
   }, [visible]);
 
-  const apply = (id: string, items: ScheduleCreate[]) => {
+  const apply = (id: string, items: ScheduleCreate[], name: string, kind: 'ready' | 'custom') => {
     setApplyingId(id);
-    onApply(items, replace);
+    onApply(items, replace, name, kind);
   };
 
   useEffect(() => {
@@ -885,7 +890,7 @@ function TemplateModal({
                   </View>
                   <Pressable
                     disabled={applyingId !== null}
-                    onPress={() => apply(tpl.id, tpl.items)}
+                    onPress={() => apply(tpl.id, tpl.items, tpl.name, 'ready')}
                     style={[styles.applyBtn, { backgroundColor: activeAccent, opacity: applyingId !== null ? 0.6 : 1 }]}
                   >
                     <Check color="#fff" size={14} />
@@ -933,7 +938,7 @@ function TemplateModal({
                       </Pressable>
                       <Pressable
                         disabled={applyingId !== null}
-                        onPress={() => apply(tpl.id, tpl.items)}
+                        onPress={() => apply(tpl.id, tpl.items, tpl.name, 'custom')}
                         style={[styles.applyBtn, { backgroundColor: c.warning, opacity: applyingId !== null ? 0.6 : 1 }]}
                       >
                         <Check color="#fff" size={14} />

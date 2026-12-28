@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 import { scheduleApi } from '@/lib/api';
 import { ExamPlanner } from '@/components/schedule/ExamPlanner';
+import { linkExamPlan } from '@/lib/linkExamPlan';
 import { ClassProgram } from '@/components/teach/ClassProgram';
 import { useLocale } from '@/lib/i18n';
 import { useAuth } from '@/store/auth';
@@ -227,7 +228,7 @@ const EMPTY_FORM: ScheduleCreate = { day_of_week: 1, time_slot: '09:00', activit
 function TemplateModal({ templates, hasExisting, onApply, onClose }: {
   templates: Template[];
   hasExisting: boolean;
-  onApply: (items: ScheduleCreate[], replace: boolean) => Promise<void>;
+  onApply: (items: ScheduleCreate[], replace: boolean, name: string, kind: 'ready' | 'custom') => Promise<void>;
   onClose: () => void;
 }) {
   const { t } = useLocale();
@@ -245,9 +246,9 @@ function TemplateModal({ templates, hasExisting, onApply, onClose }: {
       .finally(() => setLoadingCustom(false));
   }, []);
 
-  const apply = async (id: string, items: ScheduleCreate[]) => {
+  const apply = async (id: string, items: ScheduleCreate[], name: string, kind: 'ready' | 'custom') => {
     setApplying(id);
-    try { await onApply(items, replace); onClose(); }
+    try { await onApply(items, replace, name, kind); onClose(); }
     finally { setApplying(null); }
   };
 
@@ -303,7 +304,7 @@ function TemplateModal({ templates, hasExisting, onApply, onClose }: {
                   </div>
                 </div>
                 <button
-                  onClick={() => apply(tpl.id, tpl.items)}
+                  onClick={() => apply(tpl.id, tpl.items, tpl.name, 'ready')}
                   disabled={applying !== null}
                   className="flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-medium text-white shrink-0 transition-colors disabled:opacity-50"
                   style={{ backgroundColor: tpl.accent }}
@@ -353,7 +354,7 @@ function TemplateModal({ templates, hasExisting, onApply, onClose }: {
                           {deletingId === tpl.id ? <Loader2 className="w-4 h-4 animate-spin" /> : <Trash2 className="w-4 h-4" />}
                         </button>
                         <button
-                          onClick={() => apply(tpl.id, tpl.items)}
+                          onClick={() => apply(tpl.id, tpl.items, tpl.name, 'custom')}
                           disabled={applying !== null}
                           className="flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-medium text-white bg-[#B7791F] hover:bg-[#9c6519] transition-colors disabled:opacity-50"
                         >
@@ -598,6 +599,7 @@ export default function SchedulePage() {
   const [showTemplates, setShowTemplates] = useState(false);
   const [showSaveTemplate, setShowSaveTemplate] = useState(false);
   const [showExport, setShowExport] = useState(false);
+  const [examRefresh, setExamRefresh] = useState(0);
   const [missedRefresh, setMissedRefresh] = useState(0);
   // 15 Ekim 2026 kullanıcı isteği: Program Haritası dışında, bu sayfada da
   // (yıllık/aylık/haftalık) takvim gösterimi — mevcut gün-ızgarası görünümüne
@@ -678,7 +680,7 @@ export default function SchedulePage() {
     }
   };
 
-  const applyTemplate = async (templateItems: ScheduleCreate[], replace: boolean) => {
+  const applyTemplate = async (templateItems: ScheduleCreate[], replace: boolean, name: string, kind: 'ready' | 'custom') => {
     if (replace) {
       await Promise.all(items.map((it) => scheduleApi.delete(it.id).catch(() => {})));
     }
@@ -686,6 +688,8 @@ export default function SchedulePage() {
     for (const it of templateItems) {
       await scheduleApi.create(it).catch(() => {});
     }
+    await linkExamPlan(name, kind, templateItems);
+    setExamRefresh((n) => n + 1);
     await load();
   };
 
@@ -791,7 +795,7 @@ export default function SchedulePage() {
       )}
 
       <ClassProgram onAdded={() => window.location.reload()} />
-      <ExamPlanner templates={templates.map((tpl) => ({ id: tpl.id, name: tpl.name, desc: tpl.desc, accent: tpl.accent, items: tpl.items.map((i) => ({ day_of_week: i.day_of_week, time_slot: i.time_slot, activity: i.activity, duration_min: i.duration_min, link_url: i.link_url || undefined })) }))} />
+      <ExamPlanner compact={loading || items.length > 0} refreshKey={examRefresh} templates={templates.map((tpl) => ({ id: tpl.id, name: tpl.name, desc: tpl.desc, accent: tpl.accent, items: tpl.items.map((i) => ({ day_of_week: i.day_of_week, time_slot: i.time_slot, activity: i.activity, duration_min: i.duration_min, link_url: i.link_url || undefined })) }))} />
       <MissedThisWeekCard refreshToken={missedRefresh} />
 
       {loading ? (
