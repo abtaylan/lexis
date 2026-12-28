@@ -443,7 +443,7 @@ export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
               <p className="text-xs text-gray-400 dark:text-slate-500 max-w-xl">{L.sub}</p>
             </div>
           </div>
-          <a href="https://www.osym.gov.tr/TR,8797/takvim.html" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-xs text-gray-400 dark:text-slate-500 hover:text-[#185FA5] underline decoration-dotted">
+          <a href="https://www.osym.gov.tr/Sayfa/SinavTakvimi" target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-xs text-gray-400 dark:text-slate-500 hover:text-[#185FA5] underline decoration-dotted">
             {L.verify}<ExternalLink className="w-3 h-3" />
           </a>
         </div>

@@ -463,7 +463,7 @@ export function ExamPlanner({ templates }: { templates: PlanTemplate[] }) {
             <Text style={{ color: c.textMuted, fontSize: 11 }}>{L.sub}</Text>
           </View>
         </View>
-        <Pressable onPress={() => Linking.openURL('https://www.osym.gov.tr/TR,8797/takvim.html')}>
+        <Pressable onPress={() => Linking.openURL('https://www.osym.gov.tr/Sayfa/SinavTakvimi')}>
           <Text style={{ color: c.textMuted, fontSize: 11, textDecorationLine: 'underline', marginBottom: spacing.sm }}>{L.verify}</Text>
         </Pressable>
 
