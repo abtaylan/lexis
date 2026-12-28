@@ -685,7 +685,7 @@ export default function DashboardScreen() {
         {/* Günlük Kelime Avı (24 Eylül 2026, Madde 2 seçimi) — kendi sorgusunu
             kendi yapan soft-disable kart, bugünün kelimesi yoksa hiç render
             edilmez. */}
-        {isTeacher ? <TeachEntry /> : null}
+        <TeachEntry enabled={isTeacher} />
         <DailyWordCard />
 
         {/* Kullanıcı isteği (3 Kasım 2026): ana seviye -> hedef seviye
