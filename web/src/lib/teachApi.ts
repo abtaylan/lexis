@@ -40,6 +40,10 @@ export interface TeachOrgOverview {
   org_id: string; name: string; active: boolean; expires_at: string | null; created_at: string | null; classes: number; students: number; assignments: number; completion_rate: number | null;
   teachers: { username: string | null; classes: number; students: number; assignments: number; completion_rate: number | null }[];
 }
+export interface TeachMyQuiz { id: string; class_name: string; index: number; total: number; question: string; options: string[]; revealed: boolean; answer_index: number | null; my_choice: number | null }
+export interface TeachMyFile { id: string; class_id: string; class_name: string; name: string; size: number; created_at: string }
+export interface TeachQuizState { id: string; index: number; total: number; revealed: boolean; finished: boolean; question: string; options: string[]; answer_index: number | null; answered: number; student_count: number; counts: number[] | null; leaders: { username: string | null; score: number }[] }
+export interface TeachNotifyPrefs { on_question: boolean; on_submission: boolean; tell_assignment: boolean; tell_announcement: boolean }
 export interface TeachReportCard {
   class_id: string; class_name: string; username: string | null; assigned: number; completed: number; late: number; avg_score: number | null; note: string;
   attendance: Record<'present' | 'absent' | 'late' | 'excused', number>;
@@ -137,6 +141,24 @@ export const teachApi = {
   myExitTickets: async () => (await api.get<{ items: TeachMyExitTicket[] }>('/teach/my/exit-tickets')).data.items,
   answerExitTicket: async (id: string, answer: string) => { await api.post(`/teach/my/exit-tickets/${id}`, { answer }); },
   orgOverview: async () => (await api.get<{ items: TeachOrgOverview[] }>('/teach/org/overview')).data.items,
+  myQuiz: async () => (await api.get<{ item: TeachMyQuiz | null }>('/teach/my/quiz')).data.item,
+  answerQuiz: async (id: string, index: number, choice: number) => { await api.post(`/teach/my/quiz/${id}`, { index, choice }); },
+  myFiles: async () => (await api.get<{ items: TeachMyFile[] }>('/teach/my/files')).data.items,
+  fileUrl: async (id: string) => (await api.get<{ url: string }>(`/teach/files/${id}/url`)).data.url,
+  quiz: async (classId: string) => (await api.get<{ item: TeachQuizState | null }>('/teach/quiz', { params: { class_id: classId } })).data.item,
+  startQuiz: async (classId: string, ids: string[]) => { await api.post('/teach/quiz', { class_id: classId, question_ids: ids }); },
+  advanceQuiz: async (id: string, index: number, revealed: boolean) => { await api.post(`/teach/quiz/${id}/advance`, { index, revealed }); },
+  endQuiz: async (id: string) => { await api.post(`/teach/quiz/${id}/end`); },
+  files: async (classId: string) => (await api.get<{ items: Omit<TeachMyFile, 'class_name'>[] }>('/teach/files', { params: { class_id: classId } })).data.items,
+  uploadFile: async (classId: string, file: File) => {
+    const form = new FormData();
+    form.append('class_id', classId);
+    form.append('file', file);
+    await api.post('/teach/files', form, { headers: { 'Content-Type': 'multipart/form-data' } });
+  },
+  removeFile: async (id: string) => { await api.delete(`/teach/files/${id}`); },
+  notifyPrefs: async () => (await api.get<TeachNotifyPrefs>('/teach/notify-prefs')).data,
+  saveNotifyPrefs: async (p: TeachNotifyPrefs) => { await api.put('/teach/notify-prefs', p); },
   myClasses: async () => (await api.get<{ items: TeachMyClass[] }>('/teach/my/classes')).data.items,
   leaveClass: async (id: string) => { await api.delete(`/teach/my/classes/${id}`); },
   myAssignments: async () => (await api.get<{ items: TeachMyAssignment[] }>('/teach/my/assignments')).data.items,

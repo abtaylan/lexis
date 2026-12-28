@@ -29,9 +29,19 @@ döndürmez.
 import json
 import secrets
 from datetime import UTC, date, datetime, timedelta, timezone
+from urllib.parse import quote
 from uuid import UUID
 
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import (
+    APIRouter,
+    BackgroundTasks,
+    Depends,
+    File,
+    Form,
+    HTTPException,
+    Query,
+    UploadFile,
+)
 
 from app.core.auth import get_current_user
 from app.core.database import supabase_admin
@@ -52,8 +62,12 @@ from app.schemas.teach import (
     JoinRequest,
     LessonPlanCreate,
     MotivationSave,
+    NotifyPrefs,
     QuestionAnswer,
     QuestionCreate,
+    QuizAdvance,
+    QuizAnswer,
+    QuizCreate,
     ReportNote,
     RubricCreate,
     StudyPlanSave,
@@ -61,6 +75,7 @@ from app.schemas.teach import (
     TemplateCreate,
     TimetableSave,
 )
+from app.services.notify import notify_user
 
 router = APIRouter()
 
@@ -392,7 +407,9 @@ async def join_class(body: JoinRequest, current_user=Depends(get_current_user)):
 
 # ---------- ödevler (öğretmen) ----------
 @router.post("/assignments", status_code=201)
-async def create_assignment(body: AssignmentCreate, current_user=Depends(get_current_user)):
+async def create_assignment(
+    body: AssignmentCreate, background: BackgroundTasks, current_user=Depends(get_current_user)
+):
     cls = _managed_class(str(body.class_id), current_user.id)
     _require_active(cls["org_id"])
     if cls["archived"]:
@@ -454,6 +471,8 @@ async def create_assignment(body: AssignmentCreate, current_user=Depends(get_cur
         supabase_admin.table("teach_assignment_targets").insert(
             [{"assignment_id": assignment["id"], "user_id": u} for u in targets]
         ).execute()
+    if _prefs(current_user.id)["tell_assignment"]:
+        background.add_task(_tell, targets or _student_ids(cls["id"]), cls["name"], f"📝 {assignment['title']}")
     return _assignment_summary(assignment)
 
 
@@ -626,7 +645,12 @@ async def my_assignment_detail(assignment_id: UUID, current_user=Depends(get_cur
 
 
 @router.post("/my/assignments/{assignment_id}/submit")
-async def submit_assignment(assignment_id: UUID, body: SubmissionCreate, current_user=Depends(get_current_user)):
+async def submit_assignment(
+    assignment_id: UUID,
+    body: SubmissionCreate,
+    background: BackgroundTasks,
+    current_user=Depends(get_current_user),
+):
     assignment = _my_assignment(str(assignment_id), current_user.id)
     if body.correct > body.total:
         raise HTTPException(status_code=400, detail="Doğru sayısı toplamdan büyük olamaz.")
@@ -635,6 +659,11 @@ async def submit_assignment(assignment_id: UUID, body: SubmissionCreate, current
     score = round(body.correct * 100 / body.total) if body.total else None
 
     previous = _my_submission(assignment["id"], current_user.id)
+    if (previous or {}).get("status") != "completed":
+        cls = _one("teach_classes", "id", assignment["class_id"])
+        if cls and cls.get("owner_id") and _prefs(cls["owner_id"])["on_submission"]:
+            name = _usernames([current_user.id]).get(current_user.id) or "—"
+            background.add_task(_tell, [cls["owner_id"]], cls["name"], f"✅ {name} · {assignment['title']}", False)
     # "Zorlanılan kelimeler" ilk denemeye bakar: sonraki denemeler onu ezmez.
     old_detail = (previous or {}).get("detail") or {}
     detail = dict(body.detail)
@@ -882,14 +911,19 @@ async def list_announcements(class_id: UUID, current_user=Depends(get_current_us
 
 
 @router.post("/announcements", status_code=201)
-async def create_announcement(body: AnnouncementCreate, current_user=Depends(get_current_user)):
+async def create_announcement(
+    body: AnnouncementCreate, background: BackgroundTasks, current_user=Depends(get_current_user)
+):
     cls = _writable_class(str(body.class_id), current_user.id)
     title, text = body.title.strip(), body.body.strip()
     if len(title) < 2 or not text:
         raise HTTPException(status_code=400, detail="Başlık ve mesaj boş olamaz.")
-    return supabase_admin.table("teach_announcements").insert(
+    row = supabase_admin.table("teach_announcements").insert(
         {"class_id": cls["id"], "author_id": current_user.id, "title": title, "body": text}
     ).execute().data[0]
+    if _prefs(current_user.id)["tell_announcement"]:
+        background.add_task(_tell, _student_ids(cls["id"]), cls["name"], f"📣 {title}")
+    return row
 
 
 @router.delete("/announcements/{announcement_id}", status_code=204)
@@ -1540,7 +1574,7 @@ async def my_questions(current_user=Depends(get_current_user)):
 
 
 @router.post("/my/questions", status_code=201)
-async def ask_question(body: QuestionCreate, current_user=Depends(get_current_user)):
+async def ask_question(body: QuestionCreate, background: BackgroundTasks, current_user=Depends(get_current_user)):
     class_id = str(body.class_id)
     if class_id not in _my_active_classes(current_user.id):
         raise HTTPException(status_code=404, detail="Sınıf bulunamadı.")
@@ -1558,9 +1592,13 @@ async def ask_question(body: QuestionCreate, current_user=Depends(get_current_us
     ) or []
     if len(open_rows) >= MAX_OPEN_QUESTIONS:
         raise HTTPException(status_code=429, detail="Yanıt bekleyen çok sorun var; önce yanıtlanmalarını bekle.")
-    return supabase_admin.table("teach_questions").insert(
+    row = supabase_admin.table("teach_questions").insert(
         {"class_id": class_id, "student_id": current_user.id, "body": text}
     ).execute().data[0]
+    cls = _one("teach_classes", "id", class_id)
+    if cls and cls.get("owner_id") and _prefs(cls["owner_id"])["on_question"]:
+        background.add_task(_tell, [cls["owner_id"]], cls["name"], f"❓ {text}", False)
+    return row
 
 
 # ─── Soru bankası ────────────────────────────────────────────────────────────
@@ -1757,3 +1795,280 @@ async def org_overview(current_user=Depends(get_current_user)):
             ],
         })
     return {"items": items}
+
+
+# ─── Bildirimler ─────────────────────────────────────────────────────────────
+
+DEFAULT_PREFS = {"on_question": True, "on_submission": False, "tell_assignment": True, "tell_announcement": True}
+
+
+def _prefs(user_id: str) -> dict:
+    row = _one("teach_notify_prefs", "user_id", user_id) if user_id else None
+    return {k: (row or {}).get(k, v) for k, v in DEFAULT_PREFS.items()}
+
+
+def _tell(user_ids: list[str], title: str, message: str, to_student: bool = True) -> None:
+    """Arka plan görevi; bildirim hatası asıl işlemi etkilemez. Metin öğretmenin yazdığı içeriktir."""
+    data = {"type": "feature_announcement", "route": "/(app)/homework"} if to_student else None
+    for uid in user_ids:
+        try:
+            notify_user(uid, "teach", title[:80], message[:160], data=data)
+        except Exception as e:
+            print(f"TEACH_NOTIFY warning: {e}")
+
+
+@router.get("/notify-prefs")
+async def get_notify_prefs(current_user=Depends(get_current_user)):
+    return _prefs(current_user.id)
+
+
+@router.put("/notify-prefs", status_code=204)
+async def save_notify_prefs(body: NotifyPrefs, current_user=Depends(get_current_user)):
+    supabase_admin.table("teach_notify_prefs").upsert(
+        {"user_id": current_user.id, **body.model_dump()}, on_conflict="user_id"
+    ).execute()
+
+
+# ─── Sınıf dosyaları ─────────────────────────────────────────────────────────
+
+FILE_BUCKET = "teach-files"
+MAX_FILE_BYTES = 10 * 1024 * 1024
+MAX_CLASS_FILES = 50
+# İçerik türü istemciden değil uzantıdan belirlenir; HTML/SVG yüklenemez.
+FILE_TYPES = {
+    "pdf": "application/pdf",
+    "png": "image/png",
+    "jpg": "image/jpeg",
+    "jpeg": "image/jpeg",
+    "webp": "image/webp",
+    "docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "pptx": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+    "xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "txt": "text/plain",
+    "mp3": "audio/mpeg",
+}
+
+
+def _class_files(class_ids: list[str]) -> list[dict]:
+    return _in("teach_files", "id,class_id,name,size,created_at", "class_id", class_ids)
+
+
+@router.get("/files")
+async def list_files(class_id: UUID, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    return {"items": sorted(_class_files([cls["id"]]), key=lambda r: r["created_at"], reverse=True)}
+
+
+@router.post("/files", status_code=201)
+async def upload_file(class_id: UUID = Form(...), file: UploadFile = File(...), current_user=Depends(get_current_user)):
+    cls = _writable_class(str(class_id), current_user.id)
+    name = (file.filename or "").replace("\\", "/").split("/")[-1].strip()[-150:]
+    ext = name.rsplit(".", 1)[-1].lower() if "." in name else ""
+    if ext not in FILE_TYPES:
+        raise HTTPException(status_code=400, detail="Bu dosya türü yüklenemez.")
+    data = await file.read(MAX_FILE_BYTES + 1)
+    if not data or len(data) > MAX_FILE_BYTES:
+        raise HTTPException(status_code=400, detail="Dosya boş veya 10 MB'tan büyük.")
+    if len(_class_files([cls["id"]])) >= MAX_CLASS_FILES:
+        raise HTTPException(status_code=400, detail="Bu sınıfta dosya sınırına ulaşıldı.")
+    path = f"{cls['id']}/{secrets.token_hex(12)}.{ext}"
+    supabase_admin.storage.from_(FILE_BUCKET).upload(path, data, {"content-type": FILE_TYPES[ext]})
+    supabase_admin.table("teach_files").insert(
+        {"class_id": cls["id"], "name": name, "path": path, "size": len(data)}
+    ).execute()
+    return {"ok": True}
+
+
+@router.delete("/files/{file_id}", status_code=204)
+async def delete_file(file_id: UUID, current_user=Depends(get_current_user)):
+    row = _one("teach_files", "id", str(file_id))
+    if not row:
+        raise HTTPException(status_code=404, detail="Dosya bulunamadı.")
+    _managed_class(row["class_id"], current_user.id)
+    supabase_admin.storage.from_(FILE_BUCKET).remove([row["path"]])
+    supabase_admin.table("teach_files").delete().eq("id", row["id"]).execute()
+
+
+@router.get("/my/files")
+async def my_files(current_user=Depends(get_current_user)):
+    classes = _my_active_classes(current_user.id)
+    rows = sorted(_class_files(list(classes)), key=lambda r: r["created_at"], reverse=True)
+    return {"items": [{**r, "class_name": classes[r["class_id"]]} for r in rows]}
+
+
+@router.get("/files/{file_id}/url")
+async def file_url(file_id: UUID, current_user=Depends(get_current_user)):
+    row = _one("teach_files", "id", str(file_id))
+    if not row:
+        raise HTTPException(status_code=404, detail="Dosya bulunamadı.")
+    if row["class_id"] not in _my_active_classes(current_user.id):
+        _managed_class(row["class_id"], current_user.id)
+    signed = supabase_admin.storage.from_(FILE_BUCKET).create_signed_url(row["path"], 600, {"download": quote(row["name"])})
+    return {"url": signed["signedURL"]}
+
+
+# ─── Canlı quiz ──────────────────────────────────────────────────────────────
+
+QUIZ_HOURS = 12  # unutulan quiz öğrencide asılı kalmasın
+
+
+def _quiz_answers(quiz_id: str) -> list[dict]:
+    return _all(
+        lambda: supabase_admin.table("teach_quiz_answers")
+        .select("student_id,q_index,choice,correct")
+        .eq("quiz_id", quiz_id)
+        .order("student_id")
+        .order("q_index")
+    )
+
+
+def _latest_quiz(class_ids: list[str], open_only: bool = False) -> dict | None:
+    if not class_ids:
+        return None
+    since = (datetime.now(UTC) - timedelta(hours=QUIZ_HOURS)).isoformat()
+    query = supabase_admin.table("teach_quizzes").select("*").in_("class_id", class_ids).gte("created_at", since)
+    if open_only:
+        query = query.eq("finished", False)
+    rows = query.order("created_at", desc=True).limit(1).execute().data
+    return rows[0] if rows else None
+
+
+@router.get("/quiz")
+async def quiz_state(class_id: UUID, current_user=Depends(get_current_user)):
+    cls = _managed_class(str(class_id), current_user.id)
+    quiz = _latest_quiz([cls["id"]])
+    if not quiz:
+        return {"item": None}
+    q = quiz["questions"][quiz["current_index"]]
+    answers = _quiz_answers(quiz["id"])
+    now = [a for a in answers if a["q_index"] == quiz["current_index"]]
+    show = quiz["revealed"] or quiz["finished"]
+    scores: dict[str, int] = {}
+    for a in answers:
+        # Açıklanmamış sorunun puanı sıralamaya girmez (projeksiyonda cevabı ele verir).
+        counted = a["q_index"] != quiz["current_index"] or show
+        scores[a["student_id"]] = scores.get(a["student_id"], 0) + (1 if a["correct"] and counted else 0)
+    names = _usernames(list(scores))
+    return {"item": {
+        "id": quiz["id"],
+        "index": quiz["current_index"],
+        "total": len(quiz["questions"]),
+        "revealed": quiz["revealed"],
+        "finished": quiz["finished"],
+        "question": q["question"],
+        "options": q["options"],
+        "answer_index": q["answer_index"] if show else None,
+        "answered": len(now),
+        "student_count": len(_student_ids(cls["id"])),
+        "counts": [sum(a["choice"] == i for a in now) for i in range(len(q["options"]))] if show else None,
+        "leaders": [
+            {"username": names.get(uid), "score": s}
+            for uid, s in sorted(scores.items(), key=lambda kv: -kv[1])[:10]
+        ],
+    }}
+
+
+@router.post("/quiz", status_code=201)
+async def start_quiz(body: QuizCreate, current_user=Depends(get_current_user)):
+    cls = _writable_class(str(body.class_id), current_user.id)
+    ids = [str(i) for i in body.question_ids]
+    rows = (
+        supabase_admin.table("teach_bank_questions")
+        .select("id,question,options,answer_index")
+        .eq("owner_id", current_user.id)
+        .in_("id", ids)
+        .execute()
+        .data
+    ) or []
+    by_id = {r["id"]: r for r in rows}
+    questions = [
+        {k: by_id[i][k] for k in ("question", "options", "answer_index")} for i in ids if i in by_id
+    ]
+    if not questions:
+        raise HTTPException(status_code=400, detail="Soru seç.")
+    supabase_admin.table("teach_quizzes").update({"finished": True}).eq("class_id", cls["id"]).execute()
+    supabase_admin.table("teach_quizzes").insert({"class_id": cls["id"], "questions": questions}).execute()
+    return {"ok": True}
+
+
+def _managed_quiz(quiz_id: str, user_id: str) -> dict:
+    quiz = _one("teach_quizzes", "id", quiz_id)
+    if not quiz:
+        raise HTTPException(status_code=404, detail="Quiz bulunamadı.")
+    _managed_class(quiz["class_id"], user_id)
+    return quiz
+
+
+@router.post("/quiz/{quiz_id}/advance", status_code=204)
+async def advance_quiz(quiz_id: UUID, body: QuizAdvance, current_user=Depends(get_current_user)):
+    quiz = _managed_quiz(str(quiz_id), current_user.id)
+    if not body.revealed:
+        change = {"revealed": True}
+    elif body.index + 1 < len(quiz["questions"]):
+        change = {"current_index": body.index + 1, "revealed": False}
+    else:
+        change = {"finished": True}
+    # İstemcinin gördüğü durum şartı: çift tıklama soru atlamasın.
+    supabase_admin.table("teach_quizzes").update(change).eq("id", quiz["id"]).eq(
+        "current_index", body.index
+    ).eq("revealed", body.revealed).execute()
+
+
+@router.post("/quiz/{quiz_id}/end", status_code=204)
+async def end_quiz(quiz_id: UUID, current_user=Depends(get_current_user)):
+    quiz = _managed_quiz(str(quiz_id), current_user.id)
+    supabase_admin.table("teach_quizzes").update({"finished": True}).eq("id", quiz["id"]).execute()
+
+
+@router.get("/my/quiz")
+async def my_quiz(current_user=Depends(get_current_user)):
+    classes = _my_active_classes(current_user.id)
+    quiz = _latest_quiz(list(classes), open_only=True)
+    if not quiz:
+        return {"item": None}
+    index = quiz["current_index"]
+    q = quiz["questions"][index]
+    mine = (
+        supabase_admin.table("teach_quiz_answers")
+        .select("choice")
+        .eq("quiz_id", quiz["id"])
+        .eq("student_id", current_user.id)
+        .eq("q_index", index)
+        .execute()
+        .data
+    )
+    return {"item": {
+        "id": quiz["id"],
+        "class_name": classes[quiz["class_id"]],
+        "index": index,
+        "total": len(quiz["questions"]),
+        "question": q["question"],
+        "options": q["options"],
+        "revealed": quiz["revealed"],
+        "answer_index": q["answer_index"] if quiz["revealed"] else None,
+        "my_choice": mine[0]["choice"] if mine else None,
+    }}
+
+
+@router.post("/my/quiz/{quiz_id}", status_code=204)
+async def answer_quiz(quiz_id: UUID, body: QuizAnswer, current_user=Depends(get_current_user)):
+    quiz = _one("teach_quizzes", "id", str(quiz_id))
+    if not quiz or quiz["class_id"] not in _my_active_classes(current_user.id):
+        raise HTTPException(status_code=404, detail="Quiz bulunamadı.")
+    if quiz["finished"] or quiz["revealed"] or quiz["current_index"] != body.index:
+        raise HTTPException(status_code=409, detail="Bu soru kapandı.")
+    q = quiz["questions"][body.index]
+    if body.choice >= len(q["options"]):
+        raise HTTPException(status_code=400, detail="Geçersiz seçenek.")
+    # İlk cevap geçerli.
+    supabase_admin.table("teach_quiz_answers").upsert(
+        {
+            "quiz_id": quiz["id"],
+            "student_id": current_user.id,
+            "q_index": body.index,
+            "choice": body.choice,
+            "correct": body.choice == q["answer_index"],
+        },
+        on_conflict="quiz_id,student_id,q_index",
+        ignore_duplicates=True,
+    ).execute()

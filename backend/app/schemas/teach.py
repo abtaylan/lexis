@@ -194,3 +194,25 @@ class ExitTicketCreate(BaseModel):
 
 class ExitAnswer(BaseModel):
     answer: str = Field(min_length=1, max_length=500)
+
+
+class QuizCreate(BaseModel):
+    class_id: UUID
+    question_ids: list[UUID] = Field(min_length=1, max_length=30)
+
+
+class QuizAdvance(BaseModel):
+    index: int = Field(ge=0)
+    revealed: bool
+
+
+class QuizAnswer(BaseModel):
+    index: int = Field(ge=0)
+    choice: int = Field(ge=0, le=5)
+
+
+class NotifyPrefs(BaseModel):
+    on_question: bool
+    on_submission: bool
+    tell_assignment: bool
+    tell_announcement: bool

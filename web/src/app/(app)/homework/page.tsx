@@ -12,6 +12,7 @@ import { MyReportCards } from '@/components/teach/MyReportCards';
 import { MyMotivation } from '@/components/teach/MyMotivation';
 import { MyQuestions } from '@/components/teach/MyQuestions';
 import { MyExitTickets } from '@/components/teach/MyExitTickets';
+import { MyFiles, MyLiveQuiz } from '@/components/teach/MyLive';
 import { ErrorNote, Note, Panel, fieldClass, fmtDate, primaryBtn, useLoad, useTeachT } from '@/components/teach/ui';
 
 const load = async () => {
@@ -54,8 +55,10 @@ export default function HomeworkPage() {
           )}
         </Panel>
       )}
+      <MyLiveQuiz />
       <MyExitTickets />
       <Announcements />
+      <MyFiles />
       {data && <MyQuestions classes={data.classes} />}
       <MyMotivation />
       <ClassProgram />

@@ -13,6 +13,7 @@ import { MyReportCards } from '@/components/teach/MyReportCards';
 import { MyMotivation } from '@/components/teach/MyMotivation';
 import { MyQuestions } from '@/components/teach/MyQuestions';
 import { MyExitTickets } from '@/components/teach/MyExitTickets';
+import { MyFiles, MyLiveQuiz } from '@/components/teach/MyLive';
 import { TEACH_TYPE_KEY, TeachShell, teachDate, useTeachT } from '@/components/teach/shell';
 
 export default function Homework() {
@@ -65,8 +66,10 @@ export default function Homework() {
             </Card>
           ))}
 
+          <MyLiveQuiz />
           <MyExitTickets />
           <Announcements />
+          <MyFiles />
           <MyQuestions classes={d.classes} />
           <MyMotivation />
           <ClassProgram />
