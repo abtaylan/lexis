@@ -19,6 +19,9 @@ router = APIRouter()
 LANGS = ["tr", "en", "ar", "ru", "de", "fr", "es", "it", "ja", "pt", "nl", "ko", "zh"]
 LEVELS = ["1", "2", "3"]
 PAGE_SIZE = 12
+CATEGORIES = [
+    "science", "space", "nature", "animals", "technology", "health", "sports", "culture", "history", "society", "world",
+]
 _TZ = ZoneInfo("Europe/Istanbul")
 _COLS = "slug, publish_date, category, title_tr, sources, content"
 
@@ -56,10 +59,15 @@ def _summary(row: dict, lang: str, level: str) -> dict:
 
 
 @router.get("/public")
-async def public_list(lang: str = Query("en"), level: str = Query("1"), page: int = Query(1, ge=1, le=500)):
+async def public_list(
+    lang: str = Query("en"), level: str = Query("1"), page: int = Query(1, ge=1, le=500), category: str | None = None
+):
     start = (page - 1) * PAGE_SIZE
+    query = _published()
+    if category in CATEGORIES:
+        query = query.eq("category", category)
     rows = (
-        _published()
+        query
         .order("publish_date", desc=True)
         .order("slug")
         .range(start, start + PAGE_SIZE)  # bir fazla: sonraki sayfa var mi

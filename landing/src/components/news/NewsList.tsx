@@ -2,16 +2,17 @@
 
 import Link from 'next/link';
 import { useLocale, type Locale } from '@/lib/i18n';
-import { CAT_ORDER, NEWS_LEVELS, NEWS_STRINGS, formatDate, type NewsLevel, type NewsSummary } from '@/lib/news';
+import { CAT_ORDER, NEWS_LEVELS, NEWS_STRINGS, formatDate, type NewsCategory, type NewsLevel, type NewsSummary } from '@/lib/news';
 import { NewsLangSelect } from './NewsLangSelect';
 import { NewsShell } from './NewsShell';
 
-export function NewsList({ lang, level, page, items, hasMore }: {
-  lang: Locale; level: NewsLevel; page: number; items: NewsSummary[] | null; hasMore: boolean;
+export function NewsList({ lang, level, page, cat, items, hasMore }: {
+  lang: Locale; level: NewsLevel; page: number; cat: NewsCategory | null; items: NewsSummary[] | null; hasMore: boolean;
 }) {
   const { locale } = useLocale();
   const s = NEWS_STRINGS[locale];
-  const url = (l: Locale, lv: NewsLevel, p = 1) => `/news?lang=${l}&level=${lv}${p > 1 ? `&page=${p}` : ''}`;
+  const url = (l: Locale, lv: NewsLevel, p = 1, c: NewsCategory | null = cat) =>
+    `/news?lang=${l}&level=${lv}${c ? `&cat=${c}` : ''}${p > 1 ? `&page=${p}` : ''}`;
 
   return (
     <NewsShell backHref="/">
@@ -37,6 +38,22 @@ export function NewsList({ lang, level, page, items, hasMore }: {
         </div>
         <NewsLangSelect value={lang} href={(l) => url(l, level)} />
       </div>
+
+      <nav className="mt-5 flex flex-wrap gap-2">
+        {[null, ...CAT_ORDER].map((c) => (
+          <Link
+            key={c ?? 'all'}
+            href={url(lang, level, 1, c)}
+            scroll={false}
+            aria-current={c === cat ? 'true' : undefined}
+            className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+              c === cat ? 'border-transparent bg-white text-[#14286E]' : 'border-white/15 text-white/70 hover:bg-white/10'
+            }`}
+          >
+            {c ? s.cats[CAT_ORDER.indexOf(c)] : s.all}
+          </Link>
+        ))}
+      </nav>
 
       {items === null ? (
         <p className="mt-10 text-white/60">{s.error}</p>

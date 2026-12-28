@@ -18,7 +18,7 @@ export default function NewsAdminPage() {
     try {
       setItems((await newsAdminApi.list()).items);
     } catch {
-      setError('Haberler yüklenemedi.');
+      setError('Haberler yüklenemedi. Sayfayı yenileyip tekrar dene.');
     } finally {
       setLoading(false);
     }
@@ -31,6 +31,7 @@ export default function NewsAdminPage() {
     try {
       await action(slug);
       await load();
+      window.dispatchEvent(new Event('news-admin-changed')); // menüdeki bekleyen sayısı
     } catch (e) {
       const d = (e as { response?: { data?: { detail?: unknown } } })?.response?.data?.detail;
       setError(typeof d === 'string' ? d : 'İşlem başarısız.');
@@ -44,7 +45,7 @@ export default function NewsAdminPage() {
   return (
     <div className="p-8 space-y-6">
       <div>
-        <h1 className="text-2xl font-bold text-gray-900 dark:text-slate-100 flex items-center gap-2"><Newspaper className="w-6 h-6" />News in Lexis</h1>
+        <h1 className="text-2xl font-bold text-gray-900 dark:text-slate-100 flex items-center gap-2"><Newspaper className="w-6 h-6" />Haberler (News in Lexis)</h1>
         <p className="text-sm text-gray-500 dark:text-slate-400 mt-0.5">
           Haber taslakları burada onayına düşer. Okuyup <strong>Onayla ve Yayınla</strong>&apos;ya bastığında lexiswords.com/news
           sayfasında 13 dilde görünür (en geç birkaç dakika içinde).
@@ -61,7 +62,7 @@ export default function NewsAdminPage() {
       {loading ? (
         <div className="p-8 flex justify-center"><Loader2 className="w-6 h-6 animate-spin text-gray-400" /></div>
       ) : items.length === 0 ? (
-        <p className="text-sm text-gray-500">Henüz haber yok.</p>
+        !error && <p className="text-sm text-gray-500">Henüz haber yok.</p>
       ) : (
         items.map((n) => (
           <div key={n.slug} className="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-5">

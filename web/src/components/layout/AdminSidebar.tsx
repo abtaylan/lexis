@@ -1,43 +1,90 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import {
   Users, BarChart3, ArrowLeft, LogOut, ShieldCheck, Activity, CreditCard,
   BookOpen, Share2, Bell, Gamepad2, History, Smartphone, Eye, LayoutDashboard,
   GraduationCap, FileBarChart, Newspaper, Building2, Menu, X, Flag, Crown, UserCheck,
+  ChevronDown, Globe, Layers, Megaphone, Settings, Wallet, type LucideIcon,
 } from 'lucide-react';
+import { newsAdminApi } from '@/lib/api';
 import { useAuth } from '@/store/auth';
 
 // NOT: Bu dosya önceden artık var olmayan bir i18n API'sine (useT/t) bağlıydı
 // — bkz. app/(admin)/layout.tsx'teki not. Admin panel iç kullanım için
 // olduğundan burada bilinçli olarak sabit Türkçe metin kullanılıyor.
-const adminNav = [
+// Menü ana uygulamadaki sol menüyle aynı mantıkta (28 Aralık 2026): tek satırlık
+// sayfalar + başlığa tıklayınca açılan alt başlıklar. Aynı anda tek grup açık.
+interface NavItem { href: string; label: string; icon: LucideIcon }
+type NavEntry = NavItem | { id: string; label: string; icon: LucideIcon; items: NavItem[] };
+
+const NEWS_HREF = '/admin/news';
+
+const adminNav: NavEntry[] = [
   // "Genel Bakış" — anlık aktiflik + platform özeti + bölüm kullanımı, admin
   // panelin yeni varsayılan iniş sayfası (4 Eylül 2026, bkz. overview/page.tsx).
   { href: '/admin/overview', label: 'Genel Bakış', icon: LayoutDashboard },
-  { href: '/admin/users', label: 'Kullanıcılar', icon: Users },
-  { href: '/admin/stats', label: 'İstatistikler', icon: BarChart3 },
-  { href: '/admin/reports', label: 'Raporlar', icon: FileBarChart },
-  { href: '/admin/system-health', label: 'Sistem Sağlığı', icon: Activity },
-  { href: '/admin/payments', label: 'Ödemeler', icon: CreditCard },
-  { href: '/admin/premium', label: 'Premium Kodları', icon: Crown },
-  { href: '/admin/subscribers', label: 'Aboneler', icon: UserCheck },
-  { href: '/admin/content', label: 'Kelime Havuzu', icon: BookOpen },
-  { href: '/admin/exam-questions', label: 'Sınav Soruları', icon: GraduationCap },
-  { href: '/admin/question-reports', label: 'Hata Bildirimleri', icon: Flag },
-  { href: '/admin/articles', label: 'Makaleler', icon: Newspaper },
-  { href: '/admin/news', label: 'News in Lexis', icon: Newspaper },
-  { href: '/admin/social', label: 'Sosyal Medya', icon: Share2 },
-  { href: '/admin/notifications-log', label: 'Bildirim Logları', icon: Bell },
-  { href: '/admin/game-analytics', label: 'Oyun Analitiği', icon: Gamepad2 },
-  { href: '/admin/audit-log', label: 'Denetim Kaydı', icon: History },
-  { href: '/admin/mobile', label: 'Mobil Uygulama', icon: Smartphone },
-  // 13 Eylül 2026 — kurum oluşturma self-serve'den admin-only'e taşınırken
-  // eklendi (bkz. app/(admin)/admin/organizations/page.tsx).
-  { href: '/admin/organizations', label: 'Kurumlar', icon: Building2 },
+  // Haber onayı her gün bakılacağı için tek tıkla erişilir; onay bekleyen sayısı yanında görünür.
+  { href: NEWS_HREF, label: 'Haberler', icon: Globe },
+  {
+    id: 'users', label: 'Kullanıcı & Kurum', icon: Users,
+    items: [
+      { href: '/admin/users', label: 'Kullanıcılar', icon: Users },
+      // 13 Eylül 2026 — kurum oluşturma self-serve'den admin-only'e taşınırken
+      // eklendi (bkz. app/(admin)/admin/organizations/page.tsx).
+      { href: '/admin/organizations', label: 'Kurumlar', icon: Building2 },
+    ],
+  },
+  {
+    id: 'revenue', label: 'Gelir & Abonelik', icon: Wallet,
+    items: [
+      { href: '/admin/payments', label: 'Ödemeler', icon: CreditCard },
+      { href: '/admin/subscribers', label: 'Aboneler', icon: UserCheck },
+      { href: '/admin/premium', label: 'Premium Kodları', icon: Crown },
+    ],
+  },
+  {
+    id: 'content', label: 'İçerik', icon: Layers,
+    items: [
+      { href: '/admin/content', label: 'Kelime Havuzu', icon: BookOpen },
+      { href: '/admin/exam-questions', label: 'Sınav Soruları', icon: GraduationCap },
+      { href: '/admin/articles', label: 'Makaleler', icon: Newspaper },
+      { href: '/admin/question-reports', label: 'Hata Bildirimleri', icon: Flag },
+    ],
+  },
+  {
+    id: 'analytics', label: 'Analiz & Rapor', icon: BarChart3,
+    items: [
+      { href: '/admin/stats', label: 'İstatistikler', icon: BarChart3 },
+      { href: '/admin/reports', label: 'Raporlar', icon: FileBarChart },
+      { href: '/admin/game-analytics', label: 'Oyun Analitiği', icon: Gamepad2 },
+    ],
+  },
+  {
+    id: 'comms', label: 'İletişim', icon: Megaphone,
+    items: [
+      { href: '/admin/social', label: 'Sosyal Medya', icon: Share2 },
+      { href: '/admin/notifications-log', label: 'Bildirim Logları', icon: Bell },
+    ],
+  },
+  {
+    id: 'system', label: 'Sistem', icon: Settings,
+    items: [
+      { href: '/admin/system-health', label: 'Sistem Sağlığı', icon: Activity },
+      { href: '/admin/audit-log', label: 'Denetim Kaydı', icon: History },
+      { href: '/admin/mobile', label: 'Mobil Uygulama', icon: Smartphone },
+    ],
+  },
 ];
+
+function findGroupForPath(path: string): string | null {
+  for (const entry of adminNav) {
+    if ('items' in entry && entry.items.some((i) => path.startsWith(i.href))) return entry.id;
+  }
+  return null;
+}
 
 export function AdminSidebar() {
   const pathname = usePathname();
@@ -48,10 +95,43 @@ export function AdminSidebar() {
   // Sayfa değiştiğinde mobil menüyü otomatik kapat — Sidebar.tsx'teki (ana
   // uygulama kenar çubuğu) ile birebir aynı desen (bkz. o dosyadaki not).
   const [prevPathname, setPrevPathname] = useState(pathname);
+  const [openGroup, setOpenGroup] = useState<string | null>(() => findGroupForPath(pathname));
   if (pathname !== prevPathname) {
     setPrevPathname(pathname);
     setMobileOpen(false);
+    const matched = findGroupForPath(pathname);
+    if (matched) setOpenGroup(matched);
   }
+
+  // Onay bekleyen haber sayısı: sayfa değişince ve haber onaylanınca yenilenir.
+  const [pendingNews, setPendingNews] = useState(0);
+  useEffect(() => {
+    const refresh = () => {
+      newsAdminApi.list()
+        .then((r) => setPendingNews(r.items.filter((i) => i.status === 'draft').length))
+        .catch(() => {});
+    };
+    refresh();
+    window.addEventListener('news-admin-changed', refresh);
+    return () => window.removeEventListener('news-admin-changed', refresh);
+  }, [pathname]);
+
+  const renderLink = ({ href, label, icon: Icon }: NavItem, sub = false) => {
+    const active = pathname.startsWith(href);
+    return (
+      <Link key={href} href={href}
+        className={`flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
+          active ? 'bg-[#534AB7] text-white' : 'text-gray-400 dark:text-slate-500 hover:bg-white/5 hover:text-white'
+        }`}>
+        <Icon className={`${sub ? 'w-3.5 h-3.5' : 'w-4 h-4'} shrink-0`} />{label}
+        {href === NEWS_HREF && pendingNews > 0 && (
+          <span className="ml-auto rounded-full bg-amber-400 px-1.5 text-[11px] font-bold text-[#1e1b2e]" title="Onay bekleyen haber">
+            {pendingNews}
+          </span>
+        )}
+      </Link>
+    );
+  };
 
   const handleLogout = () => { logout(); router.push('/login'); };
 
@@ -134,15 +214,26 @@ export function AdminSidebar() {
 
       {/* Nav */}
       <nav className="flex-1 space-y-1">
-        {adminNav.map(({ href, label, icon: Icon }) => {
-          const active = pathname.startsWith(href);
+        {adminNav.map((entry) => {
+          if (!('items' in entry)) return renderLink(entry);
+          const { id, label, icon: Icon, items } = entry;
+          const open = openGroup === id;
+          const hasActive = items.some((i) => pathname.startsWith(i.href));
           return (
-            <Link key={href} href={href}
-              className={`flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
-                active ? 'bg-[#534AB7] text-white' : 'text-gray-400 dark:text-slate-500 hover:bg-white hover:dark:bg-slate-900/5 hover:text-white'
-              }`}>
-              <Icon className="w-4 h-4 shrink-0" />{label}
-            </Link>
+            <div key={id}>
+              <button type="button" onClick={() => setOpenGroup(open ? null : id)} aria-expanded={open}
+                className={`flex w-full items-center gap-3 px-3 py-2 rounded-lg text-sm font-semibold transition-colors hover:bg-white/5 hover:text-white ${
+                  open || hasActive ? 'text-white' : 'text-gray-300'
+                }`}>
+                <Icon className="w-4 h-4 shrink-0" />{label}
+                <ChevronDown className={`ml-auto w-4 h-4 shrink-0 transition-transform ${open ? 'rotate-180' : ''}`} />
+              </button>
+              {open && (
+                <div className="ml-5 mt-1 space-y-1 border-l border-white/10 pl-2">
+                  {items.map((i) => renderLink(i, true))}
+                </div>
+              )}
+            </div>
           );
         })}
       </nav>
