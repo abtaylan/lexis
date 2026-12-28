@@ -4,7 +4,7 @@ name: Kitap seslendirme (Edge TTS)
 on:
   push:
     branches: [main]
-    paths: [content/lexo-lexa/ses_istek.json]
+    paths: [content/lexo-lexa/ses_istek.json, content/lexo-lexa/kitap/*.tr.json]
   workflow_dispatch:
     inputs:
       mod:
@@ -67,6 +67,7 @@ jobs:
           [ -n "$IN_BOLUM" ] && args+=(--bolum "$IN_BOLUM")
           [ "$IN_MOD" = deneme ] && args+=(--deneme)
           [ "$IN_YENIDEN" = true ] && args+=(--yeniden)
+          [ "$IN_MOD" = yukle ] && python -u tr_metin_yukle.py
           python -u kitap_ses.py "${args[@]}"
       - uses: actions/upload-artifact@v4
         if: always()
