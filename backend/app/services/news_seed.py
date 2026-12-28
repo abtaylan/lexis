@@ -1,6 +1,6 @@
 """News in Lexis haberlerini app/data/news/*.json dosyalarından yükler.
 
-Yalnızca veritabanında olmayan slug'lar eklenir ve hep TASLAK olarak girer; yayın admin onayıyla olur.
+Yalnızca veritabanında olmayan slug'lar eklenir ve doğrudan YAYINDA girer (onay beklemez; admin geri çekebilir).
 Var olan habere dokunmaz. Yeni haber eklemek = klasöre yeni bir json dosyası koymak.
 """
 
@@ -20,6 +20,6 @@ def seed_news() -> None:
             item = json.loads(path.read_text(encoding="utf-8"))
             if item["slug"] in have:
                 continue
-            supabase_admin.table("news_articles").insert({k: item[k] for k in FIELDS} | {"status": "draft"}).execute()
+            supabase_admin.table("news_articles").insert({k: item[k] for k in FIELDS} | {"status": "published"}).execute()
     except Exception as exc:  # tablo yoksa / bağlantı hatası: API yine açılsın
         print(f"news seed atlandi: {exc}")

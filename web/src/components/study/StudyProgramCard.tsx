@@ -9,7 +9,9 @@
 // her yüklemede canlı hesaplanır. Backend available=false dönerse (öğrenilen
 // dilde soru içeriği yok) kart hiç gösterilmez.
 
+import { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import { ChevronDown } from 'lucide-react';
 import type { Locale } from '@/lib/i18n';
 import type { StudyProgram } from '@/types';
 import { ExamTacticCard } from '@/components/ExamTacticCard';
@@ -216,6 +218,9 @@ const STRINGS: Partial<Record<Locale, Strings>> = {
   },
 };
 
+// Kartın açık/kapalı tercihi tarayıcıda saklanır; ilk açılışta kapalıdır.
+const OPEN_KEY = 'lexis_study_program_open';
+
 function fill(tpl: string, vars: Record<string, string | number>): string {
   return Object.entries(vars).reduce((acc, [k, v]) => acc.replace(`{${k}}`, String(v)), tpl);
 }
@@ -232,6 +237,22 @@ function Bar({ value, max, color }: { value: number; max: number; color: string 
 export function StudyProgramCard({ program, locale }: { program: StudyProgram; locale: Locale }) {
   const router = useRouter();
   const s = (STRINGS[locale] ?? STRINGS.tr)!;
+  // Kart yalnızca istemcide veri geldikten sonra çizildiği için tercih doğrudan okunabilir.
+  const [open, setOpen] = useState(() => {
+    try {
+      return typeof window !== 'undefined' && localStorage.getItem(OPEN_KEY) === '1';
+    } catch {
+      return false;
+    }
+  });
+
+  function toggle() {
+    setOpen(!open);
+    try {
+      localStorage.setItem(OPEN_KEY, open ? '0' : '1');
+    } catch {}
+  }
+
   if (!program.available || program.focus_topics.length === 0) return null;
   const today = program.today;
   const quiz = program.weekend_quiz;
@@ -240,20 +261,31 @@ export function StudyProgramCard({ program, locale }: { program: StudyProgram; l
 
   return (
     <div className="bg-white dark:bg-slate-900 rounded-2xl border border-gray-100 dark:border-slate-800 shadow-sm p-4">
-      <div className="flex items-start justify-between gap-2">
-        <div>
-          <p className="text-sm font-bold text-gray-900 dark:text-slate-100">{s.title}</p>
-          <p className="text-xs text-gray-400 dark:text-slate-500 mt-0.5">{s.subtitle}</p>
-        </div>
-        {program.level && (
-          <span
-            className="text-[11px] font-bold rounded-full px-2 py-0.5 shrink-0"
-            style={{ backgroundColor: '#E6F1FB', color: '#185FA5' }}
-          >
-            {fill(s.levelTpl, { level: program.level.toUpperCase() })}
-          </span>
-        )}
-      </div>
+      <button
+        type="button"
+        onClick={toggle}
+        aria-expanded={open}
+        className="flex w-full items-start justify-between gap-2 text-left"
+      >
+        <span>
+          <span className="block text-sm font-bold text-gray-900 dark:text-slate-100">{s.title}</span>
+          <span className="block text-xs text-gray-400 dark:text-slate-500 mt-0.5">{s.subtitle}</span>
+        </span>
+        <span className="flex items-center gap-2 shrink-0">
+          {program.level && (
+            <span
+              className="text-[11px] font-bold rounded-full px-2 py-0.5"
+              style={{ backgroundColor: '#E6F1FB', color: '#185FA5' }}
+            >
+              {fill(s.levelTpl, { level: program.level.toUpperCase() })}
+            </span>
+          )}
+          <ChevronDown className={`h-5 w-5 text-gray-400 transition-transform ${open ? 'rotate-180' : ''}`} />
+        </span>
+      </button>
+
+      {open && (
+      <>
 
       {today && (
         <div className="mt-3 rounded-xl border border-gray-100 dark:border-slate-800 p-3">
@@ -416,6 +448,8 @@ export function StudyProgramCard({ program, locale }: { program: StudyProgram; l
             </button>
           )}
         </div>
+      )}
+      </>
       )}
     </div>
   );

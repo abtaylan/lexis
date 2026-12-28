@@ -6,10 +6,11 @@
 // (Pazartesi) güncel performansa göre yeniden üretilir; ilerleme her
 // yüklemede canlı hesaplanır. available=false ise (öğrenilen dilde soru
 // içeriği yok) kart hiç gösterilmez — dashboard.tsx bunu kontrol eder.
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { router } from 'expo-router';
-import { ChevronRight } from 'lucide-react-native';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { ChevronDown, ChevronRight, ChevronUp } from 'lucide-react-native';
 import type { Locale } from '@/i18n/locales';
 import type { StudyProgram, StudyProgramTopic } from '@/api/types';
 import { useThemeColors } from '@/hooks/useThemeColors';
@@ -210,6 +211,9 @@ export const STRINGS: Partial<Record<Locale, Strings>> = {
   },
 };
 
+// Kartın açık/kapalı tercihi cihazda saklanır; ilk açılışta kapalıdır.
+const OPEN_KEY = 'lexis_study_program_open';
+
 export function fill(tpl: string, vars: Record<string, string | number>): string {
   return Object.entries(vars).reduce((acc, [k, v]) => acc.replace(`{${k}}`, String(v)), tpl);
 }
@@ -276,6 +280,21 @@ export function TopicRow({ topic, s, c }: { topic: StudyProgramTopic; s: Strings
 export function StudyProgramCard({ program, locale }: { program: StudyProgram; locale: Locale }) {
   const c = useThemeColors();
   const s = STRINGS[locale] ?? STRINGS.tr!;
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    AsyncStorage.getItem(OPEN_KEY)
+      .then((v) => {
+        if (v === '1') setOpen(true);
+      })
+      .catch(() => {});
+  }, []);
+
+  function toggle() {
+    setOpen(!open);
+    AsyncStorage.setItem(OPEN_KEY, open ? '0' : '1').catch(() => {});
+  }
+
   if (!program.available || program.focus_topics.length === 0) return null;
   const today = program.today;
   const quiz = program.weekend_quiz;
@@ -284,7 +303,12 @@ export function StudyProgramCard({ program, locale }: { program: StudyProgram; l
 
   return (
     <Card style={{ marginTop: spacing.sm }}>
-      <View style={{ flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between', gap: spacing.sm }}>
+      <Pressable
+        onPress={toggle}
+        accessibilityRole="button"
+        accessibilityState={{ expanded: open }}
+        style={{ flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between', gap: spacing.sm }}
+      >
         <View style={{ flex: 1 }}>
           <Text style={{ fontSize: 15, fontWeight: '700', color: c.text }}>{s.title}</Text>
           <Text style={{ fontSize: 12, color: c.textMuted, marginTop: 2 }}>{s.subtitle}</Text>
@@ -296,8 +320,11 @@ export function StudyProgramCard({ program, locale }: { program: StudyProgram; l
             </Text>
           </View>
         )}
-      </View>
+        {open ? <ChevronUp color={c.textMuted} size={20} /> : <ChevronDown color={c.textMuted} size={20} />}
+      </Pressable>
 
+      {open && (
+      <>
       {!!today && (
         <View style={[styles.topicRow, { borderColor: c.border, marginTop: spacing.sm }]}>
           <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm }}>
@@ -408,6 +435,8 @@ export function StudyProgramCard({ program, locale }: { program: StudyProgram; l
             </Pressable>
           )}
         </View>
+      )}
+      </>
       )}
     </Card>
   );

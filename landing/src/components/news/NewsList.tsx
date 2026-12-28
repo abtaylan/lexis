@@ -59,14 +59,14 @@ export function NewsList({ lang, level, page, cat, month, search, facets, items,
         <NewsLangSelect value={lang} href={(l) => url(l, level)} />
       </div>
 
-      <nav className="mt-5 flex flex-wrap gap-2">
+      <nav className="mt-5 grid grid-cols-3 gap-2 sm:grid-cols-4 lg:grid-cols-6">
         {[null, ...CAT_ORDER].map((c) => (
           <Link
             key={c ?? 'all'}
             href={url(lang, level, 1, c)}
             scroll={false}
             aria-current={c === cat ? 'true' : undefined}
-            className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+            className={`flex items-center justify-center rounded-full border px-2 py-1.5 text-center text-xs font-semibold transition-colors ${
               c === cat ? 'border-transparent bg-white text-[#14286E]' : 'border-white/15 text-white/70 hover:bg-white/10'
             }`}
           >
