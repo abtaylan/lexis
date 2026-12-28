@@ -10,6 +10,8 @@ import { ClassProgram } from '@/components/teach/ClassProgram';
 import { Announcements } from '@/components/teach/Announcements';
 import { MyReportCards } from '@/components/teach/MyReportCards';
 import { MyMotivation } from '@/components/teach/MyMotivation';
+import { MyQuestions } from '@/components/teach/MyQuestions';
+import { MyExitTickets } from '@/components/teach/MyExitTickets';
 import { ErrorNote, Note, Panel, fieldClass, fmtDate, primaryBtn, useLoad, useTeachT } from '@/components/teach/ui';
 
 const load = async () => {
@@ -52,7 +54,9 @@ export default function HomeworkPage() {
           )}
         </Panel>
       )}
+      <MyExitTickets />
       <Announcements />
+      {data && <MyQuestions classes={data.classes} />}
       <MyMotivation />
       <ClassProgram />
       <MyReportCards />

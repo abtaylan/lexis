@@ -149,3 +149,48 @@ class BadgeCreate(BaseModel):
 
 class TemplateCreate(BaseModel):
     assignment_id: UUID
+
+
+class Criterion(BaseModel):
+    name: str = Field(min_length=1, max_length=80)
+    points: int = Field(ge=1, le=100)
+
+
+class RubricCreate(BaseModel):
+    title: str = Field(min_length=2, max_length=80)
+    criteria: list[Criterion] = Field(min_length=1, max_length=10)
+
+
+class LessonPlanCreate(BaseModel):
+    class_id: UUID
+    title: str = Field(min_length=2, max_length=120)
+    lesson_date: date | None = None
+    duration_min: int | None = Field(default=None, ge=5, le=600)
+    goals: str | None = Field(default=None, max_length=2000)
+    flow: str | None = Field(default=None, max_length=4000)
+    homework: str | None = Field(default=None, max_length=1000)
+
+
+class QuestionCreate(BaseModel):
+    class_id: UUID
+    body: str = Field(min_length=2, max_length=1000)
+
+
+class QuestionAnswer(BaseModel):
+    answer: str = Field(min_length=1, max_length=2000)
+
+
+class BankQuestionCreate(BaseModel):
+    question: str = Field(min_length=2, max_length=500)
+    options: list[str] = Field(min_length=2, max_length=6)
+    answer_index: int = Field(ge=0, le=5)
+    tag: str | None = Field(default=None, max_length=40)
+
+
+class ExitTicketCreate(BaseModel):
+    class_id: UUID
+    question: str = Field(min_length=2, max_length=300)
+
+
+class ExitAnswer(BaseModel):
+    answer: str = Field(min_length=1, max_length=500)

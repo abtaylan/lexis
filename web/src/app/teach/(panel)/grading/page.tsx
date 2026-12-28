@@ -2,13 +2,14 @@
 
 // Değerlendirme: teslim edilen ödevlere puan ve not.
 import { useState } from 'react';
-import { teachApi, type TeachGradingRow } from '@/lib/teachApi';
+import { teachApi, type TeachGradingRow, type TeachRubric } from '@/lib/teachApi';
 import { useLocale } from '@/lib/i18n';
 import { teachClassT } from '@/lib/teachClassStrings';
 import { getErrorMessage } from '@/lib/errors';
+import { RubricScorer } from '@/components/teach/RubricScorer';
 import { ErrorNote, Note, Panel, fieldClass, fmtDate, ghostBtn, primaryBtn, useLoad, useTeachT } from '@/components/teach/ui';
 
-function Row({ row }: { row: TeachGradingRow }) {
+function Row({ row, rubrics }: { row: TeachGradingRow; rubrics: TeachRubric[] }) {
   const { t, locale } = useTeachT();
   const c = teachClassT(useLocale().locale);
   const [score, setScore] = useState(row.teacher_score === null ? '' : String(row.teacher_score));
@@ -32,6 +33,11 @@ function Row({ row }: { row: TeachGradingRow }) {
       <p className="mb-2 text-xs text-slate-400">
         {row.class_name} · {fmtDate(row.finished_at, locale)}{row.late ? ` · ${t.late}` : ''} · {c.autoResult}: {row.score === null ? '—' : `%${row.score}`}
       </p>
+      <RubricScorer rubrics={rubrics} onApply={(s, summary) => {
+        setScore(String(s));
+        setFeedback((f) => [f.trim(), summary].filter(Boolean).join('\n').slice(0, 1000));
+        setSaved(false);
+      }} />
       <div className="grid gap-2 md:grid-cols-[110px_1fr]">
         <input type="number" min={0} max={100} className={fieldClass} aria-label={t.score} placeholder={t.score} value={score} onChange={(e) => { setScore(e.target.value); setSaved(false); }} />
         <textarea className={fieldClass} rows={2} maxLength={1000} aria-label={c.note} placeholder={c.note} value={feedback} onChange={(e) => { setFeedback(e.target.value); setSaved(false); }} />
@@ -50,6 +56,7 @@ export default function TeachGradingPage() {
   const c = teachClassT(useLocale().locale);
   const { data, error } = useLoad(teachApi.grading, t.error);
   const [graded, setGraded] = useState(false);
+  const rubrics = useLoad(teachApi.rubrics, t.error).data ?? [];
   if (error) return <ErrorNote>{error}</ErrorNote>;
   if (!data) return <Note>{t.loading}</Note>;
   const rows = data.filter((r) => r.graded === graded);
@@ -62,7 +69,7 @@ export default function TeachGradingPage() {
           </button>
         ))}
       </div>
-      {rows.length === 0 ? <Panel><Note>{c.noGrading}</Note></Panel> : rows.map((r) => <Row key={`${r.assignment_id}-${r.user_id}`} row={r} />)}
+      {rows.length === 0 ? <Panel><Note>{c.noGrading}</Note></Panel> : rows.map((r) => <Row key={`${r.assignment_id}-${r.user_id}`} row={r} rubrics={rubrics} />)}
     </div>
   );
 }

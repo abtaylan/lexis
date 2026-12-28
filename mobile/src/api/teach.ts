@@ -41,6 +41,10 @@ export interface TeachLeagueRow { user_id: string; username: string | null; rank
 export interface TeachMotivation { class_name: string; league_visible: boolean; goal: TeachGoal | null; league: TeachLeagueRow[]; badges: TeachBadge[] }
 export interface TeachMyMotivation { class_id: string; class_name: string; goal: TeachGoal | null; league: { rank: number; username: string | null; points: number; me: boolean }[] | null; badges: TeachBadge[] }
 
+export interface TeachQuestion { id: string; class_id: string; body: string; answer: string | null; created_at: string }
+
+export interface TeachMyExitTicket { id: string; class_id: string; class_name: string; question: string; answer: string | null }
+
 export const teachApi = {
   myMotivation: async () => (await api.get<{ items: TeachMyMotivation[] }>('/teach/my/motivation')).data.items,
   myReportCards: async () => (await api.get<{ items: TeachReportCard[] }>('/teach/my/report-cards')).data.items,
@@ -66,6 +70,10 @@ export const teachApi = {
   removeAssignment: async (id: string) => { await api.delete(`/teach/assignments/${id}`); },
   joinPreview: async (code: string) => (await api.get<TeachJoinPreview>(`/teach/join/${encodeURIComponent(code)}`)).data,
   join: async (code: string, guardian = false) => (await api.post<{ class_id: string }>('/teach/join', { code, accept_share: true, guardian_consent: guardian })).data,
+  myQuestions: async () => (await api.get<{ items: TeachQuestion[] }>('/teach/my/questions')).data.items,
+  askQuestion: async (classId: string, body: string) => { await api.post('/teach/my/questions', { class_id: classId, body }); },
+  myExitTickets: async () => (await api.get<{ items: TeachMyExitTicket[] }>('/teach/my/exit-tickets')).data.items,
+  answerExitTicket: async (id: string, answer: string) => { await api.post(`/teach/my/exit-tickets/${id}`, { answer }); },
   myClasses: async () => (await api.get<{ items: TeachMyClass[] }>('/teach/my/classes')).data.items,
   leaveClass: async (id: string) => { await api.delete(`/teach/my/classes/${id}`); },
   myAssignments: async () => (await api.get<{ items: TeachMyAssignment[] }>('/teach/my/assignments')).data.items,
