@@ -4,10 +4,15 @@ Ucretsiz Google Translate ucu (resmi olmayan). Cumle cumle cevirir, boylece ses 
 Satiri olan bolume dokunmaz (elle yapilan ceviri korunur, kaldigi yerden devam eder). Yeni satir yayinsizdir.
   python ceviri_uret.py --dil de
 Gerekli: SUPABASE_URL, SUPABASE_SERVICE_KEY."""
-import argparse, json, sys, time, urllib.parse, urllib.request
+import argparse, json, sys, time, urllib.error, urllib.parse, urllib.request
 from kitap_ses import DILLER, SERIES, T_TABLE, api
 
 GOOGLE = {"zh": "zh-CN"}
+BEKLE = 3.0  # istekler arasi saniye; ucun hiz sinirina uymak icin
+
+
+class HizSiniri(Exception):
+    pass
 
 
 def istek(text, dil):
@@ -15,14 +20,21 @@ def istek(text, dil):
     req = urllib.request.Request("https://translate.googleapis.com/translate_a/single?" + q,
                                  data=urllib.parse.urlencode({"q": text}).encode(),
                                  headers={"User-Agent": "Mozilla/5.0"})
-    for attempt in range(6):
+    time.sleep(BEKLE)
+    for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
                 return "".join(s[0] for s in json.loads(r.read())[0] if s[0])
-        except Exception:
-            if attempt == 5:
+        except urllib.error.HTTPError as e:
+            if e.code == 429:  # sinir doldu: israr etme, sonraki zamanlanmis calistirma devam eder
+                raise HizSiniri
+            if attempt == 2:
                 raise
-            time.sleep(15 * 2 ** attempt)
+            time.sleep(10)
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(10)
 
 
 def cevir(satirlar, dil, iste=istek):
@@ -42,7 +54,6 @@ def cevir(satirlar, dil, iste=istek):
         if not all(sonuc):
             raise RuntimeError("bos ceviri")
         out += sonuc
-        time.sleep(0.4)
     return out
 
 
@@ -82,6 +93,9 @@ def main():
                 tag = f"{series} s{b['season']:02d}e{c['episode']:02d}"
                 try:
                     row = bolum_cevir(c, dil)
+                except HizSiniri:
+                    print(f"Hiz siniri (429): {yapilan} bolum cevrildi, kalani sonraki calistirmada.")
+                    return
                 except Exception as e:
                     hata += 1
                     print("HATA", tag, e, flush=True)

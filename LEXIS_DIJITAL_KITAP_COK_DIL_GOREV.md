@@ -44,21 +44,23 @@ Başlangıç: 28 Aralık 2026.
 - [x] Tek ortak betik: `content/lexo-lexa/kitap_ses.py --hikaye --sezon --dil` (üret + yükle, kaldığı yerden devam).
 - [x] GitHub Actions iş akışı (elle tetiklenen): PC'de komut çalıştırmaya gerek kalmaz. `SUPABASE_SERVICE_KEY` GitHub secret olarak Behçet tarafından eklenir.
 - [x] Tek bölümlük deneme (Edge TTS'in GitHub sunucusunda çalıştığı ve telaffuz: Lexo/Lexa, yer adları). Çalışmazsa PC'de çift tıkla çalışan betik.
-- [ ] Hazır 180 sesi yükle (önce yerel JSON = DB metni kontrolü; yükleme metni de üstüne yazar).
-- [ ] Kalan 900 bölümü üret (KY S10 dahil hepsi Emel sesiyle).
-- [ ] Doğrulama SQL: hikâye başına `count(audio_path_tr)` = 90, zaman çizelgesi cümle sayısı = metin.
+- [x] Hazır 180 sesi yükle (önce yerel JSON = DB metni kontrolü; yükleme metni de üstüne yazar).
+- [x] Kalan 900 bölümü üret (KY S10 dahil hepsi Emel sesiyle).
+- [x] Doğrulama SQL: hikâye başına `count(audio_path_tr)` = 90, zaman çizelgesi cümle sayısı = metin.
 
 ### Faz 3: Hikâye 1 Türkçesi
 - [x] 90 bölüm TR metin (EN ile cümle cümle hizalı), kelime tanımı, quiz; `title_tr`.
-- [ ] Ses + yükleme.
+- [x] Ses + yükleme.
 
 ### Faz 4: Çok dilli altyapı
 - [x] Yeni tablo `cartoon_book_chapter_translations` (chapter_id, lang, title, paragraphs, words, quiz, timeline, audio_path, audio_duration_ms, is_published) + RLS.
 - [x] Karar değişti (28 Aralık): TR `*_tr` sütunlarında kalır, tablo yalnız diğer 11 dil için.
 - [x] API ve okuyucular `lang` parametresiyle çalışır; dil listesi bölümde var olan çevirilerden gelir; olmayan dilde "yakında".
-- [x] Arapça için sağdan sola düzen; Japonca/Çince için sayfalama ve kelime vurgusu (boşluksuz metin).
+- [x] Arapça için sağdan sola düzen.
+- [ ] Japonca/Çince için sayfalama ve kelime vurgusu (boşluksuz metin).
 
 ### Faz 5: Diğer diller
+- Toplu hat (28 Aralık): `content/lexo-lexa/ceviri_uret.py` + `.github/workflows/kitap-ceviri.yml` (ücretsiz Google çevirisi, 429 gelince durur, 3 saatte bir devam eder). Çeviriler yayınsız; onaydan sonra `is_published` açılır.
 Önerilen sıra: de, fr, es, it, pt, nl, ru, ar, ja, ko, zh. Her dil: çeviri -> kontrol -> tek bölüm ses denemesi -> toplu ses -> yayın.
 
 ## Kapasite
