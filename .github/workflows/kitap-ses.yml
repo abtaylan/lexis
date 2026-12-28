@@ -1,0 +1,76 @@
+name: Kitap seslendirme (Edge TTS)
+
+# Iki tetikleyici: content/lexo-lexa/ses_istek.json degisip main'e gidince, ya da elle (Run workflow).
+on:
+  push:
+    branches: [main]
+    paths: [content/lexo-lexa/ses_istek.json]
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: deneme (yuklemez) / yukle
+        type: choice
+        options: [deneme, yukle]
+        default: deneme
+      seri:
+        description: hepsi ya da seri adi
+        default: hepsi
+      sezon:
+        description: bos = tumu
+        default: ""
+      bolum:
+        description: bos = tumu
+        default: ""
+      yeniden:
+        description: sesi olan bolumu de tekrar uret
+        type: boolean
+        default: false
+
+concurrency:
+  group: kitap-ses
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  seslendir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install edge-tts
+      - name: Seslendir
+        working-directory: content/lexo-lexa
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          EVENT: ${{ github.event_name }}
+          IN_MOD: ${{ inputs.mod }}
+          IN_SERI: ${{ inputs.seri }}
+          IN_SEZON: ${{ inputs.sezon }}
+          IN_BOLUM: ${{ inputs.bolum }}
+          IN_YENIDEN: ${{ inputs.yeniden }}
+        run: |
+          if [ "$EVENT" = push ]; then
+            IN_MOD=$(jq -r .mod ses_istek.json); IN_SERI=$(jq -r .seri ses_istek.json)
+            IN_SEZON=$(jq -r '.sezon // ""' ses_istek.json); IN_BOLUM=$(jq -r '.bolum // ""' ses_istek.json)
+            IN_YENIDEN=$(jq -r '.yeniden // false' ses_istek.json)
+          fi
+          args=(--seri "$IN_SERI")
+          [ -n "$IN_SEZON" ] && args+=(--sezon "$IN_SEZON")
+          [ -n "$IN_BOLUM" ] && args+=(--bolum "$IN_BOLUM")
+          [ "$IN_MOD" = deneme ] && args+=(--deneme)
+          [ "$IN_YENIDEN" = true ] && args+=(--yeniden)
+          python -u kitap_ses.py "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: deneme-sesleri
+          path: content/lexo-lexa/ses_deneme/
+          if-no-files-found: ignore
