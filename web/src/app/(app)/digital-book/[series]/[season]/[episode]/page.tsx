@@ -89,10 +89,9 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   useEffect(() => { window.scrollTo({ top: 0 }); }, []);
 
   // Çift dilli bölüm (Kutsal Yolculuk): EN veya TR anlatım. Türkçe katmanı olmayan bölümler hep EN.
-  // TR düğmesi yalnızca Türkçe sesi de olan bölümde görünür; sadece TR metni olan bölümde EN anlatım + TR altyazı çalışır.
+  // TR düğmesi Türkçe metni olan her bölümde görünür; TR sesi henüz yoksa metin okunur, "yakında" notu çıkar.
   const hasTr = !!ch?.paragraphs_tr;
-  const hasTrAudio = hasTr && !!ch?.audio_path_tr;
-  const mode: Narration = hasTrAudio ? narr : 'en';
+  const mode: Narration = hasTr ? narr : 'en';
   const view = useMemo(() => {
     if (!ch) return null;
     if (mode === 'tr' && ch.paragraphs_tr) {
@@ -152,8 +151,14 @@ function Reader({ series, season, episode }: { series: string; season: string; e
   if (book.isLoading || chapter.isLoading) return <div className="max-w-2xl mx-auto flex items-center gap-2 text-sm text-gray-400"><Loader2 className="animate-spin" size={16} /> {s.loading}</div>;
   if (book.isError || chapter.isError || !ch || !view) return <div className="max-w-2xl mx-auto"><p className="text-sm text-red-500">{s.error}</p></div>;
 
-  // Anlatım dili düğmesi yalnızca Türkçe sesi de olan bölümde görünür. (Altyazı çizgi filmde; dijital kitapta yok.)
-  const narrBar = hasTrAudio ? <NarrationBar mode={mode} s={s} onMode={changeMode} /> : null;
+  const narrBar = hasTr ? (
+    <div className="space-y-1.5">
+      <NarrationBar mode={mode} s={s} onMode={changeMode} />
+      {mode === 'tr' && !view.audio && (
+        <p className="text-xs text-gray-400">{lg === 'tr' ? 'Türkçe seslendirme yakında.' : 'Turkish narration is coming soon.'}</p>
+      )}
+    </div>
+  ) : null;
 
   const audioEl = view.audio ? (
     <audio key={mode} ref={audioRef} src={AUDIO_BASE + view.audio} preload="metadata" onTimeUpdate={onTime}

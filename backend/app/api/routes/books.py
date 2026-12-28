@@ -60,17 +60,23 @@ async def list_books(user=Depends(get_current_user)):
     ids = [b["id"] for b in books]
     chapters: list[dict] = []
     if ids:
-        chapters = (
-            supabase_admin.table("cartoon_book_chapters")
-            .select("book_id,episode,title")
-            .in_("book_id", ids)
-            .eq("is_published", True)
-            .order("episode")
-            .limit(2000)
-            .execute()
-            .data
-            or []
-        )
+        # Supabase tek istekte en fazla 1000 satır döndürür; sayfa sayfa okunur.
+        for start in range(0, 100_000, 1000):
+            page = (
+                supabase_admin.table("cartoon_book_chapters")
+                .select("book_id,episode,title")
+                .in_("book_id", ids)
+                .eq("is_published", True)
+                .order("episode")
+                .order("id")
+                .range(start, start + 999)
+                .execute()
+                .data
+                or []
+            )
+            chapters.extend(page)
+            if len(page) < 1000:
+                break
     return {"books": books, "chapters": chapters, "audio_base": _audio_base()}
 
 

@@ -48,7 +48,7 @@ jobs:
       - name: Seslendir
         working-directory: content/lexo-lexa
         env:
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_URL: https://mrxeuxscyztpiuagsumh.supabase.co
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
           EVENT: ${{ github.event_name }}
           IN_MOD: ${{ inputs.mod }}
@@ -67,7 +67,13 @@ jobs:
           [ -n "$IN_BOLUM" ] && args+=(--bolum "$IN_BOLUM")
           [ "$IN_MOD" = deneme ] && args+=(--deneme)
           [ "$IN_YENIDEN" = true ] && args+=(--yeniden)
-          [ "$IN_MOD" = yukle ] && python -u tr_metin_yukle.py
+          if [ -z "$SUPABASE_SERVICE_KEY" ]; then
+            if [ "$IN_MOD" = yukle ]; then
+              echo "::error::SUPABASE_SERVICE_KEY secret tanimli degil (Settings > Secrets and variables > Actions)"; exit 1
+            fi
+            export SUPABASE_SERVICE_KEY=sb_publishable_ryF_0Ml_fZ2unfhaR7YFOQ_j6f_c9dM  # herkese acik anahtar, yalniz okur
+          fi
+          if [ "$IN_MOD" = yukle ]; then python -u tr_metin_yukle.py; fi
           python -u kitap_ses.py "${args[@]}"
       - uses: actions/upload-artifact@v4
         if: always()

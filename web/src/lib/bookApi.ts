@@ -211,9 +211,15 @@ export async function fetchBook(series: string, season: number): Promise<Book | 
 
 /** Tüm kitaplardaki bölüm numaraları (sezon başına bölüm sayısı + ilerleme için). Hafif sorgu. */
 export async function fetchChapterIndex(): Promise<{ book_id: string; episode: number; title: string }[]> {
-  const { data, error } = await supabase.from('cartoon_book_chapters').select('book_id,episode,title').order('episode');
-  if (error) throw error;
-  return (data ?? []) as { book_id: string; episode: number; title: string }[];
+  // Supabase tek istekte en fazla 1000 satır döndürür; bölüm sayısı bunu aştığı için sayfa sayfa okunur.
+  const out: { book_id: string; episode: number; title: string }[] = [];
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await supabase.from('cartoon_book_chapters').select('book_id,episode,title')
+      .order('episode').order('id').range(from, from + 999);
+    if (error) throw error;
+    out.push(...((data ?? []) as typeof out));
+    if ((data ?? []).length < 1000) return out;
+  }
 }
 
 export async function fetchChapters(bookId: string): Promise<ChapterRow[]> {

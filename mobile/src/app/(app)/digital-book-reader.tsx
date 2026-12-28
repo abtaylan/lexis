@@ -104,10 +104,9 @@ function Reader({ series, seasonNo, ep, bookId }: { series: string; seasonNo: nu
 
   useEffect(() => { void getNarrationPref().then(setNarr); }, []);
 
-  // Çift dilli bölüm (Kutsal Yolculuk): TR düğmesi yalnızca Türkçe sesi de olan bölümde görünür.
+  // TR düğmesi Türkçe metni olan her bölümde görünür; TR sesi henüz yoksa metin okunur, "yakında" notu çıkar.
   const hasTr = !!ch?.paragraphs_tr;
-  const hasTrAudio = hasTr && !!ch?.audio_path_tr;
-  const mode: Narration = hasTrAudio ? narr : 'en';
+  const mode: Narration = hasTr ? narr : 'en';
   const view = useMemo(() => {
     if (!ch) return null;
     if (mode === 'tr' && ch.paragraphs_tr) {
@@ -200,6 +199,10 @@ function Reader({ series, seasonNo, ep, bookId }: { series: string; seasonNo: nu
   if (chapterQ.isError || !ch || !view) return <ScreenContainer><Text style={{ color: c.danger, marginTop: spacing.lg }}>{s.error}</Text><BackBar fallback={listHref} /></ScreenContainer>;
 
   // ── Bölüm açılış kartı ──
+  const trSoon = mode === 'tr' && !view.audio ? (
+    <Text style={{ color: '#8A7F6A', fontSize: 12, marginTop: spacing.xs }}>{lg === 'tr' ? 'Türkçe seslendirme yakında.' : 'Turkish narration is coming soon.'}</Text>
+  ) : null;
+
   if (!started) {
     const intro = (view.paragraphs[0] ?? []).slice(0, 2).map((x) => x.text).join(' ');
     const words = (view.words ?? []).slice(0, 5);
@@ -231,7 +234,8 @@ function Reader({ series, seasonNo, ep, bookId }: { series: string; seasonNo: nu
               </>
             ) : null}
             {intro ? <Text numberOfLines={4} style={{ marginTop: spacing.md, color: '#4A5068', fontSize: 15, lineHeight: 22 }}>{intro}</Text> : null}
-            {hasTrAudio ? <NarrationBar mode={mode} s={s} onMode={changeMode} /> : null}
+            {hasTr ? <NarrationBar mode={mode} s={s} onMode={changeMode} /> : null}
+            {trSoon}
             <Pressable onPress={() => setStarted(true)} style={{ marginTop: spacing.lg, backgroundColor: '#0EA5E9', borderRadius: radius.lg, paddingVertical: 14, alignItems: 'center' }}>
               <Text style={{ color: '#fff', fontSize: 16, fontWeight: '800' }}>📖 {s.startRead}</Text>
             </Pressable>
@@ -280,7 +284,8 @@ function Reader({ series, seasonNo, ep, bookId }: { series: string; seasonNo: nu
           </View>
         </View>
 
-        {hasTrAudio ? <View style={{ marginTop: spacing.sm }}><NarrationBar mode={mode} s={s} onMode={changeMode} /></View> : null}
+        {hasTr ? <View style={{ marginTop: spacing.sm }}><NarrationBar mode={mode} s={s} onMode={changeMode} /></View> : null}
+        {trSoon}
         <Text style={{ color: c.textMuted, fontSize: 12, marginTop: spacing.sm }}>{s.tapHint}</Text>
 
         {/* Kitap sayfası */}
