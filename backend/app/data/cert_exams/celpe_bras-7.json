@@ -1,0 +1,789 @@
+{
+ "exam_type": "celpe_bras",
+ "lang": "pt",
+ "field": null,
+ "mock_no": 7,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Texto 3: Reportagem — Jovens empreendedores",
+   "passage": "O Brasil está entre os países com mais jovens empreendedores do mundo. Muitos abrem seus negócios por necessidade, diante do desemprego, mas há também os que o fazem por oportunidade, ao identificar uma demanda no mercado. As áreas mais comuns são alimentação, moda, serviços digitais e beleza. A internet facilitou o processo: com um celular, é possível vender produtos nas redes sociais, sem alugar uma loja. Porém, a falta de capital, a burocracia e o desconhecimento de gestão fazem com que muitos negócios fechem nos primeiros dois anos. Para os especialistas, é fundamental que os jovens busquem capacitação, como cursos gratuitos de gestão, e usem as linhas de microcrédito, com juros mais baixos. Também ressaltam que o fracasso faz parte do processo e deve ser visto como aprendizado.",
+   "question_text": "Qual é o tema da reportagem?",
+   "options": [
+    {
+     "id": "a",
+     "text": "O empreendedorismo entre os jovens brasileiros"
+    },
+    {
+     "id": "b",
+     "text": "O desemprego"
+    },
+    {
+     "id": "c",
+     "text": "A moda brasileira"
+    },
+    {
+     "id": "d",
+     "text": "O ensino superior"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Fala de jovens que abrem negócios.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Texto 3: Reportagem — Jovens empreendedores",
+   "passage": "O Brasil está entre os países com mais jovens empreendedores do mundo. Muitos abrem seus negócios por necessidade, diante do desemprego, mas há também os que o fazem por oportunidade, ao identificar uma demanda no mercado. As áreas mais comuns são alimentação, moda, serviços digitais e beleza. A internet facilitou o processo: com um celular, é possível vender produtos nas redes sociais, sem alugar uma loja. Porém, a falta de capital, a burocracia e o desconhecimento de gestão fazem com que muitos negócios fechem nos primeiros dois anos. Para os especialistas, é fundamental que os jovens busquem capacitação, como cursos gratuitos de gestão, e usem as linhas de microcrédito, com juros mais baixos. Também ressaltam que o fracasso faz parte do processo e deve ser visto como aprendizado.",
+   "question_text": "Por que muitos jovens abrem negócios?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por herança"
+    },
+    {
+     "id": "b",
+     "text": "Por necessidade ou por oportunidade"
+    },
+    {
+     "id": "c",
+     "text": "Por obrigação legal"
+    },
+    {
+     "id": "d",
+     "text": "Por gosto de viajar"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Há duas categorias Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Texto 3: Reportagem — Jovens empreendedores",
+   "passage": "O Brasil está entre os países com mais jovens empreendedores do mundo. Muitos abrem seus negócios por necessidade, diante do desemprego, mas há também os que o fazem por oportunidade, ao identificar uma demanda no mercado. As áreas mais comuns são alimentação, moda, serviços digitais e beleza. A internet facilitou o processo: com um celular, é possível vender produtos nas redes sociais, sem alugar uma loja. Porém, a falta de capital, a burocracia e o desconhecimento de gestão fazem com que muitos negócios fechem nos primeiros dois anos. Para os especialistas, é fundamental que os jovens busquem capacitação, como cursos gratuitos de gestão, e usem as linhas de microcrédito, com juros mais baixos. Também ressaltam que o fracasso faz parte do processo e deve ser visto como aprendizado.",
+   "question_text": "Que áreas são comuns?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Agricultura"
+    },
+    {
+     "id": "b",
+     "text": "Engenharia"
+    },
+    {
+     "id": "c",
+     "text": "Alimentação, moda, serviços digitais e beleza"
+    },
+    {
+     "id": "d",
+     "text": "Mineração"
+    }
+   ],
+   "correct": "c",
+   "explanation": "São as mais citadas Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Texto 3: Reportagem — Jovens empreendedores",
+   "passage": "O Brasil está entre os países com mais jovens empreendedores do mundo. Muitos abrem seus negócios por necessidade, diante do desemprego, mas há também os que o fazem por oportunidade, ao identificar uma demanda no mercado. As áreas mais comuns são alimentação, moda, serviços digitais e beleza. A internet facilitou o processo: com um celular, é possível vender produtos nas redes sociais, sem alugar uma loja. Porém, a falta de capital, a burocracia e o desconhecimento de gestão fazem com que muitos negócios fechem nos primeiros dois anos. Para os especialistas, é fundamental que os jovens busquem capacitação, como cursos gratuitos de gestão, e usem as linhas de microcrédito, com juros mais baixos. Também ressaltam que o fracasso faz parte do processo e deve ser visto como aprendizado.",
+   "question_text": "Como a internet ajudou?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cria empregos públicos"
+    },
+    {
+     "id": "b",
+     "text": "Reduz impostos"
+    },
+    {
+     "id": "c",
+     "text": "Dá empréstimos"
+    },
+    {
+     "id": "d",
+     "text": "Permite vender nas redes sociais sem alugar loja"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Basta um celular Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Texto 3: Reportagem — Jovens empreendedores",
+   "passage": "O Brasil está entre os países com mais jovens empreendedores do mundo. Muitos abrem seus negócios por necessidade, diante do desemprego, mas há também os que o fazem por oportunidade, ao identificar uma demanda no mercado. As áreas mais comuns são alimentação, moda, serviços digitais e beleza. A internet facilitou o processo: com um celular, é possível vender produtos nas redes sociais, sem alugar uma loja. Porém, a falta de capital, a burocracia e o desconhecimento de gestão fazem com que muitos negócios fechem nos primeiros dois anos. Para os especialistas, é fundamental que os jovens busquem capacitação, como cursos gratuitos de gestão, e usem as linhas de microcrédito, com juros mais baixos. Também ressaltam que o fracasso faz parte do processo e deve ser visto como aprendizado.",
+   "question_text": "Por que muitos negócios fecham em dois anos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Falta de capital, burocracia e desconhecimento de gestão"
+    },
+    {
+     "id": "b",
+     "text": "Excesso de clientes"
+    },
+    {
+     "id": "c",
+     "text": "Falta de internet"
+    },
+    {
+     "id": "d",
+     "text": "Falta de espaço"
+    }
+   ],
+   "correct": "a",
+   "explanation": "São três problemas Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Texto 3: Reportagem — Jovens empreendedores",
+   "passage": "O Brasil está entre os países com mais jovens empreendedores do mundo. Muitos abrem seus negócios por necessidade, diante do desemprego, mas há também os que o fazem por oportunidade, ao identificar uma demanda no mercado. As áreas mais comuns são alimentação, moda, serviços digitais e beleza. A internet facilitou o processo: com um celular, é possível vender produtos nas redes sociais, sem alugar uma loja. Porém, a falta de capital, a burocracia e o desconhecimento de gestão fazem com que muitos negócios fechem nos primeiros dois anos. Para os especialistas, é fundamental que os jovens busquem capacitação, como cursos gratuitos de gestão, e usem as linhas de microcrédito, com juros mais baixos. Também ressaltam que o fracasso faz parte do processo e deve ser visto como aprendizado.",
+   "question_text": "Como os especialistas veem o fracasso?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Como vergonha"
+    },
+    {
+     "id": "b",
+     "text": "Como parte do processo e aprendizado"
+    },
+    {
+     "id": "c",
+     "text": "Como definitivo"
+    },
+    {
+     "id": "d",
+     "text": "Como inevitável"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Recomendam capacitação e microcrédito.",
+   "topic_tag": "inference"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Texto 4: Carta de leitor — Iluminação na praça",
+   "passage": "Senhor editor,\nEscrevo para registrar o abandono da Praça da Liberdade, no bairro onde moro. Há mais de dois meses, vários postes estão apagados, e à noite o local fica completamente escuro. Antes, a praça era ponto de encontro de moradores, que passeavam com cachorros e faziam exercícios. Agora, ninguém se arrisca a frequentá-la, pois houve assaltos nas últimas semanas. Liguei para a companhia de energia e fui informado de que a manutenção depende da prefeitura, que, por sua vez, diz aguardar a companhia. É um jogo de empurra que prejudica a população. Peço que as autoridades se entendam e que o conserto seja feito com urgência. Uma praça iluminada é mais segura e melhora a convivência do bairro.\nAtenciosamente,\nMarta Siqueira",
+   "question_text": "Qual é o objetivo da carta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anunciar um evento"
+    },
+    {
+     "id": "b",
+     "text": "Elogiar a praça"
+    },
+    {
+     "id": "c",
+     "text": "Reclamar da falta de iluminação e cobrar solução"
+    },
+    {
+     "id": "d",
+     "text": "Pedir uma praça nova"
+    }
+   ],
+   "correct": "c",
+   "explanation": "A leitora denuncia o abandono.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Texto 4: Carta de leitor — Iluminação na praça",
+   "passage": "Senhor editor,\nEscrevo para registrar o abandono da Praça da Liberdade, no bairro onde moro. Há mais de dois meses, vários postes estão apagados, e à noite o local fica completamente escuro. Antes, a praça era ponto de encontro de moradores, que passeavam com cachorros e faziam exercícios. Agora, ninguém se arrisca a frequentá-la, pois houve assaltos nas últimas semanas. Liguei para a companhia de energia e fui informado de que a manutenção depende da prefeitura, que, por sua vez, diz aguardar a companhia. É um jogo de empurra que prejudica a população. Peço que as autoridades se entendam e que o conserto seja feito com urgência. Uma praça iluminada é mais segura e melhora a convivência do bairro.\nAtenciosamente,\nMarta Siqueira",
+   "question_text": "Há quanto tempo estão apagados os postes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Desde ontem"
+    },
+    {
+     "id": "b",
+     "text": "Há uma semana"
+    },
+    {
+     "id": "c",
+     "text": "Há dois anos"
+    },
+    {
+     "id": "d",
+     "text": "Há mais de dois meses"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Vários estão apagados Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Texto 4: Carta de leitor — Iluminação na praça",
+   "passage": "Senhor editor,\nEscrevo para registrar o abandono da Praça da Liberdade, no bairro onde moro. Há mais de dois meses, vários postes estão apagados, e à noite o local fica completamente escuro. Antes, a praça era ponto de encontro de moradores, que passeavam com cachorros e faziam exercícios. Agora, ninguém se arrisca a frequentá-la, pois houve assaltos nas últimas semanas. Liguei para a companhia de energia e fui informado de que a manutenção depende da prefeitura, que, por sua vez, diz aguardar a companhia. É um jogo de empurra que prejudica a população. Peço que as autoridades se entendam e que o conserto seja feito com urgência. Uma praça iluminada é mais segura e melhora a convivência do bairro.\nAtenciosamente,\nMarta Siqueira",
+   "question_text": "O que acontecia na praça antes?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moradores passeavam e faziam exercícios"
+    },
+    {
+     "id": "b",
+     "text": "Havia feiras"
+    },
+    {
+     "id": "c",
+     "text": "Havia shows"
+    },
+    {
+     "id": "d",
+     "text": "Estava vazia"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Era um ponto de encontro.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Texto 4: Carta de leitor — Iluminação na praça",
+   "passage": "Senhor editor,\nEscrevo para registrar o abandono da Praça da Liberdade, no bairro onde moro. Há mais de dois meses, vários postes estão apagados, e à noite o local fica completamente escuro. Antes, a praça era ponto de encontro de moradores, que passeavam com cachorros e faziam exercícios. Agora, ninguém se arrisca a frequentá-la, pois houve assaltos nas últimas semanas. Liguei para a companhia de energia e fui informado de que a manutenção depende da prefeitura, que, por sua vez, diz aguardar a companhia. É um jogo de empurra que prejudica a população. Peço que as autoridades se entendam e que o conserto seja feito com urgência. Uma praça iluminada é mais segura e melhora a convivência do bairro.\nAtenciosamente,\nMarta Siqueira",
+   "question_text": "O que ocorreu nas últimas semanas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Festas"
+    },
+    {
+     "id": "b",
+     "text": "Assaltos"
+    },
+    {
+     "id": "c",
+     "text": "Reformas"
+    },
+    {
+     "id": "d",
+     "text": "Obras"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Por isso ninguém a frequenta.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Texto 4: Carta de leitor — Iluminação na praça",
+   "passage": "Senhor editor,\nEscrevo para registrar o abandono da Praça da Liberdade, no bairro onde moro. Há mais de dois meses, vários postes estão apagados, e à noite o local fica completamente escuro. Antes, a praça era ponto de encontro de moradores, que passeavam com cachorros e faziam exercícios. Agora, ninguém se arrisca a frequentá-la, pois houve assaltos nas últimas semanas. Liguei para a companhia de energia e fui informado de que a manutenção depende da prefeitura, que, por sua vez, diz aguardar a companhia. É um jogo de empurra que prejudica a população. Peço que as autoridades se entendam e que o conserto seja feito com urgência. Uma praça iluminada é mais segura e melhora a convivência do bairro.\nAtenciosamente,\nMarta Siqueira",
+   "question_text": "Qual foi a resposta da companhia de energia?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que não existiam postes"
+    },
+    {
+     "id": "b",
+     "text": "Que consertaria no dia seguinte"
+    },
+    {
+     "id": "c",
+     "text": "Que a manutenção depende da prefeitura"
+    },
+    {
+     "id": "d",
+     "text": "Que cobraria a taxa"
+    }
+   ],
+   "correct": "c",
+   "explanation": "A prefeitura diz esperar a companhia.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Texto 4: Carta de leitor — Iluminação na praça",
+   "passage": "Senhor editor,\nEscrevo para registrar o abandono da Praça da Liberdade, no bairro onde moro. Há mais de dois meses, vários postes estão apagados, e à noite o local fica completamente escuro. Antes, a praça era ponto de encontro de moradores, que passeavam com cachorros e faziam exercícios. Agora, ninguém se arrisca a frequentá-la, pois houve assaltos nas últimas semanas. Liguei para a companhia de energia e fui informado de que a manutenção depende da prefeitura, que, por sua vez, diz aguardar a companhia. É um jogo de empurra que prejudica a população. Peço que as autoridades se entendam e que o conserto seja feito com urgência. Uma praça iluminada é mais segura e melhora a convivência do bairro.\nAtenciosamente,\nMarta Siqueira",
+   "question_text": "O que a leitora pede?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que se construa um prédio"
+    },
+    {
+     "id": "b",
+     "text": "Que a praça seja fechada"
+    },
+    {
+     "id": "c",
+     "text": "Que se cobrem taxas"
+    },
+    {
+     "id": "d",
+     "text": "Que as autoridades se entendam e consertem com urgência"
+    }
+   ],
+   "correct": "d",
+   "explanation": "É o pedido final Isso resulta do texto.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 13,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Excerto 1: Reportagem sobre saneamento básico",
+   "passage": "Repórter: Quase metade dos brasileiros não tem acesso à coleta de esgoto, segundo dados recentes. Conversamos com a engenheira sanitarista Helena Souza.\nHelena: A falta de saneamento causa doenças como diarreia e hepatite, que afetam principalmente crianças. Também polui rios e praias, prejudicando a pesca e o turismo. Cada real investido em saneamento economiza vários reais em saúde.\nRepórter: Por que o problema persiste?\nHelena: O Brasil é grande e as obras são caras, sobretudo em áreas rurais e favelas. Além disso, falta planejamento de longo prazo, e muitos municípios não têm recursos.\nRepórter: O que está sendo feito?\nHelena: Há um novo marco legal que incentiva a participação de empresas privadas, com metas de universalização até dois mil e trinta e três. Mas é preciso fiscalizar, para que os mais pobres não fiquem para trás.",
+   "question_text": "Qual é o tema da reportagem?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A falta de saneamento básico no Brasil"
+    },
+    {
+     "id": "b",
+     "text": "A poluição do ar"
+    },
+    {
+     "id": "c",
+     "text": "O preço da água"
+    },
+    {
+     "id": "d",
+     "text": "A pesca artesanal"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Fala de esgoto e doenças.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 14,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Excerto 1: Reportagem sobre saneamento básico",
+   "passage": "Repórter: Quase metade dos brasileiros não tem acesso à coleta de esgoto, segundo dados recentes. Conversamos com a engenheira sanitarista Helena Souza.\nHelena: A falta de saneamento causa doenças como diarreia e hepatite, que afetam principalmente crianças. Também polui rios e praias, prejudicando a pesca e o turismo. Cada real investido em saneamento economiza vários reais em saúde.\nRepórter: Por que o problema persiste?\nHelena: O Brasil é grande e as obras são caras, sobretudo em áreas rurais e favelas. Além disso, falta planejamento de longo prazo, e muitos municípios não têm recursos.\nRepórter: O que está sendo feito?\nHelena: Há um novo marco legal que incentiva a participação de empresas privadas, com metas de universalização até dois mil e trinta e três. Mas é preciso fiscalizar, para que os mais pobres não fiquem para trás.",
+   "question_text": "Qual é a situação do esgoto no país?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Todos têm coleta"
+    },
+    {
+     "id": "b",
+     "text": "Quase metade dos brasileiros não tem coleta"
+    },
+    {
+     "id": "c",
+     "text": "Poucos não têm"
+    },
+    {
+     "id": "d",
+     "text": "Só as favelas têm"
+    }
+   ],
+   "correct": "b",
+   "explanation": "É o dado inicial Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 15,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Excerto 1: Reportagem sobre saneamento básico",
+   "passage": "Repórter: Quase metade dos brasileiros não tem acesso à coleta de esgoto, segundo dados recentes. Conversamos com a engenheira sanitarista Helena Souza.\nHelena: A falta de saneamento causa doenças como diarreia e hepatite, que afetam principalmente crianças. Também polui rios e praias, prejudicando a pesca e o turismo. Cada real investido em saneamento economiza vários reais em saúde.\nRepórter: Por que o problema persiste?\nHelena: O Brasil é grande e as obras são caras, sobretudo em áreas rurais e favelas. Além disso, falta planejamento de longo prazo, e muitos municípios não têm recursos.\nRepórter: O que está sendo feito?\nHelena: Há um novo marco legal que incentiva a participação de empresas privadas, com metas de universalização até dois mil e trinta e três. Mas é preciso fiscalizar, para que os mais pobres não fiquem para trás.",
+   "question_text": "Quais doenças a falta de saneamento causa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diabetes"
+    },
+    {
+     "id": "b",
+     "text": "Gripe"
+    },
+    {
+     "id": "c",
+     "text": "Diarreia e hepatite"
+    },
+    {
+     "id": "d",
+     "text": "Alergias"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Afetam principalmente crianças.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Excerto 1: Reportagem sobre saneamento básico",
+   "passage": "Repórter: Quase metade dos brasileiros não tem acesso à coleta de esgoto, segundo dados recentes. Conversamos com a engenheira sanitarista Helena Souza.\nHelena: A falta de saneamento causa doenças como diarreia e hepatite, que afetam principalmente crianças. Também polui rios e praias, prejudicando a pesca e o turismo. Cada real investido em saneamento economiza vários reais em saúde.\nRepórter: Por que o problema persiste?\nHelena: O Brasil é grande e as obras são caras, sobretudo em áreas rurais e favelas. Além disso, falta planejamento de longo prazo, e muitos municípios não têm recursos.\nRepórter: O que está sendo feito?\nHelena: Há um novo marco legal que incentiva a participação de empresas privadas, com metas de universalização até dois mil e trinta e três. Mas é preciso fiscalizar, para que os mais pobres não fiquem para trás.",
+   "question_text": "Que outros prejuízos há?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menos impostos"
+    },
+    {
+     "id": "b",
+     "text": "Aumento de empregos"
+    },
+    {
+     "id": "c",
+     "text": "Mais chuvas"
+    },
+    {
+     "id": "d",
+     "text": "Poluição de rios e praias, afetando pesca e turismo"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Não são só prejuízos de saúde.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 17,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Excerto 1: Reportagem sobre saneamento básico",
+   "passage": "Repórter: Quase metade dos brasileiros não tem acesso à coleta de esgoto, segundo dados recentes. Conversamos com a engenheira sanitarista Helena Souza.\nHelena: A falta de saneamento causa doenças como diarreia e hepatite, que afetam principalmente crianças. Também polui rios e praias, prejudicando a pesca e o turismo. Cada real investido em saneamento economiza vários reais em saúde.\nRepórter: Por que o problema persiste?\nHelena: O Brasil é grande e as obras são caras, sobretudo em áreas rurais e favelas. Além disso, falta planejamento de longo prazo, e muitos municípios não têm recursos.\nRepórter: O que está sendo feito?\nHelena: Há um novo marco legal que incentiva a participação de empresas privadas, com metas de universalização até dois mil e trinta e três. Mas é preciso fiscalizar, para que os mais pobres não fiquem para trás.",
+   "question_text": "Por que o problema persiste?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Obras caras, falta de planejamento e de recursos"
+    },
+    {
+     "id": "b",
+     "text": "Falta de técnicos"
+    },
+    {
+     "id": "c",
+     "text": "Excesso de dinheiro"
+    },
+    {
+     "id": "d",
+     "text": "Falta de interesse da população"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Municípios não têm recursos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 18,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Excerto 1: Reportagem sobre saneamento básico",
+   "passage": "Repórter: Quase metade dos brasileiros não tem acesso à coleta de esgoto, segundo dados recentes. Conversamos com a engenheira sanitarista Helena Souza.\nHelena: A falta de saneamento causa doenças como diarreia e hepatite, que afetam principalmente crianças. Também polui rios e praias, prejudicando a pesca e o turismo. Cada real investido em saneamento economiza vários reais em saúde.\nRepórter: Por que o problema persiste?\nHelena: O Brasil é grande e as obras são caras, sobretudo em áreas rurais e favelas. Além disso, falta planejamento de longo prazo, e muitos municípios não têm recursos.\nRepórter: O que está sendo feito?\nHelena: Há um novo marco legal que incentiva a participação de empresas privadas, com metas de universalização até dois mil e trinta e três. Mas é preciso fiscalizar, para que os mais pobres não fiquem para trás.",
+   "question_text": "O que Helena defende sobre o novo marco legal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que resolve tudo"
+    },
+    {
+     "id": "b",
+     "text": "Que é preciso fiscalizar para os mais pobres não ficarem para trás"
+    },
+    {
+     "id": "c",
+     "text": "Que deve ser revogado"
+    },
+    {
+     "id": "d",
+     "text": "Que é inútil"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Ela vê o marco como insuficiente sozinho.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 19,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Excerto 2: Entrevista com um artesão do Nordeste",
+   "passage": "Apresentadora: Hoje recebemos o artesão Josué Pereira, de Pernambuco, conhecido por suas esculturas em madeira.\nJosué: Aprendi com meu avô, aos oito anos. Naquela época, fazíamos brinquedos para as crianças da vila. Hoje, minhas peças são vendidas em feiras e até exportadas.\nApresentadora: Como é o processo?\nJosué: Uso madeiras de reflorestamento e árvores caídas. Primeiro, escolho a peça; depois, esculpo com formões, e por fim pinto com tintas naturais. Cada peça leva de uma semana a um mês.\nApresentadora: Quais são as dificuldades?\nJosué: A concorrência de produtos industrializados e baratos, e a dificuldade de vender para fora sem intermediários. Por isso, criamos uma cooperativa de artesãos.\nApresentadora: Qual é o seu sonho?\nJosué: Abrir uma escola para ensinar jovens da comunidade e manter viva essa tradição.",
+   "question_text": "Sobre o que é a entrevista?",
+   "options": [
+    {
+     "id": "a",
+     "text": "O comércio exterior"
+    },
+    {
+     "id": "b",
+     "text": "A história de Pernambuco"
+    },
+    {
+     "id": "c",
+     "text": "A vida e o trabalho de um artesão"
+    },
+    {
+     "id": "d",
+     "text": "A indústria de brinquedos"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Josué fala de sua profissão.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 20,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Excerto 2: Entrevista com um artesão do Nordeste",
+   "passage": "Apresentadora: Hoje recebemos o artesão Josué Pereira, de Pernambuco, conhecido por suas esculturas em madeira.\nJosué: Aprendi com meu avô, aos oito anos. Naquela época, fazíamos brinquedos para as crianças da vila. Hoje, minhas peças são vendidas em feiras e até exportadas.\nApresentadora: Como é o processo?\nJosué: Uso madeiras de reflorestamento e árvores caídas. Primeiro, escolho a peça; depois, esculpo com formões, e por fim pinto com tintas naturais. Cada peça leva de uma semana a um mês.\nApresentadora: Quais são as dificuldades?\nJosué: A concorrência de produtos industrializados e baratos, e a dificuldade de vender para fora sem intermediários. Por isso, criamos uma cooperativa de artesãos.\nApresentadora: Qual é o seu sonho?\nJosué: Abrir uma escola para ensinar jovens da comunidade e manter viva essa tradição.",
+   "question_text": "Com quem Josué aprendeu o ofício?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sozinho"
+    },
+    {
+     "id": "b",
+     "text": "Com o pai"
+    },
+    {
+     "id": "c",
+     "text": "Em uma escola"
+    },
+    {
+     "id": "d",
+     "text": "Com o avô"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Aprendeu aos oito anos Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 21,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Excerto 2: Entrevista com um artesão do Nordeste",
+   "passage": "Apresentadora: Hoje recebemos o artesão Josué Pereira, de Pernambuco, conhecido por suas esculturas em madeira.\nJosué: Aprendi com meu avô, aos oito anos. Naquela época, fazíamos brinquedos para as crianças da vila. Hoje, minhas peças são vendidas em feiras e até exportadas.\nApresentadora: Como é o processo?\nJosué: Uso madeiras de reflorestamento e árvores caídas. Primeiro, escolho a peça; depois, esculpo com formões, e por fim pinto com tintas naturais. Cada peça leva de uma semana a um mês.\nApresentadora: Quais são as dificuldades?\nJosué: A concorrência de produtos industrializados e baratos, e a dificuldade de vender para fora sem intermediários. Por isso, criamos uma cooperativa de artesãos.\nApresentadora: Qual é o seu sonho?\nJosué: Abrir uma escola para ensinar jovens da comunidade e manter viva essa tradição.",
+   "question_text": "Que madeira ele usa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "De reflorestamento e de árvores caídas"
+    },
+    {
+     "id": "b",
+     "text": "De árvores nativas cortadas"
+    },
+    {
+     "id": "c",
+     "text": "Importada"
+    },
+    {
+     "id": "d",
+     "text": "De móveis velhos"
+    }
+   ],
+   "correct": "a",
+   "explanation": "É uma escolha sustentável.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 22,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Excerto 2: Entrevista com um artesão do Nordeste",
+   "passage": "Apresentadora: Hoje recebemos o artesão Josué Pereira, de Pernambuco, conhecido por suas esculturas em madeira.\nJosué: Aprendi com meu avô, aos oito anos. Naquela época, fazíamos brinquedos para as crianças da vila. Hoje, minhas peças são vendidas em feiras e até exportadas.\nApresentadora: Como é o processo?\nJosué: Uso madeiras de reflorestamento e árvores caídas. Primeiro, escolho a peça; depois, esculpo com formões, e por fim pinto com tintas naturais. Cada peça leva de uma semana a um mês.\nApresentadora: Quais são as dificuldades?\nJosué: A concorrência de produtos industrializados e baratos, e a dificuldade de vender para fora sem intermediários. Por isso, criamos uma cooperativa de artesãos.\nApresentadora: Qual é o seu sonho?\nJosué: Abrir uma escola para ensinar jovens da comunidade e manter viva essa tradição.",
+   "question_text": "Quanto tempo leva cada peça?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Um dia"
+    },
+    {
+     "id": "b",
+     "text": "De uma semana a um mês"
+    },
+    {
+     "id": "c",
+     "text": "Um ano"
+    },
+    {
+     "id": "d",
+     "text": "Uma hora"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Depende da peça Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 23,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Excerto 2: Entrevista com um artesão do Nordeste",
+   "passage": "Apresentadora: Hoje recebemos o artesão Josué Pereira, de Pernambuco, conhecido por suas esculturas em madeira.\nJosué: Aprendi com meu avô, aos oito anos. Naquela época, fazíamos brinquedos para as crianças da vila. Hoje, minhas peças são vendidas em feiras e até exportadas.\nApresentadora: Como é o processo?\nJosué: Uso madeiras de reflorestamento e árvores caídas. Primeiro, escolho a peça; depois, esculpo com formões, e por fim pinto com tintas naturais. Cada peça leva de uma semana a um mês.\nApresentadora: Quais são as dificuldades?\nJosué: A concorrência de produtos industrializados e baratos, e a dificuldade de vender para fora sem intermediários. Por isso, criamos uma cooperativa de artesãos.\nApresentadora: Qual é o seu sonho?\nJosué: Abrir uma escola para ensinar jovens da comunidade e manter viva essa tradição.",
+   "question_text": "Que dificuldades enfrenta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Falta de turistas"
+    },
+    {
+     "id": "b",
+     "text": "Falta de madeira"
+    },
+    {
+     "id": "c",
+     "text": "Concorrência industrial e venda sem intermediários"
+    },
+    {
+     "id": "d",
+     "text": "Falta de ferramentas"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Por isso criaram uma cooperativa.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 24,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Excerto 2: Entrevista com um artesão do Nordeste",
+   "passage": "Apresentadora: Hoje recebemos o artesão Josué Pereira, de Pernambuco, conhecido por suas esculturas em madeira.\nJosué: Aprendi com meu avô, aos oito anos. Naquela época, fazíamos brinquedos para as crianças da vila. Hoje, minhas peças são vendidas em feiras e até exportadas.\nApresentadora: Como é o processo?\nJosué: Uso madeiras de reflorestamento e árvores caídas. Primeiro, escolho a peça; depois, esculpo com formões, e por fim pinto com tintas naturais. Cada peça leva de uma semana a um mês.\nApresentadora: Quais são as dificuldades?\nJosué: A concorrência de produtos industrializados e baratos, e a dificuldade de vender para fora sem intermediários. Por isso, criamos uma cooperativa de artesãos.\nApresentadora: Qual é o seu sonho?\nJosué: Abrir uma escola para ensinar jovens da comunidade e manter viva essa tradição.",
+   "question_text": "Qual é o sonho de Josué?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vender a oficina"
+    },
+    {
+     "id": "b",
+     "text": "Mudar de cidade"
+    },
+    {
+     "id": "c",
+     "text": "Ficar famoso"
+    },
+    {
+     "id": "d",
+     "text": "Abrir uma escola para ensinar jovens"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Manter viva a tradição Isso resulta do texto.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 25,
+   "category": "writing",
+   "group": "w25",
+   "group_title": null,
+   "passage": "Resumo da reportagem: quase metade dos brasileiros não tem coleta de esgoto; causa doenças como diarreia e hepatite, sobretudo em crianças; polui rios e praias; investir em saneamento economiza em saúde; falta planejamento e recursos nos municípios.",
+   "question_text": "Tarefa 1 (a partir da reportagem sobre saneamento). Você é líder comunitário de um bairro sem esgoto tratado. Escreva uma carta a um vereador pedindo obras de saneamento e explicando os problemas que a falta de esgoto causa no bairro. (mínimo 100 palavras)",
+   "options": {
+    "min_words": 100,
+    "minutes": 25,
+    "rubric": [
+     "Atende à situação de comunicação (carta formal a um vereador)",
+     "Usa informações da reportagem sem copiar",
+     "Apresenta problemas locais e pedido claro",
+     "Usa registro adequado, coesão e correção gramatical"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Prezado vereador Carlos Menezes,\n\nSou líder comunitário do bairro Nova Esperança e escrevo para solicitar obras de saneamento básico em nossa região. Aqui, mais de oitocentas famílias convivem com o esgoto a céu aberto, que escorre pelas ruas e contamina o córrego onde as crianças brincam.\n\nComo mostram os dados, quase metade dos brasileiros não tem coleta de esgoto, e a falta de saneamento causa doenças como diarreia e hepatite, principalmente em crianças. No posto de saúde do bairro, os casos aumentam a cada verão.\n\nPeço que o senhor apresente uma emenda ao orçamento para a rede de esgoto do bairro. Investir em saneamento economiza em saúde. Coloco-me à disposição para uma reunião com os moradores.\n\nAtenciosamente,\nFrancisco Lima",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 26,
+   "category": "writing",
+   "group": "w26",
+   "group_title": null,
+   "passage": "Resumo da entrevista: o artesão aprendeu com o avô; usa madeira de reflorestamento e árvores caídas; cada peça leva de uma semana a um mês; enfrenta a concorrência industrial; criou uma cooperativa; sonha em abrir uma escola.",
+   "question_text": "Tarefa 2 (a partir da entrevista com o artesão). Você trabalha em uma loja de artesanato. Escreva um e-mail ao artesão Josué Pereira propondo vender suas peças na loja e explicando as condições da parceria. (mínimo 100 palavras)",
+   "options": {
+    "min_words": 100,
+    "minutes": 25,
+    "rubric": [
+     "Atende à situação de comunicação (e-mail formal comercial)",
+     "Usa informações da entrevista de forma adequada",
+     "Propõe condições claras da parceria",
+     "Usa registro adequado, coesão e correção gramatical"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Prezado Sr. Josué Pereira,\n\nSou gerente da loja Raízes do Brasil, em Recife, e escrevo para propor uma parceria. Conheci seu trabalho por meio de uma entrevista e fiquei encantado com suas esculturas, sobretudo por serem feitas com madeira de reflorestamento e por manterem uma tradição aprendida com seu avô.\n\nGostaríamos de vender suas peças em nossa loja, que recebe muitos turistas. Propomos pagar cinquenta por cento do valor no momento da entrega e o restante após a venda, sem intermediários. Entendemos que cada peça leva de uma semana a um mês, por isso aceitamos prazos flexíveis. Também podemos expor um cartaz com a história da cooperativa.\n\nSe tiver interesse, podemos marcar uma visita ao seu ateliê.\n\nAtenciosamente,\nRodrigo Teles",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 27,
+   "category": "writing",
+   "group": "w27",
+   "group_title": null,
+   "passage": "Resumo da reportagem: muitos jovens empreendem por necessidade ou oportunidade; áreas: alimentação, moda, serviços digitais, beleza; vendas pelas redes sociais; dificuldades: capital, burocracia e gestão; sugestões: cursos gratuitos, microcrédito, ver o fracasso como aprendizado.",
+   "question_text": "Tarefa 3 (a partir da reportagem sobre jovens empreendedores). Você é um jovem que abriu um negócio. Escreva um texto para um blog, contando sua experiência e dando conselhos a quem quer empreender. (mínimo 120 palavras)",
+   "options": {
+    "min_words": 120,
+    "minutes": 30,
+    "rubric": [
+     "Atende à situação de comunicação (texto de blog, tom pessoal)",
+     "Usa informações da reportagem sem copiar",
+     "Apresenta experiência pessoal e conselhos práticos",
+     "Usa registro adequado, coesão e correção gramatical"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Há dois anos, fiquei desempregado e decidi vender doces caseiros nas redes sociais. Comecei com o celular, sem loja, e hoje tenho clientes fixos e uma pequena equipe. Meu caso é de necessidade, mas aprendi que oportunidade também surge quando prestamos atenção ao que as pessoas procuram.\n\nNão foi fácil. No início, faltava dinheiro, a burocracia para abrir o CNPJ me assustou, e eu não sabia calcular custos. Fiz um curso gratuito de gestão e pedi um microcrédito com juros baixos, que me ajudaram muito.\n\nMeus conselhos: capacite-se, comece pequeno, controle as contas e peça ajuda a quem já passou por isso. E não tenha medo de errar: meu primeiro lote de brigadeiros queimou, e foi um grande aprendizado. Persistência é a chave.",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 28,
+   "category": "writing",
+   "group": "w28",
+   "group_title": null,
+   "passage": "Resumo da carta: postes apagados há dois meses; praça escura e assaltos; a companhia de energia diz que a manutenção é da prefeitura e vice-versa; a leitora pede conserto urgente e entendimento entre as autoridades.",
+   "question_text": "Tarefa 4 (a partir da carta de leitor sobre a praça). Você é o prefeito. Escreva uma carta resposta a Marta Siqueira, esclarecendo a situação, pedindo desculpas, e informando o que será feito para devolver a segurança à praça. (mínimo 150 palavras)",
+   "options": {
+    "min_words": 150,
+    "minutes": 30,
+    "rubric": [
+     "Atende à situação de comunicação (resposta formal de um prefeito)",
+     "Esclarece a situação e responde à reivindicação",
+     "Apresenta medidas e prazos plausíveis",
+     "Usa registro formal, coesão e correção gramatical"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Prezada Sra. Marta Siqueira,\n\nAgradeço sua carta e peço desculpas pelo abandono que a Praça da Liberdade vem sofrendo. Concordo que o impasse entre a prefeitura e a companhia de energia não pode prejudicar a população, e a segurança dos moradores é nossa prioridade.\n\nApós sua denúncia, reuni representantes da companhia e da secretaria de obras e definimos que a prefeitura assumirá a manutenção dos postes da praça, e a companhia fornecerá os equipamentos. A troca das lâmpadas começará na próxima terça-feira e deverá estar concluída em até cinco dias. Também instalaremos lâmpadas de LED, mais econômicas e duradouras, e câmeras de vigilância nas entradas.\n\nPara reforçar a segurança, solicitei à Guarda Municipal rondas noturnas na região durante um mês. Além disso, convido os moradores a participarem de uma reunião, na sexta-feira, às 19 horas, no centro comunitário, para sugerirem melhorias e organizarem atividades na praça. Contamos com o seu apoio e com a participação de toda a vizinhança.\n\nAtenciosamente,\nPrefeito Municipal",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

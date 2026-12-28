@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Reportagem sobre saneamento básico",
+   "passage": "Repórter: Quase metade dos brasileiros não tem acesso à coleta de esgoto, segundo dados recentes. Conversamos com a engenheira sanitarista Helena Souza.\nHelena: A falta de saneamento causa doenças como diarreia e hepatite, que afetam principalmente crianças. Também polui rios e praias, prejudicando a pesca e o turismo. Cada real investido em saneamento economiza vários reais em saúde.\nRepórter: Por que o problema persiste?\nHelena: O Brasil é grande e as obras são caras, sobretudo em áreas rurais e favelas. Além disso, falta planejamento de longo prazo, e muitos municípios não têm recursos.\nRepórter: O que está sendo feito?\nHelena: Há um novo marco legal que incentiva a participação de empresas privadas, com metas de universalização até dois mil e trinta e três. Mas é preciso fiscalizar, para que os mais pobres não fiquem para trás.",
+   "qs": [
+    {
+     "q": "Qual é o tema da reportagem?",
+     "o": [
+      "A falta de saneamento básico no Brasil",
+      "A poluição do ar",
+      "O preço da água",
+      "A pesca artesanal"
+     ],
+     "c": "a",
+     "e": "Fala de esgoto e doenças.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Qual é a situação do esgoto no país?",
+     "o": [
+      "Quase metade dos brasileiros não tem coleta",
+      "Todos têm coleta",
+      "Poucos não têm",
+      "Só as favelas têm"
+     ],
+     "c": "a",
+     "e": "É o dado inicial Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quais doenças a falta de saneamento causa?",
+     "o": [
+      "Diarreia e hepatite",
+      "Gripe",
+      "Diabetes",
+      "Alergias"
+     ],
+     "c": "a",
+     "e": "Afetam principalmente crianças.",
+     "t": "detail"
+    },
+    {
+     "q": "Que outros prejuízos há?",
+     "o": [
+      "Poluição de rios e praias, afetando pesca e turismo",
+      "Aumento de empregos",
+      "Mais chuvas",
+      "Menos impostos"
+     ],
+     "c": "a",
+     "e": "Não são só prejuízos de saúde.",
+     "t": "detail"
+    },
+    {
+     "q": "Por que o problema persiste?",
+     "o": [
+      "Obras caras, falta de planejamento e de recursos",
+      "Falta de técnicos",
+      "Excesso de dinheiro",
+      "Falta de interesse da população"
+     ],
+     "c": "a",
+     "e": "Municípios não têm recursos.",
+     "t": "detail"
+    },
+    {
+     "q": "O que Helena defende sobre o novo marco legal?",
+     "o": [
+      "Que é preciso fiscalizar para os mais pobres não ficarem para trás",
+      "Que resolve tudo",
+      "Que deve ser revogado",
+      "Que é inútil"
+     ],
+     "c": "a",
+     "e": "Ela vê o marco como insuficiente sozinho.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: Entrevista com um artesão do Nordeste",
+   "passage": "Apresentadora: Hoje recebemos o artesão Josué Pereira, de Pernambuco, conhecido por suas esculturas em madeira.\nJosué: Aprendi com meu avô, aos oito anos. Naquela época, fazíamos brinquedos para as crianças da vila. Hoje, minhas peças são vendidas em feiras e até exportadas.\nApresentadora: Como é o processo?\nJosué: Uso madeiras de reflorestamento e árvores caídas. Primeiro, escolho a peça; depois, esculpo com formões, e por fim pinto com tintas naturais. Cada peça leva de uma semana a um mês.\nApresentadora: Quais são as dificuldades?\nJosué: A concorrência de produtos industrializados e baratos, e a dificuldade de vender para fora sem intermediários. Por isso, criamos uma cooperativa de artesãos.\nApresentadora: Qual é o seu sonho?\nJosué: Abrir uma escola para ensinar jovens da comunidade e manter viva essa tradição.",
+   "qs": [
+    {
+     "q": "Sobre o que é a entrevista?",
+     "o": [
+      "A vida e o trabalho de um artesão",
+      "A história de Pernambuco",
+      "O comércio exterior",
+      "A indústria de brinquedos"
+     ],
+     "c": "a",
+     "e": "Josué fala de sua profissão.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Com quem Josué aprendeu o ofício?",
+     "o": [
+      "Com o avô",
+      "Com o pai",
+      "Em uma escola",
+      "Sozinho"
+     ],
+     "c": "a",
+     "e": "Aprendeu aos oito anos Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que madeira ele usa?",
+     "o": [
+      "De reflorestamento e de árvores caídas",
+      "De árvores nativas cortadas",
+      "Importada",
+      "De móveis velhos"
+     ],
+     "c": "a",
+     "e": "É uma escolha sustentável.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto tempo leva cada peça?",
+     "o": [
+      "De uma semana a um mês",
+      "Um dia",
+      "Um ano",
+      "Uma hora"
+     ],
+     "c": "a",
+     "e": "Depende da peça Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que dificuldades enfrenta?",
+     "o": [
+      "Concorrência industrial e venda sem intermediários",
+      "Falta de madeira",
+      "Falta de turistas",
+      "Falta de ferramentas"
+     ],
+     "c": "a",
+     "e": "Por isso criaram uma cooperativa.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é o sonho de Josué?",
+     "o": [
+      "Abrir uma escola para ensinar jovens",
+      "Mudar de cidade",
+      "Ficar famoso",
+      "Vender a oficina"
+     ],
+     "c": "a",
+     "e": "Manter viva a tradição Isso resulta do texto.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

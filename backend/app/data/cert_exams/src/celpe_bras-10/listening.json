@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Reportagem sobre a língua portuguesa no mundo",
+   "passage": "Repórter: O português é falado por mais de duzentos e sessenta milhões de pessoas em quatro continentes e é a língua oficial de nove países. Falamos com a linguista Teresa Cavalcanti.\nTeresa: É a sexta língua mais falada do mundo e a mais falada no hemisfério sul. O crescimento populacional da África de língua portuguesa deve levar o número de falantes a quatrocentos milhões até o fim do século.\nRepórter: Há diferenças entre os países?\nTeresa: Sim, na pronúncia, no vocabulário e em algumas regras de gramática. Mas os falantes se entendem, e o acordo ortográfico procurou unificar a escrita.\nRepórter: E o ensino do português para estrangeiros?\nTeresa: Cresce muito. Há leitorados em dezenas de universidades no exterior, e exames como o Celpe-Bras certificam a proficiência. A língua é uma ponte cultural e econômica.",
+   "qs": [
+    {
+     "q": "Qual é o tema da reportagem?",
+     "o": [
+      "A língua portuguesa no mundo",
+      "A gramática do português",
+      "A história de Portugal",
+      "Os países da África"
+     ],
+     "c": "a",
+     "e": "Fala dos falantes e do ensino.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quantas pessoas falam português?",
+     "o": [
+      "Mais de duzentos e sessenta milhões",
+      "Dez milhões",
+      "Cem mil",
+      "Mil milhões"
+     ],
+     "c": "a",
+     "e": "Em quatro continentes Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Em quantos países é língua oficial?",
+     "o": [
+      "Em nove",
+      "Em dois",
+      "Em vinte",
+      "Em cem"
+     ],
+     "c": "a",
+     "e": "É a sexta língua mais falada.",
+     "t": "detail"
+    },
+    {
+     "q": "O que deve aumentar o número de falantes?",
+     "o": [
+      "O crescimento populacional da África de língua portuguesa",
+      "O turismo",
+      "A tecnologia",
+      "As migrações para Europa"
+     ],
+     "c": "a",
+     "e": "Chegará a quatrocentos milhões.",
+     "t": "detail"
+    },
+    {
+     "q": "Que diferenças há entre os países?",
+     "o": [
+      "Pronúncia, vocabulário e algumas regras de gramática",
+      "Alfabeto",
+      "Escrita diferente",
+      "Nenhuma"
+     ],
+     "c": "a",
+     "e": "Os falantes se entendem Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "O que mostra o crescimento do ensino do português?",
+     "o": [
+      "Que a língua é uma ponte cultural e econômica",
+      "Que é uma língua fácil",
+      "Que é uma moda",
+      "Que é obrigatória"
+     ],
+     "c": "a",
+     "e": "Há leitorados e exames de certificação.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: Entrevista com um mestre de capoeira",
+   "passage": "Apresentadora: Conversamos com o mestre de capoeira Anselmo Santos, que ensina a arte há trinta anos em Salvador.\nAnselmo: A capoeira nasceu entre os escravizados africanos no Brasil, como forma de resistência, disfarçada de dança. Hoje, é considerada Patrimônio Cultural Imaterial da Humanidade pela UNESCO.\nApresentadora: O que se aprende na roda?\nAnselmo: Além de golpes e acrobacias, aprende-se música, com o berimbau, o pandeiro e o atabaque, e valores como respeito, disciplina e coletividade. Meus alunos têm de cumprimentar o mestre e os colegas antes de jogar.\nApresentadora: Quem pratica?\nAnselmo: Crianças, jovens, adultos, homens e mulheres, de várias nacionalidades. Tenho alunos de vinte países.\nApresentadora: Qual é o desafio?\nAnselmo: Manter a tradição quando a capoeira vira mercadoria. Por isso, ensino a história junto com os movimentos.",
+   "qs": [
+    {
+     "q": "Sobre o que é a entrevista?",
+     "o": [
+      "A capoeira e seu ensino",
+      "A história de Salvador",
+      "A música brasileira",
+      "A dança moderna"
+     ],
+     "c": "a",
+     "e": "O mestre fala de sua arte.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Como nasceu a capoeira?",
+     "o": [
+      "Entre os escravizados africanos, como resistência disfarçada de dança",
+      "Em clubes esportivos",
+      "Em escolas",
+      "Em festas de rua"
+     ],
+     "c": "a",
+     "e": "Hoje é Patrimônio da Humanidade.",
+     "t": "detail"
+    },
+    {
+     "q": "Que instrumentos fazem parte da roda?",
+     "o": [
+      "Berimbau, pandeiro e atabaque",
+      "Violão e flauta",
+      "Piano",
+      "Guitarra"
+     ],
+     "c": "a",
+     "e": "Há música na capoeira Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que valores se aprendem?",
+     "o": [
+      "Respeito, disciplina e coletividade",
+      "Competição e dinheiro",
+      "Individualismo",
+      "Fama"
+     ],
+     "c": "a",
+     "e": "Além de golpes e acrobacias.",
+     "t": "detail"
+    },
+    {
+     "q": "De quantos países são os alunos?",
+     "o": [
+      "De vinte países",
+      "De dois países",
+      "De cem países",
+      "Só do Brasil"
+     ],
+     "c": "a",
+     "e": "Há muita diversidade Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é o desafio apontado pelo mestre?",
+     "o": [
+      "Manter a tradição quando a capoeira vira mercadoria",
+      "A falta de alunos",
+      "A falta de instrumentos",
+      "O preço das aulas"
+     ],
+     "c": "a",
+     "e": "Por isso ensina a história.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 3: Reportagem — Jovens empreendedores",
+   "passage": "O Brasil está entre os países com mais jovens empreendedores do mundo. Muitos abrem seus negócios por necessidade, diante do desemprego, mas há também os que o fazem por oportunidade, ao identificar uma demanda no mercado. As áreas mais comuns são alimentação, moda, serviços digitais e beleza. A internet facilitou o processo: com um celular, é possível vender produtos nas redes sociais, sem alugar uma loja. Porém, a falta de capital, a burocracia e o desconhecimento de gestão fazem com que muitos negócios fechem nos primeiros dois anos. Para os especialistas, é fundamental que os jovens busquem capacitação, como cursos gratuitos de gestão, e usem as linhas de microcrédito, com juros mais baixos. Também ressaltam que o fracasso faz parte do processo e deve ser visto como aprendizado.",
+   "qs": [
+    {
+     "q": "Qual é o tema da reportagem?",
+     "o": [
+      "O empreendedorismo entre os jovens brasileiros",
+      "O desemprego",
+      "A moda brasileira",
+      "O ensino superior"
+     ],
+     "c": "a",
+     "e": "Fala de jovens que abrem negócios.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Por que muitos jovens abrem negócios?",
+     "o": [
+      "Por necessidade ou por oportunidade",
+      "Por herança",
+      "Por obrigação legal",
+      "Por gosto de viajar"
+     ],
+     "c": "a",
+     "e": "Há duas categorias Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que áreas são comuns?",
+     "o": [
+      "Alimentação, moda, serviços digitais e beleza",
+      "Engenharia",
+      "Agricultura",
+      "Mineração"
+     ],
+     "c": "a",
+     "e": "São as mais citadas Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Como a internet ajudou?",
+     "o": [
+      "Permite vender nas redes sociais sem alugar loja",
+      "Reduz impostos",
+      "Dá empréstimos",
+      "Cria empregos públicos"
+     ],
+     "c": "a",
+     "e": "Basta um celular Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Por que muitos negócios fecham em dois anos?",
+     "o": [
+      "Falta de capital, burocracia e desconhecimento de gestão",
+      "Excesso de clientes",
+      "Falta de internet",
+      "Falta de espaço"
+     ],
+     "c": "a",
+     "e": "São três problemas Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Como os especialistas veem o fracasso?",
+     "o": [
+      "Como parte do processo e aprendizado",
+      "Como vergonha",
+      "Como definitivo",
+      "Como inevitável"
+     ],
+     "c": "a",
+     "e": "Recomendam capacitação e microcrédito.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 4: Carta de leitor — Iluminação na praça",
+   "passage": "Senhor editor,\nEscrevo para registrar o abandono da Praça da Liberdade, no bairro onde moro. Há mais de dois meses, vários postes estão apagados, e à noite o local fica completamente escuro. Antes, a praça era ponto de encontro de moradores, que passeavam com cachorros e faziam exercícios. Agora, ninguém se arrisca a frequentá-la, pois houve assaltos nas últimas semanas. Liguei para a companhia de energia e fui informado de que a manutenção depende da prefeitura, que, por sua vez, diz aguardar a companhia. É um jogo de empurra que prejudica a população. Peço que as autoridades se entendam e que o conserto seja feito com urgência. Uma praça iluminada é mais segura e melhora a convivência do bairro.\nAtenciosamente,\nMarta Siqueira",
+   "qs": [
+    {
+     "q": "Qual é o objetivo da carta?",
+     "o": [
+      "Reclamar da falta de iluminação e cobrar solução",
+      "Elogiar a praça",
+      "Anunciar um evento",
+      "Pedir uma praça nova"
+     ],
+     "c": "a",
+     "e": "A leitora denuncia o abandono.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Há quanto tempo estão apagados os postes?",
+     "o": [
+      "Há mais de dois meses",
+      "Há uma semana",
+      "Há dois anos",
+      "Desde ontem"
+     ],
+     "c": "a",
+     "e": "Vários estão apagados Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "O que acontecia na praça antes?",
+     "o": [
+      "Moradores passeavam e faziam exercícios",
+      "Havia feiras",
+      "Havia shows",
+      "Estava vazia"
+     ],
+     "c": "a",
+     "e": "Era um ponto de encontro.",
+     "t": "detail"
+    },
+    {
+     "q": "O que ocorreu nas últimas semanas?",
+     "o": [
+      "Assaltos",
+      "Festas",
+      "Reformas",
+      "Obras"
+     ],
+     "c": "a",
+     "e": "Por isso ninguém a frequenta.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual foi a resposta da companhia de energia?",
+     "o": [
+      "Que a manutenção depende da prefeitura",
+      "Que consertaria no dia seguinte",
+      "Que não existiam postes",
+      "Que cobraria a taxa"
+     ],
+     "c": "a",
+     "e": "A prefeitura diz esperar a companhia.",
+     "t": "detail"
+    },
+    {
+     "q": "O que a leitora pede?",
+     "o": [
+      "Que as autoridades se entendam e consertem com urgência",
+      "Que a praça seja fechada",
+      "Que se cobrem taxas",
+      "Que se construa um prédio"
+     ],
+     "c": "a",
+     "e": "É o pedido final Isso resulta do texto.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

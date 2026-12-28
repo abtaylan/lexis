@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Campanha de doação de sangue",
+   "passage": "Repórter: Os estoques de sangue dos hemocentros estão baixos nesta época do ano. Falamos com o médico hematologista, Dr. Ricardo Alves.\nRicardo: No verão, muita gente viaja, e as doações caem trinta por cento. Mas os acidentes e as cirurgias continuam. Um único doador pode salvar até quatro vidas.\nRepórter: Quem pode doar?\nRicardo: Pessoas entre dezesseis e sessenta e nove anos, com peso acima de cinquenta quilos e em boa saúde. Os menores de dezoito precisam de autorização dos pais. Não é permitido doar nas doze horas seguintes a ingerir bebida alcoólica.\nRepórter: O procedimento é demorado?\nRicardo: A coleta leva cerca de dez minutos, e o processo todo, em torno de quarenta. Depois, o doador recebe um lanche. Pode doar de novo depois de dois ou três meses.",
+   "qs": [
+    {
+     "q": "Qual é o tema da reportagem?",
+     "o": [
+      "A campanha de doação de sangue",
+      "A venda de remédios",
+      "A saúde dos idosos",
+      "Os acidentes de trânsito"
+     ],
+     "c": "a",
+     "e": "Fala dos estoques baixos.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quanto caem as doações no verão?",
+     "o": [
+      "Trinta por cento",
+      "Dez por cento",
+      "Cem por cento",
+      "Cinco por cento"
+     ],
+     "c": "a",
+     "e": "Muita gente viaja Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quantas vidas um doador pode salvar?",
+     "o": [
+      "Até quatro",
+      "Uma",
+      "Dez",
+      "Nenhuma"
+     ],
+     "c": "a",
+     "e": "É uma informação do médico.",
+     "t": "detail"
+    },
+    {
+     "q": "Quem pode doar?",
+     "o": [
+      "Pessoas de dezesseis a sessenta e nove anos, acima de cinquenta quilos e saudáveis",
+      "Qualquer pessoa",
+      "Só adultos",
+      "Só homens"
+     ],
+     "c": "a",
+     "e": "Os menores precisam de autorização.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto tempo dura a coleta?",
+     "o": [
+      "Cerca de dez minutos",
+      "Duas horas",
+      "Um dia",
+      "Um minuto"
+     ],
+     "c": "a",
+     "e": "O processo todo leva em torno de quarenta.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando se pode doar de novo?",
+     "o": [
+      "Depois de dois ou três meses",
+      "No dia seguinte",
+      "Depois de uma semana",
+      "Nunca"
+     ],
+     "c": "a",
+     "e": "Depende do intervalo recomendado.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: Entrevista sobre educação financeira nas escolas",
+   "passage": "Apresentador: Conversamos com a professora Camila Fontes sobre educação financeira nas escolas.\nCamila: Muitos jovens saem da escola sem saber ler um extrato, comparar juros ou fazer um orçamento. Por isso, a educação financeira passou a fazer parte do currículo.\nApresentador: Como é a aula?\nCamila: Usamos jogos e situações reais: os alunos planejam uma festa com orçamento limitado, simulam compras a prazo e aprendem a diferença entre desejo e necessidade.\nApresentador: Os resultados?\nCamila: Os alunos passam a conversar mais com a família sobre dinheiro, e alguns até começam a poupar. Mas ainda faltam professores treinados e materiais adequados.\nApresentador: Algum conselho aos pais?\nCamila: Que falem sobre dinheiro com os filhos, desde cedo, mostrando que poupar e planejar são hábitos importantes.",
+   "qs": [
+    {
+     "q": "Sobre o que é a entrevista?",
+     "o": [
+      "A educação financeira nas escolas",
+      "O ensino de matemática",
+      "O mercado de ações",
+      "O sistema bancário"
+     ],
+     "c": "a",
+     "e": "A professora fala do tema.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Que dificuldade muitos jovens têm?",
+     "o": [
+      "Não sabem ler extratos, comparar juros ou fazer orçamento",
+      "Não sabem ler",
+      "Não gostam de matemática",
+      "Não têm dinheiro"
+     ],
+     "c": "a",
+     "e": "Por isso entrou no currículo.",
+     "t": "detail"
+    },
+    {
+     "q": "Como são as aulas?",
+     "o": [
+      "Com jogos e situações reais",
+      "Só com provas",
+      "Só com livros",
+      "Sem exemplos"
+     ],
+     "c": "a",
+     "e": "Os alunos planejam uma festa.",
+     "t": "detail"
+    },
+    {
+     "q": "Que diferença os alunos aprendem?",
+     "o": [
+      "Entre desejo e necessidade",
+      "Entre juros e impostos",
+      "Entre banco e escola",
+      "Entre caro e barato"
+     ],
+     "c": "a",
+     "e": "É um conceito importante.",
+     "t": "detail"
+    },
+    {
+     "q": "Que resultado a professora observa?",
+     "o": [
+      "Os alunos conversam mais com a família sobre dinheiro",
+      "Os alunos tiram notas melhores",
+      "Os alunos faltam menos",
+      "Os alunos viram investidores"
+     ],
+     "c": "a",
+     "e": "Alguns começam a poupar Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que conselho dá aos pais?",
+     "o": [
+      "Falar sobre dinheiro com os filhos desde cedo",
+      "Evitar o assunto",
+      "Dar mesada alta",
+      "Deixar a escola ensinar"
+     ],
+     "c": "a",
+     "e": "Poupar e planejar são hábitos.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

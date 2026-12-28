@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 3: Artigo — Cidades pequenas e migração",
+   "passage": "Durante décadas, milhões de brasileiros deixaram cidades pequenas em busca de oportunidades nas capitais. Hoje, a tendência começa a se inverter em alguns casos. O trabalho remoto, o alto custo de vida nas metrópoles e a busca por qualidade de vida levam famílias a se mudar para o interior. Moradores relatam menos trânsito, mais contato com a natureza e uma vida comunitária mais próxima. Além disso, as cidades pequenas se beneficiam do consumo e dos serviços que os novos moradores demandam. Contudo, há desafios: a infraestrutura de saúde e de educação é limitada, a internet nem sempre é estável, e o aumento da procura eleva o preço dos imóveis, dificultando o acesso dos moradores antigos. Para especialistas, é preciso investir em conectividade e em políticas de planejamento urbano, a fim de que o crescimento seja sustentável.",
+   "qs": [
+    {
+     "q": "Qual é o tema do artigo?",
+     "o": [
+      "A mudança de famílias para cidades pequenas",
+      "A vida nas capitais",
+      "O preço dos imóveis",
+      "O trabalho remoto"
+     ],
+     "c": "a",
+     "e": "Fala de uma tendência que se inverte.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que ocorria durante décadas?",
+     "o": [
+      "Muitos deixavam cidades pequenas rumo às capitais",
+      "Muitos iam para o campo",
+      "Ninguém migrava",
+      "Todos ficavam em casa"
+     ],
+     "c": "a",
+     "e": "Buscavam oportunidades Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que fatores levam famílias ao interior?",
+     "o": [
+      "Trabalho remoto, custo de vida alto nas metrópoles e busca por qualidade de vida",
+      "Empregos industriais",
+      "Falta de escolas",
+      "Menos natureza"
+     ],
+     "c": "a",
+     "e": "São fatores atuais Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que vantagens relatam os moradores?",
+     "o": [
+      "Menos trânsito, mais natureza e vida comunitária",
+      "Mais barulho",
+      "Mais impostos",
+      "Mais tecnologia"
+     ],
+     "c": "a",
+     "e": "São benefícios citados Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que problema surge para os moradores antigos?",
+     "o": [
+      "O aumento do preço dos imóveis",
+      "A falta de sol",
+      "A falta de ruas",
+      "O excesso de escolas"
+     ],
+     "c": "a",
+     "e": "Isso dificulta o acesso à moradia.",
+     "t": "detail"
+    },
+    {
+     "q": "O que os especialistas propõem?",
+     "o": [
+      "Investir em conectividade e planejamento urbano",
+      "Fechar cidades",
+      "Proibir a migração",
+      "Aumentar impostos"
+     ],
+     "c": "a",
+     "e": "Para um crescimento sustentável.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 4: Carta de leitor — Preço dos medicamentos",
+   "passage": "Senhor editor,\nSou aposentado e tomo cinco medicamentos por dia, para pressão alta, diabetes e colesterol. Nos últimos seis meses, o preço de todos eles aumentou, e minha aposentadoria, de um salário mínimo, não acompanha. Gasto mais de trezentos reais por mês em remédios, o equivalente a quase um quarto da minha renda. Vou ao posto de saúde, mas, na maioria das vezes, a farmácia popular não tem o remédio disponível. Já cheguei a diminuir a dose por conta própria, o que sei que é perigoso. Peço às autoridades que garantam o abastecimento dos remédios essenciais na rede pública e que fiscalizem os abusos nos preços. Sugiro também que os médicos receitem, sempre que possível, medicamentos genéricos, que são mais baratos e igualmente seguros.\nAtenciosamente,\nRaimundo Costa",
+   "qs": [
+    {
+     "q": "Qual é o objetivo da carta?",
+     "o": [
+      "Reclamar do preço e da falta de medicamentos",
+      "Elogiar o governo",
+      "Pedir uma consulta",
+      "Anunciar uma farmácia"
+     ],
+     "c": "a",
+     "e": "O leitor se preocupa com os custos.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quantos medicamentos toma por dia?",
+     "o": [
+      "Cinco",
+      "Dois",
+      "Dez",
+      "Um"
+     ],
+     "c": "a",
+     "e": "São para pressão, diabetes e colesterol.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto gasta por mês?",
+     "o": [
+      "Mais de trezentos reais",
+      "Dez reais",
+      "Mil reais",
+      "Nada"
+     ],
+     "c": "a",
+     "e": "É quase um quarto da renda.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é a sua renda?",
+     "o": [
+      "Um salário mínimo de aposentadoria",
+      "Dois salários",
+      "Cinco salários",
+      "Não tem renda"
+     ],
+     "c": "a",
+     "e": "Não acompanha o aumento Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "O que já fez por causa do custo?",
+     "o": [
+      "Diminuiu a dose por conta própria",
+      "Parou de ir ao médico",
+      "Mudou de cidade",
+      "Vendeu a casa"
+     ],
+     "c": "a",
+     "e": "Sabe que é perigoso Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "O que sugere sobre os medicamentos?",
+     "o": [
+      "Que os médicos receitem genéricos",
+      "Que sejam gratuitos",
+      "Que sejam importados",
+      "Que sejam proibidos"
+     ],
+     "c": "a",
+     "e": "São mais baratos e seguros.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

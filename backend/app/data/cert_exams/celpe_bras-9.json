@@ -1,0 +1,789 @@
+{
+ "exam_type": "celpe_bras",
+ "lang": "pt",
+ "field": null,
+ "mock_no": 9,
+ "source": "Lexis ozgun icerik",
+ "questions": [
+  {
+   "position": 1,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Texto 3: Reportagem — Saúde mental no trabalho",
+   "passage": "A saúde mental no ambiente de trabalho tornou-se um tema central nas empresas brasileiras. Segundo pesquisas, milhões de trabalhadores sofrem de ansiedade, estresse ou esgotamento profissional, conhecido como burnout. Entre as causas, estão as jornadas longas, a pressão por metas e a dificuldade de separar o tempo de trabalho e de descanso, sobretudo no trabalho remoto. Os efeitos são graves: aumento de faltas, queda de produtividade e afastamentos prolongados. Algumas empresas já oferecem apoio psicológico, horários flexíveis e treinamentos para líderes, que aprendem a identificar sinais de sofrimento. Especialistas ressaltam que a responsabilidade não deve ser só do trabalhador. É preciso mudar a cultura organizacional, valorizando pausas, férias e conversas abertas. Também lembram que, em casos graves, o auxílio de profissionais de saúde é indispensável.",
+   "question_text": "Qual é o tema da reportagem?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A saúde mental dos trabalhadores"
+    },
+    {
+     "id": "b",
+     "text": "O preço dos remédios"
+    },
+    {
+     "id": "c",
+     "text": "A tecnologia no trabalho"
+    },
+    {
+     "id": "d",
+     "text": "O desemprego"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Fala de ansiedade e burnout.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 2,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Texto 3: Reportagem — Saúde mental no trabalho",
+   "passage": "A saúde mental no ambiente de trabalho tornou-se um tema central nas empresas brasileiras. Segundo pesquisas, milhões de trabalhadores sofrem de ansiedade, estresse ou esgotamento profissional, conhecido como burnout. Entre as causas, estão as jornadas longas, a pressão por metas e a dificuldade de separar o tempo de trabalho e de descanso, sobretudo no trabalho remoto. Os efeitos são graves: aumento de faltas, queda de produtividade e afastamentos prolongados. Algumas empresas já oferecem apoio psicológico, horários flexíveis e treinamentos para líderes, que aprendem a identificar sinais de sofrimento. Especialistas ressaltam que a responsabilidade não deve ser só do trabalhador. É preciso mudar a cultura organizacional, valorizando pausas, férias e conversas abertas. Também lembram que, em casos graves, o auxílio de profissionais de saúde é indispensável.",
+   "question_text": "O que é o burnout?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Uma doença do coração"
+    },
+    {
+     "id": "b",
+     "text": "Esgotamento profissional"
+    },
+    {
+     "id": "c",
+     "text": "Um tipo de gripe"
+    },
+    {
+     "id": "d",
+     "text": "Um curso"
+    }
+   ],
+   "correct": "b",
+   "explanation": "É citado na reportagem Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 3,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Texto 3: Reportagem — Saúde mental no trabalho",
+   "passage": "A saúde mental no ambiente de trabalho tornou-se um tema central nas empresas brasileiras. Segundo pesquisas, milhões de trabalhadores sofrem de ansiedade, estresse ou esgotamento profissional, conhecido como burnout. Entre as causas, estão as jornadas longas, a pressão por metas e a dificuldade de separar o tempo de trabalho e de descanso, sobretudo no trabalho remoto. Os efeitos são graves: aumento de faltas, queda de produtividade e afastamentos prolongados. Algumas empresas já oferecem apoio psicológico, horários flexíveis e treinamentos para líderes, que aprendem a identificar sinais de sofrimento. Especialistas ressaltam que a responsabilidade não deve ser só do trabalhador. É preciso mudar a cultura organizacional, valorizando pausas, férias e conversas abertas. Também lembram que, em casos graves, o auxílio de profissionais de saúde é indispensável.",
+   "question_text": "Quais são algumas causas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Poucas tarefas"
+    },
+    {
+     "id": "b",
+     "text": "Salários altos"
+    },
+    {
+     "id": "c",
+     "text": "Jornadas longas, pressão por metas e dificuldade de separar trabalho e descanso"
+    },
+    {
+     "id": "d",
+     "text": "Muitas férias"
+    }
+   ],
+   "correct": "c",
+   "explanation": "São causas citadas Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 4,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Texto 3: Reportagem — Saúde mental no trabalho",
+   "passage": "A saúde mental no ambiente de trabalho tornou-se um tema central nas empresas brasileiras. Segundo pesquisas, milhões de trabalhadores sofrem de ansiedade, estresse ou esgotamento profissional, conhecido como burnout. Entre as causas, estão as jornadas longas, a pressão por metas e a dificuldade de separar o tempo de trabalho e de descanso, sobretudo no trabalho remoto. Os efeitos são graves: aumento de faltas, queda de produtividade e afastamentos prolongados. Algumas empresas já oferecem apoio psicológico, horários flexíveis e treinamentos para líderes, que aprendem a identificar sinais de sofrimento. Especialistas ressaltam que a responsabilidade não deve ser só do trabalhador. É preciso mudar a cultura organizacional, valorizando pausas, férias e conversas abertas. Também lembram que, em casos graves, o auxílio de profissionais de saúde é indispensável.",
+   "question_text": "Quais são os efeitos para a empresa?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menos reuniões"
+    },
+    {
+     "id": "b",
+     "text": "Mais lucro"
+    },
+    {
+     "id": "c",
+     "text": "Mais empregados"
+    },
+    {
+     "id": "d",
+     "text": "Faltas, queda de produtividade e afastamentos"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Os efeitos são graves Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 5,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Texto 3: Reportagem — Saúde mental no trabalho",
+   "passage": "A saúde mental no ambiente de trabalho tornou-se um tema central nas empresas brasileiras. Segundo pesquisas, milhões de trabalhadores sofrem de ansiedade, estresse ou esgotamento profissional, conhecido como burnout. Entre as causas, estão as jornadas longas, a pressão por metas e a dificuldade de separar o tempo de trabalho e de descanso, sobretudo no trabalho remoto. Os efeitos são graves: aumento de faltas, queda de produtividade e afastamentos prolongados. Algumas empresas já oferecem apoio psicológico, horários flexíveis e treinamentos para líderes, que aprendem a identificar sinais de sofrimento. Especialistas ressaltam que a responsabilidade não deve ser só do trabalhador. É preciso mudar a cultura organizacional, valorizando pausas, férias e conversas abertas. Também lembram que, em casos graves, o auxílio de profissionais de saúde é indispensável.",
+   "question_text": "O que algumas empresas oferecem?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Apoio psicológico, horários flexíveis e treinamento de líderes"
+    },
+    {
+     "id": "b",
+     "text": "Mais metas"
+    },
+    {
+     "id": "c",
+     "text": "Menos férias"
+    },
+    {
+     "id": "d",
+     "text": "Cortes de salário"
+    }
+   ],
+   "correct": "a",
+   "explanation": "São medidas de apoio Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 6,
+   "category": "reading",
+   "group": "r1",
+   "group_title": "Texto 3: Reportagem — Saúde mental no trabalho",
+   "passage": "A saúde mental no ambiente de trabalho tornou-se um tema central nas empresas brasileiras. Segundo pesquisas, milhões de trabalhadores sofrem de ansiedade, estresse ou esgotamento profissional, conhecido como burnout. Entre as causas, estão as jornadas longas, a pressão por metas e a dificuldade de separar o tempo de trabalho e de descanso, sobretudo no trabalho remoto. Os efeitos são graves: aumento de faltas, queda de produtividade e afastamentos prolongados. Algumas empresas já oferecem apoio psicológico, horários flexíveis e treinamentos para líderes, que aprendem a identificar sinais de sofrimento. Especialistas ressaltam que a responsabilidade não deve ser só do trabalhador. É preciso mudar a cultura organizacional, valorizando pausas, férias e conversas abertas. Também lembram que, em casos graves, o auxílio de profissionais de saúde é indispensável.",
+   "question_text": "O que ressaltam os especialistas?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que a culpa é do trabalhador"
+    },
+    {
+     "id": "b",
+     "text": "Que é preciso mudar a cultura organizacional"
+    },
+    {
+     "id": "c",
+     "text": "Que não há solução"
+    },
+    {
+     "id": "d",
+     "text": "Que é um problema passageiro"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Valorizar pausas e conversas abertas.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 7,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Texto 4: Carta de leitor — Coleta de lixo irregular",
+   "passage": "Senhor editor,\nMoro em um bairro residencial e, há dois meses, a coleta de lixo passou a ser irregular. Antes, o caminhão passava três vezes por semana; agora, às vezes passa uma vez, às vezes nenhuma. O lixo se acumula nas calçadas, atrai ratos e baratas e exala mau cheiro. Na semana passada, uma criança da vizinhança foi picada por um escorpião que saiu de um saco de lixo. Entrei em contato com a prefeitura diversas vezes, e a resposta é sempre a mesma: falta de caminhões e de pessoal. Compreendo as limitações, mas a coleta é um serviço essencial, previsto em contrato e pago com os impostos que recolhemos. Peço ao jornal que cobre explicações e prazos para a normalização do serviço. Enquanto isso, sugiro mutirões de limpeza.\nAtenciosamente,\nEduardo Brito",
+   "question_text": "Qual é o objetivo da carta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pedir emprego"
+    },
+    {
+     "id": "b",
+     "text": "Elogiar o serviço"
+    },
+    {
+     "id": "c",
+     "text": "Reclamar da coleta de lixo irregular"
+    },
+    {
+     "id": "d",
+     "text": "Anunciar um mutirão"
+    }
+   ],
+   "correct": "c",
+   "explanation": "O leitor cobra providências.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 8,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Texto 4: Carta de leitor — Coleta de lixo irregular",
+   "passage": "Senhor editor,\nMoro em um bairro residencial e, há dois meses, a coleta de lixo passou a ser irregular. Antes, o caminhão passava três vezes por semana; agora, às vezes passa uma vez, às vezes nenhuma. O lixo se acumula nas calçadas, atrai ratos e baratas e exala mau cheiro. Na semana passada, uma criança da vizinhança foi picada por um escorpião que saiu de um saco de lixo. Entrei em contato com a prefeitura diversas vezes, e a resposta é sempre a mesma: falta de caminhões e de pessoal. Compreendo as limitações, mas a coleta é um serviço essencial, previsto em contrato e pago com os impostos que recolhemos. Peço ao jornal que cobre explicações e prazos para a normalização do serviço. Enquanto isso, sugiro mutirões de limpeza.\nAtenciosamente,\nEduardo Brito",
+   "question_text": "Há quanto tempo a coleta é irregular?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Desde sempre"
+    },
+    {
+     "id": "b",
+     "text": "Há um ano"
+    },
+    {
+     "id": "c",
+     "text": "Há uma semana"
+    },
+    {
+     "id": "d",
+     "text": "Há dois meses"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Antes, passava três vezes por semana.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 9,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Texto 4: Carta de leitor — Coleta de lixo irregular",
+   "passage": "Senhor editor,\nMoro em um bairro residencial e, há dois meses, a coleta de lixo passou a ser irregular. Antes, o caminhão passava três vezes por semana; agora, às vezes passa uma vez, às vezes nenhuma. O lixo se acumula nas calçadas, atrai ratos e baratas e exala mau cheiro. Na semana passada, uma criança da vizinhança foi picada por um escorpião que saiu de um saco de lixo. Entrei em contato com a prefeitura diversas vezes, e a resposta é sempre a mesma: falta de caminhões e de pessoal. Compreendo as limitações, mas a coleta é um serviço essencial, previsto em contrato e pago com os impostos que recolhemos. Peço ao jornal que cobre explicações e prazos para a normalização do serviço. Enquanto isso, sugiro mutirões de limpeza.\nAtenciosamente,\nEduardo Brito",
+   "question_text": "Que consequências o lixo acumulado traz?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Atrai ratos e baratas e cheira mal"
+    },
+    {
+     "id": "b",
+     "text": "Gera energia"
+    },
+    {
+     "id": "c",
+     "text": "Dá empregos"
+    },
+    {
+     "id": "d",
+     "text": "Embeleza as ruas"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Também houve um acidente com uma criança.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 10,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Texto 4: Carta de leitor — Coleta de lixo irregular",
+   "passage": "Senhor editor,\nMoro em um bairro residencial e, há dois meses, a coleta de lixo passou a ser irregular. Antes, o caminhão passava três vezes por semana; agora, às vezes passa uma vez, às vezes nenhuma. O lixo se acumula nas calçadas, atrai ratos e baratas e exala mau cheiro. Na semana passada, uma criança da vizinhança foi picada por um escorpião que saiu de um saco de lixo. Entrei em contato com a prefeitura diversas vezes, e a resposta é sempre a mesma: falta de caminhões e de pessoal. Compreendo as limitações, mas a coleta é um serviço essencial, previsto em contrato e pago com os impostos que recolhemos. Peço ao jornal que cobre explicações e prazos para a normalização do serviço. Enquanto isso, sugiro mutirões de limpeza.\nAtenciosamente,\nEduardo Brito",
+   "question_text": "O que aconteceu com uma criança?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Caiu na rua"
+    },
+    {
+     "id": "b",
+     "text": "Foi picada por um escorpião"
+    },
+    {
+     "id": "c",
+     "text": "Ficou perdida"
+    },
+    {
+     "id": "d",
+     "text": "Ganhou um prêmio"
+    }
+   ],
+   "correct": "b",
+   "explanation": "O animal saiu de um saco de lixo.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 11,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Texto 4: Carta de leitor — Coleta de lixo irregular",
+   "passage": "Senhor editor,\nMoro em um bairro residencial e, há dois meses, a coleta de lixo passou a ser irregular. Antes, o caminhão passava três vezes por semana; agora, às vezes passa uma vez, às vezes nenhuma. O lixo se acumula nas calçadas, atrai ratos e baratas e exala mau cheiro. Na semana passada, uma criança da vizinhança foi picada por um escorpião que saiu de um saco de lixo. Entrei em contato com a prefeitura diversas vezes, e a resposta é sempre a mesma: falta de caminhões e de pessoal. Compreendo as limitações, mas a coleta é um serviço essencial, previsto em contrato e pago com os impostos que recolhemos. Peço ao jornal que cobre explicações e prazos para a normalização do serviço. Enquanto isso, sugiro mutirões de limpeza.\nAtenciosamente,\nEduardo Brito",
+   "question_text": "Que resposta dá a prefeitura?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que o serviço é privado"
+    },
+    {
+     "id": "b",
+     "text": "Que pagará multa"
+    },
+    {
+     "id": "c",
+     "text": "Falta de caminhões e de pessoal"
+    },
+    {
+     "id": "d",
+     "text": "Que o problema é dos vizinhos"
+    }
+   ],
+   "correct": "c",
+   "explanation": "É sempre a mesma resposta.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 12,
+   "category": "reading",
+   "group": "r2",
+   "group_title": "Texto 4: Carta de leitor — Coleta de lixo irregular",
+   "passage": "Senhor editor,\nMoro em um bairro residencial e, há dois meses, a coleta de lixo passou a ser irregular. Antes, o caminhão passava três vezes por semana; agora, às vezes passa uma vez, às vezes nenhuma. O lixo se acumula nas calçadas, atrai ratos e baratas e exala mau cheiro. Na semana passada, uma criança da vizinhança foi picada por um escorpião que saiu de um saco de lixo. Entrei em contato com a prefeitura diversas vezes, e a resposta é sempre a mesma: falta de caminhões e de pessoal. Compreendo as limitações, mas a coleta é um serviço essencial, previsto em contrato e pago com os impostos que recolhemos. Peço ao jornal que cobre explicações e prazos para a normalização do serviço. Enquanto isso, sugiro mutirões de limpeza.\nAtenciosamente,\nEduardo Brito",
+   "question_text": "O que o leitor pede ao jornal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que critique os vizinhos"
+    },
+    {
+     "id": "b",
+     "text": "Que publique fotos"
+    },
+    {
+     "id": "c",
+     "text": "Que ofereça empregos"
+    },
+    {
+     "id": "d",
+     "text": "Que cobre explicações e prazos"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Sugere mutirões enquanto isso.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 13,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Excerto 1: Reportagem sobre o patrimônio histórico de Ouro Preto",
+   "passage": "Repórter: Ouro Preto, em Minas Gerais, foi a primeira cidade brasileira declarada Patrimônio Mundial pela UNESCO, em mil novecentos e oitenta. Conversamos com a historiadora Cecília Andrade.\nCecília: A cidade nasceu no século dezoito, com a descoberta do ouro, e seus casarões e igrejas barrocas refletem a riqueza daquela época. O artista Aleijadinho deixou obras famosas ali, esculpidas em pedra-sabão.\nRepórter: Como é preservar um patrimônio tão antigo?\nCecília: É difícil. As chuvas fortes causam deslizamentos e danificam as construções. Além disso, o turismo em massa gera desgaste, e os moradores muitas vezes não podem reformar suas casas sem autorização.\nRepórter: Que equilíbrio é possível?\nCecília: Educação patrimonial nas escolas e incentivos aos proprietários para restaurar com técnicas adequadas. Quem vive na cidade precisa sentir que o patrimônio também é seu.",
+   "question_text": "Qual é o tema da reportagem?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A preservação do patrimônio histórico de Ouro Preto"
+    },
+    {
+     "id": "b",
+     "text": "A mineração moderna"
+    },
+    {
+     "id": "c",
+     "text": "O turismo em Minas"
+    },
+    {
+     "id": "d",
+     "text": "A escultura brasileira"
+    }
+   ],
+   "correct": "a",
+   "explanation": "Fala da cidade histórica.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 14,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Excerto 1: Reportagem sobre o patrimônio histórico de Ouro Preto",
+   "passage": "Repórter: Ouro Preto, em Minas Gerais, foi a primeira cidade brasileira declarada Patrimônio Mundial pela UNESCO, em mil novecentos e oitenta. Conversamos com a historiadora Cecília Andrade.\nCecília: A cidade nasceu no século dezoito, com a descoberta do ouro, e seus casarões e igrejas barrocas refletem a riqueza daquela época. O artista Aleijadinho deixou obras famosas ali, esculpidas em pedra-sabão.\nRepórter: Como é preservar um patrimônio tão antigo?\nCecília: É difícil. As chuvas fortes causam deslizamentos e danificam as construções. Além disso, o turismo em massa gera desgaste, e os moradores muitas vezes não podem reformar suas casas sem autorização.\nRepórter: Que equilíbrio é possível?\nCecília: Educação patrimonial nas escolas e incentivos aos proprietários para restaurar com técnicas adequadas. Quem vive na cidade precisa sentir que o patrimônio também é seu.",
+   "question_text": "Quando Ouro Preto foi declarada Patrimônio Mundial?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Em dois mil"
+    },
+    {
+     "id": "b",
+     "text": "Em mil novecentos e oitenta"
+    },
+    {
+     "id": "c",
+     "text": "Em mil setecentos"
+    },
+    {
+     "id": "d",
+     "text": "Em dois mil e vinte"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Foi a primeira cidade brasileira.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 15,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Excerto 1: Reportagem sobre o patrimônio histórico de Ouro Preto",
+   "passage": "Repórter: Ouro Preto, em Minas Gerais, foi a primeira cidade brasileira declarada Patrimônio Mundial pela UNESCO, em mil novecentos e oitenta. Conversamos com a historiadora Cecília Andrade.\nCecília: A cidade nasceu no século dezoito, com a descoberta do ouro, e seus casarões e igrejas barrocas refletem a riqueza daquela época. O artista Aleijadinho deixou obras famosas ali, esculpidas em pedra-sabão.\nRepórter: Como é preservar um patrimônio tão antigo?\nCecília: É difícil. As chuvas fortes causam deslizamentos e danificam as construções. Além disso, o turismo em massa gera desgaste, e os moradores muitas vezes não podem reformar suas casas sem autorização.\nRepórter: Que equilíbrio é possível?\nCecília: Educação patrimonial nas escolas e incentivos aos proprietários para restaurar com técnicas adequadas. Quem vive na cidade precisa sentir que o patrimônio também é seu.",
+   "question_text": "Como surgiu a cidade?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Com o comércio"
+    },
+    {
+     "id": "b",
+     "text": "Com a agricultura"
+    },
+    {
+     "id": "c",
+     "text": "Com a descoberta do ouro no século dezoito"
+    },
+    {
+     "id": "d",
+     "text": "Com a pesca"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Os casarões refletem a riqueza.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 16,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Excerto 1: Reportagem sobre o patrimônio histórico de Ouro Preto",
+   "passage": "Repórter: Ouro Preto, em Minas Gerais, foi a primeira cidade brasileira declarada Patrimônio Mundial pela UNESCO, em mil novecentos e oitenta. Conversamos com a historiadora Cecília Andrade.\nCecília: A cidade nasceu no século dezoito, com a descoberta do ouro, e seus casarões e igrejas barrocas refletem a riqueza daquela época. O artista Aleijadinho deixou obras famosas ali, esculpidas em pedra-sabão.\nRepórter: Como é preservar um patrimônio tão antigo?\nCecília: É difícil. As chuvas fortes causam deslizamentos e danificam as construções. Além disso, o turismo em massa gera desgaste, e os moradores muitas vezes não podem reformar suas casas sem autorização.\nRepórter: Que equilíbrio é possível?\nCecília: Educação patrimonial nas escolas e incentivos aos proprietários para restaurar com técnicas adequadas. Quem vive na cidade precisa sentir que o patrimônio também é seu.",
+   "question_text": "Que material Aleijadinho usava?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Barro"
+    },
+    {
+     "id": "b",
+     "text": "Mármore"
+    },
+    {
+     "id": "c",
+     "text": "Ferro"
+    },
+    {
+     "id": "d",
+     "text": "Pedra-sabão"
+    }
+   ],
+   "correct": "d",
+   "explanation": "As obras são famosas Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 17,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Excerto 1: Reportagem sobre o patrimônio histórico de Ouro Preto",
+   "passage": "Repórter: Ouro Preto, em Minas Gerais, foi a primeira cidade brasileira declarada Patrimônio Mundial pela UNESCO, em mil novecentos e oitenta. Conversamos com a historiadora Cecília Andrade.\nCecília: A cidade nasceu no século dezoito, com a descoberta do ouro, e seus casarões e igrejas barrocas refletem a riqueza daquela época. O artista Aleijadinho deixou obras famosas ali, esculpidas em pedra-sabão.\nRepórter: Como é preservar um patrimônio tão antigo?\nCecília: É difícil. As chuvas fortes causam deslizamentos e danificam as construções. Além disso, o turismo em massa gera desgaste, e os moradores muitas vezes não podem reformar suas casas sem autorização.\nRepórter: Que equilíbrio é possível?\nCecília: Educação patrimonial nas escolas e incentivos aos proprietários para restaurar com técnicas adequadas. Quem vive na cidade precisa sentir que o patrimônio também é seu.",
+   "question_text": "Que dificuldades existem na preservação?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Chuvas, turismo em massa e restrições a reformas"
+    },
+    {
+     "id": "b",
+     "text": "Falta de turistas"
+    },
+    {
+     "id": "c",
+     "text": "Falta de artistas"
+    },
+    {
+     "id": "d",
+     "text": "Excesso de moradores"
+    }
+   ],
+   "correct": "a",
+   "explanation": "São desafios citados Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 18,
+   "category": "listening",
+   "group": "l1",
+   "group_title": "Excerto 1: Reportagem sobre o patrimônio histórico de Ouro Preto",
+   "passage": "Repórter: Ouro Preto, em Minas Gerais, foi a primeira cidade brasileira declarada Patrimônio Mundial pela UNESCO, em mil novecentos e oitenta. Conversamos com a historiadora Cecília Andrade.\nCecília: A cidade nasceu no século dezoito, com a descoberta do ouro, e seus casarões e igrejas barrocas refletem a riqueza daquela época. O artista Aleijadinho deixou obras famosas ali, esculpidas em pedra-sabão.\nRepórter: Como é preservar um patrimônio tão antigo?\nCecília: É difícil. As chuvas fortes causam deslizamentos e danificam as construções. Além disso, o turismo em massa gera desgaste, e os moradores muitas vezes não podem reformar suas casas sem autorização.\nRepórter: Que equilíbrio é possível?\nCecília: Educação patrimonial nas escolas e incentivos aos proprietários para restaurar com técnicas adequadas. Quem vive na cidade precisa sentir que o patrimônio também é seu.",
+   "question_text": "O que Cecília defende?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Proibir turistas"
+    },
+    {
+     "id": "b",
+     "text": "Educação patrimonial e incentivos aos proprietários"
+    },
+    {
+     "id": "c",
+     "text": "Demolir casas"
+    },
+    {
+     "id": "d",
+     "text": "Mudar os moradores"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Os moradores precisam sentir que o patrimônio é seu.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 19,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Excerto 2: Entrevista sobre hortas urbanas",
+   "passage": "Apresentador: A agricultora urbana Dona Neusa Lima mantém uma horta comunitária em um terreno antes abandonado, em Belo Horizonte.\nNeusa: Há cinco anos, esse terreno era só lixo e mato. Com a ajuda dos vizinhos, limpamos, plantamos e hoje colhemos alface, couve, tomate e ervas. A produção é dividida entre as famílias que trabalham na horta.\nApresentador: Quais os benefícios?\nNeusa: Alimentos frescos e sem agrotóxicos, economia na feira, e um espaço de encontro para o bairro. As crianças da escola vizinha também visitam e aprendem de onde vêm os alimentos.\nApresentador: Há dificuldades?\nNeusa: A água, que é cara, e a insegurança do terreno, que não é nosso. A prefeitura permite o uso, mas pode retomar a área.\nApresentador: O que gostaria?\nNeusa: Uma lei que garanta a permanência das hortas urbanas.",
+   "question_text": "Sobre o que é a entrevista?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Um supermercado"
+    },
+    {
+     "id": "b",
+     "text": "Uma fazenda grande"
+    },
+    {
+     "id": "c",
+     "text": "Uma horta comunitária em Belo Horizonte"
+    },
+    {
+     "id": "d",
+     "text": "Uma feira de rua"
+    }
+   ],
+   "correct": "c",
+   "explanation": "Neusa mantém a horta Isso resulta do texto.",
+   "topic_tag": "main_idea"
+  },
+  {
+   "position": 20,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Excerto 2: Entrevista sobre hortas urbanas",
+   "passage": "Apresentador: A agricultora urbana Dona Neusa Lima mantém uma horta comunitária em um terreno antes abandonado, em Belo Horizonte.\nNeusa: Há cinco anos, esse terreno era só lixo e mato. Com a ajuda dos vizinhos, limpamos, plantamos e hoje colhemos alface, couve, tomate e ervas. A produção é dividida entre as famílias que trabalham na horta.\nApresentador: Quais os benefícios?\nNeusa: Alimentos frescos e sem agrotóxicos, economia na feira, e um espaço de encontro para o bairro. As crianças da escola vizinha também visitam e aprendem de onde vêm os alimentos.\nApresentador: Há dificuldades?\nNeusa: A água, que é cara, e a insegurança do terreno, que não é nosso. A prefeitura permite o uso, mas pode retomar a área.\nApresentador: O que gostaria?\nNeusa: Uma lei que garanta a permanência das hortas urbanas.",
+   "question_text": "Como era o terreno há cinco anos?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Uma escola"
+    },
+    {
+     "id": "b",
+     "text": "Uma praça"
+    },
+    {
+     "id": "c",
+     "text": "Um prédio"
+    },
+    {
+     "id": "d",
+     "text": "Cheio de lixo e mato"
+    }
+   ],
+   "correct": "d",
+   "explanation": "Foi limpo com os vizinhos.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 21,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Excerto 2: Entrevista sobre hortas urbanas",
+   "passage": "Apresentador: A agricultora urbana Dona Neusa Lima mantém uma horta comunitária em um terreno antes abandonado, em Belo Horizonte.\nNeusa: Há cinco anos, esse terreno era só lixo e mato. Com a ajuda dos vizinhos, limpamos, plantamos e hoje colhemos alface, couve, tomate e ervas. A produção é dividida entre as famílias que trabalham na horta.\nApresentador: Quais os benefícios?\nNeusa: Alimentos frescos e sem agrotóxicos, economia na feira, e um espaço de encontro para o bairro. As crianças da escola vizinha também visitam e aprendem de onde vêm os alimentos.\nApresentador: Há dificuldades?\nNeusa: A água, que é cara, e a insegurança do terreno, que não é nosso. A prefeitura permite o uso, mas pode retomar a área.\nApresentador: O que gostaria?\nNeusa: Uma lei que garanta a permanência das hortas urbanas.",
+   "question_text": "O que se colhe na horta?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alface, couve, tomate e ervas"
+    },
+    {
+     "id": "b",
+     "text": "Só milho"
+    },
+    {
+     "id": "c",
+     "text": "Só frutas"
+    },
+    {
+     "id": "d",
+     "text": "Arroz"
+    }
+   ],
+   "correct": "a",
+   "explanation": "A produção é dividida Isso resulta do texto.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 22,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Excerto 2: Entrevista sobre hortas urbanas",
+   "passage": "Apresentador: A agricultora urbana Dona Neusa Lima mantém uma horta comunitária em um terreno antes abandonado, em Belo Horizonte.\nNeusa: Há cinco anos, esse terreno era só lixo e mato. Com a ajuda dos vizinhos, limpamos, plantamos e hoje colhemos alface, couve, tomate e ervas. A produção é dividida entre as famílias que trabalham na horta.\nApresentador: Quais os benefícios?\nNeusa: Alimentos frescos e sem agrotóxicos, economia na feira, e um espaço de encontro para o bairro. As crianças da escola vizinha também visitam e aprendem de onde vêm os alimentos.\nApresentador: Há dificuldades?\nNeusa: A água, que é cara, e a insegurança do terreno, que não é nosso. A prefeitura permite o uso, mas pode retomar a área.\nApresentador: O que gostaria?\nNeusa: Uma lei que garanta a permanência das hortas urbanas.",
+   "question_text": "Quais são os benefícios?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dinheiro grande"
+    },
+    {
+     "id": "b",
+     "text": "Alimentos frescos, economia e convivência"
+    },
+    {
+     "id": "c",
+     "text": "Fama"
+    },
+    {
+     "id": "d",
+     "text": "Poucas tarefas"
+    }
+   ],
+   "correct": "b",
+   "explanation": "Inclui visitas de escola.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 23,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Excerto 2: Entrevista sobre hortas urbanas",
+   "passage": "Apresentador: A agricultora urbana Dona Neusa Lima mantém uma horta comunitária em um terreno antes abandonado, em Belo Horizonte.\nNeusa: Há cinco anos, esse terreno era só lixo e mato. Com a ajuda dos vizinhos, limpamos, plantamos e hoje colhemos alface, couve, tomate e ervas. A produção é dividida entre as famílias que trabalham na horta.\nApresentador: Quais os benefícios?\nNeusa: Alimentos frescos e sem agrotóxicos, economia na feira, e um espaço de encontro para o bairro. As crianças da escola vizinha também visitam e aprendem de onde vêm os alimentos.\nApresentador: Há dificuldades?\nNeusa: A água, que é cara, e a insegurança do terreno, que não é nosso. A prefeitura permite o uso, mas pode retomar a área.\nApresentador: O que gostaria?\nNeusa: Uma lei que garanta a permanência das hortas urbanas.",
+   "question_text": "Que dificuldades existem?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Excesso de produção"
+    },
+    {
+     "id": "b",
+     "text": "Falta de vizinhos"
+    },
+    {
+     "id": "c",
+     "text": "A água cara e a insegurança sobre a posse do terreno"
+    },
+    {
+     "id": "d",
+     "text": "Falta de sol"
+    }
+   ],
+   "correct": "c",
+   "explanation": "A prefeitura pode retomar a área.",
+   "topic_tag": "detail"
+  },
+  {
+   "position": 24,
+   "category": "listening",
+   "group": "l2",
+   "group_title": "Excerto 2: Entrevista sobre hortas urbanas",
+   "passage": "Apresentador: A agricultora urbana Dona Neusa Lima mantém uma horta comunitária em um terreno antes abandonado, em Belo Horizonte.\nNeusa: Há cinco anos, esse terreno era só lixo e mato. Com a ajuda dos vizinhos, limpamos, plantamos e hoje colhemos alface, couve, tomate e ervas. A produção é dividida entre as famílias que trabalham na horta.\nApresentador: Quais os benefícios?\nNeusa: Alimentos frescos e sem agrotóxicos, economia na feira, e um espaço de encontro para o bairro. As crianças da escola vizinha também visitam e aprendem de onde vêm os alimentos.\nApresentador: Há dificuldades?\nNeusa: A água, que é cara, e a insegurança do terreno, que não é nosso. A prefeitura permite o uso, mas pode retomar a área.\nApresentador: O que gostaria?\nNeusa: Uma lei que garanta a permanência das hortas urbanas.",
+   "question_text": "O que Neusa gostaria?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fechar a horta"
+    },
+    {
+     "id": "b",
+     "text": "Mais lixo"
+    },
+    {
+     "id": "c",
+     "text": "Menos vizinhos"
+    },
+    {
+     "id": "d",
+     "text": "Uma lei que garanta a permanência das hortas"
+    }
+   ],
+   "correct": "d",
+   "explanation": "É seu desejo final Isso resulta do texto.",
+   "topic_tag": "attitude"
+  },
+  {
+   "position": 25,
+   "category": "writing",
+   "group": "w25",
+   "group_title": null,
+   "passage": "Resumo da reportagem: primeira cidade brasileira Patrimônio Mundial (1980); nasceu no século XVIII com o ouro; casarões e igrejas barrocas; obras de Aleijadinho em pedra-sabão; desafios: chuvas, turismo em massa, restrições a reformas.",
+   "question_text": "Tarefa 1 (a partir da reportagem sobre Ouro Preto). Você é guia turístico em Ouro Preto. Escreva um texto de boas-vindas para um grupo de turistas, apresentando a história da cidade e pedindo comportamento respeitoso com o patrimônio. (mínimo 100 palavras)",
+   "options": {
+    "min_words": 100,
+    "minutes": 25,
+    "rubric": [
+     "Atende à situação de comunicação (texto de boas-vindas de guia)",
+     "Usa informações da reportagem sem copiar",
+     "Inclui pedidos claros de comportamento respeitoso",
+     "Usa registro adequado, coesão e correção gramatical"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Sejam bem-vindos a Ouro Preto!\n\nEstamos na primeira cidade brasileira declarada Patrimônio Mundial pela UNESCO, em mil novecentos e oitenta. Ela nasceu no século dezoito, com a descoberta do ouro, e a riqueza daquela época está nos casarões e nas igrejas barrocas que vamos visitar. Veremos também obras de Aleijadinho, esculpidas em pedra-sabão.\n\nPreservar esse patrimônio é um desafio, por causa das chuvas fortes e do grande número de visitantes. Por isso, peço a colaboração de todos: não toquem nas paredes e nas esculturas, não joguem lixo nas ruas, evitem o flash dentro das igrejas e respeitem o silêncio nos locais de culto.\n\nAgora, vamos começar o passeio. Boa visita!",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 26,
+   "category": "writing",
+   "group": "w26",
+   "group_title": null,
+   "passage": "Resumo da entrevista: horta comunitária em terreno abandonado em Belo Horizonte; produção dividida entre as famílias; alimentos frescos e sem agrotóxicos; economia na feira; espaço de encontro; visitas de escola; dificuldades: água cara e insegurança do terreno.",
+   "question_text": "Tarefa 2 (a partir da entrevista sobre hortas urbanas). Você é morador de um bairro com terreno abandonado. Escreva uma carta à prefeitura pedindo autorização para criar uma horta comunitária, explicando os benefícios, com base na entrevista. (mínimo 100 palavras)",
+   "options": {
+    "min_words": 100,
+    "minutes": 25,
+    "rubric": [
+     "Atende à situação de comunicação (carta formal à prefeitura)",
+     "Usa informações da entrevista de forma adequada",
+     "Apresenta pedido e benefícios claros",
+     "Usa registro adequado, coesão e correção gramatical"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Prezado Sr. Prefeito,\n\nSou morador do bairro Vila Verde e escrevo para solicitar autorização para criar uma horta comunitária no terreno abandonado da Rua das Acácias. O local acumula lixo e mato e já serve de abrigo para insetos e ratos.\n\nSoube de uma experiência semelhante em Belo Horizonte, onde moradores transformaram um terreno abandonado em uma horta que produz alface, couve e tomate para várias famílias. Os benefícios são grandes: alimentos frescos e sem agrotóxicos, economia na feira e um novo espaço de convivência para o bairro. Podemos também receber visitas de crianças da escola vizinha.\n\nPeço, ainda, que a prefeitura ajude com o fornecimento de água e garanta, por escrito, o uso do terreno por, no mínimo, cinco anos.\n\nAtenciosamente,\nPaulo Henrique Santos",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 27,
+   "category": "writing",
+   "group": "w27",
+   "group_title": null,
+   "passage": "Resumo da reportagem: milhões de trabalhadores sofrem de ansiedade, estresse e burnout; causas: jornadas longas, pressão por metas, dificuldade de separar trabalho e descanso; efeitos: faltas e queda de produtividade; medidas: apoio psicológico, horários flexíveis, treinamento de líderes; é preciso mudar a cultura organizacional.",
+   "question_text": "Tarefa 3 (a partir da reportagem sobre saúde mental no trabalho). Você é gerente de recursos humanos de uma empresa. Escreva um comunicado aos funcionários apresentando medidas da empresa para cuidar da saúde mental e pedindo a participação de todos. (mínimo 120 palavras)",
+   "options": {
+    "min_words": 120,
+    "minutes": 30,
+    "rubric": [
+     "Atende à situação de comunicação (comunicado interno)",
+     "Usa informações da reportagem sem copiar",
+     "Apresenta medidas concretas e convida à participação",
+     "Usa registro adequado, coesão e correção gramatical"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Prezados colegas,\n\nA saúde mental de todos é uma prioridade para nossa empresa. Sabemos que jornadas longas, pressão por metas e dificuldade de separar trabalho e descanso, principalmente no trabalho remoto, causam estresse, ansiedade e até esgotamento profissional. Esses problemas afetam o bem-estar de cada um e também o desempenho da equipe.\n\nPor isso, a partir do próximo mês, adotaremos as seguintes medidas: atendimento psicológico gratuito, com sessões online e presenciais; horários flexíveis de entrada e saída; treinamento para líderes, para que aprendam a identificar sinais de sofrimento; e pausas obrigatórias durante o expediente.\n\nMudar a cultura da empresa depende de todos. Convidamos vocês a participarem das rodas de conversa mensais, a respeitarem o horário de descanso dos colegas e a pedirem ajuda quando precisarem. Contem conosco.\n\nAtenciosamente,\nRecursos Humanos",
+   "topic_tag": "writing_task"
+  },
+  {
+   "position": 28,
+   "category": "writing",
+   "group": "w28",
+   "group_title": null,
+   "passage": "Resumo da carta: coleta irregular há dois meses; lixo acumulado atrai ratos, baratas e escorpiões; criança picada por escorpião; a prefeitura alega falta de caminhões e pessoal; o leitor pede explicações, prazos e sugere mutirões.",
+   "question_text": "Tarefa 4 (a partir da carta de leitor sobre a coleta de lixo). Você é o secretário municipal de serviços urbanos. Escreva uma carta resposta a Eduardo Brito, reconhecendo o problema, explicando as causas e informando as medidas e os prazos para regularizar a coleta. (mínimo 150 palavras)",
+   "options": {
+    "min_words": 150,
+    "minutes": 30,
+    "rubric": [
+     "Atende à situação de comunicação (resposta formal de um secretário)",
+     "Reconhece o problema, explica causas e responde ao pedido",
+     "Apresenta medidas e prazos plausíveis",
+     "Usa registro formal, coesão e correção gramatical"
+    ]
+   },
+   "correct": "w",
+   "explanation": "Prezado Sr. Eduardo Brito,\n\nAgradeço sua carta e lamento profundamente os transtornos causados pela irregularidade da coleta de lixo, em especial o acidente com a criança, a quem desejo plena recuperação. Reconheço que se trata de um serviço essencial e que a população tem direito a um atendimento regular.\n\nA causa do problema é a quebra de seis dos vinte caminhões da frota e o afastamento de funcionários por motivos de saúde. Para resolver, já alugamos oito caminhões, que começam a operar na próxima segunda-feira, e abrimos um processo de contratação de quarenta novos garis, com prazo de trinta dias. A partir da semana que vem, a coleta no seu bairro voltará a ocorrer três vezes por semana, às terças, quintas e sábados.\n\nSua sugestão de mutirões é muito bem-vinda. A secretaria fornecerá sacos, luvas e transporte do lixo recolhido. Peço que a senhora e os vizinhos entrem em contato pelo telefone 156 para marcar a data.\n\nAtenciosamente,\nSecretário Municipal de Serviços Urbanos",
+   "topic_tag": "writing_task"
+  }
+ ]
+}

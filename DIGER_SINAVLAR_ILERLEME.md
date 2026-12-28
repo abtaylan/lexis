@@ -117,3 +117,17 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - Ön yüz: cert-mock (web+mobil) CERT_LANG `caple: 'pt'`, ExamFlow/ExamFlowScreen hasMock listesine 'caple' eklendi.
 - Yükleme: `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/caple-$i.json --yaz }` (backend klasöründen).
 - Not: içerik ana dili Portekizce olan biri tarafından gözden geçirilmedi; Mock 1 ücretsiz, 2-10 premium.
+
+## Celpe-Bras (Brezilya Portekizcesi) — 10 deneme TAMAM (28 Aralık 2026)
+- Resmî yapı: yazılı bölüm 3 saat, 4 görev (1: video, 2: ses, 3-4: yazılı metin) + 20 dk sözlü. Sözlü kapsam dışı.
+- Bizdeki karşılık: Dinleme 12 (2 parça x 6, TTS, 30 dk) + Okuma 12 (2 metin x 6, 50 dk) + Yazma 4 görev (100 dk; her görev bir dinleme/okuma girdisine bağlı, DATA alanında özetle verilir) = 28 madde. Görevler 100/100/120/150 kelime min.
+- Dosyalar: backend/app/data/cert_exams/celpe_bras-1.json ... celpe_bras-10.json (kaynaklar src/celpe_bras-N/). Profil anahtarı `celpe_bras`.
+- Ön yüz: CERT_LANG `celpe_bras: 'pt'`, hasMock listelerine 'celpe_bras' eklendi.
+- Yükleme: `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/celpe_bras-$i.json --yaz }`
+- Not: içerik ana dili Brezilya Portekizcesi olan biri tarafından gözden geçirilmedi. Mock 1 ücretsiz, 2-10 premium.
+
+## TORFL (ТРКИ-2 / B2, Rusça) — 28 Aralık 2026
+- Anahtar: `torfl`, dil `ru`; konuşma alt testi hariç.
+- Yapı (67 madde): Okuma 25 (5 metin x 5, 60 dk) + Dinleme 20 (4 x 5, 35 dk, TTS) + Leksika-Gramer 20 + Yazma 2 görev (110 dk; mektup 90 / kompozisyon 150 kelime alt sınır).
+- 10 deneme üretildi (`backend/app/data/cert_exams/torfl-1..10.json`), ön yüz bağlandı (`torfl: 'ru'`, hasMock).
+- Not: içerik ana dil incelemesinden geçmedi.

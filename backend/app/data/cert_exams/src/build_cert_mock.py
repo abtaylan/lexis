@@ -36,8 +36,10 @@ NEED = {
     "nt2": {"reading": 30, "listening": 30, "writing": 4},
     "caple": {"reading": 24, "listening": 20, "structure": 20, "writing": 2},
     "celpe_bras": {"reading": 12, "listening": 12, "writing": 4},
+    "torfl": {"reading": 25, "listening": 20, "structure": 20, "writing": 2},
+    "arabic_prof": {"reading": 20, "listening": 20, "structure": 20, "writing": 2},
 }
-LANG = {"ielts": "en", "toefl": "en", "goethe": "de", "testdaf": "de", "dele": "es", "siele": "es", "delf": "fr", "tcf": "fr", "celi": "it", "cils": "it", "jlpt": "ja", "hsk": "zh", "topik": "ko", "nt2": "nl", "caple": "pt", "celpe_bras": "pt"}
+LANG = {"ielts": "en", "toefl": "en", "goethe": "de", "testdaf": "de", "dele": "es", "siele": "es", "delf": "fr", "tcf": "fr", "celi": "it", "cils": "it", "jlpt": "ja", "hsk": "zh", "topik": "ko", "nt2": "nl", "caple": "pt", "celpe_bras": "pt", "torfl": "ru", "arabic_prof": "ar"}
 
 
 import re

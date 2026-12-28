@@ -1,0 +1,56 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarefa 1 (a partir da reportagem sobre doação de sangue). Você trabalha em um hemocentro. Escreva um texto para as redes sociais convidando as pessoas a doar sangue e explicando quem pode doar e como é o procedimento. (mínimo 100 palavras)",
+   "data": "Resumo da reportagem: estoques baixos no verão (doações caem 30%); um doador pode salvar até quatro vidas; podem doar pessoas de 16 a 69 anos, acima de 50 kg, saudáveis; menores precisam de autorização; a coleta dura cerca de 10 minutos, o processo todo cerca de 40; intervalo de 2 a 3 meses.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (texto para redes sociais, tom persuasivo)",
+    "Usa informações da reportagem sem copiar",
+    "Explica requisitos e procedimento",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Os estoques de sangue estão baixos, e você pode ajudar! No verão, as doações caem cerca de trinta por cento, mas acidentes e cirurgias não param. Um único doador pode salvar até quatro vidas.\n\nQuem pode doar? Pessoas de dezesseis a sessenta e nove anos, com mais de cinquenta quilos e em boa saúde. Menores de dezoito precisam da autorização dos pais. Não beba álcool nas doze horas anteriores.\n\nO procedimento é simples: a coleta leva cerca de dez minutos, e todo o processo, uns quarenta. Depois, você recebe um lanche. É possível doar novamente após dois ou três meses.\n\nVenha ao hemocentro, de segunda a sábado, das 7h às 17h. Doe sangue, doe vida!"
+  },
+  {
+   "prompt": "Tarefa 2 (a partir da entrevista sobre educação financeira). Você é pai de um adolescente. Escreva uma carta à professora Camila Fontes, agradecendo as aulas e pedindo sugestões para ensinar seu filho a lidar com o dinheiro em casa. (mínimo 100 palavras)",
+   "data": "Resumo da entrevista: a educação financeira entrou no currículo; aulas com jogos e situações reais; os alunos distinguem desejo e necessidade; conversam mais com a família; faltam professores treinados; pais devem falar sobre dinheiro desde cedo.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (carta de agradecimento e pedido)",
+    "Usa informações da entrevista de forma adequada",
+    "Faz um pedido claro de sugestões",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Prezada professora Camila Fontes,\n\nSou pai de um aluno do nono ano e escrevo para agradecer pelas aulas de educação financeira. Desde que elas começaram, meu filho passou a conversar mais comigo sobre dinheiro e já entende a diferença entre desejo e necessidade. Na semana passada, ele me explicou por que não devemos comprar tudo a prazo!\n\nOuvi sua entrevista e concordo que os pais devem falar sobre dinheiro desde cedo. Por isso, gostaria de pedir algumas sugestões práticas. Como posso estimular meu filho a poupar sua mesada? Existe algum jogo ou aplicativo que ele possa usar em casa?\n\nAgradeço desde já e coloco-me à disposição para uma reunião na escola.\n\nAtenciosamente,\nMarcos Tavares"
+  },
+  {
+   "prompt": "Tarefa 3 (a partir do artigo sobre cinema brasileiro). Você é crítico de cinema e escreve para um jornal. Redija um texto defendendo a importância de assistir a filmes brasileiros e propondo ações para aproximar o público do cinema nacional. (mínimo 120 palavras)",
+   "data": "Resumo do artigo: o cinema brasileiro vive renovação, com prêmios internacionais e destaque para Pernambuco e Ceará; streaming aumentou a visibilidade; desafios: financiamento público variável e pouco espaço nas salas; sugestões: políticas de longo prazo e exibições gratuitas em escolas e centros culturais.",
+   "min_words": 120,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (texto de jornal, tom opinativo)",
+    "Usa informações do artigo sem copiar",
+    "Propõe ações concretas",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Assistir a filmes brasileiros é conhecer a nós mesmos. O cinema nacional vive um momento de renovação: produções recentes têm ganhado prêmios em festivais internacionais, e estados como Pernambuco e Ceará mostram que a criatividade não se limita ao eixo Rio-São Paulo.\n\nO streaming ampliou o acesso, mas os filmes brasileiros ainda ocupam pouco espaço nas salas, e o financiamento depende de recursos públicos instáveis. Para mudar esse cenário, proponho duas ações. A primeira é promover sessões gratuitas em escolas e centros culturais, seguidas de debates com diretores e atores. A segunda é criar uma cota maior de exibição de filmes nacionais nos cinemas, acompanhada de ingressos com desconto.\n\nSe o público conhecer sua produção, ele a valorizará. E um cinema valorizado é um cinema que continua a contar nossas histórias."
+  },
+  {
+   "prompt": "Tarefa 4 (a partir da carta de leitor sobre a tarifa). Você é o secretário municipal de transportes. Escreva uma carta resposta a Rosana Pires, explicando as razões do reajuste, reconhecendo os problemas e anunciando medidas para melhorar o serviço. (mínimo 150 palavras)",
+   "data": "Resumo da carta: tarifa sobe de R$4 para R$5; gasto extra de mais de R$40 por mês; ônibus lotados, atrasos, poucos horários à noite; pede transparência, descontos para baixa renda e fim da cobrança em horários de pouca demanda.",
+   "min_words": 150,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (resposta formal de um secretário)",
+    "Explica o reajuste e reconhece os problemas",
+    "Apresenta medidas e prazos plausíveis",
+    "Usa registro formal, coesão e correção gramatical"
+   ],
+   "model": "Prezada Sra. Rosana Pires,\n\nAgradeço sua carta e compreendo sua preocupação com o impacto do reajuste no orçamento familiar. A tarifa não era atualizada havia dois anos, e o aumento dos combustíveis e dos salários dos motoristas elevou os custos do sistema. Mesmo assim, reconheço que o serviço não acompanhou o preço e que lotação, atrasos e falta de horários noturnos são problemas reais.\n\nPor isso, a prefeitura assumiu os seguintes compromissos: a compra de cinquenta novos ônibus, que começarão a circular em noventa dias; a ampliação dos horários noturnos em dez linhas, já no próximo mês; e um painel público com os cálculos da tarifa, atualizado a cada trimestre, para garantir transparência.\n\nSua sugestão de desconto para trabalhadores de baixa renda é pertinente e está em estudo. Uma proposta será apresentada à Câmara em sessenta dias. Convido a senhora a participar da audiência pública sobre o tema, no dia 12.\n\nAtenciosamente,\nSecretário Municipal de Transportes"
+  }
+ ]
+}

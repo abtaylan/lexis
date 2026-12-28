@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 3: Reportagem — Saúde mental no trabalho",
+   "passage": "A saúde mental no ambiente de trabalho tornou-se um tema central nas empresas brasileiras. Segundo pesquisas, milhões de trabalhadores sofrem de ansiedade, estresse ou esgotamento profissional, conhecido como burnout. Entre as causas, estão as jornadas longas, a pressão por metas e a dificuldade de separar o tempo de trabalho e de descanso, sobretudo no trabalho remoto. Os efeitos são graves: aumento de faltas, queda de produtividade e afastamentos prolongados. Algumas empresas já oferecem apoio psicológico, horários flexíveis e treinamentos para líderes, que aprendem a identificar sinais de sofrimento. Especialistas ressaltam que a responsabilidade não deve ser só do trabalhador. É preciso mudar a cultura organizacional, valorizando pausas, férias e conversas abertas. Também lembram que, em casos graves, o auxílio de profissionais de saúde é indispensável.",
+   "qs": [
+    {
+     "q": "Qual é o tema da reportagem?",
+     "o": [
+      "A saúde mental dos trabalhadores",
+      "O preço dos remédios",
+      "A tecnologia no trabalho",
+      "O desemprego"
+     ],
+     "c": "a",
+     "e": "Fala de ansiedade e burnout.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que é o burnout?",
+     "o": [
+      "Esgotamento profissional",
+      "Uma doença do coração",
+      "Um tipo de gripe",
+      "Um curso"
+     ],
+     "c": "a",
+     "e": "É citado na reportagem Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quais são algumas causas?",
+     "o": [
+      "Jornadas longas, pressão por metas e dificuldade de separar trabalho e descanso",
+      "Salários altos",
+      "Poucas tarefas",
+      "Muitas férias"
+     ],
+     "c": "a",
+     "e": "São causas citadas Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quais são os efeitos para a empresa?",
+     "o": [
+      "Faltas, queda de produtividade e afastamentos",
+      "Mais lucro",
+      "Mais empregados",
+      "Menos reuniões"
+     ],
+     "c": "a",
+     "e": "Os efeitos são graves Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "O que algumas empresas oferecem?",
+     "o": [
+      "Apoio psicológico, horários flexíveis e treinamento de líderes",
+      "Mais metas",
+      "Menos férias",
+      "Cortes de salário"
+     ],
+     "c": "a",
+     "e": "São medidas de apoio Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "O que ressaltam os especialistas?",
+     "o": [
+      "Que é preciso mudar a cultura organizacional",
+      "Que a culpa é do trabalhador",
+      "Que não há solução",
+      "Que é um problema passageiro"
+     ],
+     "c": "a",
+     "e": "Valorizar pausas e conversas abertas.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 4: Carta de leitor — Coleta de lixo irregular",
+   "passage": "Senhor editor,\nMoro em um bairro residencial e, há dois meses, a coleta de lixo passou a ser irregular. Antes, o caminhão passava três vezes por semana; agora, às vezes passa uma vez, às vezes nenhuma. O lixo se acumula nas calçadas, atrai ratos e baratas e exala mau cheiro. Na semana passada, uma criança da vizinhança foi picada por um escorpião que saiu de um saco de lixo. Entrei em contato com a prefeitura diversas vezes, e a resposta é sempre a mesma: falta de caminhões e de pessoal. Compreendo as limitações, mas a coleta é um serviço essencial, previsto em contrato e pago com os impostos que recolhemos. Peço ao jornal que cobre explicações e prazos para a normalização do serviço. Enquanto isso, sugiro mutirões de limpeza.\nAtenciosamente,\nEduardo Brito",
+   "qs": [
+    {
+     "q": "Qual é o objetivo da carta?",
+     "o": [
+      "Reclamar da coleta de lixo irregular",
+      "Elogiar o serviço",
+      "Pedir emprego",
+      "Anunciar um mutirão"
+     ],
+     "c": "a",
+     "e": "O leitor cobra providências.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Há quanto tempo a coleta é irregular?",
+     "o": [
+      "Há dois meses",
+      "Há um ano",
+      "Há uma semana",
+      "Desde sempre"
+     ],
+     "c": "a",
+     "e": "Antes, passava três vezes por semana.",
+     "t": "detail"
+    },
+    {
+     "q": "Que consequências o lixo acumulado traz?",
+     "o": [
+      "Atrai ratos e baratas e cheira mal",
+      "Gera energia",
+      "Dá empregos",
+      "Embeleza as ruas"
+     ],
+     "c": "a",
+     "e": "Também houve um acidente com uma criança.",
+     "t": "detail"
+    },
+    {
+     "q": "O que aconteceu com uma criança?",
+     "o": [
+      "Foi picada por um escorpião",
+      "Caiu na rua",
+      "Ficou perdida",
+      "Ganhou um prêmio"
+     ],
+     "c": "a",
+     "e": "O animal saiu de um saco de lixo.",
+     "t": "detail"
+    },
+    {
+     "q": "Que resposta dá a prefeitura?",
+     "o": [
+      "Falta de caminhões e de pessoal",
+      "Que pagará multa",
+      "Que o serviço é privado",
+      "Que o problema é dos vizinhos"
+     ],
+     "c": "a",
+     "e": "É sempre a mesma resposta.",
+     "t": "detail"
+    },
+    {
+     "q": "O que o leitor pede ao jornal?",
+     "o": [
+      "Que cobre explicações e prazos",
+      "Que publique fotos",
+      "Que ofereça empregos",
+      "Que critique os vizinhos"
+     ],
+     "c": "a",
+     "e": "Sugere mutirões enquanto isso.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

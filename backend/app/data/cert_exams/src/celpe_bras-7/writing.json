@@ -1,0 +1,56 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarefa 1 (a partir da reportagem sobre saneamento). Você é líder comunitário de um bairro sem esgoto tratado. Escreva uma carta a um vereador pedindo obras de saneamento e explicando os problemas que a falta de esgoto causa no bairro. (mínimo 100 palavras)",
+   "data": "Resumo da reportagem: quase metade dos brasileiros não tem coleta de esgoto; causa doenças como diarreia e hepatite, sobretudo em crianças; polui rios e praias; investir em saneamento economiza em saúde; falta planejamento e recursos nos municípios.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (carta formal a um vereador)",
+    "Usa informações da reportagem sem copiar",
+    "Apresenta problemas locais e pedido claro",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Prezado vereador Carlos Menezes,\n\nSou líder comunitário do bairro Nova Esperança e escrevo para solicitar obras de saneamento básico em nossa região. Aqui, mais de oitocentas famílias convivem com o esgoto a céu aberto, que escorre pelas ruas e contamina o córrego onde as crianças brincam.\n\nComo mostram os dados, quase metade dos brasileiros não tem coleta de esgoto, e a falta de saneamento causa doenças como diarreia e hepatite, principalmente em crianças. No posto de saúde do bairro, os casos aumentam a cada verão.\n\nPeço que o senhor apresente uma emenda ao orçamento para a rede de esgoto do bairro. Investir em saneamento economiza em saúde. Coloco-me à disposição para uma reunião com os moradores.\n\nAtenciosamente,\nFrancisco Lima"
+  },
+  {
+   "prompt": "Tarefa 2 (a partir da entrevista com o artesão). Você trabalha em uma loja de artesanato. Escreva um e-mail ao artesão Josué Pereira propondo vender suas peças na loja e explicando as condições da parceria. (mínimo 100 palavras)",
+   "data": "Resumo da entrevista: o artesão aprendeu com o avô; usa madeira de reflorestamento e árvores caídas; cada peça leva de uma semana a um mês; enfrenta a concorrência industrial; criou uma cooperativa; sonha em abrir uma escola.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (e-mail formal comercial)",
+    "Usa informações da entrevista de forma adequada",
+    "Propõe condições claras da parceria",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Prezado Sr. Josué Pereira,\n\nSou gerente da loja Raízes do Brasil, em Recife, e escrevo para propor uma parceria. Conheci seu trabalho por meio de uma entrevista e fiquei encantado com suas esculturas, sobretudo por serem feitas com madeira de reflorestamento e por manterem uma tradição aprendida com seu avô.\n\nGostaríamos de vender suas peças em nossa loja, que recebe muitos turistas. Propomos pagar cinquenta por cento do valor no momento da entrega e o restante após a venda, sem intermediários. Entendemos que cada peça leva de uma semana a um mês, por isso aceitamos prazos flexíveis. Também podemos expor um cartaz com a história da cooperativa.\n\nSe tiver interesse, podemos marcar uma visita ao seu ateliê.\n\nAtenciosamente,\nRodrigo Teles"
+  },
+  {
+   "prompt": "Tarefa 3 (a partir da reportagem sobre jovens empreendedores). Você é um jovem que abriu um negócio. Escreva um texto para um blog, contando sua experiência e dando conselhos a quem quer empreender. (mínimo 120 palavras)",
+   "data": "Resumo da reportagem: muitos jovens empreendem por necessidade ou oportunidade; áreas: alimentação, moda, serviços digitais, beleza; vendas pelas redes sociais; dificuldades: capital, burocracia e gestão; sugestões: cursos gratuitos, microcrédito, ver o fracasso como aprendizado.",
+   "min_words": 120,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (texto de blog, tom pessoal)",
+    "Usa informações da reportagem sem copiar",
+    "Apresenta experiência pessoal e conselhos práticos",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Há dois anos, fiquei desempregado e decidi vender doces caseiros nas redes sociais. Comecei com o celular, sem loja, e hoje tenho clientes fixos e uma pequena equipe. Meu caso é de necessidade, mas aprendi que oportunidade também surge quando prestamos atenção ao que as pessoas procuram.\n\nNão foi fácil. No início, faltava dinheiro, a burocracia para abrir o CNPJ me assustou, e eu não sabia calcular custos. Fiz um curso gratuito de gestão e pedi um microcrédito com juros baixos, que me ajudaram muito.\n\nMeus conselhos: capacite-se, comece pequeno, controle as contas e peça ajuda a quem já passou por isso. E não tenha medo de errar: meu primeiro lote de brigadeiros queimou, e foi um grande aprendizado. Persistência é a chave."
+  },
+  {
+   "prompt": "Tarefa 4 (a partir da carta de leitor sobre a praça). Você é o prefeito. Escreva uma carta resposta a Marta Siqueira, esclarecendo a situação, pedindo desculpas, e informando o que será feito para devolver a segurança à praça. (mínimo 150 palavras)",
+   "data": "Resumo da carta: postes apagados há dois meses; praça escura e assaltos; a companhia de energia diz que a manutenção é da prefeitura e vice-versa; a leitora pede conserto urgente e entendimento entre as autoridades.",
+   "min_words": 150,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (resposta formal de um prefeito)",
+    "Esclarece a situação e responde à reivindicação",
+    "Apresenta medidas e prazos plausíveis",
+    "Usa registro formal, coesão e correção gramatical"
+   ],
+   "model": "Prezada Sra. Marta Siqueira,\n\nAgradeço sua carta e peço desculpas pelo abandono que a Praça da Liberdade vem sofrendo. Concordo que o impasse entre a prefeitura e a companhia de energia não pode prejudicar a população, e a segurança dos moradores é nossa prioridade.\n\nApós sua denúncia, reuni representantes da companhia e da secretaria de obras e definimos que a prefeitura assumirá a manutenção dos postes da praça, e a companhia fornecerá os equipamentos. A troca das lâmpadas começará na próxima terça-feira e deverá estar concluída em até cinco dias. Também instalaremos lâmpadas de LED, mais econômicas e duradouras, e câmeras de vigilância nas entradas.\n\nPara reforçar a segurança, solicitei à Guarda Municipal rondas noturnas na região durante um mês. Além disso, convido os moradores a participarem de uma reunião, na sexta-feira, às 19 horas, no centro comunitário, para sugerirem melhorias e organizarem atividades na praça. Contamos com o seu apoio e com a participação de toda a vizinhança.\n\nAtenciosamente,\nPrefeito Municipal"
+  }
+ ]
+}

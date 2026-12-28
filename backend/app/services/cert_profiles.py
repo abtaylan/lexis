@@ -143,4 +143,20 @@ PROFILES: dict[str, dict] = {
             {"key": "writing", "label": "Yazma (Produção escrita: 4 tarefas)", "minutes": 100, "count": 4, "writing_tasks": 4},
         ],
     },
+    "torfl": {
+        "name": "ТРКИ-2 (TORFL B2)", "lang": "ru",
+        "sections": [
+            {"key": "reading", "label": "Okuma (Чтение)", "minutes": 60, "count": 25, "group_sizes": [5] * 5},
+            {"key": "listening", "label": "Dinleme (Аудирование)", "minutes": 35, "count": 20, "group_sizes": [5] * 4, "tts": True},
+            {"key": "writing", "label": "Dil bilgisi ve Yazma (Лексика. Грамматика + Письмо)", "minutes": 110, "count": 22, "writing_tasks": 2},
+        ],
+    },
+    "arabic_prof": {
+        "name": "Arapça Yeterlilik (ALPT tarzı, MSA)", "lang": "ar",
+        "sections": [
+            {"key": "reading", "label": "Okuma (القراءة)", "minutes": 45, "count": 20, "group_sizes": [5] * 4},
+            {"key": "listening", "label": "Dinleme (الاستماع)", "minutes": 35, "count": 20, "group_sizes": [5] * 4, "tts": True},
+            {"key": "writing", "label": "Dil bilgisi ve Yazma (القواعد + الكتابة)", "minutes": 90, "count": 22, "writing_tasks": 2},
+        ],
+    },
 }
