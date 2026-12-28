@@ -140,6 +140,14 @@ Tasarım: önce renkli seçenek tuvali (kullanıcı seçer), sonra uygulama. Web
 
 Not: Mobil değişiklik JS ise OTA yeterli; native modül gerekirse build gerekir (iOS Expo kotası 1 Ocak 2027'de yenileniyor).
 
+### Güncel durum (28 Aralık 2026) — yukarıdaki tablodaki "yapılmadı / yakında" notlarının yerine geçer
+
+- Teach ayrı alan: öğretmen girişi, sol menü, ana panel. Bölüm 11 menüsündeki tüm ekranlar web'de yazıldı ve push edildi (son commit 3814413e; canlı ders: canlı quiz, çıkış bileti, tahta; dosyalar; bildirim ayarları dahil).
+- Migration 175–186 (Teach) canlı veritabanında. Sıradaki boş numara: 187.
+- Dosyalar VPS yerine özel Supabase deposunda (teach-files, 10 MB, sınıf başına 50).
+- Öğretmen ekranları web'de; mobilde öğrenci tarafı var (ödev, duyuru, soru, çıkış bileti, canlı quiz, dosyalar). Mobil için yeni build gerekiyor.
+- Kalan: Ders Takip bağlantısı (kapsam kararı bekliyor), gerçek öğretmen + öğrenci hesabıyla uçtan uca deneme, mobil deep link ve QR.
+
 ## Faz 0 bulguları (27 Aralık 2026)
 - Route kaydı `backend/app/main.py`: `/api/v1/organizations`; Teach `prefix="/api/v1/teach"` ile eklenir. Son migration 173, Teach 175'ten başlar.
 - RLS (043): `organization_members_select_same_org` politikası kendi tablosunu sorguluyor; anon/authenticated okumada "infinite recursion" hatası beklenir (canlıda denenmedi; backend service-role kullandığı için görünmüyor olabilir). 175'te `SECURITY DEFINER` yardımcı fonksiyonla düzeltilecek, Teach politikaları da bunu kullanacak.
