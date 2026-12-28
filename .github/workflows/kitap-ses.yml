@@ -80,12 +80,6 @@ jobs:
           fi
           if [ "$IN_MOD" = yukle ]; then python -u tr_metin_yukle.py; python -u ceviri_yukle.py; fi
           python -u kitap_ses.py "${args[@]}"
-          # push ile gelen calistirmada: metni yuklenmis diger dillerin eksik sesleri de uretilir
-          if [ "$EVENT" = push ] && [ "$IN_MOD" = yukle ]; then
-            for d in de fr es it pt nl ru ar ja ko zh; do
-              if compgen -G "kitap/season-*.$d.json" > /dev/null; then python -u kitap_ses.py --seri "$IN_SERI" --dil "$d"; fi
-            done
-          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

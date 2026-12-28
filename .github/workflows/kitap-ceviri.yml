@@ -1,0 +1,46 @@
+name: Kitap toplu ceviri ve seslendirme (11 dil)
+
+# Kaldigi yerden devam eder. Bir calistirma sure sinirina takilirsa sonraki zamanlanmis calistirma tamamlar.
+# Her sey bitince schedule satirlari silinebilir.
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/kitap-ceviri.yml, content/lexo-lexa/ceviri_uret.py]
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: kitap-ceviri
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  dil:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        dil: [de, fr, es, it, pt, nl, ru, ar, ja, ko, zh]
+    env:
+      SUPABASE_URL: https://mrxeuxscyztpiuagsumh.supabase.co
+      SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install edge-tts
+      - name: Ceviri
+        working-directory: content/lexo-lexa
+        continue-on-error: true
+        run: python -u ceviri_uret.py --dil ${{ matrix.dil }}
+      - name: Seslendirme
+        working-directory: content/lexo-lexa
+        run: python -u kitap_ses.py --seri hepsi --dil ${{ matrix.dil }}
