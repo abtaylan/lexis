@@ -20,7 +20,7 @@ export interface TeachMyClass { id: string; name: string; org_name: string | nul
 
 export interface TeachLesson { id?: string; class_id?: string; class_name?: string; weekday: number; start_time: string; end_time: string; title: string; room?: string | null; note?: string | null }
 export interface TeachStudyItem { day_of_week: number; time_slot: string; activity: string; duration_min: number }
-export interface TeachStudyPlan { class_id: string; class_name?: string; exam_calendar_id: string | null; exam_name: string; exam_at: string; start_date: string; items: TeachStudyItem[] }
+export interface TeachStudyPlan { class_id: string; class_name?: string; exam_calendar_id: string | null; exam_name: string; exam_at: string; start_date: string; items: TeachStudyItem[]; focus?: { words: string[]; sections: { category: string; pct: number }[] } | null }
 export interface TeachStudyPlanIn { exam_calendar_id: string | null; exam_name: string | null; exam_date: string | null; start_date: string; items: TeachStudyItem[] }
 
 export interface TeachReport { class_name: string; students: { user_id: string; username: string | null; last_seen_at: string | null; assigned: number; completed: number; late: number; avg_score: number | null }[]; totals: { assignments: number; completion_rate: number; avg_score: number | null } }
@@ -75,6 +75,9 @@ export interface TeachMotivation { class_name: string; league_visible: boolean; 
 export interface TeachMyMotivation { class_id: string; class_name: string; goal: TeachGoal | null; league: { rank: number; username: string | null; points: number; me: boolean }[] | null; badges: TeachBadge[] }
 
 export const teachApi = {
+  linkStatus: async (classId: string) => (await api.get<{ linked: boolean; created_at: string | null; last_used_at: string | null }>(`/teach/classes/${classId}/integration-key`)).data,
+  createLinkKey: async (classId: string) => (await api.post<{ key: string }>(`/teach/classes/${classId}/integration-key`)).data.key,
+  deleteLinkKey: async (classId: string) => { await api.delete(`/teach/classes/${classId}/integration-key`); },
   myMotivation: async () => (await api.get<{ items: TeachMyMotivation[] }>('/teach/my/motivation')).data.items,
   motivation: async (classId: string) => (await api.get<TeachMotivation>(`/teach/motivation/${classId}`)).data,
   saveMotivation: async (classId: string, b: { league_visible?: boolean; goal?: { title: string; target: number; due: string | null } | null }) => { await api.put(`/teach/motivation/${classId}`, b); },

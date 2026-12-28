@@ -76,6 +76,7 @@ from app.schemas.teach import (
     TimetableSave,
 )
 from app.services.notify import notify_user
+from app.services.teach_focus import weak_sections, weak_words
 
 router = APIRouter()
 
@@ -790,7 +791,51 @@ async def delete_study_plan(class_id: UUID, current_user=Depends(get_current_use
 async def my_study_plans(current_user=Depends(get_current_user)):
     classes = _my_active_classes(current_user.id)
     rows = _in("teach_study_plans", "*", "class_id", list(classes))
-    return {"items": [{**r, "class_name": classes[r["class_id"]]} for r in sorted(rows, key=lambda r: r["exam_at"])]}
+    focus = _study_focus(current_user.id, [r["class_id"] for r in rows])
+    return {
+        "items": [
+            {**r, "class_name": classes[r["class_id"]], "focus": focus.get(r["class_id"])}
+            for r in sorted(rows, key=lambda r: r["exam_at"])
+        ]
+    }
+
+
+def _study_focus(user_id: str, class_ids: list[str]) -> dict[str, dict]:
+    """Sınıf başına öğrencinin zayıf kelimeleri + deneme bölümleri. Hata olursa program yine gösterilir."""
+    if not class_ids:
+        return {}
+    try:
+        assignments = _in("teach_assignments", "id,class_id", "class_id", class_ids)
+        subs = (
+            supabase_admin.table("teach_submissions")
+            .select("assignment_id,detail,finished_at")
+            .eq("user_id", user_id)
+            .order("finished_at", desc=True)
+            .limit(300)
+            .execute()
+            .data
+        ) or []
+        sessions = (
+            supabase_admin.table("mock_sessions")
+            .select("by_category")
+            .eq("user_id", user_id)
+            .eq("status", "finished")
+            .order("started_at", desc=True)
+            .limit(5)
+            .execute()
+            .data
+        ) or []
+        sections = weak_sections(sessions)
+        out = {}
+        for class_id in class_ids:
+            ids = {a["id"] for a in assignments if a["class_id"] == class_id}
+            words = weak_words([s for s in subs if s["assignment_id"] in ids])
+            if words or sections:
+                out[class_id] = {"words": words, "sections": sections}
+        return out
+    except Exception as e:
+        print(f"STUDY_FOCUS ERROR: {e}")
+        return {}
 
 
 # ---------- raporlar ----------

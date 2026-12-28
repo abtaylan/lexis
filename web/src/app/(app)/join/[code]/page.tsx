@@ -1,13 +1,15 @@
 'use client';
 
 // Öğrenci: davet koduyla sınıfa katılma (paylaşım onayı zorunlu).
-import { useCallback, useState } from 'react';
+import { useCallback, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import { useParams, useRouter } from 'next/navigation';
 import { teachApi } from '@/lib/teachApi';
 import { getErrorMessage } from '@/lib/errors';
 import { useKidMode } from '@/store/kidMode';
-import { ErrorNote, Note, Panel, fieldClass, primaryBtn, useLoad, useTeachT } from '@/components/teach/ui';
+import { useLocale } from '@/lib/i18n';
+import { teachLinkT } from '@/lib/teachLinkStrings';
+import { ErrorNote, Note, Panel, fieldClass, ghostBtn, primaryBtn, useLoad, useTeachT } from '@/components/teach/ui';
 
 export default function JoinClassPage() {
   const { code } = useParams<{ code: string }>();
@@ -20,6 +22,9 @@ export default function JoinClassPage() {
   const [sendError, setSendError] = useState('');
   const { kidMode, verifyPin } = useKidMode();
   const [pin, setPin] = useState('');
+  const x = teachLinkT(useLocale().locale);
+  // "Uygulamada aç" yalnız telefonda anlamlı.
+  const onPhone = useSyncExternalStore(() => () => {}, () => /Android|iPhone|iPad/i.test(navigator.userAgent), () => false);
 
   const join = async () => {
     setBusy(true);
@@ -35,6 +40,9 @@ export default function JoinClassPage() {
       <h1 className="text-xl font-bold text-slate-800 dark:text-slate-100">{t.joinTitle}</h1>
       <ErrorNote>{error}</ErrorNote>
       {!data && !error && <Note>{t.loading}</Note>}
+      {data && onPhone && !data.already_joined && (
+        <a href={`lexis://homework?code=${encodeURIComponent(code)}`} className={`${ghostBtn} block text-center`}>{x.openInApp}</a>
+      )}
       {data && (
         <Panel>
           <p className="text-lg font-extrabold text-slate-800 dark:text-slate-100">{data.class_name}</p>

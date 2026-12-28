@@ -61,6 +61,7 @@ from app.api.routes import (
     study_program,
     subscription,
     teach,
+    teach_link,
     teamlive,
     user_languages,
     word_cards,
@@ -188,6 +189,7 @@ app.include_router(word_cards.router, prefix="/api/v1/word-cards", tags=["Word C
 app.include_router(word_sets.router, prefix="/api/v1/word-sets", tags=["Word Sets"])
 # Lexis Teach — kurum/öğretmen platformu. Bkz. teach.py
 app.include_router(teach.router, prefix="/api/v1/teach", tags=["Teach"])
+app.include_router(teach_link.router, prefix="/api/v1/teach", tags=["Teach Link"])
 # Vercel Cron / GitHub Actions'tan secret-korumalı tetikleme — bkz. app/api/routes/cron.py
 app.include_router(cron.router, prefix="/internal/cron", tags=["Internal Cron"])
 

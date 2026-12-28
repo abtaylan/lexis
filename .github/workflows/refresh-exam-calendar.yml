@@ -1,0 +1,23 @@
+name: Lexis - weekly exam calendar refresh
+
+on:
+  schedule:
+    - cron: '23 5 * * 1'
+  workflow_dispatch: {}
+
+jobs:
+  refresh-exam-calendar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: POST /internal/cron/refresh-exam-calendar
+        run: |
+          set -e
+          http_code=$(curl -s -o /tmp/response.json -w "%{http_code}" \
+            -X POST "${{ secrets.LEXIS_BACKEND_URL }}/internal/cron/refresh-exam-calendar" \
+            -H "X-Cron-Secret: ${{ secrets.LEXIS_CRON_SECRET }}")
+          echo "HTTP $http_code"
+          cat /tmp/response.json
+          if [ "$http_code" -ge 300 ]; then
+            echo "Istek basarisiz (HTTP $http_code)"
+            exit 1
+          fi

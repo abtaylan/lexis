@@ -20,7 +20,7 @@ export interface TeachMyClass { id: string; name: string; org_name: string | nul
 
 export interface TeachLesson { id?: string; class_id?: string; class_name?: string; weekday: number; start_time: string; end_time: string; title: string; room?: string | null; note?: string | null }
 export interface TeachStudyItem { day_of_week: number; time_slot: string; activity: string; duration_min: number }
-export interface TeachStudyPlan { class_id: string; class_name?: string; exam_calendar_id: string | null; exam_name: string; exam_at: string; start_date: string; items: TeachStudyItem[] }
+export interface TeachStudyPlan { class_id: string; class_name?: string; exam_calendar_id: string | null; exam_name: string; exam_at: string; start_date: string; items: TeachStudyItem[]; focus?: { words: string[]; sections: { category: string; pct: number }[] } | null }
 export interface TeachStudyPlanIn { exam_calendar_id: string | null; exam_name: string | null; exam_date: string | null; start_date: string; items: TeachStudyItem[] }
 
 export interface TeachReport { class_name: string; students: { user_id: string; username: string | null; last_seen_at: string | null; assigned: number; completed: number; late: number; avg_score: number | null }[]; totals: { assignments: number; completion_rate: number; avg_score: number | null } }

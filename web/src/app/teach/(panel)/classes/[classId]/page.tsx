@@ -5,6 +5,8 @@ import { useCallback, useState } from 'react';
 import { useParams, useRouter } from 'next/navigation';
 import { teachApi } from '@/lib/teachApi';
 import { getErrorMessage } from '@/lib/errors';
+import { InviteQr } from '@/components/teach/InviteQr';
+import { LinkKeyPanel } from '@/components/teach/LinkKeyPanel';
 import { ErrorNote, Note, Panel, fmtDate, ghostBtn, primaryBtn, useLoad, useTeachT } from '@/components/teach/ui';
 
 export default function TeachClassPage() {
@@ -46,6 +48,7 @@ export default function TeachClassPage() {
             <span className="text-xs text-slate-400">{t.validUntil}: {fmtDate(c.invite.expires_at, locale)}</span>
             <button type="button" className={ghostBtn} onClick={() => copy(c.invite!.path)}>{copied ? t.copied : t.copyLink}</button>
             <button type="button" className={ghostBtn} disabled={busy} onClick={() => run(() => teachApi.createInvite(classId), () => { setCopied(false); reload(); })}>{t.newCode}</button>
+            <InviteQr code={c.invite.code} />
           </div>
         ) : (
           <button type="button" className={primaryBtn} disabled={busy} onClick={() => run(() => teachApi.createInvite(classId))}>{t.newCode}</button>
@@ -73,6 +76,7 @@ export default function TeachClassPage() {
           </div>
         )}
       </Panel>
+      <LinkKeyPanel classId={classId} />
       <button type="button" className={ghostBtn} disabled={busy}
         onClick={() => { if (window.confirm(t.confirm)) run(() => teachApi.updateClass(classId, { archived: true }), () => router.push('/teach/classes')); }}>{t.archive}</button>
     </div>

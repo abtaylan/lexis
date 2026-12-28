@@ -1,7 +1,7 @@
 // src/app/(app)/homework.tsx — Öğrenci: Ödevlerim + sınıflarım + kodla katılma. Web: web/src/app/(app)/homework + join.
 import React, { useCallback, useState } from 'react';
 import { Alert, Pressable, Text, TextInput, View } from 'react-native';
-import { router, useFocusEffect } from 'expo-router';
+import { router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { teachApi, type TeachJoinPreview } from '@/api/teach';
 import { useKidMode } from '@/store/kidMode';
@@ -24,12 +24,20 @@ export default function Homework() {
     queryKey: ['teach-my'],
     queryFn: async () => ({ assignments: await teachApi.myAssignments(), classes: await teachApi.myClasses() }),
   });
-  const [code, setCode] = useState('');
+  // lexis://homework?code=XXXX (web katılma sayfasındaki "Uygulamada aç") kodu hazır getirir.
+  const linkCode = String(useLocalSearchParams<{ code?: string }>().code ?? '').toUpperCase();
+  const [code, setCode] = useState(linkCode);
+  const [seenLink, setSeenLink] = useState(linkCode);
   const [preview, setPreview] = useState<TeachJoinPreview | null>(null);
   const [accept, setAccept] = useState(false);
   const fail = () => Alert.alert(t.error);
   const { kidMode, verifyPin } = useKidMode();
   const [pin, setPin] = useState('');
+  if (linkCode && linkCode !== seenLink) {
+    setSeenLink(linkCode);
+    setCode(linkCode);
+    setPreview(null);
+  }
 
   const look = useMutation({ mutationFn: () => teachApi.joinPreview(code.trim()), onSuccess: (p) => { setPreview(p); setAccept(false); }, onError: fail });
   const join = useMutation({

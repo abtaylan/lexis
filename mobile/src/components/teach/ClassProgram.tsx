@@ -7,6 +7,9 @@ import { examCalendarApi } from '@/api/examCalendar';
 import { spacing } from '@/constants/theme';
 import { Btn, Card, Label, useWS } from '@/components/wordsets/ws';
 import { teachDate, useTeachT } from '@/components/teach/shell';
+import { useLocale } from '@/i18n';
+import { mockT } from '@/i18n/mockStrings';
+import { teachLinkT } from '@/i18n/teachLinkStrings';
 
 /** 0 = Pazar. 3 Ocak 2027 Pazar'dır. */
 const weekday = (day: number, locale: string) => new Date(2027, 0, 3 + day).toLocaleDateString(locale, { weekday: 'long' });
@@ -19,6 +22,9 @@ const todayIso = () => {
 export function ClassProgram() {
   const { t, locale } = useTeachT();
   const th = useWS();
+  const uiLocale = useLocale().locale;
+  const x = teachLinkT(uiLocale);
+  const sectionNames = mockT(uiLocale).cats;
   const qc = useQueryClient();
   const { data } = useQuery({
     queryKey: ['teach-program'],
@@ -69,6 +75,13 @@ export function ClassProgram() {
               <Text style={{ fontWeight: '800' }}>{weekday(i.day_of_week, locale)}</Text> · {i.time_slot} · {i.activity} · {i.duration_min} {t.minutes}
             </Text>
           ))}
+          {p.focus ? (
+            <View style={{ marginTop: spacing.sm, borderTopWidth: 1, borderTopColor: th.border, paddingTop: spacing.sm, gap: 4 }}>
+              <Text style={{ color: th.text, fontWeight: '800' }}>{x.focusTitle}</Text>
+              {p.focus.words.length > 0 ? <Text style={{ color: th.text, fontSize: 13 }}><Text style={{ fontWeight: '800' }}>{x.focusWords}: </Text>{p.focus.words.join(', ')}</Text> : null}
+              {p.focus.sections.length > 0 ? <Text style={{ color: th.text, fontSize: 13 }}><Text style={{ fontWeight: '800' }}>{x.focusSections}: </Text>{p.focus.sections.map((s) => `${sectionNames[s.category] ?? s.category} (%${s.pct})`).join(', ')}</Text> : null}
+            </View>
+          ) : null}
           <View style={{ height: spacing.sm }} />
           <Btn small ghost label={t.addToMyPlan} onPress={() => confirmAdd(p)} />
         </Card>

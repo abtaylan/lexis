@@ -581,3 +581,25 @@ async def run_generate_daily_challenges(
 
     result = await run_in_threadpool(_run)
     return {"status": "ok", "result": result}
+
+
+@router.post("/refresh-exam-calendar")
+async def run_refresh_exam_calendar(
+    x_cron_secret: str | None = Header(default=None, alias="X-Cron-Secret"),
+):
+    """ÖSYM takviminden sınav tarihlerini günceller (haftalık, .github/workflows/refresh-exam-calendar.yml)."""
+    _check_secret(x_cron_secret)
+
+    def _run() -> dict:
+        from app.services.exam_calendar_sync import sync_exam_calendar
+
+        with job_run("refresh_exam_calendar") as run:
+            result = sync_exam_calendar()
+            run.detail = result
+        return result
+
+    try:
+        result = await run_in_threadpool(_run)
+    except Exception as e:
+        raise HTTPException(status_code=502, detail=f"Sınav takvimi okunamadı: {e}") from e
+    return {"status": "ok", **result}

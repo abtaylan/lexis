@@ -6,6 +6,7 @@ import { teachApi } from '@/lib/teachApi';
 import { useLocale } from '@/lib/i18n';
 import { teachClassT } from '@/lib/teachClassStrings';
 import { getErrorMessage } from '@/lib/errors';
+import { InviteQr } from '@/components/teach/InviteQr';
 import { ErrorNote, Note, Panel, fmtDate, ghostBtn, useLoad, useTeachT } from '@/components/teach/ui';
 
 const load = async () => {
@@ -48,6 +49,7 @@ export default function TeachInvitesPage() {
                 <>
                   <span className="rounded-xl bg-[#DCE6FF] px-4 py-2 font-mono text-2xl font-bold tracking-widest text-[#3B5BDB]">{k.invite.code}</span>
                   <button type="button" className={ghostBtn} onClick={() => copy(k.invite!.code)}>{copied === k.invite.code ? t.copied : t.copyLink}</button>
+                  <InviteQr code={k.invite.code} />
                 </>
               ) : <span className="text-sm text-slate-400">{c.noInvite}</span>}
               <button type="button" className={ghostBtn} disabled={busy} onClick={() => newCode(k.id)}>{t.newCode}</button>
