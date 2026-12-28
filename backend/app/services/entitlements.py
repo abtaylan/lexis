@@ -172,7 +172,27 @@ def require_total(user_id: str, feature: str, current_count: int) -> None:
 def set_limits(user_id: str) -> dict:
     """Kelime Setlerim sınırları: {'tier','sets','cards','plans'} (None = sınırsız)."""
     tier = get_tier(user_id)
+    # Teach anlaşması etkin kurumun öğretmeni: ödevlerin temeli kelime seti olduğu için set/kart/plan sınırı yok.
+    if tier != "gold" and is_teach_staff(user_id):
+        return {"tier": tier, **SET_LIMITS["gold"]}
     return {"tier": tier, **SET_LIMITS[tier]}
+
+
+def is_teach_staff(user_id: str) -> bool:
+    """Kullanıcı, Teach anlaşması süren bir kurumda owner/admin/teacher mı?"""
+    rows = supabase_admin.table("organization_members").select("org_id, role").eq("user_id", user_id).execute().data or []
+    org_ids = [r["org_id"] for r in rows if r.get("role") in ("owner", "admin", "teacher")]
+    if not org_ids:
+        return False
+    orgs = supabase_admin.table("organizations").select("teach_enabled, expires_at").in_("id", org_ids).execute().data or []
+    now = datetime.now(TR)
+    for o in orgs:
+        if not o.get("teach_enabled"):
+            continue
+        expires = o.get("expires_at")
+        if not expires or datetime.fromisoformat(str(expires)) >= now:
+            return True
+    return False
 
 
 def require_set_room(user_id: str, kind: str, current: int, add: int = 1) -> None:
