@@ -4,6 +4,7 @@ import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { router, useFocusEffect } from 'expo-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, Timer, UserRound, GraduationCap as GradCap, Radio, Wrench, ClipboardList } from 'lucide-react-native';
+import { TeachEntry } from '@/components/teacher/TeachEntry';
 import { teachApi } from '@/api/teach';
 import { teachT } from '@/i18n/teachStrings';
 import { socialT } from '@/constants/socialLinks';
@@ -599,7 +600,6 @@ export default function DashboardScreen() {
       mk('notes', NotebookPen, L('Çalışma Notlarım', 'Study Notes'), '/(app)/study-notes', 'accentSoft', 'accent', 'gauge'),
       mk('wordCards', Printer, L('Kelime Kartları', 'Word Cards'), '/(app)/word-cards', 'warningSoft', 'warning'),
       mk('homework', ClipboardList, teachT(locale).homework, '/(app)/homework', 'successSoft', 'success'),
-      ...(isTeacher ? [mk('teach', GradCap, 'Lexis Teach', '/(app)/teach', 'primarySoft', 'primary')] : []),
     ] },
     { key: 'wordlab', title: wordLabT(locale).group, mascots: [], icon: WLGroupIcon, iconBg: c.primarySoft as string, iconFg: c.primary as string, items: [
       mk('wordSets', BookMarked, wordSetT(locale).title, '/(app)/word-sets', 'warningSoft', 'warning'),
@@ -685,6 +685,7 @@ export default function DashboardScreen() {
         {/* Günlük Kelime Avı (24 Eylül 2026, Madde 2 seçimi) — kendi sorgusunu
             kendi yapan soft-disable kart, bugünün kelimesi yoksa hiç render
             edilmez. */}
+        {isTeacher ? <TeachEntry /> : null}
         <DailyWordCard />
 
         {/* Kullanıcı isteği (3 Kasım 2026): ana seviye -> hedef seviye

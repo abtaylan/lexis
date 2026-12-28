@@ -298,8 +298,6 @@ function AppTabsLayoutInner() {
       <Tabs.Screen name="word-lab-card" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="homework" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="homework-detail" options={{ href: null, headerShown: false }} />
-      <Tabs.Screen name="teach" options={{ href: null, headerShown: false }} />
-      <Tabs.Screen name="teach-results" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="word-sets" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="word-set-new" options={{ href: null, headerShown: false }} />
       <Tabs.Screen name="word-set" options={{ href: null, headerShown: false }} />

@@ -90,8 +90,6 @@ const PARENT: Record<string, string> = {
   // Lexis Teach (27 Aralık 2026)
   homework: 'dashboard',
   'homework-detail': 'homework',
-  teach: 'dashboard',
-  'teach-results': 'teach',
   // Hesap
   premium: 'profile',
   'offline-content': 'profile',

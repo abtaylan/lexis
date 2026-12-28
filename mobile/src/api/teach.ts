@@ -48,7 +48,24 @@ export interface TeachMyExitTicket { id: string; class_id: string; class_name: s
 export interface TeachMyQuiz { id: string; class_name: string; index: number; total: number; question: string; options: string[]; revealed: boolean; answer_index: number | null; my_choice: number | null }
 export interface TeachMyFile { id: string; class_id: string; class_name: string; name: string; size: number; created_at: string }
 
+export type AttendanceStatus = 'present' | 'absent' | 'late' | 'excused';
+export interface TeachAttendanceRow { user_id: string; username: string | null; status: AttendanceStatus | null; absent_total: number; late_total: number }
+export interface TeachInboxQuestion { id: string; class_id: string; body: string; answer: string | null; answered_at: string | null; created_at: string; username?: string | null }
+export interface TeachExitTicket { id: string; question: string; closed: boolean; created_at: string; student_count: number; answers: { username: string | null; answer: string }[] }
+
 export const teachApi = {
+  attendance: async (classId: string, day: string) => (await api.get<{ items: TeachAttendanceRow[] }>(`/teach/attendance/${classId}`, { params: { day } })).data.items,
+  saveAttendance: async (classId: string, day: string, items: { user_id: string; status: AttendanceStatus }[]) => { await api.put(`/teach/attendance/${classId}`, { day, items }); },
+  announcements: async (classId: string) => (await api.get<{ items: TeachAnnouncement[] }>('/teach/announcements', { params: { class_id: classId } })).data.items,
+  createAnnouncement: async (b: { class_id: string; title: string; body: string }) => (await api.post<TeachAnnouncement>('/teach/announcements', b)).data,
+  removeAnnouncement: async (id: string) => { await api.delete(`/teach/announcements/${id}`); },
+  questions: async (classId: string) => (await api.get<{ items: TeachInboxQuestion[] }>('/teach/questions', { params: { class_id: classId } })).data.items,
+  answerQuestion: async (id: string, answer: string) => { await api.put(`/teach/questions/${id}`, { answer }); },
+  removeQuestion: async (id: string) => { await api.delete(`/teach/questions/${id}`); },
+  exitTickets: async (classId: string) => (await api.get<{ items: TeachExitTicket[] }>('/teach/exit-tickets', { params: { class_id: classId } })).data.items,
+  createExitTicket: async (classId: string, question: string) => { await api.post('/teach/exit-tickets', { class_id: classId, question }); },
+  closeExitTicket: async (id: string) => { await api.put(`/teach/exit-tickets/${id}/close`); },
+  removeExitTicket: async (id: string) => { await api.delete(`/teach/exit-tickets/${id}`); },
   myMotivation: async () => (await api.get<{ items: TeachMyMotivation[] }>('/teach/my/motivation')).data.items,
   myReportCards: async () => (await api.get<{ items: TeachReportCard[] }>('/teach/my/report-cards')).data.items,
   myAnnouncements: async () => (await api.get<{ items: TeachAnnouncement[] }>('/teach/my/announcements')).data.items,
