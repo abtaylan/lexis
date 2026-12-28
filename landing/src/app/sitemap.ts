@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'] }[] = [
     { path: '', priority: 1, changeFrequency: 'weekly' },
     { path: '/cocuk', priority: 0.8, changeFrequency: 'weekly' },
+    { path: '/news', priority: 0.8, changeFrequency: 'daily' },
     { path: '/teach', priority: 0.7, changeFrequency: 'monthly' },
     { path: '/hakkimizda', priority: 0.6, changeFrequency: 'monthly' },
     { path: '/gizlilik-politikasi', priority: 0.3, changeFrequency: 'yearly' },

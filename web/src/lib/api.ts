@@ -2385,6 +2385,18 @@ export const articlesApi = {
   adminDelete: async (slug: string) => (await api.delete(`/articles/admin/${slug}`)).data,
 };
 
+// ── News in Lexis (28 Aralık 2026) — backend/app/api/routes/news.py ──
+export interface AdminNewsItem {
+  slug: string; publish_date: string; category: string; title_tr: string; sources: string | null;
+  status: 'draft' | 'published'; issues: string[];
+  preview: { title: string; levels: Record<string, { text: string[]; words: { w: string; d: string }[]; q: string }> } | null;
+}
+export const newsAdminApi = {
+  list: async () => (await api.get('/news/admin/list')).data as { items: AdminNewsItem[] },
+  publish: async (slug: string) => (await api.post(`/news/admin/${slug}/publish`)).data,
+  unpublish: async (slug: string) => (await api.post(`/news/admin/${slug}/unpublish`)).data,
+};
+
 export interface AdminArticleItem {
   slug: string; week_no: number; publish_date: string; topic: string; title_tr: string;
   status: 'draft_tr' | 'approved_tr' | 'published'; published_at: string | null;

@@ -45,6 +45,7 @@ from app.api.routes import (
     live_exams,
     match,
     mock_exams,
+    news,
     notifications,
     organizations,
     phone,
@@ -72,12 +73,14 @@ from app.api.routes import (
 from app.core.config import settings
 from app.services.exam_cards_seed import seed_exam_cards, seed_exam_game_pool
 from app.services.mock_seed import seed_mock_exams
+from app.services.news_seed import seed_news
 
 
 def _seed_exam_all() -> None:
     seed_exam_cards()
     seed_exam_game_pool()
     seed_mock_exams()
+    seed_news()
 
 
 @asynccontextmanager
@@ -150,6 +153,8 @@ app.include_router(leagues.router, prefix="/api/v1/leagues", tags=["Leagues"])
 app.include_router(quests.router, prefix="/api/v1/quests", tags=["Quests"])
 # Lexo & Lexa çizgi film entegrasyonu (3 Aralık 2026)
 app.include_router(articles.router, prefix="/api/v1/articles", tags=["Articles"])
+# News in Lexis — herkese açık seviyeli haberler (28 Aralık 2026)
+app.include_router(news.router, prefix="/api/v1/news", tags=["News"])
 app.include_router(premium_program.router, prefix="/api/v1/premium-program", tags=["PremiumProgram"])
 app.include_router(cartoon.router, prefix="/api/v1/cartoon", tags=["Cartoon"])
 # Lexis Clip — müzikle dil öğrenme (8 Aralık 2026, bkz. content/muzikle-ogrenme/PROJE.md)

@@ -28,6 +28,7 @@ const adminNav = [
   { href: '/admin/exam-questions', label: 'Sınav Soruları', icon: GraduationCap },
   { href: '/admin/question-reports', label: 'Hata Bildirimleri', icon: Flag },
   { href: '/admin/articles', label: 'Makaleler', icon: Newspaper },
+  { href: '/admin/news', label: 'News in Lexis', icon: Newspaper },
   { href: '/admin/social', label: 'Sosyal Medya', icon: Share2 },
   { href: '/admin/notifications-log', label: 'Bildirim Logları', icon: Bell },
   { href: '/admin/game-analytics', label: 'Oyun Analitiği', icon: Gamepad2 },

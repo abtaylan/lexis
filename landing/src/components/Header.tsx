@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { GraduationCap, Menu, X } from 'lucide-react';
+import { GraduationCap, Menu, Newspaper, X } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { LOGIN_URL, REGISTER_URL, TEACHER_LOGIN_URL } from '@/lib/config';
 import { TEACHER_ENTRY_LABEL } from '@/lib/teacherEntry';
@@ -59,13 +59,14 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
           : `bg-white/80 ${scrolled ? 'border-gray-200 header-elevated' : 'border-gray-100'}`
       }`}
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5">
+      {/* Masaüstünde tek satıra ancak çok geniş ekranda sığar; altında menü bağlantıları ikinci satıra iner. */}
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between px-5 py-3.5 min-[1700px]:max-w-[1640px] min-[1700px]:flex-nowrap">
         <a href={`${base}#top`} className="flex items-center gap-2 shrink-0">
           <Image src="/logo-icon.png" alt="Lexis" width={32} height={32} className="rounded-lg" />
           <span className={`display text-lg font-bold ${dark ? 'text-white' : 'text-gray-900'}`}>Lexis</span>
         </a>
 
-        <nav aria-label="Ana menü" className="hidden xl:flex items-center gap-5 whitespace-nowrap">
+        <nav aria-label="Ana menü" className="order-last hidden w-full items-center justify-center gap-6 whitespace-nowrap pt-2.5 xl:flex min-[1700px]:order-none min-[1700px]:w-auto min-[1700px]:gap-5 min-[1700px]:pt-0">
           {navItems.map((item) => (
             <a
               key={item.href}
@@ -87,6 +88,15 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
             className="ml-1 rounded-full bg-[#FFC83D] px-3.5 py-2 text-sm font-bold text-[#14286E] shadow-sm transition-transform hover:-translate-y-0.5"
           >
             {KIDS_ENTRY_LABEL[locale]}
+          </a>
+          <a
+            href="/news"
+            target="_blank"
+            rel="noopener"
+            className="ml-1 flex items-center gap-1.5 rounded-full bg-gradient-to-r from-[#4c6fff] to-[#7b5cfa] px-3.5 py-2 text-sm font-bold text-white shadow-sm transition-transform hover:-translate-y-0.5"
+          >
+            <Newspaper className="w-4 h-4" />
+            News in Lexis
           </a>
           <a href={TEACHER_LOGIN_URL} className={`flex items-center gap-1.5 ${textLink}`}>
             <GraduationCap className="w-4 h-4" />
@@ -132,6 +142,7 @@ export function Header({ alwaysDark = false }: { alwaysDark?: boolean }) {
             </a>
           ))}
           <a href="/cocuk" className="inline-block rounded-full bg-[#FFC83D] px-4 py-2 text-sm font-bold text-[#14286E]">{KIDS_ENTRY_LABEL[locale]}</a>
+          <a href="/news" target="_blank" rel="noopener" className="ml-2 inline-block rounded-full bg-gradient-to-r from-[#4c6fff] to-[#7b5cfa] px-4 py-2 text-sm font-bold text-white">News in Lexis</a>
           <a href={TEACHER_LOGIN_URL} className="ml-2 inline-block rounded-full border border-[var(--brand-500)] px-4 py-2 text-sm font-semibold text-[var(--brand-600)]">{TEACHER_ENTRY_LABEL[locale]}</a>
           <div className="flex items-center justify-between pt-2 border-t border-[#F3F4F6]">
             <LanguageSwitcher />

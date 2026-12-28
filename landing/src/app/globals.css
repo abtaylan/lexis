@@ -88,7 +88,7 @@ body {
    zaten smooth'tu ama hedefin tam üstü header'ın altında kalıyordu). */
 section[id],
 footer[id] {
-  scroll-margin-top: 88px;
+  scroll-margin-top: 104px;
 }
 
 ::-webkit-scrollbar { width: 6px; height: 6px; }

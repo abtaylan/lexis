@@ -68,7 +68,8 @@ export function DashboardMenu({
             {g.items.map((it) => (
               <Pressable
                 key={it.key}
-                onPress={() => router.push(it.route as never)}
+                // http ile başlayan öğe (News in Lexis) tarayıcıda açılır.
+                onPress={() => (it.route.startsWith('http') ? Linking.openURL(it.route) : router.push(it.route as never))}
                 style={({ pressed }) => ({
                   width: 88,
                   alignItems: 'center',

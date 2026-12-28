@@ -3,7 +3,7 @@ import type { ScrollView } from 'react-native';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { router, useFocusEffect } from 'expo-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
-import { BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, Timer, UserRound, GraduationCap as GradCap, Radio, Wrench, ClipboardList } from 'lucide-react-native';
+import { Globe, BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, Timer, UserRound, GraduationCap as GradCap, Radio, Wrench, ClipboardList } from 'lucide-react-native';
 import { TeachEntry } from '@/components/teacher/TeachEntry';
 import { teachApi } from '@/api/teach';
 import { teachT } from '@/i18n/teachStrings';
@@ -595,6 +595,7 @@ export default function DashboardScreen() {
     { key: 'learn', title: L('Öğren', 'Learn'), mascots: [{ who: 'lexa', pose: 'dusunuyor' }], items: [
       mk('roleplay', MessagesSquare, L('Diyalog', 'Roleplay'), '/(app)/roleplay', 'primarySoft', 'primary', 'crown'),
       mk('articles', Newspaper, L('Makaleler', 'Articles'), '/(app)/articles', 'primarySoft', 'primary', 'crown'),
+      mk('news', Globe, 'News in Lexis', 'https://www.lexiswords.com/news', 'primarySoft', 'primary'),
       mk('clip', Music, clipT(locale).title, '/(app)/clip', 'accentSoft', 'accent', 'gauge'),
       mk('scan', ScanText, L('Görsel Tara', 'Scan Image'), '/(app)/image-scan', 'warningSoft', 'warning', 'crown'),
       mk('notes', NotebookPen, L('Çalışma Notlarım', 'Study Notes'), '/(app)/study-notes', 'accentSoft', 'accent', 'gauge'),

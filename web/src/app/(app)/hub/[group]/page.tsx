@@ -40,7 +40,7 @@ export default function GroupHub() {
       </div>
       <div className="grid gap-3 sm:grid-cols-2">
         {g.items.map(({ href, label, icon: Icon }) => (
-          <Link key={href} href={href} className={`${WL_CARD} flex items-center gap-3 p-4 transition-colors hover:border-[#378ADD]`}>
+          <Link key={href} href={href} target={href.startsWith('http') ? '_blank' : undefined} className={`${WL_CARD} flex items-center gap-3 p-4 transition-colors hover:border-[#378ADD]`}>
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-[#378ADD] dark:bg-blue-500/10">
               <Icon className="h-5 w-5" />
             </span>

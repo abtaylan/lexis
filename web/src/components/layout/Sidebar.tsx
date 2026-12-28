@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import {
+import { Globe,
   LayoutDashboard, BookOpen, Layers, HelpCircle, Gamepad2,
   CalendarDays, ShieldCheck, LogOut, User, BarChart3, Crown,
   Menu, X, Users, GraduationCap, ClipboardCheck, ClipboardList,
@@ -356,6 +356,8 @@ export function useNavGroups() {
         { href: '/roleplay', label: ROLEPLAY_LABEL[locale], icon: MessagesSquare },
         // Haftalık Makale (Aralık 2026) — şimdilik TR + EN etiket; diğer dillerde sayfa "yakında" gösterir.
         { href: '/articles', label: locale === 'tr' ? 'Makaleler' : 'Articles', icon: Newspaper },
+        // News in Lexis (28 Aralık 2026) — herkese açık site sayfası, yeni sekmede açılır.
+        { href: 'https://www.lexiswords.com/news', label: 'News in Lexis', icon: Globe },
         { href: '/image-scan', label: IMAGE_SCAN_LABEL[locale], icon: ScanText },
         { href: '/word-cards', label: WORD_CARDS_NAV_LABEL[locale], icon: Printer },
       ],
@@ -588,7 +590,7 @@ export function Sidebar() {
                   {group.items.map(({ href, label, icon: Icon }) => {
                     const active = pathname.startsWith(href);
                     return (
-                      <Link key={href} href={href}
+                      <Link key={href} href={href} target={href.startsWith('http') ? '_blank' : undefined}
                         className={`flex items-center gap-2.5 px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${
                           active ? 'bg-blue-50 text-blue-700 dark:bg-blue-500/10 dark:text-blue-400' : 'text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-100'
                         }`}>
