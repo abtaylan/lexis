@@ -43,7 +43,8 @@ const STATUS_STYLES: Record<DayStatus, { bg: string; text: string; dot: string }
   done: { bg: 'bg-[#E1F5EE]', text: 'text-[#0F6E56]', dot: 'bg-[#0F6E56]' },
   scheduled: { bg: 'bg-[#FEF3E7]', text: 'text-[#B7791F]', dot: 'bg-[#B7791F]' },
   missed: { bg: 'bg-[#FDEEEA]', text: 'text-[#9A3412]', dot: 'bg-[#9A3412]' },
-  none: { bg: 'bg-[#FEF9E7]', text: 'text-[#D4A017]', dot: 'bg-[#D4A017]' },
+  // Programsız günler bilerek renksiz: sarı tonu "Çalışılacak" ile karışıyordu.
+  none: { bg: 'bg-transparent', text: 'text-gray-400 dark:text-slate-500', dot: 'bg-gray-300 dark:bg-slate-600' },
 };
 
 const STATUS_LABEL: Record<DayStatus, string> = {
@@ -158,6 +159,9 @@ export function CalendarView({ items }: { items: ScheduleItem[] }) {
 
   function itemsForDate(d: Date): DisplayItem[] {
     const iso = isoOf(d);
+    // Program başlamadan önceki günlerde etkinlik gösterilmez.
+    const startDate = items.find((it) => it.program_start_date)?.program_start_date;
+    if (startDate && iso < startDate) return [];
     if (roadmapRange && iso >= roadmapRange.start && iso <= roadmapRange.end) {
       return itemsByDate[iso] ?? [];
     }
