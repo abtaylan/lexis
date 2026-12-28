@@ -10,6 +10,7 @@ import { authApi, languagesApi, userLanguagesApi, socialApi, referralsApi } from
 import { useAuth } from '@/store/auth';
 import { useLocale, LOCALE_META, type Locale } from '@/lib/i18n';
 import { BadgeShowcase } from '@/components/layout/BadgeShowcase';
+import { AvatarPicker } from '@/components/profile/AvatarPicker';
 import type { User as UserType, Language, UserLanguage, UserCard, ReferralsSummary } from '@/types';
 
 // backend HTTPException'ların { detail: string } gövdesini `any` kullanmadan
@@ -605,7 +606,14 @@ export default function ProfilePage() {
       {/* Kimlik şeridi (16 Aralık 2026 yeniden tasarım) */}
       <div className="relative overflow-hidden rounded-3xl p-5 md:p-7 text-white shadow-md" style={{ background: 'linear-gradient(120deg,#378ADD 0%,#6D5BD0 60%,#8B5CF6 100%)' }}>
         <div className="flex flex-wrap items-center gap-4 md:gap-5">
-          <div className="w-16 h-16 md:w-20 md:h-20 shrink-0 rounded-full bg-white/20 ring-4 ring-white/40 flex items-center justify-center text-3xl md:text-4xl font-extrabold">{initial}</div>
+          <AvatarPicker
+            url={user?.avatar_url}
+            initial={initial}
+            onChange={(avatar_url) => {
+              setUser((u) => (u ? { ...u, avatar_url } : u));
+              updateUser({ avatar_url });
+            }}
+          />
           <div className="min-w-0 flex-1">
             <h1 className="text-2xl md:text-3xl font-extrabold leading-tight truncate">{shownName || t('profile')}</h1>
             <p className="text-sm text-white/85 truncate">{user?.username ? `@${user.username} · ` : ''}{user?.email}</p>

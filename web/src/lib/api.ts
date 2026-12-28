@@ -274,6 +274,17 @@ export const authApi = {
     return res.data;
   },
 
+  uploadAvatar: async (file: File): Promise<string> => {
+    const form = new FormData();
+    form.append('file', file);
+    const res = await api.post<{ avatar_url: string }>('/auth/avatar', form, {
+      headers: { 'Content-Type': 'multipart/form-data' },
+    });
+    return res.data.avatar_url;
+  },
+  removeAvatar: async (): Promise<void> => {
+    await api.delete('/auth/avatar');
+  },
   updateProfile: async (data: {
     display_name?: string;
     daily_goal?: number;

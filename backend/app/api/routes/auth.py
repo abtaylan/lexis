@@ -2,7 +2,7 @@ import base64
 import json
 from typing import Literal
 
-from fastapi import APIRouter, Depends, HTTPException, Request
+from fastapi import APIRouter, Depends, File, HTTPException, Request, UploadFile
 from pydantic import BaseModel, EmailStr
 from supabase import create_client
 from supabase.lib.client_options import ClientOptions
@@ -15,7 +15,12 @@ from app.api.routes.study_notes import (
 from app.core.auth import get_current_user
 from app.core.config import settings
 from app.core.database import supabase_admin
-from app.services import learning_languages, login_events_service, otp_service
+from app.services import (
+    avatar_service,
+    learning_languages,
+    login_events_service,
+    otp_service,
+)
 from app.services.auth_users import list_all_auth_users
 
 router = APIRouter()
@@ -674,6 +679,7 @@ async def get_me(current_user=Depends(get_current_user)):
             "premium_until": data.get("premium_until"),
             "premium_tier": data.get("premium_tier"),
             "referral_code": data.get("referral_code"),
+            "avatar_url": data.get("avatar_url"),
         }
     except Exception as e:
         print(f"GET_ME ERROR: {e}")
@@ -747,6 +753,7 @@ async def delete_account(current_user=Depends(get_current_user)):
         # study_schedule, study_sessions+quiz_results, subscriptions,
         # user_learning_languages, words, reports) + doğrudan auth.users'a
         # bağlı schedule_templates/push_tokens burada otomatik silinir.
+        avatar_service.remove_files(uid)
         supabase_admin.auth.admin.delete_user(uid)
     except HTTPException:
         raise
@@ -890,6 +897,28 @@ async def reset_progress(current_user=Depends(get_current_user)):
         )
 
 
+@router.post("/avatar")
+async def upload_avatar(file: UploadFile = File(...), current_user=Depends(get_current_user)):
+    data = await file.read(avatar_service.MAX_BYTES + 1)
+    try:
+        url = avatar_service.save_avatar(current_user.id, data)
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
+    except Exception as e:
+        print(f"UPLOAD_AVATAR ERROR: {e}")
+        raise HTTPException(status_code=500, detail="Profil resmi yüklenemedi.")
+    return {"avatar_url": url}
+
+
+@router.delete("/avatar", status_code=204)
+async def remove_avatar(current_user=Depends(get_current_user)):
+    try:
+        avatar_service.delete_avatar(current_user.id)
+    except Exception as e:
+        print(f"REMOVE_AVATAR ERROR: {e}")
+        raise HTTPException(status_code=500, detail="Profil resmi kaldırılamadı.")
+
+
 @router.patch("/profile")
 async def update_profile(data: ProfileUpdate, current_user=Depends(get_current_user)):
     payload = data.model_dump(exclude_none=True)
@@ -983,4 +1012,5 @@ async def update_profile(data: ProfileUpdate, current_user=Depends(get_current_u
         "premium_until": d.get("premium_until"),
         "premium_tier": d.get("premium_tier"),
         "referral_code": d.get("referral_code"),
+        "avatar_url": d.get("avatar_url"),
     }

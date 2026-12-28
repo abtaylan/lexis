@@ -22,6 +22,7 @@ export interface User {
   // Referans/Davet Programı (V2 öncelik #8) — trigger'da otomatik atanır,
   // bkz. supabase/migrations/069_referral_program.sql.
   referral_code?: string;
+  avatar_url?: string | null;
 }
 
 // ── Referans/Davet Programı (V2 öncelik #8) ─────────────────────

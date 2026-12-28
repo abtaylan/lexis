@@ -21,6 +21,7 @@ import { radius, spacing } from '@/constants/theme';
 import { ScreenContainer } from '@/components/ui/ScreenContainer';
 import { ScreenNavBar } from '@/components/ui/ScreenNavBar';
 import { BadgeShowcase } from '@/components/BadgeShowcase';
+import { AvatarPicker } from '@/components/AvatarPicker';
 import { Card } from '@/components/ui/Card';
 import { TextField } from '@/components/ui/TextField';
 import { Button } from '@/components/ui/Button';
@@ -170,9 +171,7 @@ export default function ProfileScreen() {
           ad + e-posta, kart yapısı aynı kalıyor (kullanıcının "mevcut düzeni
           koru, sadece görseli zenginleştir" isteğiyle tutarlı). */}
       <LinearGradient colors={[c.primary, c.accent]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.hero}>
-        <View style={styles.heroAvatar}>
-          <Text style={styles.heroAvatarText}>{initial}</Text>
-        </View>
+        <AvatarPicker initial={initial} style={styles.heroAvatar} textStyle={styles.heroAvatarText} />
         <Text style={styles.heroName} numberOfLines={1}>{displayName || t('profile')}</Text>
         {user?.email ? <Text style={styles.heroEmail} numberOfLines={1}>{user.email}</Text> : null}
       </LinearGradient>
