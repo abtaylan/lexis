@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 3: Reportagem — Trabalho por aplicativo",
+   "passage": "Milhões de brasileiros trabalham hoje como entregadores e motoristas de aplicativo. Para muitos, a atividade é uma fonte de renda rápida em um mercado de trabalho difícil, e a flexibilidade de horários é vista como vantagem. Contudo, pesquisas mostram que esses trabalhadores cumprem jornadas longas, de até doze horas por dia, e não têm férias, décimo terceiro nem aposentadoria garantida. Os custos com combustível, manutenção e seguro ficam por conta deles, e as empresas podem alterar os valores pagos sem aviso. O debate sobre a regulamentação divide opiniões: as plataformas dizem que a exigência de vínculo empregatício reduziria as vagas, enquanto os sindicatos pedem direitos mínimos, como seguro contra acidentes e remuneração justa. No Congresso, projetos tentam encontrar um meio-termo.",
+   "qs": [
+    {
+     "q": "Qual é o tema da reportagem?",
+     "o": [
+      "As condições de trabalho em aplicativos e o debate sobre regulamentação",
+      "O preço da gasolina",
+      "A tecnologia dos celulares",
+      "O trânsito nas cidades"
+     ],
+     "c": "a",
+     "e": "Fala do trabalho por aplicativo.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Que vantagem muitos veem na atividade?",
+     "o": [
+      "A flexibilidade de horários",
+      "O salário fixo",
+      "A aposentadoria",
+      "O décimo terceiro"
+     ],
+     "c": "a",
+     "e": "É uma vantagem citada Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quantas horas por dia alguns trabalham?",
+     "o": [
+      "Até doze horas",
+      "Quatro horas",
+      "Seis horas",
+      "Duas horas"
+     ],
+     "c": "a",
+     "e": "Cumprem jornadas longas Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quem arca com os custos de combustível e manutenção?",
+     "o": [
+      "Os próprios trabalhadores",
+      "As empresas",
+      "O governo",
+      "Os clientes"
+     ],
+     "c": "a",
+     "e": "Eles também pagam seguro.",
+     "t": "detail"
+    },
+    {
+     "q": "O que dizem as plataformas sobre o vínculo empregatício?",
+     "o": [
+      "Reduziria as vagas",
+      "Aumentaria os lucros",
+      "Seria positivo",
+      "Não afetaria"
+     ],
+     "c": "a",
+     "e": "É o argumento das empresas.",
+     "t": "detail"
+    },
+    {
+     "q": "O que pedem os sindicatos?",
+     "o": [
+      "Direitos mínimos, como seguro e remuneração justa",
+      "O fim dos aplicativos",
+      "Menos trabalhadores",
+      "Mais clientes"
+     ],
+     "c": "a",
+     "e": "Defendem os trabalhadores.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 4: Carta de leitor — Filas nos postos de saúde",
+   "passage": "Senhor editor,\nNa terça-feira passada, cheguei ao posto de saúde do meu bairro às cinco da manhã para conseguir uma consulta. Já havia quase trinta pessoas na fila, entre elas idosos e uma gestante. Esperamos de pé, sem cadeiras e sem proteção contra a chuva, até as oito horas, quando a recepção abriu e informou que só havia dez vagas. Fui embora sem atendimento, como muitos outros. Sei que a falta de médicos é um problema antigo, mas considero que há soluções simples e baratas, como o agendamento por telefone ou aplicativo e a distribuição de senhas no dia anterior. Isso evitaria que doentes passassem a madrugada na rua. Peço que a secretaria municipal de saúde reveja o sistema e respeite a dignidade dos pacientes.\nAtenciosamente,\nCláudia Nunes",
+   "qs": [
+    {
+     "q": "Qual é o objetivo da carta?",
+     "o": [
+      "Reclamar das filas e sugerir soluções",
+      "Elogiar o posto",
+      "Pedir emprego",
+      "Anunciar vagas"
+     ],
+     "c": "a",
+     "e": "A leitora relata uma experiência ruim.",
+     "t": "main_idea"
+    },
+    {
+     "q": "A que horas Cláudia chegou ao posto?",
+     "o": [
+      "Às cinco da manhã",
+      "Às oito",
+      "Ao meio-dia",
+      "À noite"
+     ],
+     "c": "a",
+     "e": "Já havia quase trinta pessoas.",
+     "t": "detail"
+    },
+    {
+     "q": "Quantas vagas havia?",
+     "o": [
+      "Dez",
+      "Trinta",
+      "Cem",
+      "Uma"
+     ],
+     "c": "a",
+     "e": "A recepção abriu às oito.",
+     "t": "detail"
+    },
+    {
+     "q": "Como foi o atendimento a Cláudia?",
+     "o": [
+      "Foi embora sem atendimento",
+      "Foi atendida",
+      "Voltou no dia seguinte",
+      "Pagou consulta"
+     ],
+     "c": "a",
+     "e": "Como muitos outros Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que soluções ela propõe?",
+     "o": [
+      "Agendamento por telefone ou aplicativo e senhas no dia anterior",
+      "Mais filas",
+      "Fechar o posto",
+      "Cobrar consultas"
+     ],
+     "c": "a",
+     "e": "São soluções simples e baratas.",
+     "t": "detail"
+    },
+    {
+     "q": "O que Cláudia pede à secretaria de saúde?",
+     "o": [
+      "Que reveja o sistema e respeite a dignidade dos pacientes",
+      "Que contrate médicos de fora",
+      "Que aumente os preços",
+      "Que feche postos"
+     ],
+     "c": "a",
+     "e": "É o pedido final Isso resulta do texto.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Numa loja de roupa",
+   "passage": "Cliente: Boa tarde, queria experimentar este casaco. Tem o tamanho M?\nEmpregada: Deixe-me ver. Só tenho o L e o S. O M esgotou, mas posso verificar se há na loja do centro comercial.\nCliente: Se houver, posso levantar lá?\nEmpregada: Pode, e não paga transporte. Se não houver, encomendamos e chega em quatro dias.\nCliente: E qual é o preço? Não vejo etiqueta.\nEmpregada: Custa noventa euros, mas esta semana há trinta por cento de desconto nos casacos de inverno.\nCliente: Ótimo. Posso devolver, se não servir?\nEmpregada: Pode trocar em quinze dias, desde que guarde o talão e a etiqueta.\nCliente: Então encomendo o M. Muito obrigado.",
+   "qs": [
+    {
+     "q": "O que quer o cliente?",
+     "o": [
+      "Comprar um casaco",
+      "Devolver roupa",
+      "Pedir emprego",
+      "Pagar uma conta"
+     ],
+     "c": "a",
+     "e": "Quer um casaco no seu tamanho.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Que tamanhos há na loja?",
+     "o": [
+      "L e S",
+      "M e L",
+      "S e XS",
+      "Todos"
+     ],
+     "c": "a",
+     "e": "O M esgotou Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto tempo demora a encomenda?",
+     "o": [
+      "Quatro dias",
+      "Um dia",
+      "Um mês",
+      "Duas horas"
+     ],
+     "c": "a",
+     "e": "Se não houver na outra loja.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é o desconto?",
+     "o": [
+      "Trinta por cento",
+      "Dez por cento",
+      "Cinquenta por cento",
+      "Nenhum"
+     ],
+     "c": "a",
+     "e": "Há desconto em casacos de inverno.",
+     "t": "detail"
+    },
+    {
+     "q": "Em quanto tempo pode trocar?",
+     "o": [
+      "Quinze dias",
+      "Um ano",
+      "Três dias",
+      "Um mês"
+     ],
+     "c": "a",
+     "e": "Com talão e etiqueta Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: No centro de emprego",
+   "passage": "Técnica: Bom dia, sente-se, por favor. Em que posso ajudá-lo?\nUtente: Bom dia. Fiquei sem trabalho há um mês e gostava de procurar emprego.\nTécnica: Qual era a sua profissão?\nUtente: Era eletricista numa empresa de construção, durante oito anos.\nTécnica: Temos algumas ofertas em obras de reabilitação e numa empresa de energias renováveis. Esta última exige formação em instalação de painéis solares, mas oferece o curso.\nUtente: Parece interessante. Quanto dura o curso?\nTécnica: Três meses, com formação paga. Depois, há uma entrevista. Precisa de trazer o currículo atualizado e o certificado de habilitações.\nUtente: Tenho o currículo em casa. Posso enviá-lo por e-mail?\nTécnica: Sim, até sexta-feira.",
+   "qs": [
+    {
+     "q": "Porque vai o utente ao centro de emprego?",
+     "o": [
+      "Para procurar trabalho",
+      "Para pagar impostos",
+      "Para fazer um curso de línguas",
+      "Para reclamar"
+     ],
+     "c": "a",
+     "e": "Perdeu o emprego Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Qual era a sua profissão?",
+     "o": [
+      "Eletricista",
+      "Pedreiro",
+      "Engenheiro",
+      "Professor"
+     ],
+     "c": "a",
+     "e": "Trabalhou oito anos numa empresa.",
+     "t": "detail"
+    },
+    {
+     "q": "Que ofertas há?",
+     "o": [
+      "Obras de reabilitação e energias renováveis",
+      "Hotelaria",
+      "Ensino",
+      "Agricultura"
+     ],
+     "c": "a",
+     "e": "São duas áreas Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto dura o curso de painéis solares?",
+     "o": [
+      "Três meses",
+      "Um ano",
+      "Uma semana",
+      "Seis anos"
+     ],
+     "c": "a",
+     "e": "A formação é paga Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Até quando deve enviar o currículo?",
+     "o": [
+      "Até sexta-feira",
+      "Hoje",
+      "Dentro de um mês",
+      "Amanhã"
+     ],
+     "c": "a",
+     "e": "Pode ser por e-mail Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Excerto 3: Rádio — futebol amador",
+   "passage": "Locutor: O futebol amador vive um momento especial em Portugal. Falamos com o treinador Joaquim Pires.\nJoaquim: Cada vez mais jovens inscrevem-se nos clubes locais, algo que me deixa muito contente. O futebol é uma ótima forma de ensinar trabalho de equipa.\nLocutor: Quais são as dificuldades?\nJoaquim: O principal problema são os custos: equipamentos, deslocações e arbitragem. Muitos clubes dependem de patrocínios de pequenas empresas locais e de quotas dos sócios.\nLocutor: E o futuro?\nJoaquim: Precisamos de mais apoio das câmaras municipais, nomeadamente com campos em bom estado. Muitos relvados estão degradados e causam lesões.\nLocutor: Que conselho dá aos pais?\nJoaquim: Que valorizem o prazer de jogar, e não apenas ganhar. Os resultados são importantes, mas o mais importante é a formação das crianças.",
+   "qs": [
+    {
+     "q": "Sobre o que fala o treinador?",
+     "o": [
+      "O futebol amador em Portugal",
+      "Um campeonato europeu",
+      "Um jogador famoso",
+      "A arbitragem"
+     ],
+     "c": "a",
+     "e": "Fala dos clubes locais Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que valoriza o treinador no futebol?",
+     "o": [
+      "Ensinar trabalho de equipa",
+      "Ganhar dinheiro",
+      "Ganhar fama",
+      "Treinar adultos"
+     ],
+     "c": "a",
+     "e": "É uma forma de aprender Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é o principal problema dos clubes?",
+     "o": [
+      "Os custos",
+      "A falta de jovens",
+      "O mau tempo",
+      "O trânsito"
+     ],
+     "c": "a",
+     "e": "Equipamentos, deslocações e arbitragem.",
+     "t": "detail"
+    },
+    {
+     "q": "De onde vem o dinheiro dos clubes?",
+     "o": [
+      "Patrocínios de pequenas empresas e quotas dos sócios",
+      "Do Estado",
+      "Da televisão",
+      "De bilhetes"
+     ],
+     "c": "a",
+     "e": "Dependem da comunidade Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que conselho dá aos pais?",
+     "o": [
+      "Valorizar o prazer de jogar",
+      "Exigir vitórias",
+      "Mudar de clube",
+      "Evitar jogos"
+     ],
+     "c": "a",
+     "e": "A formação é mais importante.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Excerto 4: Palestra sobre turismo sustentável",
+   "passage": "Boa noite. O turismo é uma das maiores indústrias do mundo, mas também uma das que mais contribuem para as emissões de carbono, sobretudo por causa dos voos. O turismo sustentável procura reduzir esse impacto sem prejudicar as comunidades locais. Como pode o viajante contribuir? Escolher alojamentos que poupam água e energia, utilizar transportes públicos ou bicicletas no destino e comprar produtos de artesãos locais, em vez de lembranças fabricadas em série. É importante também evitar épocas de grande afluência, como o mês de agosto, e visitar regiões menos conhecidas, o que ajuda a distribuir a riqueza. Por fim, respeite a cultura e o ambiente do local, deixando-o como o encontrou.",
+   "qs": [
+    {
+     "q": "Qual é o tema da palestra?",
+     "o": [
+      "O turismo sustentável e como praticá-lo",
+      "A história do turismo",
+      "As companhias aéreas",
+      "O turismo em agosto"
+     ],
+     "c": "a",
+     "e": "Fala-se de viajar com responsabilidade.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Porque contribui o turismo para as emissões?",
+     "o": [
+      "Sobretudo por causa dos voos",
+      "Pelos hotéis",
+      "Pelos museus",
+      "Pelos restaurantes"
+     ],
+     "c": "a",
+     "e": "Os voos emitem muito Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que alojamentos deve escolher o viajante?",
+     "o": [
+      "Os que poupam água e energia",
+      "Os mais caros",
+      "Os mais pequenos",
+      "Os mais antigos"
+     ],
+     "c": "a",
+     "e": "É um conselho prático Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que deve comprar o turista?",
+     "o": [
+      "Produtos de artesãos locais",
+      "Lembranças em série",
+      "Roupa",
+      "Bebidas"
+     ],
+     "c": "a",
+     "e": "Ajuda as comunidades Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que período deve evitar?",
+     "o": [
+      "Épocas de grande afluência, como agosto",
+      "O inverno",
+      "A primavera",
+      "O outono"
+     ],
+     "c": "a",
+     "e": "Distribui melhor a riqueza.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

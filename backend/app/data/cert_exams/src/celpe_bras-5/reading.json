@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 3: Artigo — Idosos e tecnologia",
+   "passage": "Os brasileiros com mais de sessenta anos são o grupo que mais cresce entre os usuários de internet. Em poucos anos, muitos passaram a usar aplicativos de mensagens, redes sociais e serviços bancários digitais. Para eles, a tecnologia traz benefícios claros: contato com familiares distantes, acesso a consultas médicas por vídeo e mais autonomia. Mas a adaptação não é simples. Muitos idosos relatam medo de errar, dificuldade de leitura em telas pequenas e preocupação com golpes. Os golpes digitais, aliás, atingem esse público com frequência, por meio de ligações falsas e mensagens que imitam bancos. Para especialistas, o caminho é investir em oficinas de inclusão digital, com paciência e linguagem simples, e desenvolver aplicativos com letras maiores e menus intuitivos. Também ressaltam que a família tem papel importante, ensinando sem impor.",
+   "qs": [
+    {
+     "q": "Qual é o tema do artigo?",
+     "o": [
+      "O uso de tecnologia pelos idosos",
+      "A história da internet",
+      "Os celulares de última geração",
+      "A saúde digital"
+     ],
+     "c": "a",
+     "e": "Fala de benefícios e dificuldades.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que cresce entre os idosos?",
+     "o": [
+      "O número de usuários de internet",
+      "O medo da tecnologia",
+      "As consultas presenciais",
+      "Os bancos físicos"
+     ],
+     "c": "a",
+     "e": "São o grupo que mais cresce.",
+     "t": "detail"
+    },
+    {
+     "q": "Que benefícios a tecnologia traz?",
+     "o": [
+      "Contato com familiares, consultas por vídeo e autonomia",
+      "Dinheiro",
+      "Empregos",
+      "Mais saúde automática"
+     ],
+     "c": "a",
+     "e": "São benefícios citados Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que dificuldades os idosos relatam?",
+     "o": [
+      "Medo de errar, telas pequenas e golpes",
+      "Falta de tempo",
+      "Falta de dinheiro",
+      "Falta de aparelhos"
+     ],
+     "c": "a",
+     "e": "São dificuldades de adaptação.",
+     "t": "detail"
+    },
+    {
+     "q": "Como os golpes costumam ocorrer?",
+     "o": [
+      "Por ligações falsas e mensagens que imitam bancos",
+      "Por cartas",
+      "Por visitas",
+      "Por jornais"
+     ],
+     "c": "a",
+     "e": "Atingem esse público com frequência.",
+     "t": "detail"
+    },
+    {
+     "q": "O que sugerem os especialistas?",
+     "o": [
+      "Oficinas de inclusão digital e aplicativos mais acessíveis",
+      "Evitar a tecnologia",
+      "Proibir golpes",
+      "Fechar bancos"
+     ],
+     "c": "a",
+     "e": "A família também ajuda Isso resulta do texto.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 4: Carta de leitor — Transporte escolar",
+   "passage": "Senhor editor,\nSou mãe de uma aluna da rede municipal que mora em uma comunidade rural a quinze quilômetros da escola. Há três semanas, o ônibus escolar deixou de passar na nossa estrada, sob a alegação de que ela está em mau estado. Desde então, minha filha precisa caminhar três quilômetros até a rodovia para pegar uma van que cobra passagem, o que não podemos pagar todos os dias. Muitos alunos já faltaram às aulas. A prefeitura promete consertar a estrada, mas não informa quando. Peço que o jornal investigue o caso e que as autoridades garantam o transporte, pois a educação é um direito constitucional. Enquanto a obra não sai, poderiam usar um veículo menor, que passe por trechos mais difíceis, ou criar um ponto de embarque mais próximo das casas.\nAtenciosamente,\nSilvana Moreira",
+   "qs": [
+    {
+     "q": "Qual é o objetivo da carta?",
+     "o": [
+      "Denunciar a falta de transporte escolar e pedir providências",
+      "Elogiar a prefeitura",
+      "Pedir uma vaga",
+      "Anunciar uma estrada nova"
+     ],
+     "c": "a",
+     "e": "A leitora quer garantir a escola.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Por que o ônibus deixou de passar?",
+     "o": [
+      "A estrada está em mau estado",
+      "O motorista saiu",
+      "Faltaram alunos",
+      "Houve greve"
+     ],
+     "c": "a",
+     "e": "É a alegação da prefeitura.",
+     "t": "detail"
+    },
+    {
+     "q": "Como a filha chega à escola agora?",
+     "o": [
+      "Caminha três quilômetros e pega uma van paga",
+      "Anda de bicicleta",
+      "Vai de carro",
+      "Falta às aulas sempre"
+     ],
+     "c": "a",
+     "e": "A família não pode pagar todos os dias.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é a consequência para os alunos?",
+     "o": [
+      "Muitos já faltaram às aulas",
+      "Passaram de ano",
+      "Mudaram de escola",
+      "Ganharam bolsa"
+     ],
+     "c": "a",
+     "e": "É um prejuízo da falta de transporte.",
+     "t": "detail"
+    },
+    {
+     "q": "O que a prefeitura promete?",
+     "o": [
+      "Consertar a estrada sem informar quando",
+      "Comprar novo ônibus",
+      "Construir uma escola",
+      "Pagar passagem"
+     ],
+     "c": "a",
+     "e": "Não há prazo definido Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que soluções temporárias sugere a leitora?",
+     "o": [
+      "Um veículo menor ou um ponto de embarque mais próximo",
+      "Aulas à distância",
+      "Fechar a escola",
+      "Mudar de região"
+     ],
+     "c": "a",
+     "e": "Enquanto a obra não sai Isso resulta do texto.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

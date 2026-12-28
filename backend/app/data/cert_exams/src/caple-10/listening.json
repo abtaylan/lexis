@@ -1,0 +1,272 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Marcar um táxi",
+   "passage": "Telefonista: Táxis Lisboa, boa tarde.\nCliente: Boa tarde. Preciso de um táxi para amanhã de manhã, às seis e meia, para ir ao aeroporto.\nTelefonista: Qual é a morada de recolha?\nCliente: Rua das Flores, número vinte e dois, em Alvalade.\nTelefonista: Perfeito. Quantas pessoas são e quantas malas levam?\nCliente: Somos três pessoas e quatro malas grandes.\nTelefonista: Então vamos enviar um táxi de sete lugares, com bagageira maior. O preço aproximado é de vinte e cinco euros, mas o taxímetro é que decide.\nCliente: Podem avisar-me quando chegarem?\nTelefonista: Sim, o motorista telefona-lhe cinco minutos antes. Peço-lhe o seu número de telemóvel.",
+   "qs": [
+    {
+     "q": "Porque telefona o cliente?",
+     "o": [
+      "Para marcar um táxi para o aeroporto",
+      "Para cancelar um voo",
+      "Para reservar um hotel",
+      "Para alugar um carro"
+     ],
+     "c": "a",
+     "e": "Precisa de transporte Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "A que horas deve o táxi vir?",
+     "o": [
+      "Às seis e meia da manhã",
+      "Às nove",
+      "Ao meio-dia",
+      "À noite"
+     ],
+     "c": "a",
+     "e": "É para amanhã de manhã Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Onde é a recolha?",
+     "o": [
+      "Na Rua das Flores, em Alvalade",
+      "No aeroporto",
+      "Na estação",
+      "No centro"
+     ],
+     "c": "a",
+     "e": "É o número vinte e dois Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quantas pessoas e malas vão?",
+     "o": [
+      "Três pessoas e quatro malas",
+      "Duas pessoas e uma mala",
+      "Cinco pessoas",
+      "Uma pessoa"
+     ],
+     "c": "a",
+     "e": "Precisam de um táxi maior.",
+     "t": "detail"
+    },
+    {
+     "q": "Como será o cliente avisado?",
+     "o": [
+      "O motorista telefona cinco minutos antes",
+      "Por e-mail",
+      "Por mensagem",
+      "Ninguém avisa"
+     ],
+     "c": "a",
+     "e": "Dá o número de telemóvel.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: Numa agência bancária",
+   "passage": "Funcionário: Bom dia, em que posso ajudá-lo?\nCliente: Bom dia. Gostava de pedir um empréstimo para comprar um carro usado.\nFuncionário: De que valor precisa?\nCliente: Oito mil euros, a pagar em quatro anos.\nFuncionário: Para analisar o pedido, preciso dos últimos três recibos de vencimento e da declaração de IRS. A taxa de juro depende do prazo e do seu perfil, mas ronda os sete por cento.\nCliente: E se eu quiser pagar antes do prazo?\nFuncionário: Pode fazê-lo, mas há uma comissão de dois por cento sobre o valor pago antecipadamente.\nCliente: Compreendo. Quanto tempo demora a resposta?\nFuncionário: Entre três a cinco dias úteis.",
+   "qs": [
+    {
+     "q": "O que quer o cliente?",
+     "o": [
+      "Pedir um empréstimo para comprar um carro",
+      "Abrir uma conta",
+      "Fazer um depósito",
+      "Trocar dinheiro"
+     ],
+     "c": "a",
+     "e": "Quer comprar um carro usado.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Que valor pretende?",
+     "o": [
+      "Oito mil euros",
+      "Mil euros",
+      "Oitenta mil euros",
+      "Quatro mil euros"
+     ],
+     "c": "a",
+     "e": "A pagar em quatro anos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que documentos são necessários?",
+     "o": [
+      "Três recibos de vencimento e a declaração de IRS",
+      "O passaporte",
+      "Uma carta de recomendação",
+      "O cartão de crédito"
+     ],
+     "c": "a",
+     "e": "Para análise do pedido Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é a taxa de juro aproximada?",
+     "o": [
+      "Sete por cento",
+      "Dois por cento",
+      "Vinte por cento",
+      "Zero"
+     ],
+     "c": "a",
+     "e": "Depende do prazo Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto tempo demora a resposta?",
+     "o": [
+      "Entre três e cinco dias úteis",
+      "Uma hora",
+      "Um mês",
+      "Um ano"
+     ],
+     "c": "a",
+     "e": "É o prazo da análise Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Excerto 3: Rádio — cultura e eventos",
+   "passage": "Locutor: Na rubrica de cultura, falamos hoje do Festival de Teatro de Almada, que arranca esta sexta-feira.\nConvidada: Sim, este ano o festival comemora quarenta anos e conta com cerca de cinquenta espetáculos de teatro, dança e música, vindos de quinze países. A programação decorre durante duas semanas e inclui também workshops e debates com artistas.\nLocutor: Os bilhetes são caros?\nConvidada: Há bilhetes desde cinco euros, e muitos espetáculos ao ar livre são gratuitos. Os estudantes e maiores de sessenta e cinco anos têm desconto de cinquenta por cento.\nLocutor: Onde se podem comprar?\nConvidada: Nas bilheteiras do teatro ou no site do festival. Aconselhamos a reserva antecipada, porque os espetáculos mais populares esgotam rapidamente.",
+   "qs": [
+    {
+     "q": "Sobre o que falam?",
+     "o": [
+      "O Festival de Teatro de Almada",
+      "Um filme",
+      "Um livro",
+      "Um concerto de rock"
+     ],
+     "c": "a",
+     "e": "Comemora quarenta anos Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quantos espetáculos terá o festival?",
+     "o": [
+      "Cerca de cinquenta",
+      "Dez",
+      "Cem",
+      "Cinco"
+     ],
+     "c": "a",
+     "e": "Vêm de quinze países Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto dura o festival?",
+     "o": [
+      "Duas semanas",
+      "Um dia",
+      "Dois meses",
+      "Um fim de semana"
+     ],
+     "c": "a",
+     "e": "Inclui workshops e debates.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto custam os bilhetes mais baratos?",
+     "o": [
+      "Cinco euros",
+      "Vinte euros",
+      "Cinquenta euros",
+      "São gratuitos"
+     ],
+     "c": "a",
+     "e": "Muitos espetáculos ao ar livre são gratuitos.",
+     "t": "detail"
+    },
+    {
+     "q": "Quem tem desconto de cinquenta por cento?",
+     "o": [
+      "Estudantes e maiores de sessenta e cinco anos",
+      "Crianças",
+      "Todos",
+      "Ninguém"
+     ],
+     "c": "a",
+     "e": "É uma condição divulgada.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Excerto 4: Palestra sobre alimentação saudável",
+   "passage": "Boa noite. A alimentação saudável não é uma dieta temporária, mas um estilo de vida. A base deve ser composta por legumes, fruta, cereais integrais, leguminosas e peixe, com menos carnes vermelhas e processadas. O açúcar e o sal em excesso aumentam o risco de doenças como a diabetes e a hipertensão, por isso convém ler os rótulos dos alimentos. Beber pelo menos um litro e meio de água por dia também é fundamental. Não se esqueçam do pequeno-almoço, que fornece energia para o início do dia. Por fim, comer devagar e sem distrações ajuda a perceber quando estamos saciados e evita excessos. Pequenas mudanças, mantidas ao longo do tempo, têm mais efeito do que grandes mudanças radicais.",
+   "qs": [
+    {
+     "q": "Qual é o tema da palestra?",
+     "o": [
+      "A alimentação saudável como estilo de vida",
+      "As dietas rápidas",
+      "A culinária regional",
+      "Os restaurantes"
+     ],
+     "c": "a",
+     "e": "Fala-se de bons hábitos Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que deve compor a base da alimentação?",
+     "o": [
+      "Legumes, fruta, cereais integrais, leguminosas e peixe",
+      "Carnes processadas",
+      "Doces",
+      "Refrigerantes"
+     ],
+     "c": "a",
+     "e": "São os alimentos recomendados.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque convém ler os rótulos?",
+     "o": [
+      "Para evitar excesso de açúcar e sal",
+      "Para ver o preço",
+      "Para escolher marcas",
+      "Para ver a validade"
+     ],
+     "c": "a",
+     "e": "Aumentam o risco de doenças.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanta água se deve beber por dia?",
+     "o": [
+      "Pelo menos um litro e meio",
+      "Meio litro",
+      "Cinco litros",
+      "Nenhuma"
+     ],
+     "c": "a",
+     "e": "É fundamental Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que vantagem tem comer devagar?",
+     "o": [
+      "Perceber quando estamos saciados",
+      "Gastar menos",
+      "Poupar tempo",
+      "Dormir melhor"
+     ],
+     "c": "a",
+     "e": "Evita excessos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

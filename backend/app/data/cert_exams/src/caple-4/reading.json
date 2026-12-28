@@ -1,0 +1,320 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 1: O vinho do Douro",
+   "passage": "A região do Douro produz vinho há mais de dois mil anos e foi a primeira região vinícola do mundo a ser demarcada, em 1756. As encostas íngremes, cobertas de socalcos, foram classificadas como Património Mundial pela UNESCO. Além do famoso vinho do Porto, a região produz hoje vinhos de mesa cada vez mais reconhecidos internacionalmente. A vindima, feita a mão devido ao declive do terreno, continua a ser um trabalho duro, mas atrai muitos turistas que querem participar. Os produtores enfrentam, contudo, um desafio: as alterações climáticas, que provocam verões mais quentes e secos e obrigam a plantar vinhas a altitudes mais elevadas.",
+   "qs": [
+    {
+     "q": "Qual é o tema do texto?",
+     "o": [
+      "O vinho do Douro, a sua história e os seus desafios",
+      "A história de Portugal",
+      "O turismo em Lisboa",
+      "A produção de azeite"
+     ],
+     "c": "a",
+     "e": "O texto fala do vinho do Douro.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Em que ano foi demarcada a região do Douro?",
+     "o": [
+      "Em 1756",
+      "Em 1956",
+      "Em 1856",
+      "Em 2001"
+     ],
+     "c": "a",
+     "e": "Foi a primeira região demarcada.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque é feita a vindima à mão?",
+     "o": [
+      "Por causa do declive do terreno",
+      "Porque é tradição apenas",
+      "Porque falta maquinaria",
+      "Porque é mais barata"
+     ],
+     "c": "a",
+     "e": "O terreno é muito íngreme.",
+     "t": "detail"
+    },
+    {
+     "q": "O que atrai muitos turistas?",
+     "o": [
+      "Participar na vindima",
+      "Comprar casas",
+      "Visitar museus",
+      "Pescar"
+     ],
+     "c": "a",
+     "e": "Muitos querem participar.",
+     "t": "detail"
+    },
+    {
+     "q": "Que desafio enfrentam os produtores?",
+     "o": [
+      "As alterações climáticas",
+      "A falta de turistas",
+      "O excesso de chuva",
+      "Os impostos"
+     ],
+     "c": "a",
+     "e": "Verões quentes e secos preocupam.",
+     "t": "inference"
+    },
+    {
+     "q": "O que fazem os produtores por causa do clima?",
+     "o": [
+      "Plantam vinhas a altitudes mais elevadas",
+      "Fecham as quintas",
+      "Mudam de cultura",
+      "Importam uvas"
+     ],
+     "c": "a",
+     "e": "É uma adaptação ao calor.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 2: Convite para uma conferência",
+   "passage": "A Associação Portuguesa de Engenharia tem o prazer de convidar V. Exa. para a conferência anual \"Inovação e Futuro\", que se realizará nos dias 14 e 15 de novembro, no Centro de Congressos de Lisboa. O programa inclui palestras de especialistas nacionais e internacionais sobre inteligência artificial, mobilidade elétrica e construção sustentável, bem como workshops práticos e uma feira de empresas. A inscrição custa 120 euros para sócios e 180 euros para não sócios, incluindo almoços e material. Os estudantes beneficiam de um desconto de 50%. As inscrições devem ser feitas até 31 de outubro através do site da associação, e as vagas são limitadas.",
+   "qs": [
+    {
+     "q": "Qual é o objetivo do texto?",
+     "o": [
+      "Convidar para uma conferência",
+      "Vender produtos",
+      "Anunciar um emprego",
+      "Divulgar uma greve"
+     ],
+     "c": "a",
+     "e": "É um convite Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Onde se realiza a conferência?",
+     "o": [
+      "No Centro de Congressos de Lisboa",
+      "No Porto",
+      "Em Faro",
+      "Em Madrid"
+     ],
+     "c": "a",
+     "e": "O local é em Lisboa Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que temas serão tratados?",
+     "o": [
+      "Inteligência artificial, mobilidade elétrica e construção sustentável",
+      "Saúde",
+      "Educação",
+      "Turismo"
+     ],
+     "c": "a",
+     "e": "São os três temas do programa.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto paga um sócio?",
+     "o": [
+      "120 euros",
+      "180 euros",
+      "60 euros",
+      "50 euros"
+     ],
+     "c": "a",
+     "e": "Os sócios pagam 120 euros.",
+     "t": "detail"
+    },
+    {
+     "q": "Que desconto têm os estudantes?",
+     "o": [
+      "50%",
+      "10%",
+      "25%",
+      "Nenhum"
+     ],
+     "c": "a",
+     "e": "Há 50% de desconto Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Até quando são as inscrições?",
+     "o": [
+      "Até 31 de outubro",
+      "Até 14 de novembro",
+      "Até 1 de janeiro",
+      "Até amanhã"
+     ],
+     "c": "a",
+     "e": "O prazo é 31 de outubro Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Texto 3: Opinião: Ensino à distância",
+   "passage": "Durante a pandemia, milhões de alunos tiveram aulas por videoconferência. Para muitos, foi uma experiência difícil, mas também revelou vantagens: os estudantes de zonas remotas podem aceder a cursos que antes não estavam ao seu alcance, e os adultos que trabalham conseguem estudar à noite. Considero, porém, que o ensino à distância não deve substituir as aulas presenciais, sobretudo nos níveis mais baixos. As crianças precisam do contacto com colegas e professores para desenvolver competências sociais, e nem todas as famílias têm bom acesso à internet ou computador. O ideal seria combinar os dois formatos, usando a distância como complemento, sobretudo no ensino superior e na formação profissional.",
+   "qs": [
+    {
+     "q": "Qual é a posição do autor?",
+     "o": [
+      "Prefere o ensino presencial, com a distância como complemento",
+      "Rejeita o ensino à distância",
+      "Prefere só o online",
+      "Quer fechar escolas"
+     ],
+     "c": "a",
+     "e": "Defende uma combinação Isto resulta do texto e da gramática.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "Que vantagem tem o ensino à distância?",
+     "o": [
+      "Dá acesso a quem vive em zonas remotas",
+      "É mais barato apenas",
+      "É mais divertido",
+      "Dá melhores notas"
+     ],
+     "c": "a",
+     "e": "Permite aceder a cursos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quem pode estudar à noite graças ao ensino à distância?",
+     "o": [
+      "Os adultos que trabalham",
+      "As crianças",
+      "Os reformados",
+      "Os professores"
+     ],
+     "c": "a",
+     "e": "O texto refere os trabalhadores.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque deve o ensino presencial manter-se nos níveis mais baixos?",
+     "o": [
+      "As crianças precisam de contacto social",
+      "Os professores preferem",
+      "É mais barato",
+      "Os pais exigem"
+     ],
+     "c": "a",
+     "e": "O contacto desenvolve competências sociais.",
+     "t": "inference"
+    },
+    {
+     "q": "Que problema têm algumas famílias?",
+     "o": [
+      "Falta de internet ou computador",
+      "Falta de tempo",
+      "Falta de livros",
+      "Falta de professores"
+     ],
+     "c": "a",
+     "e": "Nem todas têm acesso Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Em que níveis defende mais o ensino à distância?",
+     "o": [
+      "No ensino superior e na formação profissional",
+      "No pré-escolar",
+      "No primeiro ciclo",
+      "Em nenhum"
+     ],
+     "c": "a",
+     "e": "É onde acha que mais ajuda.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Texto 4: Entrevista a um agricultor biológico",
+   "passage": "João Ferreira, de 49 anos, deixou a vida de engenheiro em Lisboa para cultivar legumes biológicos no Alentejo. \"Cansei-me do trânsito e das reuniões\", diz com um sorriso. A sua quinta usa apenas adubo natural e rega por gota-a-gota, para poupar água. Vende os produtos diretamente aos clientes através de cabazes semanais, o que lhe permite ter preços justos. As maiores dificuldades são a seca e a burocracia da certificação biológica. \"Os custos são altos e os apoios chegam tarde.\" Ainda assim, não se arrepende: \"Trabalho muito, mas vejo o resultado do meu esforço e como as pessoas apreciam o que produzo.\"",
+   "qs": [
+    {
+     "q": "Sobre o que é a entrevista?",
+     "o": [
+      "A mudança de vida de um engenheiro para agricultor",
+      "A engenharia civil",
+      "A seca",
+      "Os cabazes"
+     ],
+     "c": "a",
+     "e": "João fala da quinta Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Qual era a profissão anterior de João?",
+     "o": [
+      "Engenheiro",
+      "Professor",
+      "Médico",
+      "Pescador"
+     ],
+     "c": "a",
+     "e": "Deixou Lisboa e a engenharia.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque usa rega gota-a-gota?",
+     "o": [
+      "Para poupar água",
+      "Para vender mais",
+      "Para evitar pragas",
+      "Por tradição"
+     ],
+     "c": "a",
+     "e": "É para poupar água Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Como vende os produtos?",
+     "o": [
+      "Diretamente aos clientes em cabazes semanais",
+      "Em supermercados",
+      "No mercado municipal",
+      "Por exportação"
+     ],
+     "c": "a",
+     "e": "Assim tem preços justos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quais são as maiores dificuldades?",
+     "o": [
+      "A seca e a burocracia da certificação",
+      "Falta de clientes",
+      "Falta de terra",
+      "Más colheitas"
+     ],
+     "c": "a",
+     "e": "São os problemas citados.",
+     "t": "detail"
+    },
+    {
+     "q": "Como se sente João com a sua escolha?",
+     "o": [
+      "Não se arrepende",
+      "Arrepende-se",
+      "Está confuso",
+      "Está zangado"
+     ],
+     "c": "a",
+     "e": "Vê o resultado do esforço.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

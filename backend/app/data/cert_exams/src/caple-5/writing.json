@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarefa 1. Escreveu um postal a um amigo durante as suas férias em Portugal. Conte onde está, o que tem feito, o que mais gostou e quando regressa. (mínimo 80 palavras)",
+   "data": null,
+   "min_words": 80,
+   "minutes": 35,
+   "rubric": [
+    "Cumpre todos os pontos da tarefa (local, atividades, o que gostou, regresso)",
+    "Usa um registo informal adequado",
+    "Usa corretamente os tempos verbais e os conetores",
+    "Organiza o texto com saudação e despedida"
+   ],
+   "model": "Querido Tomás,\n\nEstou em Lagos, no Algarve, e estou a adorar! Desde que cheguei, tenho passado os dias na praia e a visitar as grutas de barco. O que mais gostei foi o pôr do sol na Ponta da Piedade, é um espetáculo. A comida também é excelente, sobretudo o peixe grelhado. Já aprendi algumas palavras em português e tenho falado com os pescadores no porto. Volto no dia 20, e quando chegar vou mostrar-te as fotografias. Tenho muitas saudades tuas!\n\nUm grande abraço,\nMarco"
+  },
+  {
+   "prompt": "Tarefa 2. Escreva um texto para uma revista sobre o tema: \"A importância de aprender a cozinhar.\" Dê a sua opinião com pelo menos dois argumentos e conclua. (mínimo 120 palavras)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 40,
+   "rubric": [
+    "Apresenta pelo menos dois argumentos",
+    "Dá a sua opinião de forma clara",
+    "Usa conetores e uma estrutura clara (introdução, desenvolvimento, conclusão)",
+    "Usa vocabulário variado e gramática correta"
+   ],
+   "model": "Aprender a cozinhar é uma competência que muitos jovens deixam de lado, mas penso que é muito importante.\n\nEm primeiro lugar, cozinhar em casa é mais saudável. Quem prepara as suas refeições controla os ingredientes e evita o excesso de sal, açúcar e gorduras que se encontram nos produtos processados. Em segundo lugar, cozinhar permite poupar dinheiro, porque comer fora ou encomendar comida é muito mais caro.\n\nAlém disso, cozinhar pode ser uma atividade social e relaxante. Partilhar uma refeição com família e amigos fortalece os laços e ajuda a esquecer o stress do dia a dia.\n\nÉ verdade que a falta de tempo é um obstáculo, mas receitas simples levam poucos minutos. Em conclusão, deveríamos ensinar a cozinhar nas escolas, porque é uma competência essencial para uma vida saudável e independente."
+  }
+ ]
+}

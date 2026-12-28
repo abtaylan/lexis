@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarefa 1. Escreva um e-mail a uma agência de viagens a pedir informações sobre um pacote de férias para a sua família. Pergunte pelo preço, datas, alojamento e atividades. (mínimo 80 palavras)",
+   "data": null,
+   "min_words": 80,
+   "minutes": 35,
+   "rubric": [
+    "Cumpre todos os pontos da tarefa (preço, datas, alojamento, atividades)",
+    "Usa um registo formal adequado",
+    "Usa corretamente os tempos verbais e os conetores",
+    "Organiza o texto com saudação e despedida"
+   ],
+   "model": "Exmos. Senhores,\n\nGostaria de obter informações sobre um pacote de férias para a minha família, que é composta por dois adultos e duas crianças de oito e dez anos. Estamos interessados em passar uma semana em agosto na costa algarvia. Poderiam indicar-me o preço total, as datas disponíveis e o tipo de alojamento incluído? Gostaria também de saber que atividades para crianças estão incluídas, como passeios de barco ou parques aquáticos. Agradeço desde já a atenção e fico a aguardar uma resposta.\n\nCom os melhores cumprimentos,\nTeresa Lopes"
+  },
+  {
+   "prompt": "Tarefa 2. Escreva um texto de opinião sobre o tema: \"A importância do desporto na vida das pessoas.\" Apresente pelo menos dois argumentos e conclua. (mínimo 120 palavras)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 40,
+   "rubric": [
+    "Apresenta pelo menos dois argumentos desenvolvidos",
+    "Dá a sua opinião de forma clara",
+    "Usa conetores e uma estrutura clara (introdução, desenvolvimento, conclusão)",
+    "Usa vocabulário variado e gramática correta"
+   ],
+   "model": "O desporto desempenha um papel fundamental na vida das pessoas, e considero que todos deveriam praticar alguma atividade física regularmente.\n\nEm primeiro lugar, o desporto é essencial para a saúde. Fortalece o coração, ajuda a controlar o peso e reduz o risco de doenças como a diabetes. Em segundo lugar, melhora o bem-estar mental, porque liberta tensão, combate o stress e ajuda a dormir melhor.\n\nAlém disso, o desporto tem uma dimensão social: praticar em equipa ensina a cooperar, a respeitar regras e a lidar com a derrota, valores importantes para qualquer pessoa.\n\nÉ verdade que a falta de tempo é um obstáculo, mas bastam trinta minutos de caminhada por dia. Em conclusão, o desporto não é um luxo, mas uma necessidade que nos torna mais saudáveis, felizes e solidários."
+  }
+ ]
+}

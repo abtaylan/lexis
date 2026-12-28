@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 3: Artigo — O brasileiro e a leitura",
+   "passage": "Segundo a pesquisa Retratos da Leitura no Brasil, o país perdeu milhões de leitores na última década. Hoje, cerca de metade da população se declara leitora, ou seja, leu pelo menos um livro nos últimos três meses. Entre os que não leem, a maioria afirma que falta tempo ou que não gosta de ler. O preço dos livros também pesa: apesar de existirem bibliotecas públicas e feiras gratuitas, muitos brasileiros nunca entraram em uma livraria. Por outro lado, cresce o número de leitores de audiolivros e de e-books, principalmente entre os jovens. Especialistas defendem que a escola tem papel central e que a leitura por prazer, e não por obrigação, é o melhor caminho para formar leitores. Defendem ainda programas de incentivo nos bairros e a formação de mediadores de leitura.",
+   "qs": [
+    {
+     "q": "Qual é o tema do artigo?",
+     "o": [
+      "A situação da leitura no Brasil",
+      "A história dos livros",
+      "A venda de e-books",
+      "A literatura brasileira"
+     ],
+     "c": "a",
+     "e": "Fala da pesquisa e dos leitores.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que a pesquisa constatou?",
+     "o": [
+      "O país perdeu milhões de leitores na última década",
+      "O país ganhou leitores",
+      "Todos leem",
+      "Ninguém lê"
+     ],
+     "c": "a",
+     "e": "É o dado inicial Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quem é considerado leitor na pesquisa?",
+     "o": [
+      "Quem leu ao menos um livro nos últimos três meses",
+      "Quem compra livros",
+      "Quem frequenta bibliotecas",
+      "Quem assina jornais"
+     ],
+     "c": "a",
+     "e": "É a definição do artigo Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Por que muitas pessoas não leem?",
+     "o": [
+      "Falta de tempo ou falta de gosto",
+      "Falta de livros",
+      "Excesso de escolas",
+      "Falta de internet"
+     ],
+     "c": "a",
+     "e": "São os motivos da maioria.",
+     "t": "detail"
+    },
+    {
+     "q": "Que formato cresce entre os jovens?",
+     "o": [
+      "Audiolivros e e-books",
+      "Revistas",
+      "Jornais",
+      "Quadrinhos impressos"
+     ],
+     "c": "a",
+     "e": "Cresce o número de leitores.",
+     "t": "detail"
+    },
+    {
+     "q": "O que defendem os especialistas?",
+     "o": [
+      "Que a leitura por prazer forme leitores",
+      "Que a leitura seja obrigatória",
+      "Que os livros sejam proibidos",
+      "Que as escolas fechem"
+     ],
+     "c": "a",
+     "e": "A escola tem papel central.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 4: Carta do leitor — Calçadas e acessibilidade",
+   "passage": "Senhor editor,\nEscrevo para registrar minha indignação com o estado das calçadas do centro da cidade. Sou cadeirante e, todos os dias, enfrento buracos, degraus e postes no meio do caminho. Na semana passada, precisei descer da calçada e andar pela rua, entre os carros, para chegar à farmácia. A prefeitura anunciou, há dois anos, um plano de acessibilidade, mas nada foi feito. Lembro que a lei garante o direito de ir e vir a todos os cidadãos. Não se trata de favor, mas de obrigação do poder público. Peço que o jornal cobre das autoridades um cronograma de obras e que divulgue os resultados. Uma cidade acessível beneficia também idosos, gestantes e pais com carrinhos de bebê.\nAtenciosamente,\nPaulo Mendes",
+   "qs": [
+    {
+     "q": "Qual é o objetivo da carta?",
+     "o": [
+      "Reclamar das calçadas e cobrar providências",
+      "Elogiar a prefeitura",
+      "Pedir emprego",
+      "Anunciar um evento"
+     ],
+     "c": "a",
+     "e": "O leitor cobra acessibilidade.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Qual é a condição de Paulo?",
+     "o": [
+      "É cadeirante",
+      "É idoso",
+      "É motorista",
+      "É pedestre sem problemas"
+     ],
+     "c": "a",
+     "e": "Ele enfrenta barreiras Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "O que aconteceu na semana passada?",
+     "o": [
+      "Precisou andar pela rua para chegar à farmácia",
+      "Caiu da cadeira",
+      "Foi atropelado",
+      "Perdeu a carteira"
+     ],
+     "c": "a",
+     "e": "Não conseguiu usar a calçada.",
+     "t": "detail"
+    },
+    {
+     "q": "O que a prefeitura anunciou há dois anos?",
+     "o": [
+      "Um plano de acessibilidade",
+      "Um novo hospital",
+      "Uma ciclovia",
+      "Um parque"
+     ],
+     "c": "a",
+     "e": "Nada foi feito Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "O que ele pede ao jornal?",
+     "o": [
+      "Que cobre um cronograma de obras e divulgue os resultados",
+      "Que publique fotos",
+      "Que ofereça emprego",
+      "Que faça propaganda"
+     ],
+     "c": "a",
+     "e": "Ele cobra das autoridades.",
+     "t": "detail"
+    },
+    {
+     "q": "Quem mais se beneficia de uma cidade acessível?",
+     "o": [
+      "Idosos, gestantes e pais com carrinhos de bebê",
+      "Só motoristas",
+      "Só turistas",
+      "Só comerciantes"
+     ],
+     "c": "a",
+     "e": "Ele cita outros grupos Isso resulta do texto.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

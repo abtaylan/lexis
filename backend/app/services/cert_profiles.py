@@ -127,4 +127,20 @@ PROFILES: dict[str, dict] = {
             {"key": "writing", "label": "Yazma (Schrijven)", "minutes": 100, "count": 4, "writing_tasks": 4},
         ],
     },
+    "caple": {
+        "name": "CAPLE DIPLE (B2)", "lang": "pt",
+        "sections": [
+            {"key": "reading", "label": "Okuma (Compreensão da Leitura)", "minutes": 75, "count": 24, "group_sizes": [6] * 4},
+            {"key": "listening", "label": "Dinleme (Compreensão do Oral)", "minutes": 40, "count": 20, "group_sizes": [5] * 4, "tts": True},
+            {"key": "writing", "label": "Yapılar ve Yazma (Competência Estrutural + Produção Escrita)", "minutes": 120, "count": 22, "writing_tasks": 2},
+        ],
+    },
+    "celpe_bras": {
+        "name": "Celpe-Bras", "lang": "pt",
+        "sections": [
+            {"key": "listening", "label": "Dinleme (Tarefas 1-2: compreensão oral)", "minutes": 30, "count": 12, "group_sizes": [6] * 2, "tts": True},
+            {"key": "reading", "label": "Okuma (Tarefas 3-4: leitura)", "minutes": 50, "count": 12, "group_sizes": [6] * 2},
+            {"key": "writing", "label": "Yazma (Produção escrita: 4 tarefas)", "minutes": 100, "count": 4, "writing_tasks": 4},
+        ],
+    },
 }

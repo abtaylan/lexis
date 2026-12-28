@@ -1,0 +1,272 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Na farmácia",
+   "passage": "Farmacêutico: Boa tarde, em que posso ajudá-la?\nCliente: Boa tarde. Tenho uma dor de garganta há três dias e uma tosse seca. Queria algo para melhorar.\nFarmacêutico: Tem febre?\nCliente: Não, só um pouco de cansaço.\nFarmacêutico: Posso aconselhar umas pastilhas para a garganta e um xarope para a tosse. Deve tomar o xarope duas vezes por dia, depois das refeições, durante cinco dias. Beba muita água e evite ambientes com fumo.\nCliente: Quanto custa tudo?\nFarmacêutico: As pastilhas custam quatro euros e o xarope sete euros e cinquenta.\nCliente: Se não melhorar, o que devo fazer?\nFarmacêutico: Se tiver febre ou os sintomas continuarem depois de cinco dias, deve consultar um médico.",
+   "qs": [
+    {
+     "q": "Porque vai a cliente à farmácia?",
+     "o": [
+      "Para comprar algo para a garganta e a tosse",
+      "Para comprar vitaminas",
+      "Para fazer análises",
+      "Para levantar uma receita"
+     ],
+     "c": "a",
+     "e": "Tem dor de garganta e tosse.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Há quanto tempo tem os sintomas?",
+     "o": [
+      "Há três dias",
+      "Há uma semana",
+      "Desde ontem",
+      "Há um mês"
+     ],
+     "c": "a",
+     "e": "Tem dor há três dias Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quantas vezes deve tomar o xarope?",
+     "o": [
+      "Duas vezes por dia",
+      "Uma vez por semana",
+      "Cinco vezes",
+      "Só à noite"
+     ],
+     "c": "a",
+     "e": "Depois das refeições Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto custa o xarope?",
+     "o": [
+      "Sete euros e cinquenta",
+      "Quatro euros",
+      "Dez euros",
+      "Dois euros"
+     ],
+     "c": "a",
+     "e": "As pastilhas custam quatro.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando deve consultar um médico?",
+     "o": [
+      "Se tiver febre ou os sintomas continuarem depois de cinco dias",
+      "Imediatamente",
+      "Nunca",
+      "Após um mês"
+     ],
+     "c": "a",
+     "e": "É o conselho final Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: Reunião de condomínio por telefone",
+   "passage": "Administrador: Boa noite, sou o administrador do prédio. Telefono por causa do elevador.\nMoradora: Boa noite. Já está arranjado?\nAdministrador: Infelizmente ainda não. O técnico esteve cá ontem e disse que é preciso substituir uma peça, que só chega na próxima segunda-feira.\nMoradora: Mas moro no quinto andar e tenho dificuldade em andar.\nAdministrador: Compreendo. Estamos a pensar em contratar uma empresa de apoio para ajudar os moradores idosos com as compras, enquanto o elevador não funciona.\nMoradora: Isso seria uma grande ajuda. Quem paga?\nAdministrador: Será pago pelo fundo do condomínio, não terá custos.\nMoradora: Então aceito. Obrigada pela atenção.",
+   "qs": [
+    {
+     "q": "Qual é o assunto da chamada?",
+     "o": [
+      "O elevador do prédio avariado",
+      "O barulho",
+      "A limpeza",
+      "O preço da renda"
+     ],
+     "c": "a",
+     "e": "O administrador fala do elevador.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quando chega a peça?",
+     "o": [
+      "Na próxima segunda-feira",
+      "Hoje",
+      "Amanhã",
+      "Na próxima semana"
+     ],
+     "c": "a",
+     "e": "Só chega na segunda Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Em que andar mora a moradora?",
+     "o": [
+      "No quinto",
+      "No primeiro",
+      "No segundo",
+      "No décimo"
+     ],
+     "c": "a",
+     "e": "Tem dificuldade em andar.",
+     "t": "detail"
+    },
+    {
+     "q": "Que apoio querem contratar?",
+     "o": [
+      "Uma empresa que ajude os idosos com as compras",
+      "Um novo elevador",
+      "Um técnico",
+      "Um motorista"
+     ],
+     "c": "a",
+     "e": "Ajuda aos idosos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quem paga o apoio?",
+     "o": [
+      "O fundo do condomínio",
+      "A moradora",
+      "O técnico",
+      "A câmara"
+     ],
+     "c": "a",
+     "e": "Não terá custos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Excerto 3: Rádio — saúde e exercício",
+   "passage": "Locutora: No programa de hoje falamos de saúde com o fisioterapeuta Pedro Lima.\nPedro: Muitos adultos passam mais de oito horas sentados por dia, o que provoca dores nas costas e problemas circulatórios. A recomendação é levantar-se a cada hora e caminhar uns minutos.\nLocutora: E o exercício?\nPedro: A Organização Mundial da Saúde aconselha pelo menos cento e cinquenta minutos de atividade moderada por semana, como caminhar depressa ou nadar. Não é necessário ir ao ginásio: subir escadas ou ir a pé para o trabalho também conta.\nLocutora: Há algum conselho para quem tem pouco tempo?\nPedro: Dividir o exercício em sessões curtas de dez minutos. O importante é a regularidade e ser realista, para não desistir.",
+   "qs": [
+    {
+     "q": "Sobre o que fala o fisioterapeuta?",
+     "o": [
+      "Sedentarismo e exercício físico",
+      "A alimentação",
+      "O sono",
+      "O stress"
+     ],
+     "c": "a",
+     "e": "Dá conselhos de saúde Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quanto tempo passam sentados muitos adultos?",
+     "o": [
+      "Mais de oito horas por dia",
+      "Duas horas",
+      "Quatro horas",
+      "Uma hora"
+     ],
+     "c": "a",
+     "e": "Isso provoca dores Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que recomenda a cada hora?",
+     "o": [
+      "Levantar-se e caminhar uns minutos",
+      "Dormir",
+      "Comer",
+      "Ler"
+     ],
+     "c": "a",
+     "e": "Evita o sedentarismo Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quantos minutos de atividade semanal aconselha a OMS?",
+     "o": [
+      "Cento e cinquenta",
+      "Dez",
+      "Trinta",
+      "Mil"
+     ],
+     "c": "a",
+     "e": "É a atividade moderada Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que sugere a quem tem pouco tempo?",
+     "o": [
+      "Sessões curtas de dez minutos",
+      "Não fazer nada",
+      "Treinar à noite",
+      "Ir ao ginásio"
+     ],
+     "c": "a",
+     "e": "Importa a regularidade Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Excerto 4: Palestra sobre a cidade do futuro",
+   "passage": "Boa tarde a todos. As cidades do futuro serão mais verdes, mais inteligentes e mais humanas. Muitas já estão a investir em espaços verdes, telhados com plantas e hortas urbanas, que ajudam a reduzir a temperatura e a poluição. Os sensores permitem gerir melhor o trânsito, a iluminação e a recolha do lixo, poupando energia e dinheiro. Além disso, o conceito de cidade de quinze minutos propõe que todos os serviços essenciais, como escolas, lojas e centros de saúde, estejam a uma curta distância a pé ou de bicicleta, reduzindo a necessidade do carro. Contudo, é essencial que a tecnologia não aumente as desigualdades, deixando para trás quem tem menos acesso a ela.",
+   "qs": [
+    {
+     "q": "Qual é o tema da palestra?",
+     "o": [
+      "Como serão as cidades do futuro",
+      "A história das cidades",
+      "O trânsito em Lisboa",
+      "A agricultura"
+     ],
+     "c": "a",
+     "e": "Fala de cidades verdes e inteligentes.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que ajuda a reduzir a temperatura e a poluição?",
+     "o": [
+      "Espaços verdes, telhados com plantas e hortas urbanas",
+      "Mais carros",
+      "Mais edifícios",
+      "Mais ruído"
+     ],
+     "c": "a",
+     "e": "São iniciativas citadas Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Para que servem os sensores?",
+     "o": [
+      "Gerir trânsito, iluminação e recolha de lixo",
+      "Vigiar pessoas",
+      "Medir o clima",
+      "Vender dados"
+     ],
+     "c": "a",
+     "e": "Poupam energia e dinheiro.",
+     "t": "detail"
+    },
+    {
+     "q": "O que propõe a cidade de quinze minutos?",
+     "o": [
+      "Serviços essenciais perto, a pé ou de bicicleta",
+      "Mais autoestradas",
+      "Menos escolas",
+      "Mais parques automóveis"
+     ],
+     "c": "a",
+     "e": "Reduz o uso do carro Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que preocupação refere o orador?",
+     "o": [
+      "Que a tecnologia aumente as desigualdades",
+      "O custo",
+      "O clima",
+      "A população"
+     ],
+     "c": "a",
+     "e": "Quem tem menos acesso fica para trás.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Reportagem sobre a Mata Atlântica",
+   "passage": "Repórter: A Mata Atlântica já cobriu uma grande parte do litoral brasileiro. Hoje, restam apenas cerca de doze por cento da vegetação original. Conversamos com o biólogo Henrique Matos.\nHenrique: Mesmo reduzida, a Mata Atlântica abriga mais de vinte mil espécies de plantas e é o lar de animais ameaçados, como o mico-leão-dourado. Além disso, ela protege nascentes e fornece água para mais de cem milhões de pessoas.\nRepórter: O que causou a destruição?\nHenrique: A expansão das cidades, a agricultura e a exploração de madeira. Hoje, a maior parte do que resta está em pequenos fragmentos isolados, o que dificulta a sobrevivência dos animais.\nRepórter: Há soluções?\nHenrique: Sim. Projetos de reflorestação criam corredores ecológicos, conectando os fragmentos. Também é importante pagar os proprietários que preservam a mata em suas terras.",
+   "qs": [
+    {
+     "q": "Qual é o tema da reportagem?",
+     "o": [
+      "A situação da Mata Atlântica",
+      "O clima do litoral",
+      "A pesca",
+      "A cidade de São Paulo"
+     ],
+     "c": "a",
+     "e": "Fala da vegetação que restou.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quanto resta da vegetação original?",
+     "o": [
+      "Cerca de doze por cento",
+      "Cerca de oitenta",
+      "Cerca de cinquenta",
+      "Cerca de trinta"
+     ],
+     "c": "a",
+     "e": "É uma parte pequena Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Por que a Mata Atlântica é importante?",
+     "o": [
+      "Abriga muitas espécies e protege nascentes",
+      "Produz petróleo",
+      "Atrai turistas",
+      "Reduz o calor das cidades"
+     ],
+     "c": "a",
+     "e": "Fornece água para mais de cem milhões.",
+     "t": "detail"
+    },
+    {
+     "q": "O que causou a destruição?",
+     "o": [
+      "Expansão das cidades, agricultura e exploração de madeira",
+      "Incêndios naturais",
+      "Terremotos",
+      "Enchentes"
+     ],
+     "c": "a",
+     "e": "São fatores humanos Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é o problema dos fragmentos isolados?",
+     "o": [
+      "Dificultam a sobrevivência dos animais",
+      "Facilitam a caça",
+      "Aumentam as chuvas",
+      "Reduzem a temperatura"
+     ],
+     "c": "a",
+     "e": "Os animais não conseguem circular.",
+     "t": "detail"
+    },
+    {
+     "q": "O que fazem os corredores ecológicos?",
+     "o": [
+      "Conectam os fragmentos",
+      "Isolam as áreas",
+      "Plantam eucalipto",
+      "Proíbem visitas"
+     ],
+     "c": "a",
+     "e": "São criados em reflorestação.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: Entrevista com uma psicóloga sobre crianças e telas",
+   "passage": "Apresentador: A psicóloga infantil Renata Costa está aqui para falar do uso de celulares por crianças.\nRenata: As crianças pequenas aprendem principalmente pela interação com as pessoas, e o excesso de tela reduz esse contato. Recomenda-se evitar telas antes dos dois anos e limitar a uma hora por dia até os cinco.\nApresentador: Quais os riscos do uso excessivo?\nRenata: Atraso na fala, dificuldade de concentração, irritabilidade e problemas de sono. Mas o problema não é só o tempo, é o tipo de conteúdo e se há um adulto junto.\nApresentador: Como os pais devem agir?\nRenata: Dando o exemplo: se os pais vivem no celular, é difícil exigir o contrário. Criar momentos sem tela, como as refeições, e oferecer alternativas, como brincadeiras ao ar livre.\nApresentador: E a escola?\nRenata: Pode ajudar, desde que use a tecnologia com propósito pedagógico.",
+   "qs": [
+    {
+     "q": "Sobre o que fala a psicóloga?",
+     "o": [
+      "O uso de telas por crianças",
+      "A alimentação infantil",
+      "O sono dos adultos",
+      "A educação a distância"
+     ],
+     "c": "a",
+     "e": "Fala dos celulares e crianças.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que a psicóloga recomenda antes dos dois anos?",
+     "o": [
+      "Evitar telas",
+      "Uma hora por dia",
+      "Três horas por dia",
+      "Sem limites"
+     ],
+     "c": "a",
+     "e": "Há limites também até os cinco.",
+     "t": "detail"
+    },
+    {
+     "q": "Que riscos do uso excessivo ela cita?",
+     "o": [
+      "Atraso na fala, falta de concentração, irritabilidade e problemas de sono",
+      "Mais criatividade",
+      "Mais amigos",
+      "Mais altura"
+     ],
+     "c": "a",
+     "e": "São consequências possíveis.",
+     "t": "detail"
+    },
+    {
+     "q": "O que também importa além do tempo?",
+     "o": [
+      "O tipo de conteúdo e a presença de um adulto",
+      "A cor da tela",
+      "O preço do aparelho",
+      "A marca"
+     ],
+     "c": "a",
+     "e": "Não é só o tempo Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Como os pais devem agir?",
+     "o": [
+      "Dando o exemplo e criando momentos sem tela",
+      "Proibindo tudo",
+      "Comprando mais telas",
+      "Ignorando"
+     ],
+     "c": "a",
+     "e": "Oferecem alternativas Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando a escola pode ajudar?",
+     "o": [
+      "Se usar a tecnologia com propósito pedagógico",
+      "Sempre",
+      "Nunca",
+      "Se proibir celulares"
+     ],
+     "c": "a",
+     "e": "É a condição dita Isso resulta do texto.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

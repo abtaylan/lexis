@@ -1,0 +1,320 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 1: Estudantes Erasmus em Portugal",
+   "passage": "Portugal é um dos destinos preferidos dos estudantes Erasmus, graças ao clima, ao custo de vida moderado e à simpatia das pessoas. Cidades como Lisboa, Porto e Coimbra recebem milhares de jovens europeus todos os anos. Para muitos, a experiência é transformadora: aprendem a língua, fazem amigos de todo o mundo e adquirem independência. No entanto, o aumento do número de estudantes estrangeiros tem contribuído para a subida das rendas nas cidades universitárias, o que preocupa os estudantes portugueses. As universidades procuram responder construindo novas residências, mas o processo é lento e os preços continuam a subir.",
+   "qs": [
+    {
+     "q": "Qual é o tema do texto?",
+     "o": [
+      "Os estudantes Erasmus em Portugal e o impacto nas cidades",
+      "A história de Coimbra",
+      "As universidades europeias",
+      "O clima de Portugal"
+     ],
+     "c": "a",
+     "e": "Fala-se do programa Erasmus.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Porque é Portugal um destino preferido?",
+     "o": [
+      "Pelo clima, custo de vida e simpatia",
+      "Pelo preço das propinas",
+      "Pela língua simples",
+      "Pelas praias"
+     ],
+     "c": "a",
+     "e": "São três razões Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que cidades recebem muitos Erasmus?",
+     "o": [
+      "Lisboa, Porto e Coimbra",
+      "Faro e Braga",
+      "Viseu",
+      "Évora e Beja"
+     ],
+     "c": "a",
+     "e": "O texto cita as três Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que benefício obtêm muitos estudantes?",
+     "o": [
+      "Aprendem a língua e ganham independência",
+      "Ganham dinheiro",
+      "Ficam em Portugal",
+      "Têm descontos"
+     ],
+     "c": "a",
+     "e": "A experiência é transformadora.",
+     "t": "detail"
+    },
+    {
+     "q": "Que problema surgiu com o aumento de estudantes estrangeiros?",
+     "o": [
+      "A subida das rendas",
+      "A falta de professores",
+      "A falta de comida",
+      "O trânsito"
+     ],
+     "c": "a",
+     "e": "Preocupa os estudantes portugueses.",
+     "t": "inference"
+    },
+    {
+     "q": "Como respondem as universidades?",
+     "o": [
+      "Construindo novas residências",
+      "Fechando cursos",
+      "Aumentando propinas",
+      "Reduzindo vagas"
+     ],
+     "c": "a",
+     "e": "O processo é lento Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 2: Aviso do condomínio",
+   "passage": "Aos senhores condóminos,\n\nInforma-se que, no próximo dia 8 de março, entre as 9h e as 17h, será feita a limpeza da cisterna do edifício, pelo que haverá interrupção do fornecimento de água. Pede-se que armazenem água suficiente para as necessidades do dia. Informa-se ainda que o elevador estará em manutenção na quarta-feira, dia 10, durante todo o dia. Por razões de segurança, solicita-se que não deixem objetos nas escadas ou nos corredores comuns. A assembleia geral anual realizar-se-á no dia 20, às 19h, na sala do condomínio. Pede-se a presença de todos, pois será votado o orçamento para as obras da fachada.\n\nA administração",
+   "qs": [
+    {
+     "q": "Qual é o objetivo do aviso?",
+     "o": [
+      "Informar os moradores sobre interrupções e uma reunião",
+      "Pedir pagamentos",
+      "Anunciar uma festa",
+      "Fazer queixas"
+     ],
+     "c": "a",
+     "e": "É um comunicado do condomínio.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quando será cortada a água?",
+     "o": [
+      "No dia 8 de março, das 9h às 17h",
+      "Em 10 de março",
+      "Em 20 de março",
+      "Todo o mês"
+     ],
+     "c": "a",
+     "e": "A cisterna será limpa Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que se pede aos condóminos?",
+     "o": [
+      "Armazenar água para o dia",
+      "Sair de casa",
+      "Pagar mais",
+      "Ligar à administração"
+     ],
+     "c": "a",
+     "e": "Para as necessidades do dia.",
+     "t": "detail"
+    },
+    {
+     "q": "O que acontece no dia 10?",
+     "o": [
+      "O elevador está em manutenção",
+      "Há assembleia",
+      "Corta-se a luz",
+      "Limpa-se o prédio"
+     ],
+     "c": "a",
+     "e": "Manutenção durante todo o dia.",
+     "t": "detail"
+    },
+    {
+     "q": "Que objetos não devem ficar nos corredores?",
+     "o": [
+      "Quaisquer objetos",
+      "Apenas bicicletas",
+      "Só carrinhos",
+      "Só plantas"
+     ],
+     "c": "a",
+     "e": "Por razões de segurança Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque é importante a presença na assembleia?",
+     "o": [
+      "Será votado o orçamento das obras da fachada",
+      "Haverá festa",
+      "Vai haver sorteio",
+      "É obrigatória por lei"
+     ],
+     "c": "a",
+     "e": "O orçamento será votado Isto resulta do texto e da gramática.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Texto 3: Opinião: Carros elétricos",
+   "passage": "Os carros elétricos estão cada vez mais presentes nas estradas portuguesas, e o Estado tem incentivado a sua compra com apoios financeiros. Sou favorável a esta evolução, porque reduz a poluição nas cidades e a dependência do petróleo. Contudo, penso que não devemos acreditar que os carros elétricos resolvem todos os problemas. A produção das baterias consome muita energia e exige matérias-primas escassas. Além disso, os preços ainda são demasiado altos para muitas famílias, e os postos de carregamento são insuficientes fora das grandes cidades. Defendo, por isso, que o investimento público seja repartido: mais apoios para os carros elétricos, mas também mais dinheiro para os transportes públicos, que são a solução mais sustentável.",
+   "qs": [
+    {
+     "q": "Qual é a posição do autor?",
+     "o": [
+      "Apoia os carros elétricos, mas defende mais transportes públicos",
+      "Rejeita os carros elétricos",
+      "Defende só o petróleo",
+      "Quer proibir carros"
+     ],
+     "c": "a",
+     "e": "É uma posição equilibrada.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "Que vantagem refere?",
+     "o": [
+      "Menos poluição e menor dependência do petróleo",
+      "Menor preço",
+      "Mais velocidade",
+      "Mais conforto"
+     ],
+     "c": "a",
+     "e": "São duas vantagens Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que problemas refere na produção das baterias?",
+     "o": [
+      "Consumo de muita energia e matérias-primas escassas",
+      "Falta de mão de obra",
+      "Barulho",
+      "Baixa qualidade"
+     ],
+     "c": "a",
+     "e": "São os custos ambientais.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque é difícil o acesso a carros elétricos?",
+     "o": [
+      "Os preços são altos e há poucos postos de carregamento",
+      "Falta de modelos",
+      "Falta de ruas",
+      "A lei proíbe"
+     ],
+     "c": "a",
+     "e": "São dois obstáculos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Na frase \"matérias-primas escassas\", \"escassas\" significa...",
+     "o": [
+      "em pouca quantidade",
+      "muito baratas",
+      "muito pesadas",
+      "muito comuns"
+     ],
+     "c": "a",
+     "e": "Escasso é o que não abunda.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "O que considera o autor a solução mais sustentável?",
+     "o": [
+      "Os transportes públicos",
+      "O carro elétrico",
+      "O carro a gasolina",
+      "A bicicleta elétrica"
+     ],
+     "c": "a",
+     "e": "Defende mais investimento neles.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Texto 4: Entrevista a uma padeira",
+   "passage": "Teresa Alves, de 52 anos, é padeira em Guimarães. Herdou a padaria do pai e faz o pão da mesma forma há trinta anos, com massa mãe e forno a lenha. \"O segredo é a paciência\", diz. O pão fermenta durante doze horas e só depois vai ao forno. Os clientes mais fiéis chegam antes das sete da manhã, e muitos preferem esperar na fila a comprar pão industrial no supermercado. As dificuldades são o aumento do preço da farinha e da lenha e a falta de jovens interessados na profissão. Teresa tem esperança de que a sua sobrinha, que estuda gastronomia, continue o negócio. \"O pão faz parte da nossa identidade\", afirma.",
+   "qs": [
+    {
+     "q": "Sobre o que é a entrevista?",
+     "o": [
+      "O trabalho de uma padeira tradicional",
+      "A farinha",
+      "O comércio",
+      "O turismo em Guimarães"
+     ],
+     "c": "a",
+     "e": "Teresa fala do seu ofício.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Como faz Teresa o pão?",
+     "o": [
+      "Com massa mãe e forno a lenha",
+      "Com máquinas modernas",
+      "Com fermento químico",
+      "Sem fermentação"
+     ],
+     "c": "a",
+     "e": "Mantém o método tradicional.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto tempo fermenta o pão?",
+     "o": [
+      "Doze horas",
+      "Duas horas",
+      "Uma semana",
+      "Meia hora"
+     ],
+     "c": "a",
+     "e": "Fermenta doze horas Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando chegam os clientes mais fiéis?",
+     "o": [
+      "Antes das sete da manhã",
+      "Ao meio-dia",
+      "À noite",
+      "Às dez"
+     ],
+     "c": "a",
+     "e": "Esperam em fila Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que dificuldades refere?",
+     "o": [
+      "Preço da farinha e lenha e falta de jovens",
+      "Falta de clientes",
+      "Falta de forno",
+      "Impostos baixos"
+     ],
+     "c": "a",
+     "e": "São dois problemas Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que esperança tem Teresa?",
+     "o": [
+      "Que a sobrinha continue o negócio",
+      "Fechar a padaria",
+      "Vender o negócio",
+      "Mudar de cidade"
+     ],
+     "c": "a",
+     "e": "Tem esperança na sobrinha.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

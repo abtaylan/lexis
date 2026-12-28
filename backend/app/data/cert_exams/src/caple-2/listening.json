@@ -1,0 +1,272 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Na consulta médica",
+   "passage": "Médica: Bom dia, o que o traz cá?\nDoente: Tenho tido dores de cabeça fortes há duas semanas, sobretudo ao fim do dia.\nMédica: Passa muito tempo ao computador?\nDoente: Sim, trabalho oito horas por dia e quase não faço pausas.\nMédica: Pode ser cansaço visual e tensão. Vou medir-lhe a tensão arterial. Está normal. Recomendo que faça pausas de dez minutos a cada hora e que consulte um oftalmologista.\nDoente: Preciso de tomar algum medicamento?\nMédica: Um analgésico simples, apenas quando tiver dor, no máximo três vezes por dia. Se as dores continuarem daqui a duas semanas, volte cá.\nDoente: Muito obrigado, doutora.",
+   "qs": [
+    {
+     "q": "Porque vai o doente à consulta?",
+     "o": [
+      "Tem dores de cabeça fortes",
+      "Tem febre",
+      "Tem dores nas costas",
+      "Quer uma receita"
+     ],
+     "c": "a",
+     "e": "Queixa-se de dores de cabeça.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Desde quando tem as dores?",
+     "o": [
+      "Há duas semanas",
+      "Há dois dias",
+      "Há um ano",
+      "Desde ontem"
+     ],
+     "c": "a",
+     "e": "Tem dores há duas semanas.",
+     "t": "detail"
+    },
+    {
+     "q": "O que faz o doente durante o dia?",
+     "o": [
+      "Trabalha oito horas ao computador",
+      "Conduz",
+      "Faz desporto",
+      "Cuida de crianças"
+     ],
+     "c": "a",
+     "e": "Quase não faz pausas Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que recomenda a médica?",
+     "o": [
+      "Pausas a cada hora e uma consulta de oftalmologia",
+      "Uma operação",
+      "Uma dieta",
+      "Mais exercício"
+     ],
+     "c": "a",
+     "e": "Recomenda pausas e consulta.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando deve voltar o doente?",
+     "o": [
+      "Se as dores continuarem daqui a duas semanas",
+      "Amanhã",
+      "Daqui a um ano",
+      "Nunca"
+     ],
+     "c": "a",
+     "e": "Deve voltar se não melhorar.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: No banco",
+   "passage": "Funcionário: Boa tarde, posso ajudá-lo?\nCliente: Boa tarde. Queria abrir uma conta, sou estudante estrangeiro.\nFuncionário: Com certeza. Precisa de um documento de identificação, do comprovativo de morada e do número de contribuinte.\nCliente: Já tenho o passaporte e o número de contribuinte. Não tenho comprovativo de morada.\nFuncionário: Pode usar o contrato de arrendamento. Temos uma conta para jovens sem comissões até aos vinte e cinco anos.\nCliente: Ótimo. E o cartão, quando o recebo?\nFuncionário: Em cerca de cinco dias úteis, por correio. Precisa de fazer um depósito inicial de vinte euros.\nCliente: Está bem. Tenho aqui o contrato.",
+   "qs": [
+    {
+     "q": "O que quer fazer o cliente?",
+     "o": [
+      "Abrir uma conta bancária",
+      "Pedir um crédito",
+      "Fechar uma conta",
+      "Levantar dinheiro"
+     ],
+     "c": "a",
+     "e": "Quer abrir uma conta Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Que documento ainda lhe falta?",
+     "o": [
+      "O comprovativo de morada",
+      "O passaporte",
+      "O contribuinte",
+      "O cartão"
+     ],
+     "c": "a",
+     "e": "Não tem comprovativo de morada.",
+     "t": "detail"
+    },
+    {
+     "q": "O que pode usar em vez disso?",
+     "o": [
+      "O contrato de arrendamento",
+      "Uma fatura de telemóvel",
+      "Uma carta",
+      "Um e-mail"
+     ],
+     "c": "a",
+     "e": "O funcionário aceita o arrendamento.",
+     "t": "detail"
+    },
+    {
+     "q": "Que vantagem tem a conta para jovens?",
+     "o": [
+      "Não tem comissões até aos vinte e cinco anos",
+      "Dá juros altos",
+      "Oferece um telemóvel",
+      "Dá um carro"
+     ],
+     "c": "a",
+     "e": "É gratuita até aos 25 Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto tem de depositar inicialmente?",
+     "o": [
+      "Vinte euros",
+      "Duzentos euros",
+      "Dois euros",
+      "Cinquenta euros"
+     ],
+     "c": "a",
+     "e": "O depósito é de vinte euros.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Excerto 3: Rádio — previsão do tempo",
+   "passage": "Locutor: E agora a previsão do tempo, com a meteorologista Sofia Matos.\nSofia: Boa tarde. Amanhã o dia começa com nevoeiro no litoral norte, que se dissipa a meio da manhã. À tarde o céu fica pouco nublado, com temperaturas entre os dezoito e os vinte e dois graus. No sul, o tempo será mais quente, com máximas de vinte e oito graus no Algarve.\nLocutor: E para o fim de semana?\nSofia: Aproxima-se uma depressão vinda do Atlântico. No sábado há previsão de chuva forte no norte e centro, com vento até oitenta quilómetros por hora. No domingo, a chuva continua, mas de forma mais fraca. Recomenda-se prudência na condução.\nLocutor: Obrigado, Sofia.",
+   "qs": [
+    {
+     "q": "Sobre o que fala a meteorologista?",
+     "o": [
+      "A previsão do tempo para os próximos dias",
+      "A história do clima",
+      "O trânsito",
+      "As praias"
+     ],
+     "c": "a",
+     "e": "Dá o boletim meteorológico.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Como começa o dia de amanhã no litoral norte?",
+     "o": [
+      "Com nevoeiro",
+      "Com chuva",
+      "Com sol",
+      "Com vento forte"
+     ],
+     "c": "a",
+     "e": "O nevoeiro dissipa-se a meio da manhã.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual será a temperatura máxima no Algarve?",
+     "o": [
+      "Vinte e oito graus",
+      "Dezoito graus",
+      "Vinte e dois graus",
+      "Trinta e cinco graus"
+     ],
+     "c": "a",
+     "e": "No Algarve será mais quente.",
+     "t": "detail"
+    },
+    {
+     "q": "O que se prevê para sábado?",
+     "o": [
+      "Chuva forte e vento no norte e centro",
+      "Sol",
+      "Neve",
+      "Calor"
+     ],
+     "c": "a",
+     "e": "Aproxima-se uma depressão.",
+     "t": "detail"
+    },
+    {
+     "q": "Que conselho dá a meteorologista?",
+     "o": [
+      "Prudência na condução",
+      "Ficar em casa o mês inteiro",
+      "Comprar um guarda-chuva",
+      "Não viajar de avião"
+     ],
+     "c": "a",
+     "e": "Aconselha prudência Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Excerto 4: Palestra sobre energias renováveis",
+   "passage": "Boa noite a todos. Portugal é um dos países europeus que mais produz eletricidade a partir de fontes renováveis. Em alguns dias do ano, mais de oitenta por cento da energia consumida vem do vento, da água e do sol. Esta transformação ajudou a reduzir a dependência de combustíveis importados e as emissões de dióxido de carbono. No entanto, existem desafios: a energia solar e eólica não é constante, por isso é necessário armazená-la em baterias ou em barragens. Além disso, os painéis solares ocupam grandes áreas de terreno, o que provoca por vezes oposição das populações locais. O futuro passará por soluções mais pequenas, como os painéis nos telhados das casas.",
+   "qs": [
+    {
+     "q": "Sobre o que trata a palestra?",
+     "o": [
+      "As energias renováveis em Portugal e os seus desafios",
+      "O preço da eletricidade",
+      "A construção de casas",
+      "O trânsito em Lisboa"
+     ],
+     "c": "a",
+     "e": "Fala-se de energia renovável.",
+     "t": "main_idea"
+    },
+    {
+     "q": "De onde vem a energia renovável em Portugal?",
+     "o": [
+      "Do vento, da água e do sol",
+      "Do carvão",
+      "Do petróleo",
+      "Do gás"
+     ],
+     "c": "a",
+     "e": "Estas são as fontes referidas.",
+     "t": "detail"
+    },
+    {
+     "q": "Que benefício teve esta transformação?",
+     "o": [
+      "Menos dependência de combustíveis importados",
+      "Mais poluição",
+      "Mais carvão",
+      "Mais importações"
+     ],
+     "c": "a",
+     "e": "Também reduziu as emissões.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é um desafio da energia solar e eólica?",
+     "o": [
+      "Não é constante e é preciso armazená-la",
+      "É muito cara",
+      "É perigosa",
+      "É ilegal"
+     ],
+     "c": "a",
+     "e": "A produção varia Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que solução vê o orador para o futuro?",
+     "o": [
+      "Painéis nos telhados das casas",
+      "Mais barragens",
+      "Mais carvão",
+      "Menos energia"
+     ],
+     "c": "a",
+     "e": "Soluções mais pequenas Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarefa 1. Escreva um e-mail ao diretor de um curso de português que quer frequentar. Apresente-se, diga o seu nível, pergunte pelos horários e preços e peça informação sobre o alojamento. (mínimo 80 palavras)",
+   "data": null,
+   "min_words": 80,
+   "minutes": 35,
+   "rubric": [
+    "Cumpre todos os pontos da tarefa (apresentação, nível, horários e preços, alojamento)",
+    "Usa um registo formal adequado",
+    "Usa corretamente os tempos verbais e os conetores",
+    "Organiza o texto com saudação e despedida"
+   ],
+   "model": "Exmo. Senhor Diretor,\n\nChamo-me Leila Haddad, sou da Jordânia e estudo português há um ano. O meu nível é B1 e gostaria de melhorar para o nível B2. Escrevo para saber quais são os horários dos cursos de verão e quanto custam. Preferia aulas de manhã, se for possível. Também gostaria de saber se a escola ajuda a encontrar alojamento, por exemplo em casa de uma família ou numa residência de estudantes. Agradeço desde já a sua atenção e aguardo resposta.\n\nCom os melhores cumprimentos,\nLeila Haddad"
+  },
+  {
+   "prompt": "Tarefa 2. Escreva um artigo de opinião sobre o tema: \"Devem os jovens viver em casa dos pais até aos trinta anos?\" Apresente argumentos a favor e contra e conclua. (mínimo 120 palavras)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 40,
+   "rubric": [
+    "Apresenta argumentos a favor e contra",
+    "Dá a sua opinião de forma clara",
+    "Usa conetores e uma estrutura clara (introdução, desenvolvimento, conclusão)",
+    "Usa vocabulário variado e gramática correta"
+   ],
+   "model": "Em Portugal, muitos jovens vivem em casa dos pais até aos trinta anos. Será uma boa solução? Penso que depende da situação de cada um.\n\nA favor desta opção, há o facto de as rendas serem muito altas e os salários de entrada baixos. Viver com os pais permite poupar dinheiro, terminar os estudos com tranquilidade e preparar a compra de uma casa.\n\nContra, é preciso referir que a independência é importante para o crescimento pessoal. Quem vive sozinho aprende a gerir o orçamento, a cozinhar e a tomar decisões, e ganha maturidade. Além disso, a convivência prolongada pode causar conflitos.\n\nNa minha opinião, o ideal seria que os jovens pudessem escolher, mas para isso é necessário que o Estado crie apoios à habitação. Em conclusão, ficar em casa não é um problema em si, desde que seja uma escolha e não uma obrigação."
+  }
+ ]
+}

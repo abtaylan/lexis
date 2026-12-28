@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarefa 1. Escreva uma carta a um amigo que vai visitar a sua cidade. Diga o que ele deve visitar, onde pode comer e que roupa deve levar. (mínimo 80 palavras)",
+   "data": null,
+   "min_words": 80,
+   "minutes": 35,
+   "rubric": [
+    "Cumpre todos os pontos da tarefa (visitas, comida, roupa)",
+    "Usa um registo informal adequado",
+    "Usa corretamente os tempos verbais e os conetores",
+    "Organiza o texto com saudação e despedida"
+   ],
+   "model": "Querido Daniel,\n\nFiquei muito contente por saber que vais visitar a minha cidade! Aconselho-te a visitar o castelo e o centro histórico, que são lindos, e a fazer um passeio de barco no rio. Para comer, há um restaurante pequeno perto da praça, onde servem um bacalhau delicioso a um preço bom. Quanto à roupa, leva roupa leve, mas também um casaco, porque à noite fica fresco. E não te esqueças de calçado confortável, porque vamos andar muito. Diz-me a que horas chegas para te ir buscar.\n\nUm abraço,\nInês"
+  },
+  {
+   "prompt": "Tarefa 2. Escreva um texto de opinião para um jornal sobre o tema: \"Os supermercados devem ser obrigados a doar os alimentos que não vendem?\" Apresente a sua opinião, argumentos e conclusão. (mínimo 120 palavras)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 40,
+   "rubric": [
+    "Apresenta uma opinião clara",
+    "Dá pelo menos dois argumentos desenvolvidos",
+    "Usa conetores e uma estrutura clara (introdução, desenvolvimento, conclusão)",
+    "Usa vocabulário variado e gramática correta"
+   ],
+   "model": "Todos os dias, os supermercados deitam fora toneladas de alimentos ainda próprios para consumo. Na minha opinião, deveriam ser obrigados a doá-los.\n\nEm primeiro lugar, o desperdício alimentar é um problema ético: enquanto muitas famílias têm dificuldade em comer, comida em bom estado vai para o lixo. Em segundo lugar, doar alimentos reduz o impacto ambiental, porque diminui o lixo e as emissões associadas à produção de comida que ninguém come.\n\nAlguns defendem que a obrigação criaria custos de transporte e de armazenagem às lojas. É verdade, mas o Estado pode apoiar com incentivos fiscais e com parcerias com bancos alimentares, que já têm a logística necessária.\n\nEm conclusão, a doação obrigatória é uma medida justa e eficaz, que beneficia as famílias, o ambiente e a própria imagem dos supermercados."
+  }
+ ]
+}

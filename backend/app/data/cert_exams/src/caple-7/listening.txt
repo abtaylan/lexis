@@ -1,0 +1,55 @@
+=== l1 | Excerto 1: Numa loja de roupa
+Cliente: Boa tarde, queria experimentar este casaco. Tem o tamanho M?
+Empregada: Deixe-me ver. Só tenho o L e o S. O M esgotou, mas posso verificar se há na loja do centro comercial.
+Cliente: Se houver, posso levantar lá?
+Empregada: Pode, e não paga transporte. Se não houver, encomendamos e chega em quatro dias.
+Cliente: E qual é o preço? Não vejo etiqueta.
+Empregada: Custa noventa euros, mas esta semana há trinta por cento de desconto nos casacos de inverno.
+Cliente: Ótimo. Posso devolver, se não servir?
+Empregada: Pode trocar em quinze dias, desde que guarde o talão e a etiqueta.
+Cliente: Então encomendo o M. Muito obrigado.
+---
+Q|main_idea|a|O que quer o cliente?|Comprar um casaco|Devolver roupa|Pedir emprego|Pagar uma conta|Quer um casaco no seu tamanho.
+Q|detail|a|Que tamanhos há na loja?|L e S|M e L|S e XS|Todos|O M esgotou Isto resulta do texto e da gramática.
+Q|detail|a|Quanto tempo demora a encomenda?|Quatro dias|Um dia|Um mês|Duas horas|Se não houver na outra loja.
+Q|detail|a|Qual é o desconto?|Trinta por cento|Dez por cento|Cinquenta por cento|Nenhum|Há desconto em casacos de inverno.
+Q|detail|a|Em quanto tempo pode trocar?|Quinze dias|Um ano|Três dias|Um mês|Com talão e etiqueta Isto resulta do texto e da gramática.
+=== l2 | Excerto 2: No centro de emprego
+Técnica: Bom dia, sente-se, por favor. Em que posso ajudá-lo?
+Utente: Bom dia. Fiquei sem trabalho há um mês e gostava de procurar emprego.
+Técnica: Qual era a sua profissão?
+Utente: Era eletricista numa empresa de construção, durante oito anos.
+Técnica: Temos algumas ofertas em obras de reabilitação e numa empresa de energias renováveis. Esta última exige formação em instalação de painéis solares, mas oferece o curso.
+Utente: Parece interessante. Quanto dura o curso?
+Técnica: Três meses, com formação paga. Depois, há uma entrevista. Precisa de trazer o currículo atualizado e o certificado de habilitações.
+Utente: Tenho o currículo em casa. Posso enviá-lo por e-mail?
+Técnica: Sim, até sexta-feira.
+---
+Q|main_idea|a|Porque vai o utente ao centro de emprego?|Para procurar trabalho|Para pagar impostos|Para fazer um curso de línguas|Para reclamar|Perdeu o emprego Isto resulta do texto e da gramática.
+Q|detail|a|Qual era a sua profissão?|Eletricista|Pedreiro|Engenheiro|Professor|Trabalhou oito anos numa empresa.
+Q|detail|a|Que ofertas há?|Obras de reabilitação e energias renováveis|Hotelaria|Ensino|Agricultura|São duas áreas Isto resulta do texto e da gramática.
+Q|detail|a|Quanto dura o curso de painéis solares?|Três meses|Um ano|Uma semana|Seis anos|A formação é paga Isto resulta do texto e da gramática.
+Q|detail|a|Até quando deve enviar o currículo?|Até sexta-feira|Hoje|Dentro de um mês|Amanhã|Pode ser por e-mail Isto resulta do texto e da gramática.
+=== l3 | Excerto 3: Rádio — futebol amador
+Locutor: O futebol amador vive um momento especial em Portugal. Falamos com o treinador Joaquim Pires.
+Joaquim: Cada vez mais jovens inscrevem-se nos clubes locais, algo que me deixa muito contente. O futebol é uma ótima forma de ensinar trabalho de equipa.
+Locutor: Quais são as dificuldades?
+Joaquim: O principal problema são os custos: equipamentos, deslocações e arbitragem. Muitos clubes dependem de patrocínios de pequenas empresas locais e de quotas dos sócios.
+Locutor: E o futuro?
+Joaquim: Precisamos de mais apoio das câmaras municipais, nomeadamente com campos em bom estado. Muitos relvados estão degradados e causam lesões.
+Locutor: Que conselho dá aos pais?
+Joaquim: Que valorizem o prazer de jogar, e não apenas ganhar. Os resultados são importantes, mas o mais importante é a formação das crianças.
+---
+Q|main_idea|a|Sobre o que fala o treinador?|O futebol amador em Portugal|Um campeonato europeu|Um jogador famoso|A arbitragem|Fala dos clubes locais Isto resulta do texto e da gramática.
+Q|detail|a|O que valoriza o treinador no futebol?|Ensinar trabalho de equipa|Ganhar dinheiro|Ganhar fama|Treinar adultos|É uma forma de aprender Isto resulta do texto e da gramática.
+Q|detail|a|Qual é o principal problema dos clubes?|Os custos|A falta de jovens|O mau tempo|O trânsito|Equipamentos, deslocações e arbitragem.
+Q|detail|a|De onde vem o dinheiro dos clubes?|Patrocínios de pequenas empresas e quotas dos sócios|Do Estado|Da televisão|De bilhetes|Dependem da comunidade Isto resulta do texto e da gramática.
+Q|detail|a|Que conselho dá aos pais?|Valorizar o prazer de jogar|Exigir vitórias|Mudar de clube|Evitar jogos|A formação é mais importante.
+=== l4 | Excerto 4: Palestra sobre turismo sustentável
+Boa noite. O turismo é uma das maiores indústrias do mundo, mas também uma das que mais contribuem para as emissões de carbono, sobretudo por causa dos voos. O turismo sustentável procura reduzir esse impacto sem prejudicar as comunidades locais. Como pode o viajante contribuir? Escolher alojamentos que poupam água e energia, utilizar transportes públicos ou bicicletas no destino e comprar produtos de artesãos locais, em vez de lembranças fabricadas em série. É importante também evitar épocas de grande afluência, como o mês de agosto, e visitar regiões menos conhecidas, o que ajuda a distribuir a riqueza. Por fim, respeite a cultura e o ambiente do local, deixando-o como o encontrou.
+---
+Q|main_idea|a|Qual é o tema da palestra?|O turismo sustentável e como praticá-lo|A história do turismo|As companhias aéreas|O turismo em agosto|Fala-se de viajar com responsabilidade.
+Q|detail|a|Porque contribui o turismo para as emissões?|Sobretudo por causa dos voos|Pelos hotéis|Pelos museus|Pelos restaurantes|Os voos emitem muito Isto resulta do texto e da gramática.
+Q|detail|a|Que alojamentos deve escolher o viajante?|Os que poupam água e energia|Os mais caros|Os mais pequenos|Os mais antigos|É um conselho prático Isto resulta do texto e da gramática.
+Q|detail|a|O que deve comprar o turista?|Produtos de artesãos locais|Lembranças em série|Roupa|Bebidas|Ajuda as comunidades Isto resulta do texto e da gramática.
+Q|detail|a|Que período deve evitar?|Épocas de grande afluência, como agosto|O inverno|A primavera|O outono|Distribui melhor a riqueza.

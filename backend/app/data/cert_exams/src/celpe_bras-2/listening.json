@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Reportagem sobre reciclagem de eletrônicos",
+   "passage": "Repórter: O lixo eletrônico é um dos que mais crescem no mundo. No Brasil, cada pessoa descarta, em média, mais de dez quilos por ano. Falamos com o engenheiro ambiental Rodrigo Pires.\nRodrigo: Celulares, computadores e televisores contêm metais valiosos, como ouro e cobre, mas também substâncias tóxicas, como chumbo e mercúrio. Se jogados no lixo comum, contaminam o solo e a água.\nRepórter: O que o consumidor pode fazer?\nRodrigo: Levar os aparelhos a pontos de coleta, que existem em lojas e supermercados. Há também empresas que fazem o recondicionamento e vendem os aparelhos mais baratos.\nRepórter: Isso está funcionando?\nRodrigo: Ainda pouco. Menos de dez por cento do lixo eletrônico é reciclado no país. É preciso mais informação e fiscalização.",
+   "qs": [
+    {
+     "q": "Qual é o tema da reportagem?",
+     "o": [
+      "A reciclagem do lixo eletrônico",
+      "A venda de celulares",
+      "A energia solar",
+      "A poluição do ar"
+     ],
+     "c": "a",
+     "e": "Fala do descarte de eletrônicos.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quanto cada brasileiro descarta, em média?",
+     "o": [
+      "Mais de dez quilos por ano",
+      "Um quilo",
+      "Cem quilos",
+      "Nada"
+     ],
+     "c": "a",
+     "e": "É o dado da reportagem Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que metais valiosos existem nos aparelhos?",
+     "o": [
+      "Ouro e cobre",
+      "Chumbo e mercúrio",
+      "Ferro",
+      "Alumínio"
+     ],
+     "c": "a",
+     "e": "Os tóxicos são outros Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "O que acontece se são jogados no lixo comum?",
+     "o": [
+      "Contaminam o solo e a água",
+      "Viram energia",
+      "Se decompõem rápido",
+      "Nada"
+     ],
+     "c": "a",
+     "e": "Substâncias tóxicas se espalham.",
+     "t": "detail"
+    },
+    {
+     "q": "Onde existem pontos de coleta?",
+     "o": [
+      "Em lojas e supermercados",
+      "Em escolas",
+      "Em hospitais",
+      "Em bancos"
+     ],
+     "c": "a",
+     "e": "Eles recebem os aparelhos.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é o percentual reciclado no país?",
+     "o": [
+      "Menos de dez por cento",
+      "Mais da metade",
+      "Cem por cento",
+      "Trinta por cento"
+     ],
+     "c": "a",
+     "e": "É uma porcentagem baixa Isso resulta do texto.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: Entrevista com um professor sobre o ensino técnico",
+   "passage": "Apresentadora: Hoje conversamos com o professor Eduardo Franco, de um instituto federal, sobre o ensino técnico.\nEduardo: Os cursos técnicos combinam o ensino médio com a formação profissional. Os alunos saem com um diploma que permite trabalhar logo, em áreas como informática, mecânica ou enfermagem.\nApresentadora: Há muita procura?\nEduardo: Sim, em nosso instituto, são dez candidatos por vaga. A taxa de empregabilidade dos formados é alta, em torno de oitenta por cento no primeiro ano.\nApresentadora: E as dificuldades?\nEduardo: O principal é a falta de laboratórios modernos. Também há evasão: alguns alunos abandonam o curso porque precisam trabalhar. Estamos criando bolsas de estudo e horários flexíveis para combater isso.\nApresentadora: Algum conselho para quem pensa em entrar?\nEduardo: Que visitem o instituto, conversem com ex-alunos e escolham uma área de que realmente gostem.",
+   "qs": [
+    {
+     "q": "Sobre o que é a entrevista?",
+     "o": [
+      "O ensino técnico e suas características",
+      "A universidade pública",
+      "O ensino infantil",
+      "A educação a distância"
+     ],
+     "c": "a",
+     "e": "O professor fala dos cursos técnicos.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que os cursos técnicos combinam?",
+     "o": [
+      "Ensino médio e formação profissional",
+      "Teoria e jogos",
+      "Ensino superior e pós",
+      "Esporte e arte"
+     ],
+     "c": "a",
+     "e": "Os alunos saem com diploma.",
+     "t": "detail"
+    },
+    {
+     "q": "Quantos candidatos há por vaga?",
+     "o": [
+      "Dez",
+      "Dois",
+      "Cem",
+      "Um"
+     ],
+     "c": "a",
+     "e": "A procura é alta Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é a empregabilidade no primeiro ano?",
+     "o": [
+      "Cerca de oitenta por cento",
+      "Cerca de vinte por cento",
+      "Cem por cento",
+      "Cinco por cento"
+     ],
+     "c": "a",
+     "e": "É alta Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que dificuldade é a principal?",
+     "o": [
+      "A falta de laboratórios modernos",
+      "A falta de alunos",
+      "A falta de professores",
+      "A falta de empregos"
+     ],
+     "c": "a",
+     "e": "Há também evasão Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "O que o instituto faz contra a evasão?",
+     "o": [
+      "Cria bolsas de estudo e horários flexíveis",
+      "Cobra mensalidade",
+      "Reduz vagas",
+      "Fecha cursos"
+     ],
+     "c": "a",
+     "e": "É uma medida em andamento.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

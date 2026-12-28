@@ -1,0 +1,272 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Na biblioteca",
+   "passage": "Funcionária: Bom dia, em que posso ajudar?\nUtente: Bom dia. Queria fazer o cartão de leitor. Sou estudante e acabei de me mudar para a cidade.\nFuncionária: Muito bem. Precisa do cartão de cidadão e de um comprovativo de morada. O cartão é gratuito e permite requisitar até cinco livros por vez.\nUtente: Durante quanto tempo posso ficar com os livros?\nFuncionária: Trinta dias, e pode renovar uma vez, pela internet ou por telefone. Se atrasar a entrega, paga uma multa de dez cêntimos por dia.\nUtente: E há salas de estudo?\nFuncionária: Sim, no primeiro andar, abertas das nove às vinte e duas horas, incluindo aos sábados. Para reservar, basta usar o nosso site.\nUtente: Perfeito, muito obrigado.",
+   "qs": [
+    {
+     "q": "O que quer fazer o utente?",
+     "o": [
+      "Fazer o cartão de leitor",
+      "Devolver um livro",
+      "Pagar uma multa",
+      "Reservar uma sala"
+     ],
+     "c": "a",
+     "e": "Quer o cartão da biblioteca.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quantos livros pode requisitar?",
+     "o": [
+      "Até cinco",
+      "Até dez",
+      "Só um",
+      "Até vinte"
+     ],
+     "c": "a",
+     "e": "O cartão permite cinco livros.",
+     "t": "detail"
+    },
+    {
+     "q": "Durante quanto tempo pode ficar com os livros?",
+     "o": [
+      "Trinta dias",
+      "Sete dias",
+      "Um ano",
+      "Dois dias"
+     ],
+     "c": "a",
+     "e": "Pode renovar uma vez Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto paga por cada dia de atraso?",
+     "o": [
+      "Dez cêntimos",
+      "Um euro",
+      "Cinco euros",
+      "Nada"
+     ],
+     "c": "a",
+     "e": "A multa é de dez cêntimos.",
+     "t": "detail"
+    },
+    {
+     "q": "Como se reservam as salas de estudo?",
+     "o": [
+      "Pelo site",
+      "Por carta",
+      "Pessoalmente",
+      "Pelo telefone"
+     ],
+     "c": "a",
+     "e": "Basta usar o site Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: Chamada para uma loja",
+   "passage": "Cliente: Bom dia, comprei um frigorífico aí na semana passada, mas chegou com um risco na porta.\nFuncionário: Lamento muito. Tem a fatura?\nCliente: Tenho, e tirei fotografias quando o recebi.\nFuncionário: Ótimo. Pode enviá-las por e-mail? Assim abrimos um processo. Temos duas opções: reparar a porta ou trocar o frigorífico.\nCliente: Prefiro trocar, porque a reparação deixa sempre marcas.\nFuncionário: Compreendo. A troca demora cerca de dez dias úteis. Entretanto, o frigorífico atual pode ficar consigo e só é recolhido no dia da entrega do novo.\nCliente: Está bem. Qual é o e-mail?\nFuncionário: apoio ponto cliente arroba casanova ponto pt. Agradeço a sua compreensão.",
+   "qs": [
+    {
+     "q": "Porque liga o cliente?",
+     "o": [
+      "O frigorífico chegou riscado",
+      "O frigorífico não liga",
+      "Quer devolver dinheiro",
+      "Perdeu a fatura"
+     ],
+     "c": "a",
+     "e": "Reclama de um risco Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que tem o cliente para provar o problema?",
+     "o": [
+      "A fatura e fotografias",
+      "Um vídeo",
+      "Uma testemunha",
+      "Nada"
+     ],
+     "c": "a",
+     "e": "Tem fatura e fotos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que duas opções oferece o funcionário?",
+     "o": [
+      "Reparar a porta ou trocar o frigorífico",
+      "Devolver ou reparar",
+      "Reembolso ou desconto",
+      "Trocar ou emprestar"
+     ],
+     "c": "a",
+     "e": "Há reparação ou troca Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que escolhe o cliente?",
+     "o": [
+      "Trocar o frigorífico",
+      "Reparar",
+      "Receber dinheiro",
+      "Cancelar"
+     ],
+     "c": "a",
+     "e": "Prefere a troca Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando é recolhido o frigorífico atual?",
+     "o": [
+      "No dia da entrega do novo",
+      "Amanhã",
+      "Já hoje",
+      "Nunca"
+     ],
+     "c": "a",
+     "e": "Fica com o cliente até lá.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Excerto 3: Rádio — incêndios florestais",
+   "passage": "Locutor: No verão, os incêndios florestais são um risco em Portugal. O bombeiro José Nunes explica como podemos ajudar.\nJosé: Antes de mais, nunca faça fogueiras em zonas de mato nem queime restos agrícolas nos dias de calor. A maioria dos incêndios começa por descuido humano.\nLocutor: E quem vive junto à floresta?\nJosé: Deve limpar o terreno à volta da casa, num raio de cinquenta metros, retirando mato seco e ramos. Também é importante manter acessíveis as estradas para os carros dos bombeiros.\nLocutor: E se vir um incêndio?\nJosé: Ligue de imediato para o número de emergência, um-um-dois, e indique a localização exata. Nunca tente apagá-lo sozinho e afaste-se em direção contrária ao vento.",
+   "qs": [
+    {
+     "q": "Sobre o que fala o bombeiro?",
+     "o": [
+      "Como prevenir e reagir aos incêndios",
+      "A história dos bombeiros",
+      "O clima de Portugal",
+      "O turismo rural"
+     ],
+     "c": "a",
+     "e": "Dá conselhos sobre incêndios.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Como começa a maioria dos incêndios?",
+     "o": [
+      "Por descuido humano",
+      "Por raios",
+      "Por vulcões",
+      "Por acidentes de carro"
+     ],
+     "c": "a",
+     "e": "José afirma-o claramente.",
+     "t": "detail"
+    },
+    {
+     "q": "Que distância deve ser limpa à volta da casa?",
+     "o": [
+      "Cinquenta metros",
+      "Dez metros",
+      "Duzentos metros",
+      "Um metro"
+     ],
+     "c": "a",
+     "e": "Deve limpar num raio de 50 metros.",
+     "t": "detail"
+    },
+    {
+     "q": "Que número deve ligar quem vê um incêndio?",
+     "o": [
+      "O um-um-dois",
+      "O cento e dez",
+      "O dois-dois-dois",
+      "O zero"
+     ],
+     "c": "a",
+     "e": "É o número de emergência.",
+     "t": "detail"
+    },
+    {
+     "q": "O que não deve fazer quem vê um incêndio?",
+     "o": [
+      "Tentar apagá-lo sozinho",
+      "Ligar",
+      "Afastar-se",
+      "Indicar a localização"
+     ],
+     "c": "a",
+     "e": "José alerta contra isso Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Excerto 4: Palestra sobre bilinguismo",
+   "passage": "Boa tarde. Crescer com duas línguas pode trazer vantagens importantes. Estudos mostram que as crianças bilingues desenvolvem maior capacidade de concentração e de passar de uma tarefa para outra. Além disso, tendem a compreender melhor as regras da gramática, porque comparam constantemente as duas línguas. Contudo, é comum que, nos primeiros anos, misturem palavras das duas línguas, o que não é um problema, mas um sinal natural do processo. Os pais devem manter o uso da língua materna em casa, mesmo que a escola use outra, pois uma base sólida na primeira língua facilita a aprendizagem da segunda.",
+   "qs": [
+    {
+     "q": "Qual é o tema da palestra?",
+     "o": [
+      "As vantagens do bilinguismo nas crianças",
+      "Os problemas da escola",
+      "O ensino de gramática",
+      "A migração"
+     ],
+     "c": "a",
+     "e": "Fala-se de crianças bilingues.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Que capacidade desenvolvem as crianças bilingues?",
+     "o": [
+      "Concentração e mudança de tarefa",
+      "Memória de números",
+      "Visão",
+      "Audição"
+     ],
+     "c": "a",
+     "e": "Estudos mostram isso Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque compreendem melhor a gramática?",
+     "o": [
+      "Comparam constantemente as duas línguas",
+      "Estudam mais",
+      "Têm melhores professores",
+      "Leem mais"
+     ],
+     "c": "a",
+     "e": "A comparação ajuda Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que é natural nos primeiros anos?",
+     "o": [
+      "Misturar palavras das duas línguas",
+      "Não falar",
+      "Falar só uma",
+      "Falar muito alto"
+     ],
+     "c": "a",
+     "e": "Não é problema Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que devem fazer os pais?",
+     "o": [
+      "Manter a língua materna em casa",
+      "Mudar a língua",
+      "Falar só a língua da escola",
+      "Proibir misturas"
+     ],
+     "c": "a",
+     "e": "Uma base sólida ajuda Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

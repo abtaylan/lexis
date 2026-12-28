@@ -1,0 +1,56 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarefa 1 (a partir da reportagem sobre lixo eletrônico). Você trabalha em uma ONG ambiental. Escreva um texto para as redes sociais da ONG convidando as pessoas a participar de uma campanha de coleta de aparelhos eletrônicos e explicando por que o descarte correto é importante. (mínimo 100 palavras)",
+   "data": "Resumo da reportagem: cada brasileiro descarta mais de 10 kg de lixo eletrônico por ano; os aparelhos têm metais valiosos e substâncias tóxicas; há pontos de coleta em lojas; menos de 10% é reciclado.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (texto para redes sociais, tom persuasivo)",
+    "Usa informações da reportagem sem copiar",
+    "Convida de forma clara, com informações práticas",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Você sabe onde foi parar o seu antigo celular? Cada brasileiro descarta, em média, mais de dez quilos de lixo eletrônico por ano, e menos de dez por cento disso é reciclado. O resto acaba em lixões e contamina o solo e a água com substâncias tóxicas, como chumbo e mercúrio.\n\nPor isso, a nossa ONG está lançando a campanha \"Eletrônico não é lixo\". No dia 20, das 9h às 17h, receberemos celulares, computadores, carregadores e outros aparelhos na praça central. Tudo será encaminhado para empresas que recuperam metais valiosos, como ouro e cobre, ou recondicionam os aparelhos.\n\nParticipe e convide seus amigos. Cuidar do meio ambiente começa com pequenos gestos!"
+  },
+  {
+   "prompt": "Tarefa 2 (a partir da entrevista sobre ensino técnico). Você é aluno do último ano do ensino médio. Escreva uma carta a um amigo contando que pretende fazer um curso técnico e explicando seus motivos, com base na entrevista. (mínimo 100 palavras)",
+   "data": "Resumo da entrevista: os cursos técnicos combinam ensino médio e formação profissional; há dez candidatos por vaga; cerca de 80% dos formados têm emprego no primeiro ano; há falta de laboratórios e evasão; o professor aconselha visitar o instituto e escolher uma área de que se goste.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (carta informal a um amigo)",
+    "Usa informações da entrevista de forma adequada",
+    "Explica os motivos da escolha",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Querido Gustavo,\n\nTudo bem? Quero te contar uma novidade: decidi fazer um curso técnico em informática no instituto federal. Ouvi uma entrevista com um professor de lá e fiquei ainda mais animado. Ele explicou que o curso combina o ensino médio com a formação profissional, e que cerca de oitenta por cento dos formados conseguem emprego no primeiro ano.\n\nSei que a concorrência é grande, com dez candidatos por vaga, mas vou estudar bastante. Ele também falou que faltam laboratórios modernos, mas acho que o mais importante é escolher uma área de que a gente gosta, e eu adoro computadores.\n\nVou visitar o instituto no sábado. Você não quer ir comigo?\n\nUm abraço,\nRafael"
+  },
+  {
+   "prompt": "Tarefa 3 (a partir da reportagem sobre turismo de base comunitária). Você é guia turístico e escreve para uma revista de viagens. Redija um texto convidando turistas a conhecer esse tipo de turismo e explicando os benefícios para a comunidade e para o visitante. (mínimo 120 palavras)",
+   "data": "Resumo da reportagem: moradores recebem turistas em suas casas; o lucro fica na comunidade; hospedagem, alimentação e passeios; a renda representa cerca de metade do orçamento familiar; visitantes aprendem sobre cultura e floresta; desafios: internet, transporte, capacitação.",
+   "min_words": 120,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (texto de revista de viagens, tom convidativo)",
+    "Usa informações da reportagem sem copiar",
+    "Apresenta benefícios para a comunidade e para o visitante",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Que tal passar suas próximas férias em uma casa à beira do rio, no coração da Amazônia? Em vilarejos do Pará e de outros estados, moradores recebem turistas em suas próprias casas, em um modelo chamado turismo de base comunitária.\n\nA grande vantagem é que o dinheiro fica na comunidade. As famílias oferecem hospedagem, refeições caseiras e passeios guiados por trilhas e igarapés, e, em alguns casos, a renda do turismo já representa metade do orçamento familiar. Para quem viaja, a experiência é única: você aprende sobre plantas medicinais, conhece a cultura local e vê de perto a importância de preservar a floresta.\n\nClaro que ainda há desafios, como a internet limitada e o transporte difícil na época da cheia, mas isso faz parte da aventura. Viaje com respeito, em grupos pequenos, e ajude a manter a floresta em pé."
+  },
+  {
+   "prompt": "Tarefa 4 (a partir da carta de leitor sobre horário escolar). Você é secretário de educação. Escreva uma carta resposta a Ana Lúcia Teixeira, explicando a posição da secretaria, respondendo às preocupações apresentadas e propondo uma solução. (mínimo 150 palavras)",
+   "data": "Resumo da carta: a mãe se preocupa com a possível entrada às 7h; adolescentes precisam de mais sono; transporte público precário; sugere ventilação nas salas e educação física em horários frescos; pede que a secretaria ouça pais e alunos.",
+   "min_words": 150,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (resposta formal de um secretário)",
+    "Responde às preocupações da leitora",
+    "Apresenta uma solução e o compromisso de ouvir a comunidade",
+    "Usa registro formal, coesão e correção gramatical"
+   ],
+   "model": "Prezada Sra. Ana Lúcia Teixeira,\n\nAgradeço sua carta e a atenção que dedicou ao assunto. Esclareço que a proposta de antecipar o horário de entrada das escolas ainda está em estudo e nenhuma decisão foi tomada. O objetivo é evitar as horas mais quentes do dia, que têm prejudicado a aprendizagem em salas sem ventilação adequada.\n\nCompreendo suas preocupações sobre o sono dos adolescentes e sobre a segurança do transporte público no início da manhã. Por isso, a secretaria avalia duas alternativas: manter o horário atual para o ensino médio, que atende os jovens mais velhos, e investir em ventiladores e na reforma das salas. Também concordamos com sua sugestão de realizar as aulas de educação física em horários mais frescos.\n\nPara decidir com responsabilidade, convocamos audiências públicas com pais, alunos e professores, que ocorrerão nos dias 10 e 12, em cada regional. Convido a senhora a participar e a apresentar suas sugestões.\n\nAtenciosamente,\nSecretário de Educação"
+  }
+ ]
+}

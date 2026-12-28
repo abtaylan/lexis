@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarefa 1. Escreva um e-mail a um amigo a contar como foi a sua primeira semana num novo emprego. Fale dos colegas, do trabalho e do que mais gostou. (mínimo 80 palavras)",
+   "data": null,
+   "min_words": 80,
+   "minutes": 35,
+   "rubric": [
+    "Cumpre todos os pontos da tarefa (colegas, trabalho, o que gostou)",
+    "Usa um registo informal adequado",
+    "Usa corretamente os tempos verbais e os conetores",
+    "Organiza o texto com saudação e despedida"
+   ],
+   "model": "Olá Pedro,\n\nComo estás? Queria contar-te como correu a minha primeira semana no novo emprego. Estou a gostar muito! Os colegas são simpáticos e ajudaram-me desde o primeiro dia. O trabalho é diferente do que fazia antes, mas aprendo depressa. O que mais gostei foi o ambiente descontraído e a possibilidade de trabalhar em casa dois dias por semana. Só o trânsito de manhã é complicado. Quando tiveres tempo, vamos tomar um café e conto-te tudo com mais pormenor.\n\nUm grande abraço,\nRui"
+  },
+  {
+   "prompt": "Tarefa 2. Escreva um texto de opinião para um blogue sobre o tema: \"A vida no campo é melhor do que a vida na cidade?\" Apresente vantagens e desvantagens de cada uma e conclua com a sua opinião. (mínimo 120 palavras)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 40,
+   "rubric": [
+    "Apresenta vantagens e desvantagens de cada opção",
+    "Dá a sua opinião de forma clara",
+    "Usa conetores e uma estrutura clara (introdução, desenvolvimento, conclusão)",
+    "Usa vocabulário variado e gramática correta"
+   ],
+   "model": "A vida no campo ou na cidade? Esta é uma pergunta que muitas pessoas fazem quando pensam no futuro. Na minha opinião, não há uma resposta única.\n\nNo campo, a vida é mais calma, o ar é mais puro e as casas são mais baratas. Além disso, os vizinhos conhecem-se e ajudam-se. Por outro lado, há menos transportes, menos serviços de saúde e menos oportunidades de emprego.\n\nNa cidade, existem mais empregos, mais cultura e mais lazer. Contudo, o custo de vida é mais alto, o trânsito é caótico e o ritmo é muito acelerado, o que causa stress.\n\nPessoalmente, preferiria viver numa cidade pequena, que combine o sossego do campo com os serviços da cidade. Em conclusão, a melhor escolha depende do que cada um valoriza mais."
+  }
+ ]
+}

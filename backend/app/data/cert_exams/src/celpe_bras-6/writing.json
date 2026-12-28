@@ -1,0 +1,56 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarefa 1 (a partir da reportagem sobre energia solar). Você é síndico de um condomínio. Escreva um comunicado aos moradores propondo a instalação de painéis solares no prédio, explicando as vantagens e como será financiado. (mínimo 100 palavras)",
+   "data": "Resumo da reportagem: a energia solar pode reduzir a conta em até 90%; o investimento inicial é alto, cerca de 20 mil reais por residência; o retorno vem em 4 a 6 anos; a energia excedente vira crédito; obstáculos: custo, financiamento e burocracia.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (comunicado de síndico)",
+    "Usa informações da reportagem sem copiar",
+    "Propõe forma de financiamento e convoca os moradores",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Prezados moradores,\n\nConvoco todos para uma assembleia, no dia 18, às 19 horas, para discutir a instalação de painéis solares na cobertura do nosso prédio. Segundo especialistas, esse sistema pode reduzir em até noventa por cento a conta de luz das áreas comuns, e a energia que sobra vira crédito junto à distribuidora.\n\nO investimento inicial é alto, mas o retorno costuma vir em quatro a seis anos, e os equipamentos duram mais de vinte e cinco anos. Para financiar, propomos duas opções: o uso do fundo de reserva ou um financiamento em parcelas, pagas com a economia mensal.\n\nSua presença e sua opinião são fundamentais.\n\nAtenciosamente,\nPaulo Reis, síndico"
+  },
+  {
+   "prompt": "Tarefa 2 (a partir da entrevista com o chef). Você é estudante de gastronomia. Escreva uma carta para o chef Armando Neves, pedindo para fazer estágio em seu restaurante e explicando por que valoriza a culinária regional. (mínimo 100 palavras)",
+   "data": "Resumo da entrevista: o chef valoriza a culinária regional brasileira; cada região tem pratos próprios; preserva história e cultura e gera renda a pequenos produtores; ele viaja para aprender com cozinheiras tradicionais; aconselha os jovens a valorizar o que é nosso.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (carta formal pedindo estágio)",
+    "Usa informações da entrevista de forma adequada",
+    "Explica motivações e o que pode oferecer",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Prezado chef Armando Neves,\n\nSou estudante do quarto semestre de Gastronomia e escrevo para solicitar uma vaga de estágio em seu restaurante. Ouvi sua entrevista e concordo com o senhor: valorizar a culinária regional é preservar a história e a cultura do nosso povo, além de ajudar pequenos produtores.\n\nSou de Minas Gerais e cresci aprendendo as receitas de minha avó, como o feijão tropeiro e o frango com quiabo. Quero aprender a adaptar esses pratos, sem perder a essência, como o senhor faz. Tenho disponibilidade de seis horas por dia e muita vontade de aprender.\n\nAnexo meu currículo e fico à disposição para uma conversa.\n\nAtenciosamente,\nBruna Almeida"
+  },
+  {
+   "prompt": "Tarefa 3 (a partir da reportagem sobre intercâmbio). Você já fez um intercâmbio e escreve para a revista de uma universidade. Redija um texto aconselhando os estudantes que pensam em estudar no exterior e contando como a experiência o transformou. (mínimo 120 palavras)",
+   "data": "Resumo da reportagem: motivos: idiomas, cultura, currículo; destinos: Canadá, Estados Unidos, Portugal, Irlanda; alto custo; bolsas e programas; intercâmbios curtos mais baratos; conselhos: pesquisar a instituição, seguro de saúde, preparar-se para o choque cultural.",
+   "min_words": 120,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (texto de revista, tom de aconselhamento e testemunho)",
+    "Usa informações da reportagem sem copiar",
+    "Apresenta conselhos práticos e testemunho pessoal",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Estudar fora do país mudou minha vida. Passei seis meses em Dublin, na Irlanda, e voltei mais independente, mais confiante e com um inglês fluente. Por isso, recomendo a experiência, mas com planejamento.\n\nPrimeiro, pesquise bem a instituição e confira se ela é reconhecida. Segundo, faça um seguro de saúde, porque imprevistos acontecem. Terceiro, prepare-se para o choque cultural: no início, tudo parece diferente, e a saudade de casa aperta. Eu mesmo pensei em desistir na segunda semana, mas os colegas me ajudaram.\n\nQuanto ao custo, é alto, mas existem bolsas, programas do governo e intercâmbios de curta duração, que custam menos. Se você tem curiosidade e vontade de aprender, vale a pena tentar. Quem volta não é a mesma pessoa que partiu."
+  },
+  {
+   "prompt": "Tarefa 4 (a partir da carta de leitor sobre as obras e o ruído). Você é o gerente da construtora responsável pela obra. Escreva uma carta resposta a Fernando Gomes, pedindo desculpas, explicando as medidas que a empresa adotará e informando prazos. (mínimo 150 palavras)",
+   "data": "Resumo da carta: obras há oito meses, das 6h30 às 19h, inclusive aos sábados; mãe idosa e filho estudante prejudicados; duas denúncias sem resposta; pede barreiras acústicas e respeito aos horários.",
+   "min_words": 150,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (resposta formal de uma empresa)",
+    "Pede desculpas e responde às reivindicações",
+    "Apresenta medidas e prazos plausíveis",
+    "Usa registro formal, coesão e correção gramatical"
+   ],
+   "model": "Prezado Sr. Fernando Gomes,\n\nAgradecemos sua carta e pedimos sinceras desculpas pelos transtornos causados pelas obras, especialmente à sua mãe e ao seu filho. Reconhecemos que os horários praticados nem sempre respeitaram a legislação municipal.\n\nA partir da próxima segunda-feira, as máquinas só funcionarão das 8h às 17h, de segunda a sexta, e as atividades mais ruidosas, como a quebra de concreto, serão feitas apenas no período da tarde. Aos sábados, não haverá obra. Também instalaremos barreiras acústicas ao redor do canteiro, em um prazo de dez dias, e contrataremos um profissional para medir o nível de ruído duas vezes por semana, com relatórios disponíveis aos moradores.\n\nPara facilitar o contato, criamos um telefone e um endereço de e-mail exclusivos para reclamações, que serão respondidos em até vinte e quatro horas. A previsão é de que a fase mais barulhenta termine em sessenta dias. Agradecemos a paciência.\n\nAtenciosamente,\nGerente de Obras"
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: No hotel",
+   "passage": "Rececionista: Boa noite, bem-vindo ao Hotel Mar Azul. Tem reserva?\nHóspede: Boa noite. Sim, em nome de Pedro Alves, para três noites.\nRececionista: Um momento... Sim, quarto duplo com vista para o mar. O pequeno-almoço está incluído e é servido das sete às dez da manhã.\nHóspede: A que horas é o check-out?\nRececionista: Até ao meio-dia. Se precisar de mais tempo, pode pedir um check-out tardio por vinte euros.\nHóspede: Há estacionamento?\nRececionista: Sim, gratuito para hóspedes. Aqui tem a chave, quarto 305, no terceiro andar. O elevador é à direita.\nHóspede: E o Wi-Fi?\nRececionista: A palavra-passe está no cartão da chave.",
+   "qs": [
+    {
+     "q": "Onde se passa o diálogo?",
+     "o": [
+      "Na receção de um hotel",
+      "Num restaurante",
+      "Num banco",
+      "Numa loja"
+     ],
+     "c": "a",
+     "e": "O hóspede faz o check-in.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quantas noites reservou o hóspede?",
+     "o": [
+      "Três",
+      "Uma",
+      "Cinco",
+      "Sete"
+     ],
+     "c": "a",
+     "e": "A reserva é de três noites.",
+     "t": "detail"
+    },
+    {
+     "q": "Até que horas é servido o pequeno-almoço?",
+     "o": [
+      "Até às dez da manhã",
+      "Até às onze",
+      "Até ao meio-dia",
+      "Até às oito"
+     ],
+     "c": "a",
+     "e": "Serve-se das sete às dez.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto custa o check-out tardio?",
+     "o": [
+      "Vinte euros",
+      "Cinco euros",
+      "Cem euros",
+      "É gratuito"
+     ],
+     "c": "a",
+     "e": "Pode pedir-se se precisar.",
+     "t": "detail"
+    },
+    {
+     "q": "Onde fica o quarto?",
+     "o": [
+      "No terceiro andar",
+      "No rés-do-chão",
+      "No quinto",
+      "No primeiro"
+     ],
+     "c": "a",
+     "e": "É o quarto 305 Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: Sobre um trabalho de grupo",
+   "passage": "Ana: Olá, Bruno. Então, como vamos dividir o trabalho de História?\nBruno: Pensei em dividir em três partes: introdução, desenvolvimento e conclusão. Eu faço a introdução, tu o desenvolvimento e a Marta a conclusão.\nAna: Mas o desenvolvimento é a parte mais longa. Prefiro fazer a conclusão e a Marta ficava com o desenvolvimento, pois ela adora o tema.\nBruno: Não é má ideia. Falo com ela hoje. E a apresentação oral?\nAna: Podemos fazer em conjunto. Cada um fala cinco minutos.\nBruno: Combinado. E quando nos encontramos para juntar tudo?\nAna: Na quinta-feira, depois das aulas, na biblioteca.",
+   "qs": [
+    {
+     "q": "Sobre o que falam Ana e Bruno?",
+     "o": [
+      "Como dividir um trabalho de grupo",
+      "Um exame",
+      "Uma festa",
+      "As férias"
+     ],
+     "c": "a",
+     "e": "Planeiam o trabalho de História.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que propõe Bruno para si?",
+     "o": [
+      "Fazer a introdução",
+      "Fazer o desenvolvimento",
+      "Fazer a conclusão",
+      "Não fazer nada"
+     ],
+     "c": "a",
+     "e": "Divide em três partes Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque prefere Ana mudar a divisão?",
+     "o": [
+      "O desenvolvimento é a parte mais longa",
+      "Odeia a introdução",
+      "Não gosta do tema",
+      "Não tem tempo"
+     ],
+     "c": "a",
+     "e": "Quer a conclusão Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto tempo falará cada um na apresentação?",
+     "o": [
+      "Cinco minutos",
+      "Uma hora",
+      "Dez minutos",
+      "Um minuto"
+     ],
+     "c": "a",
+     "e": "Será em conjunto Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando e onde se encontram?",
+     "o": [
+      "Na quinta-feira, na biblioteca",
+      "Na segunda, no café",
+      "No sábado, em casa",
+      "Hoje, na escola"
+     ],
+     "c": "a",
+     "e": "Depois das aulas Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Excerto 3: Rádio — previsão para o fim de semana",
+   "passage": "Locutor: E agora a previsão do tempo para o fim de semana, com a meteorologista Rita Gomes.\nRita: No sábado, teremos céu muito nublado no norte e centro, com chuva fraca ao início da manhã, que dará lugar a abertas durante a tarde. No sul, o tempo será soalheiro, com temperaturas máximas de vinte e oito graus.\nLocutor: E domingo?\nRita: No domingo, prevê-se um agravamento do estado do tempo, com chuva forte e vento, sobretudo no litoral norte, onde há aviso amarelo. As temperaturas descem quatro a cinco graus em todo o país. Aconselha-se cuidado ao conduzir.\nLocutor: E para segunda-feira?\nRita: Melhoria gradual, mas ainda com alguma instabilidade nas regiões do interior.",
+   "qs": [
+    {
+     "q": "Qual é o assunto?",
+     "o": [
+      "A previsão do tempo para o fim de semana",
+      "O trânsito",
+      "As notícias do dia",
+      "Um desporto"
+     ],
+     "c": "a",
+     "e": "É uma previsão meteorológica.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Como será o sábado no sul?",
+     "o": [
+      "Soalheiro, com máximas de vinte e oito graus",
+      "Chuvoso",
+      "Frio",
+      "Ventoso"
+     ],
+     "c": "a",
+     "e": "No norte e centro nublado.",
+     "t": "detail"
+    },
+    {
+     "q": "O que se prevê para domingo?",
+     "o": [
+      "Chuva forte e vento no litoral norte",
+      "Sol",
+      "Neve",
+      "Calor"
+     ],
+     "c": "a",
+     "e": "Há aviso amarelo Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que acontece às temperaturas no domingo?",
+     "o": [
+      "Descem quatro a cinco graus",
+      "Sobem",
+      "Ficam iguais",
+      "Ficam negativas"
+     ],
+     "c": "a",
+     "e": "Descem em todo o país Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que conselho dá a meteorologista?",
+     "o": [
+      "Ter cuidado ao conduzir",
+      "Ficar em casa",
+      "Levar protetor solar",
+      "Evitar o sul"
+     ],
+     "c": "a",
+     "e": "Por causa da chuva e do vento.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Excerto 4: Palestra sobre o consumo de água",
+   "passage": "Boa tarde. A água é um recurso essencial, mas limitado. Apenas três por cento da água do planeta é doce e grande parte está em glaciares. Em Portugal, a agricultura consome cerca de três quartos da água, seguida do consumo doméstico e da indústria. Em casa, podemos poupar muito com gestos simples: tomar duches curtos em vez de banhos, fechar a torneira enquanto lavamos os dentes e reparar fugas. Uma torneira a pingar pode desperdiçar mais de trinta litros por dia. Também é importante usar a máquina de lavar apenas com carga completa. As alterações climáticas e as secas fazem desta questão uma prioridade para todos.",
+   "qs": [
+    {
+     "q": "Qual é o tema da palestra?",
+     "o": [
+      "A poupança de água",
+      "A pesca",
+      "As cheias",
+      "A água do mar"
+     ],
+     "c": "a",
+     "e": "Fala-se do consumo de água.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Que percentagem da água do planeta é doce?",
+     "o": [
+      "Três por cento",
+      "Cinquenta",
+      "Noventa",
+      "Dez"
+     ],
+     "c": "a",
+     "e": "A maior parte está em glaciares.",
+     "t": "detail"
+    },
+    {
+     "q": "Quem consome mais água em Portugal?",
+     "o": [
+      "A agricultura",
+      "A indústria",
+      "As casas",
+      "O turismo"
+     ],
+     "c": "a",
+     "e": "Cerca de três quartos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que gesto doméstico é recomendado?",
+     "o": [
+      "Tomar duches curtos",
+      "Tomar banhos longos",
+      "Deixar a torneira aberta",
+      "Lavar o carro"
+     ],
+     "c": "a",
+     "e": "É um exemplo de poupança.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto pode desperdiçar uma torneira a pingar?",
+     "o": [
+      "Mais de trinta litros por dia",
+      "Um litro",
+      "Cem litros",
+      "Nada"
+     ],
+     "c": "a",
+     "e": "É um desperdício grande Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

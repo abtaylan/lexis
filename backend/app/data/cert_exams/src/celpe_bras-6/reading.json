@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 3: Reportagem — Intercâmbio estudantil",
+   "passage": "Cada vez mais brasileiros viajam para estudar no exterior. Entre os motivos, estão o aprendizado de idiomas, a experiência cultural e a valorização do currículo. Os destinos preferidos são o Canadá, os Estados Unidos, Portugal e a Irlanda. O custo, porém, é alto: um semestre pode custar mais de trinta mil reais, incluindo passagem, moradia e alimentação. Por isso, muitas famílias recorrem a bolsas de estudo, programas de governo e financiamentos. Depois da pandemia, aumentou o interesse por intercâmbios de curta duração, de duas a quatro semanas, mais baratos. Especialistas aconselham pesquisar bem a instituição, conhecer o seguro de saúde e preparar-se emocionalmente para o choque cultural. Quem volta, em geral, diz que ficou mais independente e aberto a novas ideias, ainda que a saudade de casa seja inevitável.",
+   "qs": [
+    {
+     "q": "Qual é o tema da reportagem?",
+     "o": [
+      "O intercâmbio estudantil de brasileiros",
+      "A história dos idiomas",
+      "O turismo de luxo",
+      "As universidades brasileiras"
+     ],
+     "c": "a",
+     "e": "Fala de estudar no exterior.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quais são os motivos para o intercâmbio?",
+     "o": [
+      "Aprender idiomas, viver a cultura e valorizar o currículo",
+      "Ganhar dinheiro",
+      "Fugir do trabalho",
+      "Fazer turismo apenas"
+     ],
+     "c": "a",
+     "e": "São os motivos citados Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quais são os destinos preferidos?",
+     "o": [
+      "Canadá, Estados Unidos, Portugal e Irlanda",
+      "Japão e China",
+      "Argentina",
+      "Egito"
+     ],
+     "c": "a",
+     "e": "São países citados Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto pode custar um semestre?",
+     "o": [
+      "Mais de trinta mil reais",
+      "Mil reais",
+      "Cem reais",
+      "Dez mil reais"
+     ],
+     "c": "a",
+     "e": "Inclui passagem, moradia e alimentação.",
+     "t": "detail"
+    },
+    {
+     "q": "O que aumentou depois da pandemia?",
+     "o": [
+      "O interesse por intercâmbios de curta duração",
+      "Os preços",
+      "O número de vistos",
+      "O desinteresse"
+     ],
+     "c": "a",
+     "e": "São mais baratos Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Como se sentem, em geral, os que voltam?",
+     "o": [
+      "Mais independentes e abertos a novas ideias",
+      "Arrependidos",
+      "Indiferentes",
+      "Mais tímidos"
+     ],
+     "c": "a",
+     "e": "Apesar da saudade Isso resulta do texto.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 4: Carta de leitor — Obras e ruído",
+   "passage": "Senhor editor,\nMoro há vinte anos em um prédio no centro, e há oito meses convivo com as obras de um edifício vizinho. As máquinas começam a funcionar às seis e meia da manhã e continuam até as sete da noite, inclusive aos sábados. O barulho é tão forte que minha mãe, de oitenta anos, não consegue descansar, e meu filho, estudante, tem dificuldade de se concentrar. Sei que a cidade precisa se desenvolver e que as obras geram empregos, mas a lei estabelece horários e limites de ruído que não estão sendo respeitados. Fiz duas denúncias à prefeitura e não houve resposta. Peço ao jornal que cobre fiscalização e que a empresa construtora adote medidas, como o uso de barreiras acústicas e o respeito aos horários permitidos.\nAtenciosamente,\nFernando Gomes",
+   "qs": [
+    {
+     "q": "Qual é o objetivo da carta?",
+     "o": [
+      "Reclamar do barulho das obras e cobrar fiscalização",
+      "Elogiar a construtora",
+      "Pedir uma casa",
+      "Anunciar uma obra"
+     ],
+     "c": "a",
+     "e": "O leitor está incomodado.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Há quanto tempo dura a obra?",
+     "o": [
+      "Há oito meses",
+      "Há vinte anos",
+      "Há duas semanas",
+      "Há um ano"
+     ],
+     "c": "a",
+     "e": "Mora no prédio há vinte anos.",
+     "t": "detail"
+    },
+    {
+     "q": "Em que horário as máquinas funcionam?",
+     "o": [
+      "Das seis e meia às sete da noite, inclusive aos sábados",
+      "Só de dia útil",
+      "Só à noite",
+      "Das dez às doze"
+     ],
+     "c": "a",
+     "e": "É o horário descrito Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quem é prejudicado pelo barulho?",
+     "o": [
+      "A mãe de oitenta anos e o filho estudante",
+      "Os vizinhos de longe",
+      "Os turistas",
+      "Os operários"
+     ],
+     "c": "a",
+     "e": "Ele cita a família Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "O que o leitor já fez?",
+     "o": [
+      "Duas denúncias à prefeitura sem resposta",
+      "Mudou de casa",
+      "Falou com a construtora",
+      "Processou a empresa"
+     ],
+     "c": "a",
+     "e": "Ninguém respondeu Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que medidas pede à construtora?",
+     "o": [
+      "Barreiras acústicas e respeito aos horários",
+      "Parar a obra",
+      "Pagar multas",
+      "Contratar mais operários"
+     ],
+     "c": "a",
+     "e": "Pede também fiscalização.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

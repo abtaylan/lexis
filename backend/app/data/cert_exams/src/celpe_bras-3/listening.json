@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Reportagem sobre futebol feminino",
+   "passage": "Repórter: O futebol feminino vive um momento histórico no Brasil. Na última temporada, a final do campeonato nacional levou mais de trinta mil pessoas ao estádio. Falamos com a ex-jogadora e treinadora Patrícia Duarte.\nPatrícia: Quando comecei, na década de noventa, não havia transmissão na televisão e muitas meninas precisavam esconder que jogavam. Hoje, os clubes têm categorias de base e salários mais regulares, embora ainda longe dos valores pagos aos homens.\nRepórter: Quais são os desafios?\nPatrícia: Primeiro, a desigualdade de investimento. Segundo, a falta de campos para as meninas treinarem nos bairros. E ainda há preconceito: algumas famílias não incentivam as filhas.\nRepórter: E o futuro?\nPatrícia: Otimista. A cada ano, mais meninas se inscrevem nas escolinhas. O importante é manter o apoio das empresas e da imprensa.",
+   "qs": [
+    {
+     "q": "Qual é o tema da reportagem?",
+     "o": [
+      "O crescimento do futebol feminino no Brasil",
+      "O futebol masculino",
+      "A copa do mundo",
+      "A história dos estádios"
+     ],
+     "c": "a",
+     "e": "Fala de um momento histórico.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quantas pessoas foram à final do campeonato?",
+     "o": [
+      "Mais de trinta mil",
+      "Mais de cem",
+      "Mais de dez mil",
+      "Cerca de mil"
+     ],
+     "c": "a",
+     "e": "Foi um recorde Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Como era no tempo em que Patrícia começou?",
+     "o": [
+      "Não havia transmissão na televisão",
+      "Havia muitos patrocínios",
+      "Todos apoiavam",
+      "Havia estádios cheios"
+     ],
+     "c": "a",
+     "e": "Muitas meninas escondiam que jogavam.",
+     "t": "detail"
+    },
+    {
+     "q": "O que ainda existe, segundo ela?",
+     "o": [
+      "Desigualdade de investimento em relação aos homens",
+      "Igualdade de salários",
+      "Falta de meninas",
+      "Excesso de campos"
+     ],
+     "c": "a",
+     "e": "Os valores são menores Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que problema existe nos bairros?",
+     "o": [
+      "Falta de campos para treinar",
+      "Falta de bolas",
+      "Falta de técnicos",
+      "Falta de árbitros"
+     ],
+     "c": "a",
+     "e": "É um desafio citado Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Como Patrícia vê o futuro?",
+     "o": [
+      "Com otimismo",
+      "Com pessimismo",
+      "Com indiferença",
+      "Com raiva"
+     ],
+     "c": "a",
+     "e": "Cada ano mais meninas se inscrevem.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: Entrevista com uma bibliotecária comunitária",
+   "passage": "Apresentador: Hoje conversamos com a bibliotecária Joana Barros, que coordena uma biblioteca comunitária na periferia de Salvador.\nJoana: Nossa biblioteca nasceu há doze anos, em uma garagem, com cem livros doados pelos moradores. Hoje temos mais de cinco mil títulos e atendemos cerca de trezentas pessoas por mês.\nApresentador: O que vocês oferecem além de livros?\nJoana: Oficinas de leitura para crianças, aulas de reforço escolar e um clube de leitura para adultos. Muitos moradores nunca tinham entrado em uma biblioteca.\nApresentador: Qual é a maior dificuldade?\nJoana: O dinheiro. Funcionamos com doações e trabalho voluntário. Precisamos reformar o telhado e comprar computadores para pesquisa.\nApresentador: Como ajudar?\nJoana: Doando livros, mas também tempo: voluntários que contem histórias ou ajudem com o dever de casa.",
+   "qs": [
+    {
+     "q": "Sobre o que é a entrevista?",
+     "o": [
+      "Uma biblioteca comunitária na periferia",
+      "Uma livraria famosa",
+      "Uma escola particular",
+      "Um museu"
+     ],
+     "c": "a",
+     "e": "Joana coordena a biblioteca.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Como nasceu a biblioteca?",
+     "o": [
+      "Em uma garagem, com cem livros doados",
+      "Em um prédio público",
+      "Com apoio do governo",
+      "Em uma escola"
+     ],
+     "c": "a",
+     "e": "Foi há doze anos Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Quantas pessoas atende por mês?",
+     "o": [
+      "Cerca de trezentas",
+      "Cerca de dez",
+      "Cerca de dez mil",
+      "Cerca de cinquenta"
+     ],
+     "c": "a",
+     "e": "Tem mais de cinco mil títulos.",
+     "t": "detail"
+    },
+    {
+     "q": "O que a biblioteca oferece além de livros?",
+     "o": [
+      "Oficinas de leitura, reforço escolar e clube de leitura",
+      "Cursos de inglês",
+      "Cinema",
+      "Teatro"
+     ],
+     "c": "a",
+     "e": "São atividades para todas as idades.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é a maior dificuldade?",
+     "o": [
+      "A falta de dinheiro",
+      "A falta de livros",
+      "A falta de leitores",
+      "A falta de espaço"
+     ],
+     "c": "a",
+     "e": "Funciona com doações e voluntários.",
+     "t": "detail"
+    },
+    {
+     "q": "Como as pessoas podem ajudar?",
+     "o": [
+      "Doando livros e tempo como voluntárias",
+      "Pagando mensalidade",
+      "Comprando ingressos",
+      "Indicando amigos"
+     ],
+     "c": "a",
+     "e": "Contando histórias ou ajudando no dever de casa.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

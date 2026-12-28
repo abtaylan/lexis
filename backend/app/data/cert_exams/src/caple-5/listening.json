@@ -1,0 +1,272 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Arrendar uma casa",
+   "passage": "Agente: Imobiliária Casa Nova, boa tarde.\nCliente: Boa tarde. Vi o anúncio de um apartamento T2 na Rua da Liberdade. Ainda está disponível?\nAgente: Sim, está. Tem oitenta metros quadrados, cozinha equipada e varanda. A renda é de seiscentos e cinquenta euros por mês.\nCliente: O condomínio está incluído?\nAgente: Não, são mais cinquenta euros. É preciso também pagar duas rendas de caução.\nCliente: Aceitam animais? Tenho um cão pequeno.\nAgente: Sim, desde que seja de porte pequeno. Quer visitar o apartamento?\nCliente: Sim, pode ser na quinta-feira ao fim da tarde?\nAgente: Marco para as dezoito horas. Traga um documento de identificação e os últimos recibos de vencimento.",
+   "qs": [
+    {
+     "q": "Porque telefona o cliente?",
+     "o": [
+      "Quer arrendar um apartamento",
+      "Quer comprar uma casa",
+      "Quer vender",
+      "Quer reclamar"
+     ],
+     "c": "a",
+     "e": "Interessa-se pelo anúncio.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quantos metros quadrados tem o apartamento?",
+     "o": [
+      "Oitenta",
+      "Cinquenta",
+      "Cem",
+      "Trinta"
+     ],
+     "c": "a",
+     "e": "Tem 80 metros quadrados Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto é a renda mensal?",
+     "o": [
+      "Seiscentos e cinquenta euros",
+      "Cinquenta euros",
+      "Mil euros",
+      "Quinhentos euros"
+     ],
+     "c": "a",
+     "e": "A renda é de 650 euros Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que se paga além da renda?",
+     "o": [
+      "O condomínio e duas rendas de caução",
+      "Nada",
+      "Só a água",
+      "Só a luz"
+     ],
+     "c": "a",
+     "e": "Há extras Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "A que horas é marcada a visita?",
+     "o": [
+      "Às dezoito horas",
+      "Às nove",
+      "Às catorze",
+      "Às vinte"
+     ],
+     "c": "a",
+     "e": "Marca-se para quinta às 18h.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: No ginásio",
+   "passage": "Funcionária: Bom dia, bem-vindo ao ginásio. Quer inscrever-se?\nCliente: Sim, gostava de saber os preços e os horários.\nFuncionária: Temos o plano básico a vinte e cinco euros por mês, com acesso à sala de musculação e às aulas de grupo de manhã. O plano completo custa quarenta euros e inclui a piscina e as aulas à noite.\nCliente: Qual é o horário da piscina?\nFuncionária: Das sete às vinte e duas horas, de segunda a sexta-feira, e das nove às dezoito aos fins de semana.\nCliente: Há desconto para estudantes?\nFuncionária: Sim, dez por cento, mediante comprovativo. A primeira semana é gratuita para experimentar.\nCliente: Vou experimentar a semana e depois decido.",
+   "qs": [
+    {
+     "q": "O que pretende o cliente?",
+     "o": [
+      "Informações para se inscrever",
+      "Cancelar o contrato",
+      "Comprar roupa",
+      "Fazer uma queixa"
+     ],
+     "c": "a",
+     "e": "Quer saber preços e horários.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quanto custa o plano básico?",
+     "o": [
+      "Vinte e cinco euros por mês",
+      "Quarenta euros",
+      "Dez euros",
+      "Cem euros"
+     ],
+     "c": "a",
+     "e": "O básico custa 25 euros Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que inclui o plano completo?",
+     "o": [
+      "A piscina e as aulas à noite",
+      "Só musculação",
+      "Só aulas",
+      "Nada extra"
+     ],
+     "c": "a",
+     "e": "Custa quarenta euros Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que desconto têm os estudantes?",
+     "o": [
+      "Dez por cento",
+      "Cinquenta por cento",
+      "Nenhum",
+      "Vinte por cento"
+     ],
+     "c": "a",
+     "e": "Com comprovativo Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que decide o cliente?",
+     "o": [
+      "Experimentar a semana gratuita",
+      "Inscrever-se logo",
+      "Não ir",
+      "Pagar o completo"
+     ],
+     "c": "a",
+     "e": "Depois decide Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Excerto 3: Rádio — festival de música",
+   "passage": "Locutor: Começa amanhã o maior festival de música do verão, em Sines. Falamos com a organizadora, Carla Mendes.\nCarla: Teremos mais de quarenta artistas em cinco palcos, durante quatro dias. Este ano há muitos concertos de artistas portugueses, mas também de estrelas internacionais.\nLocutor: Há bilhetes?\nCarla: Ainda há bilhetes para os últimos dois dias. O passe geral esgotou. Os preços variam entre trinta e sessenta euros por dia.\nLocutor: Que conselhos dá aos visitantes?\nCarla: Recomendamos que cheguem cedo, que usem os transportes públicos, porque o estacionamento é limitado, e que levem protetor solar e garrafa de água, que se pode encher gratuitamente.\nLocutor: E quanto à segurança?\nCarla: Haverá controlo à entrada e uma equipa médica no recinto durante todo o evento.",
+   "qs": [
+    {
+     "q": "Sobre o que fala a organizadora?",
+     "o": [
+      "Um festival de música em Sines",
+      "Um concerto único",
+      "Uma feira",
+      "Um desfile"
+     ],
+     "c": "a",
+     "e": "Apresenta o festival Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quantos palcos haverá?",
+     "o": [
+      "Cinco",
+      "Dois",
+      "Dez",
+      "Um"
+     ],
+     "c": "a",
+     "e": "Há cinco palcos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que bilhetes ainda estão disponíveis?",
+     "o": [
+      "Os dos últimos dois dias",
+      "O passe geral",
+      "Todos",
+      "Nenhum"
+     ],
+     "c": "a",
+     "e": "O passe geral esgotou Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que conselho dá sobre o estacionamento?",
+     "o": [
+      "Usar transportes públicos",
+      "Chegar tarde",
+      "Alugar carro",
+      "Estacionar na rua"
+     ],
+     "c": "a",
+     "e": "O estacionamento é limitado.",
+     "t": "detail"
+    },
+    {
+     "q": "O que haverá no recinto para a segurança?",
+     "o": [
+      "Controlo à entrada e equipa médica",
+      "Só polícias",
+      "Nada",
+      "Só médicos de noite"
+     ],
+     "c": "a",
+     "e": "Garantem segurança e saúde.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Excerto 4: Palestra sobre plásticos no oceano",
+   "passage": "Boa noite. Todos os anos, milhões de toneladas de plástico chegam ao oceano. Parte desse plástico decompõe-se em pedaços minúsculos, os microplásticos, que são ingeridos por peixes e entram na cadeia alimentar, chegando por fim ao nosso prato. Estudos recentes encontraram microplásticos em locais tão distantes como o gelo do Ártico. A solução passa por reduzir o consumo de plásticos descartáveis, melhorar a reciclagem e limpar as praias e os rios. Em Portugal, já existem projetos que instalam barreiras nos rios para travar o lixo antes de chegar ao mar. Mas os especialistas insistem que a mudança de hábitos de cada pessoa é igualmente importante.",
+   "qs": [
+    {
+     "q": "Qual é o tema da palestra?",
+     "o": [
+      "A poluição por plásticos nos oceanos",
+      "A pesca",
+      "O gelo do Ártico",
+      "A reciclagem de vidro"
+     ],
+     "c": "a",
+     "e": "Fala-se de plásticos no mar.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que são os microplásticos?",
+     "o": [
+      "Pedaços minúsculos de plástico",
+      "Pequenos peixes",
+      "Algas",
+      "Produtos químicos"
+     ],
+     "c": "a",
+     "e": "Resultam da decomposição.",
+     "t": "detail"
+    },
+    {
+     "q": "Como chegam ao prato das pessoas?",
+     "o": [
+      "Entram na cadeia alimentar através dos peixes",
+      "Pela água potável",
+      "Pelo ar",
+      "Pelo sal"
+     ],
+     "c": "a",
+     "e": "Os peixes ingerem-nos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Onde foram encontrados microplásticos?",
+     "o": [
+      "No gelo do Ártico",
+      "Só em Portugal",
+      "Só em rios",
+      "Só em lagos"
+     ],
+     "c": "a",
+     "e": "Em locais distantes Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que fazem alguns projetos em Portugal?",
+     "o": [
+      "Instalam barreiras nos rios",
+      "Limpam o gelo",
+      "Proíbem a pesca",
+      "Fecham as praias"
+     ],
+     "c": "a",
+     "e": "Travam o lixo antes do mar.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+=== l1 | Excerto 1: Nos correios
+Funcionário: Bom dia, em que posso ajudar?
+Cliente: Bom dia. Queria enviar uma encomenda para o Brasil. Tem cerca de dois quilos.
+Funcionário: Temos duas opções: o serviço económico, que demora três semanas e custa vinte e dois euros, e o serviço expresso, que chega em cinco dias úteis e custa cinquenta e cinco euros.
+Cliente: O económico é muito lento. Posso acompanhar o envio?
+Funcionário: Só no expresso. No económico não há seguimento, mas pode pagar mais três euros por um seguro.
+Cliente: Então escolho o expresso. Preciso de preencher algum formulário?
+Funcionário: Sim, a declaração aduaneira, a indicar o conteúdo e o valor. Se for um presente, tem de ser mencionado.
+Cliente: É um presente de aniversário. Tem um preço de trinta euros.
+---
+Q|main_idea|a|O que quer fazer o cliente?|Enviar uma encomenda para o Brasil|Receber uma carta|Pagar uma fatura|Abrir uma conta|Quer enviar uma encomenda.
+Q|detail|a|Quanto pesa a encomenda?|Cerca de dois quilos|Cerca de vinte quilos|Meio quilo|Dez quilos|A encomenda tem dois quilos.
+Q|detail|a|Quanto tempo demora o serviço económico?|Três semanas|Cinco dias|Dois dias|Um mês|Demora três semanas Isto resulta do texto e da gramática.
+Q|detail|a|Que vantagem tem o serviço expresso?|Permite acompanhar o envio|É mais barato|Não precisa de formulário|Inclui seguro grátis|Só no expresso há seguimento.
+Q|detail|a|Que formulário deve preencher?|A declaração aduaneira|Um pedido de reembolso|Um contrato|Uma reclamação|Indica o conteúdo e o valor.
+=== l2 | Excerto 2: No dentista
+Rececionista: Clínica Sorriso, bom dia.
+Paciente: Bom dia. Tenho um dente com muita dor desde ontem e gostava de uma consulta urgente.
+Rececionista: Posso encaixá-lo hoje às quinze e trinta, com o doutor Paulo. Já foi cliente da clínica?
+Paciente: Não, é a primeira vez.
+Rececionista: Então precisamos de preencher uma ficha com os seus dados e o historial de saúde. Pode chegar quinze minutos mais cedo? A consulta de urgência custa trinta euros, e se for necessário tratamento, será orçamentado à parte.
+Paciente: Tem acordo com seguros de saúde?
+Rececionista: Sim, com os principais, mas deve trazer o cartão. Se não puder vir, avise com doze horas de antecedência para evitar custos.
+Paciente: Perfeito, até logo.
+---
+Q|main_idea|a|Porque telefona o paciente?|Para marcar uma consulta urgente|Para cancelar|Para pagar|Para pedir um orçamento|Tem muita dor num dente Isto resulta do texto e da gramática.
+Q|detail|a|A que horas é a consulta?|Às quinze e trinta|Às nove|Às dezoito|Às onze|Foi encaixado hoje Isto resulta do texto e da gramática.
+Q|detail|a|Porque deve chegar mais cedo?|Para preencher uma ficha com dados e historial|Para pagar|Para esperar|Para falar com o médico|É a primeira vez Isto resulta do texto e da gramática.
+Q|detail|a|Quanto custa a consulta de urgência?|Trinta euros|Cem euros|Dez euros|Cinquenta euros|O tratamento é à parte Isto resulta do texto e da gramática.
+Q|detail|a|Com quanta antecedência deve avisar quem não puder ir?|Doze horas|Uma hora|Uma semana|Cinco minutos|Para evitar custos Isto resulta do texto e da gramática.
+=== l3 | Excerto 3: Rádio — feira do livro
+Locutor: Abre hoje, em Lisboa, a Feira do Livro. Falamos com o organizador, Nuno Alves.
+Nuno: Este ano temos mais de cento e cinquenta pavilhões e cerca de quinhentas sessões de autógrafos. O parque Eduardo VII enche-se de leitores, e esperamos mais de um milhão de visitantes até ao fim.
+Locutor: Há novidades?
+Nuno: Sim, uma área dedicada aos livros infantis, com contadores de histórias, e outra para a literatura em língua portuguesa de países africanos. Haverá também descontos até trinta por cento nos primeiros dias.
+Locutor: Qual é o horário?
+Nuno: De segunda a sexta, das doze às vinte e dois horas, e aos fins de semana, das dez às vinte e três horas. A entrada é gratuita.
+Locutor: Obrigado, Nuno.
+---
+Q|main_idea|a|Sobre o que falam?|A Feira do Livro de Lisboa|Um concerto|Uma exposição de arte|Um desfile|Falam de uma feira de livros.
+Q|detail|a|Quantos pavilhões há?|Mais de cento e cinquenta|Dez|Trinta|Mil|Há mais de 150 Isto resulta do texto e da gramática.
+Q|detail|a|Quantos visitantes esperam?|Mais de um milhão|Dez mil|Cem mil|Vinte|Esperam mais de um milhão.
+Q|detail|a|Que novidades há este ano?|Uma área infantil e outra de literatura africana em português|Um cinema|Um teatro|Uma piscina|São duas novidades Isto resulta do texto e da gramática.
+Q|detail|a|Quanto custa a entrada?|É gratuita|Cinco euros|Dez euros|Vinte euros|A entrada é grátis Isto resulta do texto e da gramática.
+=== l4 | Excerto 4: Palestra sobre poupança
+Boa tarde. Poupar dinheiro não é apenas uma questão de ganhar muito, mas de gerir bem o que se ganha. Uma regra simples é dividir o rendimento em três partes: cinquenta por cento para despesas essenciais, trinta por cento para gastos pessoais e vinte por cento para poupança. Muitas pessoas começam a poupar tarde, mas quanto mais cedo se começar, maior será o efeito dos juros ao longo dos anos. Recomenda-se também ter um fundo de emergência equivalente a três a seis meses de despesas, para imprevistos como o desemprego. Por fim, antes de comprar algo caro, espere uns dias: muitas compras são por impulso e deixamos de as desejar com o tempo.
+---
+Q|main_idea|a|Qual é o tema da palestra?|Como gerir e poupar dinheiro|Como ganhar mais dinheiro|Como investir em ações|A história dos bancos|Dão-se conselhos sobre poupança.
+Q|detail|a|Que percentagem do rendimento deve ir para a poupança?|Vinte por cento|Cinquenta por cento|Dez por cento|Cem por cento|É a regra apresentada Isto resulta do texto e da gramática.
+Q|detail|a|Porque é vantajoso começar cedo a poupar?|Os juros têm mais efeito ao longo dos anos|Pagam-se menos impostos|Há mais bancos|Dá prémios|Os juros acumulam Isto resulta do texto e da gramática.
+Q|detail|a|De que tamanho deve ser o fundo de emergência?|Três a seis meses de despesas|Um dia|Um ano|Dez euros|Serve para imprevistos Isto resulta do texto e da gramática.
+Q|detail|a|Que conselho dá antes de comprar algo caro?|Esperar uns dias|Comprar logo|Pedir empréstimo|Comparar sempre|Evita compras por impulso.

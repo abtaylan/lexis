@@ -1,0 +1,56 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarefa 1 (a partir da reportagem sobre o Carnaval e a economia). Você é dono de uma pequena pousada em uma cidade turística. Escreva uma carta aos moradores vizinhos explicando os benefícios do Carnaval para o bairro e pedindo compreensão pelos incômodos. (mínimo 100 palavras)",
+   "data": "Resumo da reportagem: a festa movimenta bilhões de reais; hotéis, bares, transporte e comércio ganham; milhares de empregos temporários; desvantagens: preços altos de hospedagem, barulho, sujeira, empregos informais; tendência de descentralizar.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (carta de comerciante aos vizinhos)",
+    "Usa informações da reportagem sem copiar",
+    "Reconhece os incômodos e propõe compromissos",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Prezados vizinhos,\n\nCom a chegada do Carnaval, escrevo para explicar por que esta festa é tão importante para nosso bairro. Segundo estudos, o Carnaval movimenta bilhões de reais e gera milhares de empregos temporários, em hotéis, bares, restaurantes e no comércio. Muitos de nós dependemos dessa renda para o resto do ano.\n\nSei que a festa traz incômodos, como o barulho e a sujeira, e que os preços sobem. Por isso, comprometo-me a manter minha pousada em silêncio depois da meia-noite e a contratar uma equipe de limpeza para a nossa rua nos dias de festa.\n\nAgradeço a compreensão e convido todos para um café na pousada, no sábado.\n\nCordialmente,\nRoberto Lima"
+  },
+  {
+   "prompt": "Tarefa 2 (a partir do programa sobre voluntariado em hospitais). Você é aposentado e leu a entrevista com Dona Lúcia. Escreva uma carta ao coordenador do hospital oferecendo-se como voluntário e explicando o que pode fazer. (mínimo 100 palavras)",
+   "data": "Resumo do programa: Dona Lúcia é voluntária há 10 anos em um hospital infantil; lê histórias, brinca com crianças e conversa com famílias; vai duas vezes por semana; fez treinamento; convida outros aposentados.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (carta formal oferecendo-se como voluntário)",
+    "Usa informações do programa de forma adequada",
+    "Apresenta o que pode oferecer e a disponibilidade",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Prezado coordenador,\n\nOuvi no rádio o depoimento de Dona Lúcia Prado, voluntária do hospital infantil, e fiquei muito motivado. Tenho sessenta e dois anos, sou aposentado e professor de Música, e gostaria de me oferecer como voluntário.\n\nPosso tocar violão, cantar e ensinar canções simples às crianças internadas, além de ler histórias. Tenho disponibilidade nas terças e quintas, das 14h às 18h. Estou disposto a fazer o treinamento exigido pelo hospital, sobre higiene e comportamento.\n\nAcredito que a arte alegra o ambiente e ajuda na recuperação. Peço que me informe os documentos necessários e a data do próximo treinamento.\n\nAtenciosamente,\nAntônio Silveira"
+  },
+  {
+   "prompt": "Tarefa 3 (a partir do artigo sobre idosos e tecnologia). Você é monitor de uma oficina de inclusão digital. Escreva um texto para um folheto dirigido aos idosos, explicando os benefícios da tecnologia, como evitar golpes e convidando-os para a oficina. (mínimo 120 palavras)",
+   "data": "Resumo do artigo: idosos são o grupo que mais cresce na internet; benefícios: contato com a família, consultas por vídeo, autonomia; dificuldades: medo de errar, telas pequenas, golpes por ligação e mensagens falsas; especialistas indicam oficinas e linguagem simples.",
+   "min_words": 120,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (folheto, linguagem simples e acolhedora)",
+    "Usa informações do artigo sem copiar",
+    "Inclui dicas contra golpes e convite com informações práticas",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Venha aprender com a gente!\n\nA tecnologia pode facilitar a sua vida. Com o celular, você conversa com os netos por vídeo, marca consultas sem sair de casa e resolve questões do banco com mais autonomia. É normal ter medo de errar, mas aqui você aprende no seu ritmo, com paciência e linguagem simples.\n\nCuidado com os golpes! Nunca informe senhas ou códigos por telefone, mesmo que a pessoa diga que é do banco. Desconfie de mensagens que pedem dinheiro urgente e, se tiver dúvida, converse com um familiar antes de agir.\n\nNossas oficinas são gratuitas, às quartas-feiras, das 9h às 11h, na biblioteca do bairro. Basta trazer o seu celular. Não precisa se inscrever: é só chegar e perguntar tudo o que quiser!\n\nEsperamos você."
+  },
+  {
+   "prompt": "Tarefa 4 (a partir da carta de leitor sobre o transporte escolar). Você é o prefeito. Escreva uma carta resposta a Silvana Moreira, reconhecendo o problema, informando o que será feito para garantir o transporte e pedindo paciência. (mínimo 150 palavras)",
+   "data": "Resumo da carta: o ônibus escolar deixou de passar por causa do mau estado da estrada; a aluna caminha 3 km até a rodovia e pega uma van paga; muitos alunos faltam; a leitora pede garantia de transporte, um veículo menor ou um ponto de embarque mais próximo.",
+   "min_words": 150,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (resposta formal de um prefeito)",
+    "Reconhece o problema e responde às sugestões",
+    "Apresenta medidas imediatas e de longo prazo com prazos plausíveis",
+    "Usa registro formal, coesão e correção gramatical"
+   ],
+   "model": "Prezada Sra. Silvana Moreira,\n\nRecebi sua carta com preocupação e agradeço por trazer ao conhecimento público uma situação que não pode continuar. A educação é um direito constitucional, e nenhum aluno deve faltar às aulas por falta de transporte.\n\nReconheço que a prefeitura demorou a agir. Por isso, determinei que, a partir de segunda-feira, um veículo menor, adequado ao estado da estrada, faça o trajeto até a comunidade. Acolho sua sugestão de criar um ponto de embarque mais próximo das casas, e a secretaria de educação o definirá em conjunto com os moradores, ainda esta semana. Os custos com a van paga serão ressarcidos às famílias que já gastaram com passagem.\n\nQuanto à estrada, a obra de recuperação foi licitada e deve começar em trinta dias, com prazo de conclusão de noventa. Peço paciência e me comprometo a prestar contas mensalmente sobre o andamento, em nota pública e reunião com a comunidade.\n\nAtenciosamente,\nPrefeito Municipal"
+  }
+ ]
+}

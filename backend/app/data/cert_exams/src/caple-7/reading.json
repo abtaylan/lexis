@@ -1,0 +1,320 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 1: O azulejo",
+   "passage": "O azulejo é uma das imagens mais características de Portugal. Introduzido pelos árabes, que usavam peças de cerâmica decoradas, o azulejo foi adotado pelos portugueses no século XV e tornou-se uma forma de arte própria. Podem ver-se painéis de azulejos em igrejas, palácios, estações de comboio e até em fachadas de casas. Os temas variam: cenas religiosas, histórias de batalhas, paisagens e motivos geométricos. Além da beleza, os azulejos têm uma função prática: protegem as paredes da humidade e ajudam a manter as casas frescas no verão. Hoje, o Museu Nacional do Azulejo, em Lisboa, preserva milhares de peças, e muitos artistas contemporâneos continuam a usar esta técnica de formas inovadoras.",
+   "qs": [
+    {
+     "q": "Qual é o tema do texto?",
+     "o": [
+      "A história, os usos e o valor do azulejo em Portugal",
+      "O trabalho dos árabes",
+      "A cerâmica moderna",
+      "Os museus de Lisboa"
+     ],
+     "c": "a",
+     "e": "Fala-se do azulejo Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quem introduziu o azulejo?",
+     "o": [
+      "Os árabes",
+      "Os franceses",
+      "Os espanhóis",
+      "Os romanos"
+     ],
+     "c": "a",
+     "e": "Os portugueses adotaram-no depois.",
+     "t": "detail"
+    },
+    {
+     "q": "Em que século foi adotado pelos portugueses?",
+     "o": [
+      "No século XV",
+      "No século XX",
+      "No século X",
+      "No século XXI"
+     ],
+     "c": "a",
+     "e": "Foi no século XV Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Onde se podem ver azulejos?",
+     "o": [
+      "Em igrejas, palácios, estações e fachadas",
+      "Só em museus",
+      "Só em casas",
+      "Só em jardins"
+     ],
+     "c": "a",
+     "e": "São muitos lugares Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que função prática têm os azulejos?",
+     "o": [
+      "Protegem da humidade e refrescam as casas",
+      "Aquecem",
+      "Decoram apenas",
+      "Protegem do ruído"
+     ],
+     "c": "a",
+     "e": "São úteis no clima Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que fazem hoje os artistas contemporâneos?",
+     "o": [
+      "Usam a técnica de formas inovadoras",
+      "Abandonam-na",
+      "Só a copiam",
+      "Só a vendem"
+     ],
+     "c": "a",
+     "e": "Continuam a usar o azulejo.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 2: Regulamento da piscina municipal",
+   "passage": "Para garantir a segurança e o conforto de todos os utentes, solicita-se o cumprimento das seguintes regras. É obrigatório o uso de touca e de fato de banho, não sendo permitidos calções de rua. Antes de entrar na água, os utentes devem tomar duche. As crianças com menos de dez anos só podem utilizar a piscina acompanhadas por um adulto. Não é permitido comer nem beber na zona dos tanques. O acesso à piscina é interrompido durante trinta minutos em caso de trovoada. O horário de funcionamento é das sete às vinte e duas horas, de segunda a sexta-feira, e das nove às dezanove aos fins de semana. O incumprimento destas regras pode levar à expulsão.",
+   "qs": [
+    {
+     "q": "Qual é o objetivo do texto?",
+     "o": [
+      "Informar as regras de utilização da piscina",
+      "Anunciar um evento",
+      "Pedir donativos",
+      "Vender bilhetes"
+     ],
+     "c": "a",
+     "e": "É um regulamento Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que é obrigatório usar?",
+     "o": [
+      "Touca e fato de banho",
+      "Calções de rua",
+      "Chinelos de casa",
+      "Óculos"
+     ],
+     "c": "a",
+     "e": "Não se permitem calções de rua.",
+     "t": "detail"
+    },
+    {
+     "q": "O que devem fazer os utentes antes de entrar na água?",
+     "o": [
+      "Tomar duche",
+      "Aquecer",
+      "Comer",
+      "Pagar"
+     ],
+     "c": "a",
+     "e": "É uma regra de higiene Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quem pode usar a piscina acompanhado de adulto?",
+     "o": [
+      "Crianças com menos de dez anos",
+      "Todos",
+      "Idosos",
+      "Adolescentes"
+     ],
+     "c": "a",
+     "e": "É uma regra para menores.",
+     "t": "detail"
+    },
+    {
+     "q": "O que acontece em caso de trovoada?",
+     "o": [
+      "O acesso é interrompido durante trinta minutos",
+      "A piscina fecha o dia",
+      "Nada",
+      "Pagam-se multas"
+     ],
+     "c": "a",
+     "e": "Por segurança Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é o horário aos fins de semana?",
+     "o": [
+      "Das nove às dezanove horas",
+      "Das sete às vinte e duas",
+      "Das oito às doze",
+      "Fecha"
+     ],
+     "c": "a",
+     "e": "É diferente do horário semanal.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Texto 3: Opinião: Semana de quatro dias",
+   "passage": "Alguns países estão a testar a semana de trabalho de quatro dias, sem redução de salário. Os resultados de várias experiências, incluindo uma em Portugal, mostram que os trabalhadores se sentem menos stressados e mais satisfeitos, e que a produtividade se mantém ou até aumenta. Sou a favor desta medida, porque um trabalhador descansado trabalha melhor. Contudo, reconheço que nem todos os setores a podem aplicar com facilidade. Serviços como hospitais, lojas ou restaurantes precisam de funcionar todos os dias, e reduzir o horário poderia exigir contratar mais pessoas, aumentando os custos. Por isso, penso que cada empresa deveria adaptar o modelo à sua realidade, com o apoio do Estado nos setores onde a mudança for mais difícil.",
+   "qs": [
+    {
+     "q": "Qual é a posição do autor?",
+     "o": [
+      "É a favor, mas com adaptação por setor",
+      "É contra",
+      "É indiferente",
+      "Quer a semana de seis dias"
+     ],
+     "c": "a",
+     "e": "Defende com cautela Isto resulta do texto e da gramática.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "O que mostram as experiências?",
+     "o": [
+      "Menos stress, mais satisfação e produtividade estável",
+      "Mais despesas",
+      "Menos emprego",
+      "Mais faltas"
+     ],
+     "c": "a",
+     "e": "Os resultados são positivos.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque é a favor o autor?",
+     "o": [
+      "Um trabalhador descansado trabalha melhor",
+      "É a lei",
+      "É moda",
+      "Ganha-se mais"
+     ],
+     "c": "a",
+     "e": "É o argumento principal Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que setores têm mais dificuldade?",
+     "o": [
+      "Hospitais, lojas e restaurantes",
+      "Escritórios",
+      "Escolas",
+      "Bancos"
+     ],
+     "c": "a",
+     "e": "Precisam de funcionar todos os dias.",
+     "t": "detail"
+    },
+    {
+     "q": "A palavra \"produtividade\" refere-se a...",
+     "o": [
+      "a quantidade e eficiência do trabalho",
+      "ao salário",
+      "ao horário",
+      "à idade"
+     ],
+     "c": "a",
+     "e": "É a eficiência do trabalho.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "O que propõe o autor para os setores mais difíceis?",
+     "o": [
+      "Apoio do Estado",
+      "Proibir",
+      "Aumentar horas",
+      "Fechar"
+     ],
+     "c": "a",
+     "e": "Pede apoio para a mudança.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Texto 4: Entrevista a um médico de família",
+   "passage": "O doutor António Lopes, de 58 anos, é médico de família num centro de saúde do Seixal. Tem cerca de mil e novecentos utentes e diz que a maior dificuldade é o tempo: \"Cada consulta dura em média quinze minutos, o que é pouco para ouvir as pessoas com atenção.\" Considera que o seu trabalho vai além da doença: muitas vezes, aconselha sobre alimentação, exercício e problemas familiares. Preocupa-o o envelhecimento da população e a falta de médicos novos que queiram trabalhar nos centros de saúde. Defende que o Estado deve melhorar as condições, com salários mais justos e mais tempo por doente. \"Gosto do que faço, porque conheço as famílias e acompanho-as ao longo dos anos.\"",
+   "qs": [
+    {
+     "q": "Sobre o que é a entrevista?",
+     "o": [
+      "O trabalho e as preocupações de um médico de família",
+      "A saúde dos idosos",
+      "Os hospitais públicos",
+      "A formação de médicos"
+     ],
+     "c": "a",
+     "e": "O médico fala da sua profissão.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quantos utentes tem o médico?",
+     "o": [
+      "Cerca de mil e novecentos",
+      "Cem",
+      "Cinco mil",
+      "Duzentos"
+     ],
+     "c": "a",
+     "e": "Tem cerca de 1900 Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto dura em média uma consulta?",
+     "o": [
+      "Quinze minutos",
+      "Uma hora",
+      "Cinco minutos",
+      "Meia hora"
+     ],
+     "c": "a",
+     "e": "É pouco, segundo ele Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Além da doença, sobre o que aconselha?",
+     "o": [
+      "Alimentação, exercício e problemas familiares",
+      "Dinheiro",
+      "Viagens",
+      "Impostos"
+     ],
+     "c": "a",
+     "e": "O trabalho vai além da doença.",
+     "t": "detail"
+    },
+    {
+     "q": "O que o preocupa?",
+     "o": [
+      "O envelhecimento da população e a falta de médicos novos",
+      "A falta de doentes",
+      "A falta de hospitais",
+      "O salário alto"
+     ],
+     "c": "a",
+     "e": "Dois problemas Isto resulta do texto e da gramática.",
+     "t": "inference"
+    },
+    {
+     "q": "Porque gosta do que faz?",
+     "o": [
+      "Conhece as famílias e acompanha-as ao longo dos anos",
+      "Ganha muito",
+      "Trabalha pouco",
+      "Viaja"
+     ],
+     "c": "a",
+     "e": "Valoriza a relação Isto resulta do texto e da gramática.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

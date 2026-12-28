@@ -1,0 +1,320 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 1: A Serra da Estrela",
+   "passage": "A Serra da Estrela é a montanha mais alta de Portugal continental, com cerca de dois mil metros de altitude. No inverno, a neve atrai milhares de visitantes que praticam desportos de neve ou simplesmente passeiam. No resto do ano, é um destino para caminhadas, observação de aves e provas de queijo, uma vez que a região é famosa pelo queijo da Serra, feito com leite de ovelha. O Parque Natural protege a flora e a fauna, incluindo espécies raras como o lobo-ibérico. Contudo, os incêndios florestais de 2022 devastaram grandes áreas, e a regeneração será lenta. Atualmente, há projetos de reflorestação com espécies autóctones, que resistem melhor ao fogo.",
+   "qs": [
+    {
+     "q": "Qual é o tema do texto?",
+     "o": [
+      "A Serra da Estrela, o seu interesse e os seus desafios",
+      "A história do queijo",
+      "O desporto de inverno",
+      "A vida dos lobos"
+     ],
+     "c": "a",
+     "e": "Descreve a serra Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Qual é a altitude aproximada da serra?",
+     "o": [
+      "Dois mil metros",
+      "Cem metros",
+      "Mil metros",
+      "Cinco mil metros"
+     ],
+     "c": "a",
+     "e": "É a mais alta do continente.",
+     "t": "detail"
+    },
+    {
+     "q": "O que atrai visitantes no inverno?",
+     "o": [
+      "A neve",
+      "O sol",
+      "A chuva",
+      "O vento"
+     ],
+     "c": "a",
+     "e": "Praticam desportos de neve.",
+     "t": "detail"
+    },
+    {
+     "q": "Com que leite se faz o queijo da Serra?",
+     "o": [
+      "De ovelha",
+      "De vaca",
+      "De cabra",
+      "De búfala"
+     ],
+     "c": "a",
+     "e": "É a fama da região Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que devastou grandes áreas em 2022?",
+     "o": [
+      "Incêndios florestais",
+      "Cheias",
+      "Tempestades",
+      "Pragas"
+     ],
+     "c": "a",
+     "e": "A regeneração é lenta Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque se usam espécies autóctones na reflorestação?",
+     "o": [
+      "Resistem melhor ao fogo",
+      "Crescem mais rápido",
+      "São mais baratas",
+      "São mais bonitas"
+     ],
+     "c": "a",
+     "e": "O texto diz que resistem melhor.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 2: Carta de apresentação para um emprego",
+   "passage": "Exmos. Senhores,\n\nVenho candidatar-me ao lugar de assistente administrativo anunciado no vosso site. Sou licenciada em Gestão e tenho três anos de experiência em secretariado numa empresa de transportes, onde era responsável pela organização da agenda, pela receção de clientes e pela gestão de documentos. Domino o Microsoft Office e falo inglês e espanhol. Considero-me uma pessoa organizada, responsável e com facilidade em trabalhar em equipa. Procuro uma nova oportunidade para crescer profissionalmente numa empresa dinâmica como a vossa. Anexo o meu currículo e fico disponível para uma entrevista, em qualquer momento que considerem conveniente.\n\nCom os melhores cumprimentos,\nSofia Marques",
+   "qs": [
+    {
+     "q": "Qual é o objetivo da carta?",
+     "o": [
+      "Candidatar-se a um emprego",
+      "Pedir um aumento",
+      "Reclamar",
+      "Despedir-se"
+     ],
+     "c": "a",
+     "e": "Candidata-se a assistente.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Qual é a formação da autora?",
+     "o": [
+      "Licenciatura em Gestão",
+      "Direito",
+      "Medicina",
+      "Engenharia"
+     ],
+     "c": "a",
+     "e": "É licenciada em Gestão Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanta experiência tem?",
+     "o": [
+      "Três anos",
+      "Dez anos",
+      "Seis meses",
+      "Nenhuma"
+     ],
+     "c": "a",
+     "e": "Em secretariado numa empresa de transportes.",
+     "t": "detail"
+    },
+    {
+     "q": "Que línguas fala?",
+     "o": [
+      "Inglês e espanhol",
+      "Francês",
+      "Alemão",
+      "Italiano"
+     ],
+     "c": "a",
+     "e": "Domina também o Office Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Como se descreve a autora?",
+     "o": [
+      "Organizada, responsável e com facilidade em equipa",
+      "Tímida",
+      "Impulsiva",
+      "Rebelde"
+     ],
+     "c": "a",
+     "e": "São as qualidades referidas.",
+     "t": "detail"
+    },
+    {
+     "q": "O que anexa à carta?",
+     "o": [
+      "O currículo",
+      "O diploma",
+      "Uma fotografia",
+      "Uma carta de recomendação"
+     ],
+     "c": "a",
+     "e": "Fica disponível para entrevista.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Texto 3: Opinião: Aprender línguas",
+   "passage": "Há quem pense que aprender línguas estrangeiras é um luxo, mas eu considero que é uma necessidade num mundo cada vez mais globalizado. Falar várias línguas abre portas profissionais, permite viajar com mais autonomia e ajuda a compreender outras culturas. Estudos recentes sugerem que o bilinguismo pode até retardar o envelhecimento do cérebro. Algumas pessoas queixam-se de que é muito difícil aprender depois de adultas, mas a verdade é que o essencial é a prática regular e a motivação, mais do que a idade. As aplicações e os vídeos online facilitam hoje o estudo, embora nada substitua o contacto com falantes nativos. Por isso, aconselho todos a começarem, mesmo que seja com apenas dez minutos por dia.",
+   "qs": [
+    {
+     "q": "Qual é a posição do autor?",
+     "o": [
+      "Defende que aprender línguas é uma necessidade",
+      "Acha que é um luxo",
+      "Acha que é inútil",
+      "É indiferente"
+     ],
+     "c": "a",
+     "e": "Dá vários motivos Isto resulta do texto e da gramática.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "Que vantagens refere o autor?",
+     "o": [
+      "Oportunidades profissionais, viagens e compreensão cultural",
+      "Dinheiro",
+      "Fama",
+      "Amigos"
+     ],
+     "c": "a",
+     "e": "São as três vantagens Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que sugerem estudos recentes?",
+     "o": [
+      "O bilinguismo pode retardar o envelhecimento do cérebro",
+      "Ser bilingue dá mais salário",
+      "É inútil",
+      "Só os jovens aprendem"
+     ],
+     "c": "a",
+     "e": "É um benefício cognitivo.",
+     "t": "detail"
+    },
+    {
+     "q": "O que pensa o autor sobre aprender em adulto?",
+     "o": [
+      "O essencial é a prática e a motivação",
+      "É impossível",
+      "É muito caro",
+      "Só se aprende com professores"
+     ],
+     "c": "a",
+     "e": "A idade importa menos Isto resulta do texto e da gramática.",
+     "t": "attitude"
+    },
+    {
+     "q": "O que nada substitui, segundo o autor?",
+     "o": [
+      "O contacto com falantes nativos",
+      "As aplicações",
+      "Os livros",
+      "Os vídeos"
+     ],
+     "c": "a",
+     "e": "Facilitam, mas não substituem.",
+     "t": "detail"
+    },
+    {
+     "q": "Que conselho dá o autor?",
+     "o": [
+      "Começar, mesmo com dez minutos por dia",
+      "Esperar",
+      "Contratar professor",
+      "Viajar"
+     ],
+     "c": "a",
+     "e": "É um conselho prático Isto resulta do texto e da gramática.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Texto 4: Entrevista a um mecânico de bicicletas",
+   "passage": "Paulo Neves, de 36 anos, abriu há cinco anos uma pequena oficina de bicicletas no Porto. \"Sempre gostei de mecânica, mas não de trabalhar num escritório\", conta. A oficina repara bicicletas de todos os tipos, mas especializou-se em bicicletas elétricas, cuja procura aumentou muito. Paulo diz que o negócio cresce com a mudança de hábitos: \"As pessoas querem deslocar-se de forma mais saudável e barata.\" As maiores dificuldades são a dificuldade em encontrar peças e a falta de ciclovias seguras na cidade. Aos clientes, aconselha que façam uma revisão anual e que usem sempre capacete. \"A bicicleta é divertida, mas a segurança vem primeiro.\"",
+   "qs": [
+    {
+     "q": "Sobre o que é a entrevista?",
+     "o": [
+      "A oficina de bicicletas de Paulo",
+      "O ciclismo profissional",
+      "As ciclovias do Porto",
+      "As bicicletas elétricas"
+     ],
+     "c": "a",
+     "e": "Paulo fala do negócio Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Há quanto tempo abriu Paulo a oficina?",
+     "o": [
+      "Há cinco anos",
+      "Há um ano",
+      "Há vinte anos",
+      "Há dois meses"
+     ],
+     "c": "a",
+     "e": "Abriu uma pequena oficina.",
+     "t": "detail"
+    },
+    {
+     "q": "Em que se especializou?",
+     "o": [
+      "Em bicicletas elétricas",
+      "Em bicicletas antigas",
+      "Em motas",
+      "Em carros"
+     ],
+     "c": "a",
+     "e": "A procura aumentou Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque cresce o negócio?",
+     "o": [
+      "As pessoas querem deslocar-se de forma mais saudável e barata",
+      "Há mais turistas",
+      "Há menos carros",
+      "Há mais estradas"
+     ],
+     "c": "a",
+     "e": "Mudaram os hábitos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que dificuldades refere?",
+     "o": [
+      "Encontrar peças e falta de ciclovias seguras",
+      "Falta de clientes",
+      "Falta de dinheiro",
+      "Falta de espaço"
+     ],
+     "c": "a",
+     "e": "São dois problemas Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que conselho dá aos clientes?",
+     "o": [
+      "Fazer revisão anual e usar capacete",
+      "Comprar uma nova",
+      "Evitar a cidade",
+      "Andar devagar"
+     ],
+     "c": "a",
+     "e": "A segurança vem primeiro.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

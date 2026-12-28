@@ -1,0 +1,54 @@
+=== l1 | Excerto 1: Na agência de viagens
+Funcionária: Bom dia, em que posso ajudar?
+Cliente: Bom dia. Gostava de reservar uma viagem para os Açores, para duas pessoas, na primeira semana de julho.
+Funcionária: Muito bem. Temos um pacote de cinco noites em São Miguel, com voo, hotel e pequeno-almoço, por quatrocentos e oitenta euros por pessoa.
+Cliente: O aluguer de carro está incluído?
+Funcionária: Não, mas posso acrescentar por mais cinquenta euros por dia. Recomendo, porque a ilha é grande e os transportes públicos são limitados.
+Cliente: Então prefiro incluir o carro apenas por três dias. E o voo, de que aeroporto parte?
+Funcionária: Parte de Lisboa às oito da manhã. Se preferir, também há voos do Porto, mas custam mais cem euros.
+Cliente: Fico com Lisboa. Posso pagar em duas prestações?
+Funcionária: Pode, com um sinal de trinta por cento hoje.
+---
+Q|main_idea|a|O que quer fazer o cliente?|Reservar uma viagem aos Açores|Cancelar uma viagem|Alugar um carro apenas|Mudar de hotel|Quer reservar uma viagem.
+Q|detail|a|Quanto custa o pacote por pessoa?|Quatrocentos e oitenta euros|Cinquenta euros|Cem euros|Seiscentos euros|O pacote custa 480 euros por pessoa.
+Q|detail|a|Durante quantos dias o cliente quer o carro?|Três dias|Cinco dias|Um dia|Uma semana|Prefere incluir o carro por três dias.
+Q|detail|a|Porque recomenda a funcionária alugar carro?|A ilha é grande e os transportes são limitados|O carro é gratuito|Há muito trânsito|É obrigatório|Os transportes públicos são limitados.
+Q|detail|a|Como quer o cliente pagar?|Em duas prestações com um sinal de trinta por cento|Tudo no ato da reserva|Só no regresso|Em dez prestações|Paga em prestações com sinal.
+=== l2 | Excerto 2: Rádio sobre alimentação
+Locutor: Hoje temos a nutricionista Ana Rocha para falar de hábitos alimentares dos portugueses. Ana, como estamos?
+Ana: Há aspetos positivos, como o consumo de peixe e de azeite, típicos da dieta mediterrânica. Mas os portugueses comem demasiado sal e açúcar, sobretudo nos produtos processados.
+Locutor: Que conselhos dá?
+Ana: Comece por ler os rótulos. Muitos alimentos aparentemente saudáveis, como cereais de pequeno-almoço ou iogurtes, têm muito açúcar. Cozinhe em casa sempre que possa e use ervas aromáticas em vez de sal.
+Locutor: E em relação às crianças?
+Ana: As escolas têm um papel importante. O ideal é que as cantinas ofereçam fruta e legumes todos os dias, e que se reduzam as bebidas açucaradas.
+Locutor: Obrigado, Ana.
+---
+Q|main_idea|a|Sobre o que fala a nutricionista?|Os hábitos alimentares dos portugueses|A história da gastronomia|As receitas tradicionais|A venda de alimentos|Fala de alimentação em Portugal.
+Q|detail|a|O que há de positivo na alimentação dos portugueses?|O consumo de peixe e azeite|O consumo de carne|O consumo de doces|O consumo de refrigerantes|Peixe e azeite são típicos da dieta mediterrânica.
+Q|detail|a|O que consomem os portugueses em excesso?|Sal e açúcar|Fruta|Legumes|Água|Há demasiado sal e açúcar.
+Q|detail|a|Que conselho dá a nutricionista sobre o sal?|Usar ervas aromáticas em vez de sal|Comer menos pão|Beber mais água|Comer fora|Aconselha ervas aromáticas.
+Q|detail|a|O que devem oferecer as cantinas escolares?|Fruta e legumes todos os dias|Mais doces|Refrigerantes|Fritos|Devem reduzir as bebidas açucaradas.
+=== l3 | Excerto 3: Conversa entre colegas
+Rita: Já soubeste que a empresa vai mudar para um escritório novo?
+Paulo: Sim, no próximo trimestre. Vai ficar perto da estação do Oriente, o que é ótimo para quem vem de comboio.
+Rita: Para mim é pior, porque venho de carro e o estacionamento vai ser limitado.
+Paulo: Eu ouvi dizer que vai haver um sorteio para os lugares.
+Rita: Isso parece-me injusto. Quem mora longe devia ter prioridade.
+Paulo: Podes propor isso na reunião de quinta-feira. Também podias combinar boleias com colegas da tua zona.
+Rita: Boa ideia. Vou ver se alguém de Cascais quer partilhar o carro.
+Paulo: Além disso, o novo escritório tem uma sala de descanso e um ginásio, o que é uma vantagem.
+Rita: Isso é verdade, vou aproveitar o ginásio.
+---
+Q|main_idea|a|Sobre o que conversam Rita e Paulo?|A mudança da empresa para um novo escritório|As férias|Um projeto|Um aumento salarial|Falam da mudança de escritório.
+Q|detail|a|Quando vai ser a mudança?|No próximo trimestre|Amanhã|Daqui a dois anos|No mês passado|A mudança será no próximo trimestre.
+Q|detail|a|Porque é que a mudança é pior para Rita?|O estacionamento vai ser limitado e ela vem de carro|Mora mais perto|Não gosta do escritório|Não tem carro|Rita viaja de carro Isto resulta do texto e da gramática.
+Q|detail|a|O que sugere Paulo a Rita?|Propor prioridade na reunião e combinar boleias|Mudar de emprego|Ir de comboio|Reclamar ao chefe|Sugere falar na reunião e partilhar carro.
+Q|detail|a|Que vantagem do novo escritório é referida?|Tem sala de descanso e ginásio|Tem piscina|Tem restaurante|Tem creche|O ginásio é uma vantagem.
+=== l4 | Excerto 4: Palestra sobre sono
+Boa tarde. Dormir bem é essencial para a saúde, mas muitos adultos dormem menos de sete horas por noite. A falta de sono prejudica a concentração, a memória e até o sistema imunitário. Hoje sabemos que o ecrã do telemóvel, antes de dormir, dificulta o adormecer, porque a luz azul engana o cérebro e faz-lhe pensar que ainda é de dia. Como melhorar? Deite-se e acorde sempre à mesma hora, evite cafeína depois do almoço e mantenha o quarto escuro e fresco. Se tiver dificuldades que durem várias semanas, procure o médico, pois pode existir uma perturbação do sono que tem tratamento.
+---
+Q|main_idea|a|Qual é o tema da palestra?|A importância do sono e como dormir melhor|O trabalho noturno|O uso de telemóveis|O sistema imunitário|Fala-se de dormir bem Isto resulta do texto e da gramática.
+Q|detail|a|Quantas horas dormem muitos adultos?|Menos de sete horas|Mais de dez horas|Oito horas|Nove horas|Muitos dormem menos de sete horas.
+Q|detail|a|O que prejudica a falta de sono?|A concentração, a memória e o sistema imunitário|A visão|A audição|O apetite|São referidos três aspetos.
+Q|detail|a|Porque é que o telemóvel dificulta o adormecer?|A luz azul engana o cérebro|O som é alto|Dá dores de cabeça|Aquece a mão|A luz azul faz pensar que é dia.
+Q|detail|a|O que deve fazer quem tem problemas durante várias semanas?|Procurar o médico|Beber café|Dormir de dia|Mudar de casa|Pode haver uma perturbação tratável.

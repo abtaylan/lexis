@@ -1,0 +1,30 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarefa 1. Escreva uma mensagem a um colega a pedir-lhe que o substitua no trabalho durante uma semana de férias. Explique o que deve fazer e ofereça algo em troca. (mínimo 80 palavras)",
+   "data": null,
+   "min_words": 80,
+   "minutes": 35,
+   "rubric": [
+    "Cumpre todos os pontos da tarefa (pedido, tarefas, oferta em troca)",
+    "Usa um registo semiformal adequado",
+    "Usa corretamente os tempos verbais e os conetores",
+    "Organiza o texto com saudação e despedida"
+   ],
+   "model": "Olá Ricardo,\n\nTudo bem? Queria pedir-te um favor: vou de férias de 5 a 12 de agosto e precisava que me substituísses durante essa semana. Basicamente, terias de responder aos e-mails dos clientes, atualizar a folha de cálculo das encomendas e participar na reunião de segunda-feira. Deixo-te tudo explicado num documento. Em troca, posso substituir-te no Natal, quando quiseres tirar uns dias. Se preferires, também te levo uma lembrança das minhas férias! Diz-me se consegues, por favor, e muito obrigada desde já.\n\nObrigada,\nMarta"
+  },
+  {
+   "prompt": "Tarefa 2. Escreva um texto de opinião sobre o tema: \"A tecnologia torna-nos mais isolados ou mais ligados aos outros?\" Dê a sua opinião com argumentos e conclua. (mínimo 120 palavras)",
+   "data": null,
+   "min_words": 120,
+   "minutes": 40,
+   "rubric": [
+    "Apresenta uma opinião clara",
+    "Dá pelo menos dois argumentos desenvolvidos",
+    "Usa conetores e uma estrutura clara (introdução, desenvolvimento, conclusão)",
+    "Usa vocabulário variado e gramática correta"
+   ],
+   "model": "Na minha opinião, a tecnologia pode tanto aproximar como isolar as pessoas, mas tudo depende da forma como a usamos.\n\nPor um lado, as ferramentas digitais permitem falar com a família e amigos que vivem longe, partilhar fotografias e conhecer pessoas com interesses semelhantes. Para muitos imigrantes, por exemplo, uma videochamada diária é uma ligação essencial às suas raízes.\n\nPor outro lado, o uso excessivo do telemóvel pode afastar-nos de quem está ao nosso lado. É comum ver pessoas num restaurante, cada uma a olhar para o seu ecrã, sem conversar. Além disso, as redes sociais podem criar a ilusão de companhia, enquanto a solidão aumenta.\n\nEm conclusão, a tecnologia é uma ferramenta: ajuda quando a usamos para complementar os contactos reais, mas prejudica quando os substitui."
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 3: Reportagem — Turismo de base comunitária",
+   "passage": "Em vilarejos da Amazônia, moradores têm recebido turistas em suas próprias casas, em um modelo chamado turismo de base comunitária. Diferentemente do turismo de massa, o lucro fica na comunidade: as famílias oferecem hospedagem, alimentação e passeios guiados por trilhas e igarapés. Em uma comunidade do Pará, por exemplo, a renda do turismo representa hoje cerca de metade do orçamento familiar, superando a pesca. Os visitantes aprendem sobre a cultura local, o uso de plantas medicinais e a preservação da floresta. Apesar do sucesso, há desafios, como a falta de acesso à internet, a dificuldade de transporte durante a época da cheia e a necessidade de capacitação para atender turistas estrangeiros. Para os especialistas, o modelo só funciona se as decisões forem tomadas coletivamente e se o número de visitantes for limitado, para evitar danos ao ambiente.",
+   "qs": [
+    {
+     "q": "Qual é o tema do texto?",
+     "o": [
+      "O turismo de base comunitária na Amazônia",
+      "A pesca no Pará",
+      "A história da floresta",
+      "O turismo de massa"
+     ],
+     "c": "a",
+     "e": "Descreve um modelo de turismo.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Onde ficam os lucros desse modelo?",
+     "o": [
+      "Na própria comunidade",
+      "Em grandes empresas",
+      "No governo",
+      "Em agências"
+     ],
+     "c": "a",
+     "e": "Diferente do turismo de massa.",
+     "t": "detail"
+    },
+    {
+     "q": "O que as famílias oferecem?",
+     "o": [
+      "Hospedagem, alimentação e passeios guiados",
+      "Só hospedagem",
+      "Só passeios de barco",
+      "Empregos"
+     ],
+     "c": "a",
+     "e": "São os serviços citados Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "O que representa a renda do turismo em uma comunidade do Pará?",
+     "o": [
+      "Cerca de metade do orçamento familiar",
+      "Todo o orçamento",
+      "Dez por cento",
+      "Nada"
+     ],
+     "c": "a",
+     "e": "Supera a pesca Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que desafios existem?",
+     "o": [
+      "Internet, transporte na cheia e capacitação",
+      "Excesso de turistas",
+      "Falta de comida",
+      "Falta de floresta"
+     ],
+     "c": "a",
+     "e": "São os problemas citados.",
+     "t": "detail"
+    },
+    {
+     "q": "Quando o modelo funciona, segundo os especialistas?",
+     "o": [
+      "Quando há decisões coletivas e número limitado de visitantes",
+      "Quando há muitos turistas",
+      "Quando o governo decide",
+      "Quando há hotéis grandes"
+     ],
+     "c": "a",
+     "e": "Evita danos ao ambiente Isso resulta do texto.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 4: Carta de leitor — Horário das escolas",
+   "passage": "Senhor editor,\nLi no seu jornal que a secretaria de educação estuda mudar o horário de entrada das escolas para as sete horas da manhã. Como mãe de dois adolescentes, quero registrar minha preocupação. Estudos mostram que os jovens precisam de mais sono do que os adultos e que, nessa idade, o relógio biológico faz com que durmam mais tarde. Acordar às cinco e meia para chegar à escola a tempo prejudicaria a saúde e o rendimento escolar. Além disso, muitas famílias dependem do transporte público, que na região é precário e perigoso no início da manhã. Reconheço que o objetivo seria evitar o calor do meio-dia, mas existem outras soluções, como ventilação nas salas e aulas de educação física em horários mais frescos. Peço que a secretaria ouça pais e alunos antes de decidir.\nCordialmente,\nAna Lúcia Teixeira",
+   "qs": [
+    {
+     "q": "Qual é o objetivo da carta?",
+     "o": [
+      "Manifestar preocupação com uma possível mudança de horário",
+      "Elogiar a secretaria",
+      "Pedir vagas",
+      "Anunciar um evento"
+     ],
+     "c": "a",
+     "e": "A leitora discorda da medida.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que estuda a secretaria de educação?",
+     "o": [
+      "Mudar a entrada das escolas para as sete horas",
+      "Fechar escolas",
+      "Aumentar férias",
+      "Criar aulas aos sábados"
+     ],
+     "c": "a",
+     "e": "É o que a leitora leu Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que argumento usa sobre os adolescentes?",
+     "o": [
+      "Precisam de mais sono e dormem mais tarde",
+      "Gostam de acordar cedo",
+      "Não estudam",
+      "Preferem o calor"
+     ],
+     "c": "a",
+     "e": "Menciona o relógio biológico.",
+     "t": "detail"
+    },
+    {
+     "q": "Que problema cita sobre o transporte?",
+     "o": [
+      "É precário e perigoso no início da manhã",
+      "É caro",
+      "É rápido",
+      "É confortável"
+     ],
+     "c": "a",
+     "e": "Muitas famílias dependem dele.",
+     "t": "detail"
+    },
+    {
+     "q": "Que objetivo a leitora reconhece na medida?",
+     "o": [
+      "Evitar o calor do meio-dia",
+      "Economizar dinheiro",
+      "Dar mais férias",
+      "Fechar escolas"
+     ],
+     "c": "a",
+     "e": "Mas sugere outras soluções.",
+     "t": "attitude"
+    },
+    {
+     "q": "O que ela pede à secretaria?",
+     "o": [
+      "Que ouça pais e alunos antes de decidir",
+      "Que adie as férias",
+      "Que reduza salários",
+      "Que contrate professores"
+     ],
+     "c": "a",
+     "e": "É o pedido final Isso resulta do texto.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

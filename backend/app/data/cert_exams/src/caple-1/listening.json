@@ -1,0 +1,272 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Na agência de viagens",
+   "passage": "Funcionária: Bom dia, em que posso ajudar?\nCliente: Bom dia. Gostava de reservar uma viagem para os Açores, para duas pessoas, na primeira semana de julho.\nFuncionária: Muito bem. Temos um pacote de cinco noites em São Miguel, com voo, hotel e pequeno-almoço, por quatrocentos e oitenta euros por pessoa.\nCliente: O aluguer de carro está incluído?\nFuncionária: Não, mas posso acrescentar por mais cinquenta euros por dia. Recomendo, porque a ilha é grande e os transportes públicos são limitados.\nCliente: Então prefiro incluir o carro apenas por três dias. E o voo, de que aeroporto parte?\nFuncionária: Parte de Lisboa às oito da manhã. Se preferir, também há voos do Porto, mas custam mais cem euros.\nCliente: Fico com Lisboa. Posso pagar em duas prestações?\nFuncionária: Pode, com um sinal de trinta por cento hoje.",
+   "qs": [
+    {
+     "q": "O que quer fazer o cliente?",
+     "o": [
+      "Reservar uma viagem aos Açores",
+      "Cancelar uma viagem",
+      "Alugar um carro apenas",
+      "Mudar de hotel"
+     ],
+     "c": "a",
+     "e": "Quer reservar uma viagem.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quanto custa o pacote por pessoa?",
+     "o": [
+      "Quatrocentos e oitenta euros",
+      "Cinquenta euros",
+      "Cem euros",
+      "Seiscentos euros"
+     ],
+     "c": "a",
+     "e": "O pacote custa 480 euros por pessoa.",
+     "t": "detail"
+    },
+    {
+     "q": "Durante quantos dias o cliente quer o carro?",
+     "o": [
+      "Três dias",
+      "Cinco dias",
+      "Um dia",
+      "Uma semana"
+     ],
+     "c": "a",
+     "e": "Prefere incluir o carro por três dias.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque recomenda a funcionária alugar carro?",
+     "o": [
+      "A ilha é grande e os transportes são limitados",
+      "O carro é gratuito",
+      "Há muito trânsito",
+      "É obrigatório"
+     ],
+     "c": "a",
+     "e": "Os transportes públicos são limitados.",
+     "t": "detail"
+    },
+    {
+     "q": "Como quer o cliente pagar?",
+     "o": [
+      "Em duas prestações com um sinal de trinta por cento",
+      "Tudo no ato da reserva",
+      "Só no regresso",
+      "Em dez prestações"
+     ],
+     "c": "a",
+     "e": "Paga em prestações com sinal.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: Rádio sobre alimentação",
+   "passage": "Locutor: Hoje temos a nutricionista Ana Rocha para falar de hábitos alimentares dos portugueses. Ana, como estamos?\nAna: Há aspetos positivos, como o consumo de peixe e de azeite, típicos da dieta mediterrânica. Mas os portugueses comem demasiado sal e açúcar, sobretudo nos produtos processados.\nLocutor: Que conselhos dá?\nAna: Comece por ler os rótulos. Muitos alimentos aparentemente saudáveis, como cereais de pequeno-almoço ou iogurtes, têm muito açúcar. Cozinhe em casa sempre que possa e use ervas aromáticas em vez de sal.\nLocutor: E em relação às crianças?\nAna: As escolas têm um papel importante. O ideal é que as cantinas ofereçam fruta e legumes todos os dias, e que se reduzam as bebidas açucaradas.\nLocutor: Obrigado, Ana.",
+   "qs": [
+    {
+     "q": "Sobre o que fala a nutricionista?",
+     "o": [
+      "Os hábitos alimentares dos portugueses",
+      "A história da gastronomia",
+      "As receitas tradicionais",
+      "A venda de alimentos"
+     ],
+     "c": "a",
+     "e": "Fala de alimentação em Portugal.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que há de positivo na alimentação dos portugueses?",
+     "o": [
+      "O consumo de peixe e azeite",
+      "O consumo de carne",
+      "O consumo de doces",
+      "O consumo de refrigerantes"
+     ],
+     "c": "a",
+     "e": "Peixe e azeite são típicos da dieta mediterrânica.",
+     "t": "detail"
+    },
+    {
+     "q": "O que consomem os portugueses em excesso?",
+     "o": [
+      "Sal e açúcar",
+      "Fruta",
+      "Legumes",
+      "Água"
+     ],
+     "c": "a",
+     "e": "Há demasiado sal e açúcar.",
+     "t": "detail"
+    },
+    {
+     "q": "Que conselho dá a nutricionista sobre o sal?",
+     "o": [
+      "Usar ervas aromáticas em vez de sal",
+      "Comer menos pão",
+      "Beber mais água",
+      "Comer fora"
+     ],
+     "c": "a",
+     "e": "Aconselha ervas aromáticas.",
+     "t": "detail"
+    },
+    {
+     "q": "O que devem oferecer as cantinas escolares?",
+     "o": [
+      "Fruta e legumes todos os dias",
+      "Mais doces",
+      "Refrigerantes",
+      "Fritos"
+     ],
+     "c": "a",
+     "e": "Devem reduzir as bebidas açucaradas.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Excerto 3: Conversa entre colegas",
+   "passage": "Rita: Já soubeste que a empresa vai mudar para um escritório novo?\nPaulo: Sim, no próximo trimestre. Vai ficar perto da estação do Oriente, o que é ótimo para quem vem de comboio.\nRita: Para mim é pior, porque venho de carro e o estacionamento vai ser limitado.\nPaulo: Eu ouvi dizer que vai haver um sorteio para os lugares.\nRita: Isso parece-me injusto. Quem mora longe devia ter prioridade.\nPaulo: Podes propor isso na reunião de quinta-feira. Também podias combinar boleias com colegas da tua zona.\nRita: Boa ideia. Vou ver se alguém de Cascais quer partilhar o carro.\nPaulo: Além disso, o novo escritório tem uma sala de descanso e um ginásio, o que é uma vantagem.\nRita: Isso é verdade, vou aproveitar o ginásio.",
+   "qs": [
+    {
+     "q": "Sobre o que conversam Rita e Paulo?",
+     "o": [
+      "A mudança da empresa para um novo escritório",
+      "As férias",
+      "Um projeto",
+      "Um aumento salarial"
+     ],
+     "c": "a",
+     "e": "Falam da mudança de escritório.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quando vai ser a mudança?",
+     "o": [
+      "No próximo trimestre",
+      "Amanhã",
+      "Daqui a dois anos",
+      "No mês passado"
+     ],
+     "c": "a",
+     "e": "A mudança será no próximo trimestre.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque é que a mudança é pior para Rita?",
+     "o": [
+      "O estacionamento vai ser limitado e ela vem de carro",
+      "Mora mais perto",
+      "Não gosta do escritório",
+      "Não tem carro"
+     ],
+     "c": "a",
+     "e": "Rita viaja de carro Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que sugere Paulo a Rita?",
+     "o": [
+      "Propor prioridade na reunião e combinar boleias",
+      "Mudar de emprego",
+      "Ir de comboio",
+      "Reclamar ao chefe"
+     ],
+     "c": "a",
+     "e": "Sugere falar na reunião e partilhar carro.",
+     "t": "detail"
+    },
+    {
+     "q": "Que vantagem do novo escritório é referida?",
+     "o": [
+      "Tem sala de descanso e ginásio",
+      "Tem piscina",
+      "Tem restaurante",
+      "Tem creche"
+     ],
+     "c": "a",
+     "e": "O ginásio é uma vantagem.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Excerto 4: Palestra sobre sono",
+   "passage": "Boa tarde. Dormir bem é essencial para a saúde, mas muitos adultos dormem menos de sete horas por noite. A falta de sono prejudica a concentração, a memória e até o sistema imunitário. Hoje sabemos que o ecrã do telemóvel, antes de dormir, dificulta o adormecer, porque a luz azul engana o cérebro e faz-lhe pensar que ainda é de dia. Como melhorar? Deite-se e acorde sempre à mesma hora, evite cafeína depois do almoço e mantenha o quarto escuro e fresco. Se tiver dificuldades que durem várias semanas, procure o médico, pois pode existir uma perturbação do sono que tem tratamento.",
+   "qs": [
+    {
+     "q": "Qual é o tema da palestra?",
+     "o": [
+      "A importância do sono e como dormir melhor",
+      "O trabalho noturno",
+      "O uso de telemóveis",
+      "O sistema imunitário"
+     ],
+     "c": "a",
+     "e": "Fala-se de dormir bem Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quantas horas dormem muitos adultos?",
+     "o": [
+      "Menos de sete horas",
+      "Mais de dez horas",
+      "Oito horas",
+      "Nove horas"
+     ],
+     "c": "a",
+     "e": "Muitos dormem menos de sete horas.",
+     "t": "detail"
+    },
+    {
+     "q": "O que prejudica a falta de sono?",
+     "o": [
+      "A concentração, a memória e o sistema imunitário",
+      "A visão",
+      "A audição",
+      "O apetite"
+     ],
+     "c": "a",
+     "e": "São referidos três aspetos.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque é que o telemóvel dificulta o adormecer?",
+     "o": [
+      "A luz azul engana o cérebro",
+      "O som é alto",
+      "Dá dores de cabeça",
+      "Aquece a mão"
+     ],
+     "c": "a",
+     "e": "A luz azul faz pensar que é dia.",
+     "t": "detail"
+    },
+    {
+     "q": "O que deve fazer quem tem problemas durante várias semanas?",
+     "o": [
+      "Procurar o médico",
+      "Beber café",
+      "Dormir de dia",
+      "Mudar de casa"
+     ],
+     "c": "a",
+     "e": "Pode haver uma perturbação tratável.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

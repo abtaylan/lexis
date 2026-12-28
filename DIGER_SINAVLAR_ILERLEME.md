@@ -110,3 +110,10 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - Dosyalar: backend/app/data/cert_exams/nt2-1..10.json (kaynak: src/nt2-N/). Mock 1 ücretsiz, 2-10 premium.
 - Yükleme (backend klasöründen): foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/nt2-$i.json --yaz }
 - Not: İçerik Claude tarafından yazıldı; anadil Hollandaca uzman gözden geçirmesi önerilir.
+
+## CAPLE DIPLE B2 (Portekizce) — 10 deneme TAMAM (28 Aralık 2026)
+- Format: Leitura 24 (4 metin x 6, 75 dk) + Oral 20 (4 parça x 5, 40 dk, TTS) + Estrutura 20 (4 grup x 5) + Yazma 2 görev (35 + 40 dk) = 66 madde. Konuşma (produção oral) kapsam dışı.
+- Dosyalar: backend/app/data/cert_exams/caple-1.json ... caple-10.json (kaynaklar src/caple-N/).
+- Ön yüz: cert-mock (web+mobil) CERT_LANG `caple: 'pt'`, ExamFlow/ExamFlowScreen hasMock listesine 'caple' eklendi.
+- Yükleme: `foreach ($i in 1..10) { python scripts/cert/upload_cert_mock.py app/data/cert_exams/caple-$i.json --yaz }` (backend klasöründen).
+- Not: içerik ana dili Portekizce olan biri tarafından gözden geçirilmedi; Mock 1 ücretsiz, 2-10 premium.

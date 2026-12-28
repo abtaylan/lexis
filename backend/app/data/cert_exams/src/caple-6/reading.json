@@ -1,0 +1,320 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 1: A cortiça portuguesa",
+   "passage": "Portugal é o maior produtor de cortiça do mundo, com mais de metade da produção mundial. A cortiça é extraída da casca do sobreiro, uma árvore que pode viver mais de duzentos anos. A casca é retirada à mão, de nove em nove anos, sem prejudicar a árvore, que volta a criar uma nova camada. Durante muito tempo, a cortiça serviu sobretudo para rolhas de garrafas de vinho. Hoje, é usada também em calçado, malas, painéis de isolamento e até em componentes de naves espaciais. Os especialistas valorizam-na porque é um material natural, renovável e leve. Contudo, o aumento das rolhas de plástico e as secas prolongadas ameaçam os sobreirais do Alentejo.",
+   "qs": [
+    {
+     "q": "Qual é o tema do texto?",
+     "o": [
+      "A produção e os usos da cortiça em Portugal",
+      "A história do vinho",
+      "A vida dos sobreiros",
+      "A indústria espacial"
+     ],
+     "c": "a",
+     "e": "Fala-se da cortiça portuguesa.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Que percentagem da produção mundial tem Portugal?",
+     "o": [
+      "Mais de metade",
+      "Um décimo",
+      "Um quarto",
+      "Quase nada"
+     ],
+     "c": "a",
+     "e": "Portugal é o maior produtor.",
+     "t": "detail"
+    },
+    {
+     "q": "Com que frequência se retira a casca?",
+     "o": [
+      "De nove em nove anos",
+      "Todos os anos",
+      "De dois em dois anos",
+      "De cem em cem anos"
+     ],
+     "c": "a",
+     "e": "A árvore refaz a casca Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Para que serve hoje a cortiça além das rolhas?",
+     "o": [
+      "Calçado, malas, isolamento e naves espaciais",
+      "Apenas rolhas",
+      "Apenas móveis",
+      "Papel"
+     ],
+     "c": "a",
+     "e": "O texto dá exemplos de novos usos.",
+     "t": "detail"
+    },
+    {
+     "q": "Que ameaças enfrentam os sobreirais?",
+     "o": [
+      "Rolhas de plástico e secas",
+      "Excesso de chuva",
+      "Falta de turistas",
+      "Falta de máquinas"
+     ],
+     "c": "a",
+     "e": "São referidas duas ameaças.",
+     "t": "inference"
+    },
+    {
+     "q": "A palavra \"renovável\" significa...",
+     "o": [
+      "que se pode regenerar",
+      "que se gasta",
+      "que é caro",
+      "que é raro"
+     ],
+     "c": "a",
+     "e": "O sobreiro refaz a casca.",
+     "t": "vocab_in_context"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 2: E-mail de reclamação à operadora",
+   "passage": "Exmos. Senhores,\n\nSou cliente da vossa empresa há três anos e escrevo para expressar o meu desagrado com o serviço de internet. Nas últimas seis semanas, a ligação caiu pelo menos três vezes por dia, o que me impede de trabalhar, pois faço teletrabalho. Contactei a linha de apoio quatro vezes e de cada vez fui informado de que um técnico viria, mas ninguém apareceu. Além disso, a fatura deste mês inclui um aumento de cinco euros que nunca me foi comunicado. Solicito que o problema seja resolvido em cinco dias e que me seja devolvido o valor do aumento. Caso contrário, serei obrigado a cancelar o contrato.\n\nAtenciosamente,\nMiguel Cardoso",
+   "qs": [
+    {
+     "q": "Qual é o objetivo do e-mail?",
+     "o": [
+      "Reclamar do serviço e exigir uma solução",
+      "Pedir um novo serviço",
+      "Elogiar a empresa",
+      "Cancelar o contrato"
+     ],
+     "c": "a",
+     "e": "O autor está insatisfeito.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Há quanto tempo é cliente?",
+     "o": [
+      "Há três anos",
+      "Há seis semanas",
+      "Há um ano",
+      "Há dez anos"
+     ],
+     "c": "a",
+     "e": "É cliente há três anos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é o problema com a internet?",
+     "o": [
+      "A ligação cai várias vezes por dia",
+      "É muito cara",
+      "É lenta apenas à noite",
+      "Não existe"
+     ],
+     "c": "a",
+     "e": "Cai pelo menos três vezes por dia.",
+     "t": "detail"
+    },
+    {
+     "q": "O que aconteceu quando contactou a linha de apoio?",
+     "o": [
+      "Prometeram um técnico que nunca apareceu",
+      "Resolveram logo",
+      "Ofereceram um desconto",
+      "Não atenderam"
+     ],
+     "c": "a",
+     "e": "Quatro contactos sem resultado.",
+     "t": "detail"
+    },
+    {
+     "q": "O que não lhe foi comunicado?",
+     "o": [
+      "Um aumento de cinco euros",
+      "Uma promoção",
+      "Um novo contrato",
+      "Uma interrupção"
+     ],
+     "c": "a",
+     "e": "A fatura inclui esse aumento.",
+     "t": "detail"
+    },
+    {
+     "q": "O que fará o autor se o problema não for resolvido?",
+     "o": [
+      "Cancelará o contrato",
+      "Mudará de casa",
+      "Pagará mais",
+      "Fará nova reclamação"
+     ],
+     "c": "a",
+     "e": "Ameaça cancelar o serviço.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Texto 3: Opinião: Crianças e redes sociais",
+   "passage": "Cada vez mais crianças com menos de doze anos têm contas nas redes sociais, mesmo que a idade mínima seja de treze. Em minha opinião, isto é preocupante. As redes expõem as crianças a conteúdos inadequados, ao contacto com desconhecidos e à pressão de comparar a sua vida com a dos outros. Além disso, o tempo passado nos ecrãs reduz o tempo de brincadeira e de sono. Alguns defendem que proibir seria inútil, pois as crianças arranjam sempre maneira de contornar as regras. Concordo que a proibição por si só não chega: é preciso que os pais acompanhem de perto o uso, definam horários e conversem com os filhos sobre os riscos. As plataformas também devem verificar melhor a idade dos utilizadores.",
+   "qs": [
+    {
+     "q": "Qual é a posição do autor?",
+     "o": [
+      "Preocupa-se e defende acompanhamento dos pais e melhor controlo das plataformas",
+      "Aprova o uso livre",
+      "Quer só proibir",
+      "Ignora o problema"
+     ],
+     "c": "a",
+     "e": "Pede mais regras e mais diálogo.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "Que idade mínima têm as redes sociais?",
+     "o": [
+      "Treze anos",
+      "Doze anos",
+      "Dezoito anos",
+      "Dez anos"
+     ],
+     "c": "a",
+     "e": "Mesmo que a idade mínima seja de treze.",
+     "t": "detail"
+    },
+    {
+     "q": "Que riscos refere o autor?",
+     "o": [
+      "Conteúdos inadequados, desconhecidos e pressão da comparação",
+      "Falta de dinheiro",
+      "Falta de amigos",
+      "Falta de livros"
+     ],
+     "c": "a",
+     "e": "São três riscos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que consequência têm os ecrãs no tempo das crianças?",
+     "o": [
+      "Menos brincadeira e menos sono",
+      "Mais estudo",
+      "Mais exercício",
+      "Mais leitura"
+     ],
+     "c": "a",
+     "e": "O tempo de ecrã reduz outras atividades.",
+     "t": "detail"
+    },
+    {
+     "q": "O que pensa o autor do argumento de que proibir seria inútil?",
+     "o": [
+      "Concorda em parte, mas defende acompanhamento",
+      "Discorda totalmente",
+      "Concorda totalmente",
+      "Não opina"
+     ],
+     "c": "a",
+     "e": "Diz que a proibição não chega.",
+     "t": "attitude"
+    },
+    {
+     "q": "O que devem fazer as plataformas?",
+     "o": [
+      "Verificar melhor a idade dos utilizadores",
+      "Fechar",
+      "Cobrar mais",
+      "Mudar de nome"
+     ],
+     "c": "a",
+     "e": "É o que o autor pede Isto resulta do texto e da gramática.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Texto 4: Entrevista a um guia turístico",
+   "passage": "Rui Matos, de 41 anos, é guia turístico em Lisboa há quinze anos. Começou por acaso: \"Fiz um passeio com amigos estrangeiros e percebi que gostava de contar a história da minha cidade.\" Hoje, mostra aos visitantes bairros como Alfama e Belém, mas procura também lugares menos conhecidos, longe da multidão. Considera que o seu papel é ensinar o turista a respeitar os moradores e a cultura local. O trabalho tem desafios: horários irregulares, a sazonalidade e a concorrência de aplicações que oferecem visitas automáticas. Rui acredita, no entanto, que nada substitui o contacto humano. \"Uma aplicação não responde às perguntas nem conta histórias com emoção.\"",
+   "qs": [
+    {
+     "q": "Sobre o que é a entrevista?",
+     "o": [
+      "A profissão e a visão de um guia turístico",
+      "A história de Lisboa",
+      "As aplicações turísticas",
+      "Os bairros de Lisboa"
+     ],
+     "c": "a",
+     "e": "Rui fala da sua profissão.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Como começou Rui a ser guia?",
+     "o": [
+      "Por acaso, depois de um passeio com amigos",
+      "Por concurso",
+      "Por curso",
+      "Por herança"
+     ],
+     "c": "a",
+     "e": "Descobriu o gosto num passeio.",
+     "t": "detail"
+    },
+    {
+     "q": "Que lugares procura mostrar?",
+     "o": [
+      "Também lugares menos conhecidos",
+      "Só os mais famosos",
+      "Só museus",
+      "Só praias"
+     ],
+     "c": "a",
+     "e": "Fugir da multidão Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é o papel do guia, segundo Rui?",
+     "o": [
+      "Ensinar o turista a respeitar moradores e cultura",
+      "Vender produtos",
+      "Fazer fotografias",
+      "Trazer turistas"
+     ],
+     "c": "a",
+     "e": "Considera-o um papel educativo.",
+     "t": "detail"
+    },
+    {
+     "q": "Que desafios refere?",
+     "o": [
+      "Horários irregulares, sazonalidade e concorrência de aplicações",
+      "Falta de turistas",
+      "Falta de língua",
+      "Falta de transportes"
+     ],
+     "c": "a",
+     "e": "São três desafios Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que pensa Rui das aplicações?",
+     "o": [
+      "Que não substituem o contacto humano",
+      "Que são melhores",
+      "Que são perigosas",
+      "Que vão acabar"
+     ],
+     "c": "a",
+     "e": "Falta resposta e emoção Isto resulta do texto e da gramática.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

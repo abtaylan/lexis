@@ -1,0 +1,272 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Reserva num restaurante",
+   "passage": "Empregado: Restaurante O Cais, boa tarde.\nCliente: Boa tarde. Gostava de reservar uma mesa para oito pessoas, para sábado à noite.\nEmpregado: Para que horas?\nCliente: Às vinte horas, se possível. É o aniversário da minha mãe.\nEmpregado: Para esse horário, só tenho mesa para seis pessoas junto à janela, ou para oito às vinte e duas.\nCliente: Então prefiro às vinte e duas. Será que podem preparar um bolo?\nEmpregado: Podemos servir o bolo que trouxerem, sem custos. Também temos menu de grupo a vinte e cinco euros por pessoa, com entrada, prato e sobremesa.\nCliente: Perfeito. Tenho uma pessoa vegetariana.\nEmpregado: Sem problema, há várias opções. Precisamos de um nome e de um número de telefone.",
+   "qs": [
+    {
+     "q": "Porque telefona o cliente?",
+     "o": [
+      "Para reservar uma mesa",
+      "Para cancelar",
+      "Para reclamar",
+      "Para pedir comida"
+     ],
+     "c": "a",
+     "e": "Quer reservar para o aniversário.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Para quantas pessoas é a reserva?",
+     "o": [
+      "Oito",
+      "Seis",
+      "Quatro",
+      "Dez"
+     ],
+     "c": "a",
+     "e": "São oito pessoas Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque prefere o cliente as vinte e duas horas?",
+     "o": [
+      "Só há mesa para oito nesse horário",
+      "É mais barato",
+      "Gosta da hora",
+      "A mãe prefere"
+     ],
+     "c": "a",
+     "e": "Às vinte só há mesa para seis.",
+     "t": "detail"
+    },
+    {
+     "q": "O que se pode fazer em relação ao bolo?",
+     "o": [
+      "Levar o seu bolo sem custos",
+      "Comprar no restaurante",
+      "Não é possível",
+      "Pagar extra"
+     ],
+     "c": "a",
+     "e": "O restaurante serve o bolo trazido.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto custa o menu de grupo?",
+     "o": [
+      "Vinte e cinco euros por pessoa",
+      "Dez euros",
+      "Cinquenta euros",
+      "Quinze euros"
+     ],
+     "c": "a",
+     "e": "É o preço por pessoa Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: Na clínica veterinária",
+   "passage": "Veterinária: Bom dia. Então, qual é o problema com a sua gata?\nDona: Bom dia. Está muito apática e não quer comer há dois dias. Também tem vomitado.\nVeterinária: Vou examiná-la. Tem febre ligeira e a barriga está sensível. Pode ser uma infeção intestinal. Vou fazer-lhe análises ao sangue.\nDona: Quanto tempo demoram?\nVeterinária: Os resultados ficam prontos em uma hora. Se for confirmada a infeção, receitarei antibióticos e uma dieta especial durante uma semana.\nDona: Posso esperar na sala?\nVeterinária: Sim, mas se preferir pode ir ao café em frente e eu telefono. As análises custam trinta e cinco euros.\nDona: Prefiro esperar aqui.",
+   "qs": [
+    {
+     "q": "Porque vai a dona à veterinária?",
+     "o": [
+      "A gata está doente",
+      "Para vacinar",
+      "Para tosquiar",
+      "Para comprar comida"
+     ],
+     "c": "a",
+     "e": "A gata não come e vomita.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Há quanto tempo a gata não come?",
+     "o": [
+      "Há dois dias",
+      "Há uma semana",
+      "Desde ontem",
+      "Há um mês"
+     ],
+     "c": "a",
+     "e": "Não come há dois dias Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que pensa a veterinária?",
+     "o": [
+      "Pode ser uma infeção intestinal",
+      "É uma alergia",
+      "É um osso partido",
+      "É stress"
+     ],
+     "c": "a",
+     "e": "Suspeita de infeção Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto tempo demoram as análises?",
+     "o": [
+      "Uma hora",
+      "Um dia",
+      "Uma semana",
+      "Cinco minutos"
+     ],
+     "c": "a",
+     "e": "Os resultados ficam prontos numa hora.",
+     "t": "detail"
+    },
+    {
+     "q": "O que escolhe a dona fazer?",
+     "o": [
+      "Esperar na clínica",
+      "Ir ao café",
+      "Voltar amanhã",
+      "Ir para casa"
+     ],
+     "c": "a",
+     "e": "Prefere esperar Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Excerto 3: Rádio — greve dos transportes",
+   "passage": "Locutor: Informação de trânsito: os passageiros da região de Lisboa enfrentam hoje fortes perturbações devido a uma greve dos trabalhadores do metropolitano.\nRepórter: Estamos na estação do Marquês de Pombal e a situação é complicada. Apenas duas linhas funcionam, com intervalos de vinte minutos. Há longas filas nos autocarros e o trânsito nas entradas da cidade está muito lento.\nLocutor: Até quando durará a greve?\nRepórter: Está marcada até às vinte e três horas, mas os sindicatos já anunciaram nova paralisação na próxima semana se não houver acordo sobre os salários.\nLocutor: Que alternativas têm os passageiros?\nRepórter: A câmara disponibilizou autocarros extra e aconselha a utilização de bicicletas partilhadas e do comboio.",
+   "qs": [
+    {
+     "q": "Qual é a notícia?",
+     "o": [
+      "Uma greve no metropolitano de Lisboa",
+      "Um acidente",
+      "Uma festa",
+      "O mau tempo"
+     ],
+     "c": "a",
+     "e": "Há perturbações por causa da greve.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quantas linhas estão a funcionar?",
+     "o": [
+      "Duas",
+      "Quatro",
+      "Nenhuma",
+      "Todas"
+     ],
+     "c": "a",
+     "e": "Funcionam apenas duas Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é o intervalo entre comboios?",
+     "o": [
+      "Vinte minutos",
+      "Cinco minutos",
+      "Uma hora",
+      "Dois minutos"
+     ],
+     "c": "a",
+     "e": "É de vinte minutos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Até quando está marcada a greve de hoje?",
+     "o": [
+      "Até às vinte e três horas",
+      "Até ao meio-dia",
+      "Até amanhã",
+      "Até às oito"
+     ],
+     "c": "a",
+     "e": "A greve termina à noite Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que pode acontecer na próxima semana?",
+     "o": [
+      "Nova paralisação se não houver acordo",
+      "Nada",
+      "Aumento de salários",
+      "O fim da greve"
+     ],
+     "c": "a",
+     "e": "Os sindicatos ameaçam Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Excerto 4: Palestra sobre memória",
+   "passage": "Bom dia. A memória não é um arquivo fixo, mas um processo que se reconstrói cada vez que recordamos algo. Isto explica porque duas pessoas recordam o mesmo acontecimento de formas diferentes. Há estratégias que melhoram a memória: repetir a informação em intervalos de tempo, em vez de estudar tudo na véspera; relacionar o que se aprende com coisas que já se conhece; e dormir bem, porque durante o sono o cérebro consolida o que aprendemos. Também o exercício físico regular ajuda, pois aumenta o fluxo de sangue ao cérebro. Quanto à ideia de que só usamos dez por cento do cérebro, trata-se de um mito: usamos todo o cérebro, embora nem toda ao mesmo tempo.",
+   "qs": [
+    {
+     "q": "Qual é o tema da palestra?",
+     "o": [
+      "Como funciona a memória e como a melhorar",
+      "A história da ciência",
+      "O estudo dos sonhos",
+      "O cérebro dos animais"
+     ],
+     "c": "a",
+     "e": "Fala-se da memória Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Porque recordam duas pessoas o mesmo acontecimento de forma diferente?",
+     "o": [
+      "A memória reconstrói-se cada vez que recordamos",
+      "Uma delas mente",
+      "Têm cérebros diferentes",
+      "Têm idades diferentes"
+     ],
+     "c": "a",
+     "e": "É um processo de reconstrução.",
+     "t": "detail"
+    },
+    {
+     "q": "Que estratégia sugere o orador para estudar?",
+     "o": [
+      "Repetir em intervalos de tempo",
+      "Estudar tudo na véspera",
+      "Estudar só à noite",
+      "Não estudar"
+     ],
+     "c": "a",
+     "e": "Contrasta com estudar na véspera.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque é importante dormir bem?",
+     "o": [
+      "O cérebro consolida o que aprendemos",
+      "Dá energia",
+      "Evita sonhos",
+      "Aumenta a altura"
+     ],
+     "c": "a",
+     "e": "É durante o sono que se consolida.",
+     "t": "detail"
+    },
+    {
+     "q": "O que diz o orador sobre usar dez por cento do cérebro?",
+     "o": [
+      "É um mito",
+      "É verdade",
+      "É uma lei",
+      "É uma descoberta"
+     ],
+     "c": "a",
+     "e": "Usamos todo o cérebro Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

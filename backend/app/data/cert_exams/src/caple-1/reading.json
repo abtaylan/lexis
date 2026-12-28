@@ -1,0 +1,320 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 1: Bicicletas em Lisboa",
+   "passage": "Nos últimos anos, Lisboa investiu muito em ciclovias e em bicicletas partilhadas. Hoje, é possível atravessar grande parte da cidade sem sair de uma pista própria para ciclistas. No entanto, a cidade é conhecida pelas suas colinas, o que desencoraja muita gente. A solução encontrada foi a introdução de bicicletas elétricas, que facilitam as subidas. Segundo a câmara municipal, o número de deslocações de bicicleta quadruplicou numa década. Ainda assim, os ciclistas queixam-se da falta de segurança em alguns cruzamentos e do comportamento de certos condutores. A autarquia promete alargar a rede de ciclovias e melhorar a sinalização até ao final do próximo ano.",
+   "qs": [
+    {
+     "q": "Qual é o tema principal do texto?",
+     "o": [
+      "O aumento do uso da bicicleta em Lisboa e os problemas que ainda existem",
+      "A história das colinas de Lisboa",
+      "A venda de bicicletas elétricas",
+      "As regras de trânsito em Portugal"
+     ],
+     "c": "a",
+     "e": "O texto fala sobre bicicletas na cidade de Lisboa.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que desencoraja muitas pessoas de andar de bicicleta em Lisboa?",
+     "o": [
+      "As colinas da cidade",
+      "A falta de ciclovias",
+      "O preço das bicicletas",
+      "O clima chuvoso"
+     ],
+     "c": "a",
+     "e": "As colinas tornam as subidas difíceis.",
+     "t": "detail"
+    },
+    {
+     "q": "Que solução foi encontrada para as subidas?",
+     "o": [
+      "Bicicletas elétricas",
+      "Autocarros gratuitos",
+      "Pistas planas",
+      "Passadeiras novas"
+     ],
+     "c": "a",
+     "e": "Foram introduzidas bicicletas elétricas.",
+     "t": "detail"
+    },
+    {
+     "q": "Segundo a câmara, o que aconteceu ao número de viagens de bicicleta?",
+     "o": [
+      "Quadruplicou numa década",
+      "Diminuiu",
+      "Manteve-se igual",
+      "Duplicou num ano"
+     ],
+     "c": "a",
+     "e": "O texto diz que quadruplicou numa década.",
+     "t": "detail"
+    },
+    {
+     "q": "De que se queixam os ciclistas?",
+     "o": [
+      "Da falta de segurança em alguns cruzamentos",
+      "Do excesso de ciclovias",
+      "Do preço das tarifas",
+      "Da falta de bicicletas"
+     ],
+     "c": "a",
+     "e": "Os ciclistas falam de cruzamentos inseguros.",
+     "t": "inference"
+    },
+    {
+     "q": "O que promete a autarquia?",
+     "o": [
+      "Alargar as ciclovias e melhorar a sinalização",
+      "Proibir carros",
+      "Baixar os impostos",
+      "Vender bicicletas"
+     ],
+     "c": "a",
+     "e": "A autarquia promete mais ciclovias e sinais.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 2: Carta de reclamação",
+   "passage": "Exmos. Senhores,\n\nNo passado dia 12 de março, reservei através do vosso site um quarto duplo para três noites no Hotel Mar Azul, em Faro. Quando cheguei, fui informado de que o quarto não estava disponível e que seria colocado num quarto mais pequeno, junto à cozinha, onde havia muito ruído e cheiros desagradáveis. Apesar das minhas queixas, o rececionista limitou-se a pedir desculpa, sem apresentar qualquer solução. Além disso, o preço que paguei foi o mesmo do quarto reservado. Considero esta situação inaceitável e solicito, por isso, a devolução de metade do valor pago. Aguardo uma resposta no prazo de quinze dias.\n\nCom os melhores cumprimentos,\nRui Fernandes",
+   "qs": [
+    {
+     "q": "Qual é o objetivo da carta?",
+     "o": [
+      "Apresentar uma reclamação e pedir um reembolso",
+      "Fazer uma reserva",
+      "Agradecer pelo serviço",
+      "Pedir informações sobre o hotel"
+     ],
+     "c": "a",
+     "e": "O autor reclama e pede dinheiro de volta.",
+     "t": "main_idea"
+    },
+    {
+     "q": "O que aconteceu quando o autor chegou ao hotel?",
+     "o": [
+      "O quarto reservado não estava disponível",
+      "Não havia ninguém na receção",
+      "O hotel estava fechado",
+      "A reserva tinha sido cancelada"
+     ],
+     "c": "a",
+     "e": "Deram-lhe um quarto diferente.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque é que o novo quarto era mau?",
+     "o": [
+      "Era pequeno, ruidoso e tinha cheiros desagradáveis",
+      "Era muito caro",
+      "Era longe da praia",
+      "Não tinha casa de banho"
+     ],
+     "c": "a",
+     "e": "Estava junto à cozinha Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Como reagiu o rececionista às queixas?",
+     "o": [
+      "Pediu desculpa mas não resolveu nada",
+      "Ofereceu um desconto",
+      "Chamou o gerente",
+      "Devolveu o dinheiro"
+     ],
+     "c": "a",
+     "e": "Só pediu desculpa, sem solução.",
+     "t": "detail"
+    },
+    {
+     "q": "O que pretende o autor da carta?",
+     "o": [
+      "Receber metade do dinheiro de volta",
+      "Voltar ao hotel",
+      "Falar com o rececionista",
+      "Mudar de hotel"
+     ],
+     "c": "a",
+     "e": "Pede a devolução de metade do valor.",
+     "t": "inference"
+    },
+    {
+     "q": "Em que prazo espera o autor uma resposta?",
+     "o": [
+      "Em quinze dias",
+      "Em três dias",
+      "Num mês",
+      "Numa semana"
+     ],
+     "c": "a",
+     "e": "Pede resposta em quinze dias.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Texto 3: Opinião: Os telemóveis nas escolas",
+   "passage": "Cada vez mais escolas portuguesas proíbem o uso de telemóveis durante as aulas e até nos intervalos. Os defensores desta medida afirmam que os alunos ficam mais atentos e que diminuem os conflitos nas redes sociais. Pela minha parte, concordo com a proibição nas salas de aula, onde o telemóvel é uma distração evidente. No entanto, não creio que seja justo proibi-lo por completo, porque, bem utilizado, é uma ferramenta útil: serve para pesquisar informação, usar dicionários e comunicar com os pais em caso de emergência. Em vez de proibir, as escolas deveriam ensinar os jovens a usar a tecnologia com responsabilidade, pois é uma competência indispensável no mundo atual.",
+   "qs": [
+    {
+     "q": "Qual é a posição do autor?",
+     "o": [
+      "Concorda com a proibição nas aulas, mas não com uma proibição total",
+      "É contra qualquer regra",
+      "É a favor da proibição total",
+      "Acha que os telemóveis devem ser obrigatórios"
+     ],
+     "c": "a",
+     "e": "O autor tem uma opinião equilibrada.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "Que argumento usam os defensores da proibição?",
+     "o": [
+      "Os alunos ficam mais atentos e há menos conflitos",
+      "Os telemóveis são caros",
+      "Os telemóveis estragam-se",
+      "Os pais exigem a proibição"
+     ],
+     "c": "a",
+     "e": "Dizem que melhora a atenção.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque é que o telemóvel pode ser útil, segundo o autor?",
+     "o": [
+      "Serve para pesquisar, usar dicionários e contactar os pais",
+      "Serve para jogar",
+      "Serve para tirar fotografias",
+      "Serve para ouvir música"
+     ],
+     "c": "a",
+     "e": "O autor dá exemplos de usos úteis.",
+     "t": "detail"
+    },
+    {
+     "q": "O que defende o autor para os jovens?",
+     "o": [
+      "Que aprendam a usar a tecnologia com responsabilidade",
+      "Que não usem tecnologia",
+      "Que usem mais redes sociais",
+      "Que tenham mais aulas"
+     ],
+     "c": "a",
+     "e": "Defende a educação para o uso responsável.",
+     "t": "attitude"
+    },
+    {
+     "q": "Na expressão \"distração evidente\", a palavra \"evidente\" significa...",
+     "o": [
+      "clara, óbvia",
+      "escondida",
+      "rara",
+      "perigosa"
+     ],
+     "c": "a",
+     "e": "Evidente quer dizer algo claro para todos.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Que conclusão se pode tirar do texto?",
+     "o": [
+      "O autor prefere educar a proibir totalmente",
+      "O autor quer eliminar as escolas",
+      "O autor ignora os pais",
+      "O autor odeia tecnologia"
+     ],
+     "c": "a",
+     "e": "A sua proposta é ensinar em vez de proibir.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Texto 4: Entrevista a uma enfermeira",
+   "passage": "A enfermeira Marta Sousa, de 36 anos, trabalha no serviço de urgências de um hospital no Porto. \"Nenhum dia é igual ao anterior\", diz. \"Num momento estamos a tratar uma criança com febre, no seguinte chega um acidentado grave.\" O que mais gosta no trabalho é poder ajudar as pessoas nos momentos mais difíceis. Mas a profissão tem aspetos duros: turnos noturnos, falta de pessoal e pressão constante. Muitos colegas já emigraram para países onde os salários são mais altos. Marta diz que não pensa em sair, porque valoriza o espírito de equipa. Ainda assim, defende que o Estado deve investir mais nas condições de trabalho, para evitar que o sistema de saúde fique sem profissionais.",
+   "qs": [
+    {
+     "q": "Sobre o que é a entrevista?",
+     "o": [
+      "O trabalho e as preocupações de uma enfermeira",
+      "O curso de Enfermagem",
+      "A saúde das crianças",
+      "A emigração em Portugal"
+     ],
+     "c": "a",
+     "e": "Marta fala da sua profissão.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Onde trabalha Marta?",
+     "o": [
+      "No serviço de urgências de um hospital do Porto",
+      "Num centro de saúde de Lisboa",
+      "Numa clínica privada",
+      "Numa escola"
+     ],
+     "c": "a",
+     "e": "Trabalha nas urgências Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que mais gosta Marta no seu trabalho?",
+     "o": [
+      "Poder ajudar as pessoas em momentos difíceis",
+      "O salário",
+      "O horário",
+      "As férias"
+     ],
+     "c": "a",
+     "e": "Gosta de ajudar quem precisa.",
+     "t": "detail"
+    },
+    {
+     "q": "Quais são aspetos difíceis da profissão?",
+     "o": [
+      "Turnos noturnos, falta de pessoal e pressão",
+      "Más relações com colegas",
+      "Falta de material",
+      "Falta de pacientes"
+     ],
+     "c": "a",
+     "e": "A enfermeira indica três dificuldades.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque é que muitos colegas emigraram?",
+     "o": [
+      "Porque noutros países os salários são mais altos",
+      "Porque não gostavam de enfermagem",
+      "Porque foram despedidos",
+      "Porque queriam estudar"
+     ],
+     "c": "a",
+     "e": "O texto diz que os salários são mais altos.",
+     "t": "inference"
+    },
+    {
+     "q": "O que pede Marta ao Estado?",
+     "o": [
+      "Mais investimento nas condições de trabalho",
+      "Menos hospitais",
+      "Menos enfermeiros",
+      "Mais turnos noturnos"
+     ],
+     "c": "a",
+     "e": "Quer evitar falta de profissionais.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

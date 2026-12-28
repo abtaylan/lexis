@@ -1,0 +1,272 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Nos correios",
+   "passage": "Funcionário: Bom dia, em que posso ajudar?\nCliente: Bom dia. Queria enviar uma encomenda para o Brasil. Tem cerca de dois quilos.\nFuncionário: Temos duas opções: o serviço económico, que demora três semanas e custa vinte e dois euros, e o serviço expresso, que chega em cinco dias úteis e custa cinquenta e cinco euros.\nCliente: O económico é muito lento. Posso acompanhar o envio?\nFuncionário: Só no expresso. No económico não há seguimento, mas pode pagar mais três euros por um seguro.\nCliente: Então escolho o expresso. Preciso de preencher algum formulário?\nFuncionário: Sim, a declaração aduaneira, a indicar o conteúdo e o valor. Se for um presente, tem de ser mencionado.\nCliente: É um presente de aniversário. Tem um preço de trinta euros.",
+   "qs": [
+    {
+     "q": "O que quer fazer o cliente?",
+     "o": [
+      "Enviar uma encomenda para o Brasil",
+      "Receber uma carta",
+      "Pagar uma fatura",
+      "Abrir uma conta"
+     ],
+     "c": "a",
+     "e": "Quer enviar uma encomenda.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quanto pesa a encomenda?",
+     "o": [
+      "Cerca de dois quilos",
+      "Cerca de vinte quilos",
+      "Meio quilo",
+      "Dez quilos"
+     ],
+     "c": "a",
+     "e": "A encomenda tem dois quilos.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto tempo demora o serviço económico?",
+     "o": [
+      "Três semanas",
+      "Cinco dias",
+      "Dois dias",
+      "Um mês"
+     ],
+     "c": "a",
+     "e": "Demora três semanas Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que vantagem tem o serviço expresso?",
+     "o": [
+      "Permite acompanhar o envio",
+      "É mais barato",
+      "Não precisa de formulário",
+      "Inclui seguro grátis"
+     ],
+     "c": "a",
+     "e": "Só no expresso há seguimento.",
+     "t": "detail"
+    },
+    {
+     "q": "Que formulário deve preencher?",
+     "o": [
+      "A declaração aduaneira",
+      "Um pedido de reembolso",
+      "Um contrato",
+      "Uma reclamação"
+     ],
+     "c": "a",
+     "e": "Indica o conteúdo e o valor.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: No dentista",
+   "passage": "Rececionista: Clínica Sorriso, bom dia.\nPaciente: Bom dia. Tenho um dente com muita dor desde ontem e gostava de uma consulta urgente.\nRececionista: Posso encaixá-lo hoje às quinze e trinta, com o doutor Paulo. Já foi cliente da clínica?\nPaciente: Não, é a primeira vez.\nRececionista: Então precisamos de preencher uma ficha com os seus dados e o historial de saúde. Pode chegar quinze minutos mais cedo? A consulta de urgência custa trinta euros, e se for necessário tratamento, será orçamentado à parte.\nPaciente: Tem acordo com seguros de saúde?\nRececionista: Sim, com os principais, mas deve trazer o cartão. Se não puder vir, avise com doze horas de antecedência para evitar custos.\nPaciente: Perfeito, até logo.",
+   "qs": [
+    {
+     "q": "Porque telefona o paciente?",
+     "o": [
+      "Para marcar uma consulta urgente",
+      "Para cancelar",
+      "Para pagar",
+      "Para pedir um orçamento"
+     ],
+     "c": "a",
+     "e": "Tem muita dor num dente Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "A que horas é a consulta?",
+     "o": [
+      "Às quinze e trinta",
+      "Às nove",
+      "Às dezoito",
+      "Às onze"
+     ],
+     "c": "a",
+     "e": "Foi encaixado hoje Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque deve chegar mais cedo?",
+     "o": [
+      "Para preencher uma ficha com dados e historial",
+      "Para pagar",
+      "Para esperar",
+      "Para falar com o médico"
+     ],
+     "c": "a",
+     "e": "É a primeira vez Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto custa a consulta de urgência?",
+     "o": [
+      "Trinta euros",
+      "Cem euros",
+      "Dez euros",
+      "Cinquenta euros"
+     ],
+     "c": "a",
+     "e": "O tratamento é à parte Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Com quanta antecedência deve avisar quem não puder ir?",
+     "o": [
+      "Doze horas",
+      "Uma hora",
+      "Uma semana",
+      "Cinco minutos"
+     ],
+     "c": "a",
+     "e": "Para evitar custos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l3",
+   "title": "Excerto 3: Rádio — feira do livro",
+   "passage": "Locutor: Abre hoje, em Lisboa, a Feira do Livro. Falamos com o organizador, Nuno Alves.\nNuno: Este ano temos mais de cento e cinquenta pavilhões e cerca de quinhentas sessões de autógrafos. O parque Eduardo VII enche-se de leitores, e esperamos mais de um milhão de visitantes até ao fim.\nLocutor: Há novidades?\nNuno: Sim, uma área dedicada aos livros infantis, com contadores de histórias, e outra para a literatura em língua portuguesa de países africanos. Haverá também descontos até trinta por cento nos primeiros dias.\nLocutor: Qual é o horário?\nNuno: De segunda a sexta, das doze às vinte e dois horas, e aos fins de semana, das dez às vinte e três horas. A entrada é gratuita.\nLocutor: Obrigado, Nuno.",
+   "qs": [
+    {
+     "q": "Sobre o que falam?",
+     "o": [
+      "A Feira do Livro de Lisboa",
+      "Um concerto",
+      "Uma exposição de arte",
+      "Um desfile"
+     ],
+     "c": "a",
+     "e": "Falam de uma feira de livros.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quantos pavilhões há?",
+     "o": [
+      "Mais de cento e cinquenta",
+      "Dez",
+      "Trinta",
+      "Mil"
+     ],
+     "c": "a",
+     "e": "Há mais de 150 Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quantos visitantes esperam?",
+     "o": [
+      "Mais de um milhão",
+      "Dez mil",
+      "Cem mil",
+      "Vinte"
+     ],
+     "c": "a",
+     "e": "Esperam mais de um milhão.",
+     "t": "detail"
+    },
+    {
+     "q": "Que novidades há este ano?",
+     "o": [
+      "Uma área infantil e outra de literatura africana em português",
+      "Um cinema",
+      "Um teatro",
+      "Uma piscina"
+     ],
+     "c": "a",
+     "e": "São duas novidades Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quanto custa a entrada?",
+     "o": [
+      "É gratuita",
+      "Cinco euros",
+      "Dez euros",
+      "Vinte euros"
+     ],
+     "c": "a",
+     "e": "A entrada é grátis Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "l4",
+   "title": "Excerto 4: Palestra sobre poupança",
+   "passage": "Boa tarde. Poupar dinheiro não é apenas uma questão de ganhar muito, mas de gerir bem o que se ganha. Uma regra simples é dividir o rendimento em três partes: cinquenta por cento para despesas essenciais, trinta por cento para gastos pessoais e vinte por cento para poupança. Muitas pessoas começam a poupar tarde, mas quanto mais cedo se começar, maior será o efeito dos juros ao longo dos anos. Recomenda-se também ter um fundo de emergência equivalente a três a seis meses de despesas, para imprevistos como o desemprego. Por fim, antes de comprar algo caro, espere uns dias: muitas compras são por impulso e deixamos de as desejar com o tempo.",
+   "qs": [
+    {
+     "q": "Qual é o tema da palestra?",
+     "o": [
+      "Como gerir e poupar dinheiro",
+      "Como ganhar mais dinheiro",
+      "Como investir em ações",
+      "A história dos bancos"
+     ],
+     "c": "a",
+     "e": "Dão-se conselhos sobre poupança.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Que percentagem do rendimento deve ir para a poupança?",
+     "o": [
+      "Vinte por cento",
+      "Cinquenta por cento",
+      "Dez por cento",
+      "Cem por cento"
+     ],
+     "c": "a",
+     "e": "É a regra apresentada Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Porque é vantajoso começar cedo a poupar?",
+     "o": [
+      "Os juros têm mais efeito ao longo dos anos",
+      "Pagam-se menos impostos",
+      "Há mais bancos",
+      "Dá prémios"
+     ],
+     "c": "a",
+     "e": "Os juros acumulam Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "De que tamanho deve ser o fundo de emergência?",
+     "o": [
+      "Três a seis meses de despesas",
+      "Um dia",
+      "Um ano",
+      "Dez euros"
+     ],
+     "c": "a",
+     "e": "Serve para imprevistos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que conselho dá antes de comprar algo caro?",
+     "o": [
+      "Esperar uns dias",
+      "Comprar logo",
+      "Pedir empréstimo",
+      "Comparar sempre"
+     ],
+     "c": "a",
+     "e": "Evita compras por impulso.",
+     "t": "detail"
+    }
+   ]
+  }
+ ]
+}

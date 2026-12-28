@@ -1,0 +1,56 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarefa 1 (a partir da reportagem sobre a Mata Atlântica). Você é voluntário de uma ONG ambiental. Escreva um texto para um cartaz que convide a comunidade a participar de um mutirão de plantio de mudas, usando informações da reportagem para explicar a importância da ação. (mínimo 100 palavras)",
+   "data": "Resumo da reportagem: restam cerca de 12% da Mata Atlântica; abriga mais de 20 mil espécies de plantas e animais ameaçados; protege nascentes e fornece água a mais de 100 milhões de pessoas; fragmentos isolados; corredores ecológicos conectam áreas.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (cartaz de convite)",
+    "Usa informações da reportagem sem copiar",
+    "Dá informações práticas (data, local, o que levar)",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "PLANTE UM FUTURO!\n\nVocê sabia que restam apenas cerca de doze por cento da Mata Atlântica? Mesmo reduzida, ela abriga mais de vinte mil espécies de plantas, protege nascentes e fornece água para mais de cem milhões de pessoas. Para salvá-la, precisamos reconectar os pedaços que sobraram, criando corredores ecológicos.\n\nVenha participar do nosso mutirão de plantio de mudas nativas!\nData: sábado, dia 14, às 8h.\nLocal: entrada do Parque Municipal.\nLeve: chapéu, luvas, protetor solar e garrafa de água. As mudas e as ferramentas são por nossa conta.\n\nA atividade é gratuita e aberta a todas as idades. Traga sua família e seus amigos. A natureza agradece!"
+  },
+  {
+   "prompt": "Tarefa 2 (a partir da entrevista com a psicóloga). Você é professor de uma escola de educação infantil. Escreva uma carta aos pais com orientações sobre o uso de telas pelas crianças, baseada na entrevista. (mínimo 100 palavras)",
+   "data": "Resumo da entrevista: evitar telas antes de dois anos e limitar a uma hora até cinco; riscos: atraso na fala, falta de concentração, problemas de sono; importa o conteúdo e a presença de um adulto; pais devem dar o exemplo; criar momentos sem tela; brincadeiras ao ar livre.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (carta de professor aos pais)",
+    "Usa informações da entrevista de forma adequada",
+    "Dá orientações concretas",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Caros pais e responsáveis,\n\nNas últimas semanas, observei que algumas crianças estão cansadas e com dificuldade de concentração. Por isso, escrevo para compartilhar orientações de uma psicóloga infantil sobre o uso de telas.\n\nSegundo ela, devemos evitar telas antes dos dois anos e limitar o uso a uma hora por dia até os cinco anos. O excesso pode causar atraso na fala, irritabilidade e problemas de sono. Mais importante do que o tempo é o conteúdo e a presença de um adulto junto à criança.\n\nPeço que deem o exemplo, evitando o celular durante as refeições, e reservem momentos sem tela, com brincadeiras ao ar livre e leitura de histórias. Estou à disposição para conversar.\n\nAtenciosamente,\nProfa. Letícia"
+  },
+  {
+   "prompt": "Tarefa 3 (a partir da reportagem sobre feiras livres). Você é feirante e escreve para o jornal do bairro. Redija um texto convidando os moradores a frequentar a feira, explicando suas vantagens e pedindo melhorias à prefeitura. (mínimo 120 palavras)",
+   "data": "Resumo da reportagem: há mais de 800 feiras por semana em São Paulo; preços baixos e produtos frescos; produtores vendem diretamente; espaço de convivência; dificuldades: concorrência, falta de banheiros e coleta de lixo, insegurança.",
+   "min_words": 120,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (texto para jornal de bairro, convite e pedido)",
+    "Usa informações da reportagem sem copiar",
+    "Apresenta vantagens e pedidos concretos à prefeitura",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Há mais de trinta anos, vendo frutas e legumes na feira do nosso bairro, e posso dizer: ela é muito mais do que um lugar de compras. Aqui, você encontra produtos fresquíssimos, muitas vezes vendidos pelos próprios produtores, sem intermediários, e a preços mais baixos do que os dos supermercados.\n\nAlém disso, a feira é um espaço de convivência. É onde a gente conversa com os vizinhos, troca receitas e aprende com quem planta. Convido todos os moradores a visitarem a feira aos sábados, a partir das seis da manhã.\n\nMas precisamos de ajuda. Pedimos à prefeitura que instale banheiros públicos, melhore a coleta de lixo ao final da feira e reforce a segurança na região. Com essas melhorias, poderemos atrair mais clientes e manter viva uma tradição que faz parte da história da nossa cidade."
+  },
+  {
+   "prompt": "Tarefa 4 (a partir da carta de leitor sobre o lixo nas praias). Você é o secretário municipal de meio ambiente. Escreva uma resposta a Jorge Carvalho, comentando suas propostas, informando o que a prefeitura fará e convidando-o a participar. (mínimo 150 palavras)",
+   "data": "Resumo da carta: lixo nas praias, sobretudo após feriados; poucos recipientes de coleta seletiva; propõe mais lixeiras, multas e campanhas educativas, além de mutirões mensais de limpeza de moradores.",
+   "min_words": 150,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (resposta formal de um secretário)",
+    "Comenta as propostas do leitor",
+    "Apresenta ações da prefeitura e convite à participação",
+    "Usa registro formal, coesão e correção gramatical"
+   ],
+   "model": "Prezado Sr. Jorge Carvalho,\n\nAgradeço sua carta e o cuidado que o senhor demonstra com nossas praias. Concordo que o lixo deixado na areia, principalmente após os feriados prolongados, é um problema que exige a participação de todos, e não apenas dos garis.\n\nSuas três propostas são pertinentes. Quanto às lixeiras, a prefeitura já licitou a instalação de cem recipientes de coleta seletiva ao longo da orla, e a primeira etapa será concluída em quarenta e cinco dias. Sobre as multas, estamos regulamentando uma lei que penaliza quem descartar resíduos na areia, e a fiscalização será intensificada nos feriados. As campanhas educativas começarão no próximo mês, em escolas, hotéis e pousadas.\n\nSua ideia de mutirões mensais é excelente. Convido o senhor a participar da primeira reunião de voluntários, no dia 5, às 18 horas, na sede da secretaria, onde definiremos datas e locais. Juntos, poderemos manter nossas praias limpas.\n\nAtenciosamente,\nSecretário Municipal de Meio Ambiente"
+  }
+ ]
+}

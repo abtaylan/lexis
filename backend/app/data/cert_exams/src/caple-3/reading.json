@@ -1,0 +1,320 @@
+{
+ "groups": [
+  {
+   "key": "r1",
+   "title": "Texto 1: O fado",
+   "passage": "O fado, canção tradicional portuguesa nascida em Lisboa no século XIX, foi declarado Património Cultural Imaterial da Humanidade pela UNESCO em 2011. As suas letras falam de saudade, amor e destino, e são acompanhadas pela guitarra portuguesa. Durante muitos anos, o fado esteve associado às tabernas e aos bairros populares, como Alfama e Mouraria. Hoje, porém, é ouvido em salas de concerto de todo o mundo, e artistas jovens misturam-no com outros géneros, como o jazz e a música eletrónica. Alguns puristas criticam essas misturas, mas outros defendem que a evolução é necessária para que o fado se mantenha vivo.",
+   "qs": [
+    {
+     "q": "Qual é o tema do texto?",
+     "o": [
+      "A história e a evolução do fado",
+      "A guitarra portuguesa",
+      "A música eletrónica",
+      "Os bairros de Lisboa"
+     ],
+     "c": "a",
+     "e": "Fala-se do fado Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quando foi o fado declarado Património da Humanidade?",
+     "o": [
+      "Em 2011",
+      "Em 1911",
+      "Em 1990",
+      "Em 2020"
+     ],
+     "c": "a",
+     "e": "Foi em 2011 Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Sobre que temas falam as letras?",
+     "o": [
+      "Saudade, amor e destino",
+      "Política e desporto",
+      "Guerra e paz",
+      "Natureza e animais"
+     ],
+     "c": "a",
+     "e": "São os temas tradicionais.",
+     "t": "detail"
+    },
+    {
+     "q": "Com que bairros esteve associado?",
+     "o": [
+      "Alfama e Mouraria",
+      "Belém e Chiado",
+      "Cascais",
+      "Oriente"
+     ],
+     "c": "a",
+     "e": "Eram bairros populares Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que fazem artistas jovens?",
+     "o": [
+      "Misturam o fado com outros géneros",
+      "Abandonam o fado",
+      "Só cantam em tabernas",
+      "Usam apenas guitarra clássica"
+     ],
+     "c": "a",
+     "e": "Misturam com jazz e eletrónica.",
+     "t": "inference"
+    },
+    {
+     "q": "O que pensam os puristas?",
+     "o": [
+      "Criticam as misturas",
+      "Aplaudem as misturas",
+      "Não conhecem o fado",
+      "Querem fim do fado"
+     ],
+     "c": "a",
+     "e": "Alguns criticam a evolução.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "title": "Texto 2: Carta ao diretor — ruído",
+   "passage": "Exmo. Senhor Diretor,\n\nSou moradora na Avenida da República e escrevo para chamar a atenção para o ruído causado por um bar recentemente aberto no meu prédio. A música só termina às quatro da manhã e, ao fim de semana, os clientes conversam e gritam na rua. Já falei com o proprietário, mas disse-me que cumpre a lei. Contactei a câmara municipal e a polícia, e fui informada de que são necessários vários avisos para atuar. Entretanto, os moradores não conseguem dormir, e há crianças e idosos que sofrem as consequências. Peço que o vosso jornal divulgue este problema, na esperança de que as autoridades ajam rapidamente.\n\nCom os melhores cumprimentos,\nLeonor Pires",
+   "qs": [
+    {
+     "q": "Qual é o objetivo da carta?",
+     "o": [
+      "Denunciar um problema de ruído e pedir divulgação",
+      "Elogiar um bar",
+      "Pedir emprego",
+      "Anunciar uma festa"
+     ],
+     "c": "a",
+     "e": "Quer chamar a atenção para o ruído.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Até que horas toca a música?",
+     "o": [
+      "Até às quatro da manhã",
+      "Até à meia-noite",
+      "Até às dez",
+      "Até às seis"
+     ],
+     "c": "a",
+     "e": "Termina às quatro da manhã.",
+     "t": "detail"
+    },
+    {
+     "q": "O que respondeu o proprietário?",
+     "o": [
+      "Que cumpre a lei",
+      "Que ia fechar",
+      "Que ia pedir desculpa",
+      "Que ia mudar de local"
+     ],
+     "c": "a",
+     "e": "Ele disse que cumpria a lei.",
+     "t": "detail"
+    },
+    {
+     "q": "O que lhe disseram a câmara e a polícia?",
+     "o": [
+      "São precisos vários avisos para agir",
+      "Já foi resolvido",
+      "Vão fechar o bar",
+      "Não podem fazer nada"
+     ],
+     "c": "a",
+     "e": "Informaram sobre os avisos necessários.",
+     "t": "detail"
+    },
+    {
+     "q": "Quem sofre mais com o ruído?",
+     "o": [
+      "Crianças e idosos",
+      "Os clientes",
+      "Os donos",
+      "Os turistas"
+     ],
+     "c": "a",
+     "e": "A autora refere-os especificamente.",
+     "t": "inference"
+    },
+    {
+     "q": "O que pede a autora ao jornal?",
+     "o": [
+      "Que divulgue o problema",
+      "Que feche o bar",
+      "Que pague uma multa",
+      "Que contrate seguranças"
+     ],
+     "c": "a",
+     "e": "Pede divulgação Isto resulta do texto e da gramática.",
+     "t": "detail"
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "title": "Texto 3: Opinião: Teletrabalho",
+   "passage": "O teletrabalho tornou-se comum desde a pandemia, e muitos trabalhadores não querem voltar ao escritório todos os dias. Compreendo-os: poupam tempo nas deslocações, evitam o trânsito e conseguem conciliar melhor o trabalho com a família. No entanto, acredito que trabalhar sempre a partir de casa tem riscos. O contacto entre colegas diminui, as ideias partilham-se menos e os trabalhadores mais jovens têm mais dificuldade em aprender com os mais experientes. Por isso, defendo um modelo híbrido: dois ou três dias no escritório e os restantes em casa. Assim, as empresas mantêm a colaboração e os funcionários ganham flexibilidade, o que, a longo prazo, beneficia ambas as partes.",
+   "qs": [
+    {
+     "q": "Qual é a posição do autor?",
+     "o": [
+      "Defende o modelo híbrido",
+      "É contra qualquer teletrabalho",
+      "Defende só o escritório",
+      "Defende só casa"
+     ],
+     "c": "a",
+     "e": "Propõe dias em casa e dias no escritório.",
+     "t": "author_purpose"
+    },
+    {
+     "q": "Que vantagens do teletrabalho refere?",
+     "o": [
+      "Poupar tempo, evitar trânsito e conciliar família",
+      "Ganhar mais",
+      "Trabalhar menos",
+      "Ter férias"
+     ],
+     "c": "a",
+     "e": "São três benefícios Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que riscos refere?",
+     "o": [
+      "Menos contacto e menos partilha de ideias",
+      "Perda de salário",
+      "Doenças",
+      "Falta de tecnologia"
+     ],
+     "c": "a",
+     "e": "Há menos colaboração Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Quem tem mais dificuldade em aprender?",
+     "o": [
+      "Os trabalhadores mais jovens",
+      "Os mais velhos",
+      "Os chefes",
+      "Os clientes"
+     ],
+     "c": "a",
+     "e": "Falta contacto com os mais experientes.",
+     "t": "inference"
+    },
+    {
+     "q": "Na frase \"conciliar o trabalho com a família\", \"conciliar\" significa...",
+     "o": [
+      "tornar compatível",
+      "separar",
+      "esquecer",
+      "combater"
+     ],
+     "c": "a",
+     "e": "Conciliar é fazer coexistir duas coisas.",
+     "t": "vocab_in_context"
+    },
+    {
+     "q": "Como vê o autor o modelo híbrido?",
+     "o": [
+      "Como solução benéfica para empresas e trabalhadores",
+      "Como um erro",
+      "Como uma moda",
+      "Como impossível"
+     ],
+     "c": "a",
+     "e": "Acredita que beneficia ambas as partes.",
+     "t": "attitude"
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "title": "Texto 4: Entrevista a uma professora",
+   "passage": "Helena Duarte, de 45 anos, é professora de Português numa escola de Coimbra. \"Ensinar é um trabalho em que nunca se pára de aprender\", afirma. Quando começou, há vinte anos, o quadro e o manual eram as únicas ferramentas. Hoje, os alunos usam tablets e plataformas digitais. Helena aprecia essas ferramentas, mas considera que não substituem a leitura de livros. O que mais valoriza é ver um aluno que não gostava de ler descobrir uma obra de que gosta. Mas também refere dificuldades: turmas grandes, muita burocracia e pouco tempo para acompanhar individualmente cada aluno. Para melhorar o ensino, defende turmas mais pequenas e mais apoio aos professores recém-formados.",
+   "qs": [
+    {
+     "q": "Sobre o que é a entrevista?",
+     "o": [
+      "A profissão e a opinião de uma professora",
+      "O sistema de saúde",
+      "A história da escola",
+      "Os livros de culinária"
+     ],
+     "c": "a",
+     "e": "Helena fala do ensino Isto resulta do texto e da gramática.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Há quanto tempo é Helena professora?",
+     "o": [
+      "Há vinte anos",
+      "Há cinco anos",
+      "Há dois anos",
+      "Há cinquenta anos"
+     ],
+     "c": "a",
+     "e": "Começou há vinte anos Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "Que ferramentas usam hoje os alunos?",
+     "o": [
+      "Tablets e plataformas digitais",
+      "Apenas o quadro",
+      "Apenas manuais",
+      "Rádios"
+     ],
+     "c": "a",
+     "e": "Hoje há muito mais tecnologia.",
+     "t": "detail"
+    },
+    {
+     "q": "O que pensa Helena das ferramentas digitais?",
+     "o": [
+      "Aprecia-as, mas não substituem a leitura de livros",
+      "Rejeita-as",
+      "Quer só ferramentas digitais",
+      "Acha que são caras"
+     ],
+     "c": "a",
+     "e": "Valoriza-as com reservas.",
+     "t": "attitude"
+    },
+    {
+     "q": "Que dificuldades refere?",
+     "o": [
+      "Turmas grandes, burocracia e pouco tempo individual",
+      "Falta de alunos",
+      "Salários baixos apenas",
+      "Falta de livros"
+     ],
+     "c": "a",
+     "e": "Enumera três problemas Isto resulta do texto e da gramática.",
+     "t": "detail"
+    },
+    {
+     "q": "O que defende para melhorar o ensino?",
+     "o": [
+      "Turmas mais pequenas e apoio aos novos professores",
+      "Mais exames",
+      "Menos férias",
+      "Mais manuais"
+     ],
+     "c": "a",
+     "e": "É a solução que propõe Isto resulta do texto e da gramática.",
+     "t": "inference"
+    }
+   ]
+  }
+ ]
+}

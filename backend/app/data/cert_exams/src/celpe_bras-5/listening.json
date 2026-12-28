@@ -1,0 +1,162 @@
+{
+ "groups": [
+  {
+   "key": "l1",
+   "title": "Excerto 1: Reportagem sobre o Carnaval e a economia",
+   "passage": "Repórter: O Carnaval é a maior festa popular do Brasil e também um motor da economia. Segundo estimativas, a festa movimenta bilhões de reais em um único período. Conversamos com o economista Sérgio Barreto.\nSérgio: O dinheiro circula em hotéis, bares, restaurantes, transporte e no comércio de fantasias. Só no Rio de Janeiro, milhões de turistas passam pela cidade, e milhares de empregos temporários são criados, como vendedores ambulantes, seguranças e costureiras.\nRepórter: Há desvantagens?\nSérgio: Sim. Os preços de hospedagem sobem muito e alguns moradores reclamam do barulho e da sujeira. Além disso, muitos empregos são informais e sem direitos trabalhistas.\nRepórter: E o futuro?\nSérgio: A tendência é descentralizar: blocos de rua em várias cidades e turismo cultural durante todo o ano, não só no Carnaval.",
+   "qs": [
+    {
+     "q": "Qual é o tema da reportagem?",
+     "o": [
+      "O impacto econômico do Carnaval",
+      "A história do samba",
+      "O clima no verão",
+      "A moda brasileira"
+     ],
+     "c": "a",
+     "e": "Fala do dinheiro que a festa movimenta.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Quais setores recebem dinheiro durante o Carnaval?",
+     "o": [
+      "Hotéis, bares, restaurantes, transporte e comércio de fantasias",
+      "Só hotéis",
+      "Só escolas de samba",
+      "Bancos"
+     ],
+     "c": "a",
+     "e": "São vários setores Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Que tipo de emprego é criado?",
+     "o": [
+      "Temporário, como ambulantes, seguranças e costureiras",
+      "Fixo e bem pago",
+      "Só em escritórios",
+      "Em fábricas"
+     ],
+     "c": "a",
+     "e": "São milhares de empregos.",
+     "t": "detail"
+    },
+    {
+     "q": "Que desvantagem é citada?",
+     "o": [
+      "Os preços de hospedagem sobem muito",
+      "A falta de turistas",
+      "A falta de música",
+      "O excesso de empregos formais"
+     ],
+     "c": "a",
+     "e": "Moradores também reclamam.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é a situação de muitos empregos?",
+     "o": [
+      "São informais e sem direitos trabalhistas",
+      "São bem pagos",
+      "São públicos",
+      "São estáveis"
+     ],
+     "c": "a",
+     "e": "É um problema apontado Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Qual é a tendência para o futuro?",
+     "o": [
+      "Descentralizar a festa e fortalecer o turismo cultural",
+      "Acabar com o Carnaval",
+      "Concentrar tudo no Rio",
+      "Reduzir o turismo"
+     ],
+     "c": "a",
+     "e": "Blocos em várias cidades.",
+     "t": "inference"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Excerto 2: Programa sobre voluntariado em hospitais",
+   "passage": "Apresentadora: No programa de hoje, falamos de voluntariado em hospitais com Dona Lúcia Prado, que atua há dez anos em um hospital infantil.\nLúcia: Comecei depois de me aposentar. Pensei que ficaria em casa, mas senti falta de ser útil. Hoje, leio histórias e brinco com as crianças internadas, e muitas vezes converso com as famílias.\nApresentadora: Como é a rotina?\nLúcia: Vou duas vezes por semana, por quatro horas. Antes, fiz um treinamento sobre higiene e comportamento, porque o hospital exige. Também usamos jaleco colorido, para as crianças nos reconhecerem.\nApresentadora: O que mais lhe marca?\nLúcia: A alegria delas, mesmo doentes. Isso me ensina muito. Convido outros aposentados a participar: o hospital precisa de mais voluntários.",
+   "qs": [
+    {
+     "q": "Sobre o que é o programa?",
+     "o": [
+      "O trabalho voluntário em um hospital infantil",
+      "A aposentadoria",
+      "A saúde dos idosos",
+      "O tratamento de doenças"
+     ],
+     "c": "a",
+     "e": "Lúcia conta sua experiência.",
+     "t": "main_idea"
+    },
+    {
+     "q": "Há quanto tempo Lúcia é voluntária?",
+     "o": [
+      "Há dez anos",
+      "Há um ano",
+      "Há trinta anos",
+      "Há três meses"
+     ],
+     "c": "a",
+     "e": "Começou depois de se aposentar.",
+     "t": "detail"
+    },
+    {
+     "q": "Por que começou?",
+     "o": [
+      "Sentiu falta de ser útil",
+      "Foi obrigada",
+      "Precisava de dinheiro",
+      "Queria viajar"
+     ],
+     "c": "a",
+     "e": "Não quis ficar em casa Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "O que faz no hospital?",
+     "o": [
+      "Lê histórias, brinca com crianças e conversa com famílias",
+      "Cuida de doentes graves",
+      "Faz cirurgias",
+      "Vende lanches"
+     ],
+     "c": "a",
+     "e": "É sua rotina Isso resulta do texto.",
+     "t": "detail"
+    },
+    {
+     "q": "Como é a rotina de Lúcia?",
+     "o": [
+      "Duas vezes por semana, por quatro horas",
+      "Todos os dias",
+      "Uma vez por mês",
+      "Em fins de semana"
+     ],
+     "c": "a",
+     "e": "Ela fez um treinamento antes.",
+     "t": "detail"
+    },
+    {
+     "q": "O que mais marca Lúcia?",
+     "o": [
+      "A alegria das crianças, mesmo doentes",
+      "O barulho",
+      "O cansaço",
+      "O salário"
+     ],
+     "c": "a",
+     "e": "Isso lhe ensina muito Isso resulta do texto.",
+     "t": "attitude"
+    }
+   ]
+  }
+ ]
+}

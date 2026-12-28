@@ -1,0 +1,56 @@
+{
+ "tasks": [
+  {
+   "prompt": "Tarefa 1 (a partir da reportagem sobre futebol feminino). Você é dirigente de um clube de bairro. Escreva um e-mail a uma empresa local pedindo patrocínio para o time feminino do clube, usando informações da reportagem para justificar o pedido. (mínimo 100 palavras)",
+   "data": "Resumo da reportagem: a final do campeonato levou mais de 30 mil pessoas ao estádio; os clubes têm categorias de base; ainda há desigualdade de investimento e falta de campos nos bairros; mais meninas se inscrevem a cada ano; é preciso apoio das empresas.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (e-mail formal pedindo patrocínio)",
+    "Usa informações da reportagem de forma adequada",
+    "Apresenta argumentos e contrapartidas",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Prezado Sr. Antônio Ribeiro,\n\nEscrevo em nome do Clube Esportivo Vila Nova para solicitar o patrocínio de nosso time feminino de futebol. Como o senhor deve saber, o futebol feminino vive um momento histórico: na última final do campeonato nacional, mais de trinta mil pessoas lotaram o estádio, e a cada ano mais meninas procuram as escolinhas.\n\nNo entanto, a falta de investimento e de campos para treinar ainda limita o crescimento das atletas. Nosso time precisa de uniformes, bolas e transporte para os jogos. Em troca do apoio, a marca de sua empresa estará estampada nas camisas e em nossas redes sociais.\n\nFico à disposição para uma reunião.\n\nAtenciosamente,\nMarcelo Dias"
+  },
+  {
+   "prompt": "Tarefa 2 (a partir da entrevista com a bibliotecária). Você é morador do bairro onde fica a biblioteca. Escreva uma mensagem para o grupo de moradores convidando-os a ajudar a biblioteca e explicando como é possível colaborar. (mínimo 100 palavras)",
+   "data": "Resumo da entrevista: a biblioteca comunitária nasceu há 12 anos em uma garagem com 100 livros; hoje tem mais de 5 mil títulos e atende cerca de 300 pessoas por mês; oferece oficinas, reforço escolar e clube de leitura; precisa reformar o telhado e comprar computadores; aceita doações de livros e voluntários.",
+   "min_words": 100,
+   "minutes": 25,
+   "rubric": [
+    "Atende à situação de comunicação (mensagem a vizinhos, tom convidativo)",
+    "Usa informações da entrevista sem copiar",
+    "Indica formas concretas de colaborar",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "Olá, vizinhos!\n\nVocês conhecem a biblioteca comunitária do nosso bairro? Ela começou há doze anos, em uma garagem, com apenas cem livros doados pelos moradores, e hoje tem mais de cinco mil títulos e atende cerca de trezentas pessoas por mês. Além dos livros, oferece oficinas de leitura, reforço escolar e um clube de leitura para adultos.\n\nMas a biblioteca precisa de ajuda: o telhado está com problemas e faltam computadores para pesquisa. Podemos colaborar de várias formas: doando livros em bom estado, contando histórias para as crianças ou ajudando no dever de casa.\n\nSe você tem uma hora livre por semana, procure a Joana na biblioteca. Juntos, podemos fortalecer esse espaço!"
+  },
+  {
+   "prompt": "Tarefa 3 (a partir da reportagem sobre trabalho por aplicativo). Você é estudante de Direito e escreve para o jornal da faculdade. Redija um artigo de opinião sobre a regulamentação do trabalho por aplicativo, considerando os argumentos das empresas e dos trabalhadores. (mínimo 120 palavras)",
+   "data": "Resumo da reportagem: flexibilidade versus jornadas de até 12 horas sem férias nem aposentadoria; custos pagos pelos trabalhadores; empresas dizem que o vínculo reduziria vagas; sindicatos pedem seguro e remuneração justa; há projetos no Congresso.",
+   "min_words": 120,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (artigo de opinião)",
+    "Considera os argumentos de empresas e trabalhadores",
+    "Posiciona-se com clareza e propõe um caminho",
+    "Usa registro adequado, coesão e correção gramatical"
+   ],
+   "model": "O trabalho por aplicativo se tornou, para milhões de brasileiros, uma alternativa de renda em um mercado de trabalho difícil. A flexibilidade de horários é uma vantagem real, mas ela esconde uma realidade preocupante: jornadas de até doze horas, sem férias, sem décimo terceiro e sem aposentadoria garantida.\n\nAs empresas argumentam que o reconhecimento de vínculo empregatício reduziria o número de vagas. É um argumento que merece atenção, mas não pode servir de justificativa para a precarização. Os trabalhadores, por sua vez, arcam sozinhos com combustível, manutenção e seguro, e ainda estão sujeitos a mudanças de valores sem aviso.\n\nDefendo, por isso, uma regulamentação intermediária: sem exigir o vínculo tradicional, a lei deveria garantir seguro contra acidentes, remuneração mínima por hora trabalhada e transparência nos critérios de pagamento. Assim, preservamos a flexibilidade, mas protegemos quem sustenta esse modelo."
+  },
+  {
+   "prompt": "Tarefa 4 (a partir da carta de leitor sobre as filas nos postos de saúde). Você é o secretário municipal de saúde. Escreva uma carta resposta a Cláudia Nunes, reconhecendo o problema, explicando as medidas que serão tomadas e informando os prazos. (mínimo 150 palavras)",
+   "data": "Resumo da carta: filas desde as 5 da manhã, apenas dez vagas, idosos e gestante em pé sem proteção contra a chuva; a leitora sugere agendamento por telefone ou aplicativo e senhas no dia anterior; pede respeito à dignidade dos pacientes.",
+   "min_words": 150,
+   "minutes": 30,
+   "rubric": [
+    "Atende à situação de comunicação (resposta formal de um secretário)",
+    "Reconhece o problema e responde às sugestões",
+    "Apresenta medidas e prazos plausíveis",
+    "Usa registro formal, coesão e correção gramatical"
+   ],
+   "model": "Prezada Sra. Cláudia Nunes,\n\nAgradeço sua carta e lamento profundamente a experiência que a senhora e outros pacientes enfrentaram. Concordo que ninguém deve passar a madrugada na rua à espera de atendimento, sobretudo idosos e gestantes, e que o respeito à dignidade dos pacientes é obrigação da secretaria.\n\nSua sugestão de agendamento por telefone e aplicativo é muito pertinente. Já iniciamos o desenvolvimento de um sistema de marcação de consultas, que começará a funcionar, em fase de teste, em três postos dentro de sessenta dias. Enquanto isso, a partir da próxima semana, o posto do seu bairro distribuirá senhas no dia anterior, e a fila de espera será abrigada em uma área coberta com cadeiras.\n\nEstamos ainda contratando médicos e ampliando o horário de atendimento, para aumentar o número de vagas diárias. Convidamos a senhora a acompanhar a implantação e a nos enviar novas sugestões pelo canal de ouvidoria.\n\nAtenciosamente,\nSecretário Municipal de Saúde"
+  }
+ ]
+}

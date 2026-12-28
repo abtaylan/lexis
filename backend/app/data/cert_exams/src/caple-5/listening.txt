@@ -1,0 +1,54 @@
+=== l1 | Excerto 1: Arrendar uma casa
+Agente: Imobiliária Casa Nova, boa tarde.
+Cliente: Boa tarde. Vi o anúncio de um apartamento T2 na Rua da Liberdade. Ainda está disponível?
+Agente: Sim, está. Tem oitenta metros quadrados, cozinha equipada e varanda. A renda é de seiscentos e cinquenta euros por mês.
+Cliente: O condomínio está incluído?
+Agente: Não, são mais cinquenta euros. É preciso também pagar duas rendas de caução.
+Cliente: Aceitam animais? Tenho um cão pequeno.
+Agente: Sim, desde que seja de porte pequeno. Quer visitar o apartamento?
+Cliente: Sim, pode ser na quinta-feira ao fim da tarde?
+Agente: Marco para as dezoito horas. Traga um documento de identificação e os últimos recibos de vencimento.
+---
+Q|main_idea|a|Porque telefona o cliente?|Quer arrendar um apartamento|Quer comprar uma casa|Quer vender|Quer reclamar|Interessa-se pelo anúncio.
+Q|detail|a|Quantos metros quadrados tem o apartamento?|Oitenta|Cinquenta|Cem|Trinta|Tem 80 metros quadrados Isto resulta do texto e da gramática.
+Q|detail|a|Quanto é a renda mensal?|Seiscentos e cinquenta euros|Cinquenta euros|Mil euros|Quinhentos euros|A renda é de 650 euros Isto resulta do texto e da gramática.
+Q|detail|a|O que se paga além da renda?|O condomínio e duas rendas de caução|Nada|Só a água|Só a luz|Há extras Isto resulta do texto e da gramática.
+Q|detail|a|A que horas é marcada a visita?|Às dezoito horas|Às nove|Às catorze|Às vinte|Marca-se para quinta às 18h.
+=== l2 | Excerto 2: No ginásio
+Funcionária: Bom dia, bem-vindo ao ginásio. Quer inscrever-se?
+Cliente: Sim, gostava de saber os preços e os horários.
+Funcionária: Temos o plano básico a vinte e cinco euros por mês, com acesso à sala de musculação e às aulas de grupo de manhã. O plano completo custa quarenta euros e inclui a piscina e as aulas à noite.
+Cliente: Qual é o horário da piscina?
+Funcionária: Das sete às vinte e duas horas, de segunda a sexta-feira, e das nove às dezoito aos fins de semana.
+Cliente: Há desconto para estudantes?
+Funcionária: Sim, dez por cento, mediante comprovativo. A primeira semana é gratuita para experimentar.
+Cliente: Vou experimentar a semana e depois decido.
+---
+Q|main_idea|a|O que pretende o cliente?|Informações para se inscrever|Cancelar o contrato|Comprar roupa|Fazer uma queixa|Quer saber preços e horários.
+Q|detail|a|Quanto custa o plano básico?|Vinte e cinco euros por mês|Quarenta euros|Dez euros|Cem euros|O básico custa 25 euros Isto resulta do texto e da gramática.
+Q|detail|a|O que inclui o plano completo?|A piscina e as aulas à noite|Só musculação|Só aulas|Nada extra|Custa quarenta euros Isto resulta do texto e da gramática.
+Q|detail|a|Que desconto têm os estudantes?|Dez por cento|Cinquenta por cento|Nenhum|Vinte por cento|Com comprovativo Isto resulta do texto e da gramática.
+Q|detail|a|O que decide o cliente?|Experimentar a semana gratuita|Inscrever-se logo|Não ir|Pagar o completo|Depois decide Isto resulta do texto e da gramática.
+=== l3 | Excerto 3: Rádio — festival de música
+Locutor: Começa amanhã o maior festival de música do verão, em Sines. Falamos com a organizadora, Carla Mendes.
+Carla: Teremos mais de quarenta artistas em cinco palcos, durante quatro dias. Este ano há muitos concertos de artistas portugueses, mas também de estrelas internacionais.
+Locutor: Há bilhetes?
+Carla: Ainda há bilhetes para os últimos dois dias. O passe geral esgotou. Os preços variam entre trinta e sessenta euros por dia.
+Locutor: Que conselhos dá aos visitantes?
+Carla: Recomendamos que cheguem cedo, que usem os transportes públicos, porque o estacionamento é limitado, e que levem protetor solar e garrafa de água, que se pode encher gratuitamente.
+Locutor: E quanto à segurança?
+Carla: Haverá controlo à entrada e uma equipa médica no recinto durante todo o evento.
+---
+Q|main_idea|a|Sobre o que fala a organizadora?|Um festival de música em Sines|Um concerto único|Uma feira|Um desfile|Apresenta o festival Isto resulta do texto e da gramática.
+Q|detail|a|Quantos palcos haverá?|Cinco|Dois|Dez|Um|Há cinco palcos Isto resulta do texto e da gramática.
+Q|detail|a|Que bilhetes ainda estão disponíveis?|Os dos últimos dois dias|O passe geral|Todos|Nenhum|O passe geral esgotou Isto resulta do texto e da gramática.
+Q|detail|a|Que conselho dá sobre o estacionamento?|Usar transportes públicos|Chegar tarde|Alugar carro|Estacionar na rua|O estacionamento é limitado.
+Q|detail|a|O que haverá no recinto para a segurança?|Controlo à entrada e equipa médica|Só polícias|Nada|Só médicos de noite|Garantem segurança e saúde.
+=== l4 | Excerto 4: Palestra sobre plásticos no oceano
+Boa noite. Todos os anos, milhões de toneladas de plástico chegam ao oceano. Parte desse plástico decompõe-se em pedaços minúsculos, os microplásticos, que são ingeridos por peixes e entram na cadeia alimentar, chegando por fim ao nosso prato. Estudos recentes encontraram microplásticos em locais tão distantes como o gelo do Ártico. A solução passa por reduzir o consumo de plásticos descartáveis, melhorar a reciclagem e limpar as praias e os rios. Em Portugal, já existem projetos que instalam barreiras nos rios para travar o lixo antes de chegar ao mar. Mas os especialistas insistem que a mudança de hábitos de cada pessoa é igualmente importante.
+---
+Q|main_idea|a|Qual é o tema da palestra?|A poluição por plásticos nos oceanos|A pesca|O gelo do Ártico|A reciclagem de vidro|Fala-se de plásticos no mar.
+Q|detail|a|O que são os microplásticos?|Pedaços minúsculos de plástico|Pequenos peixes|Algas|Produtos químicos|Resultam da decomposição.
+Q|detail|a|Como chegam ao prato das pessoas?|Entram na cadeia alimentar através dos peixes|Pela água potável|Pelo ar|Pelo sal|Os peixes ingerem-nos Isto resulta do texto e da gramática.
+Q|detail|a|Onde foram encontrados microplásticos?|No gelo do Ártico|Só em Portugal|Só em rios|Só em lagos|Em locais distantes Isto resulta do texto e da gramática.
+Q|detail|a|O que fazem alguns projetos em Portugal?|Instalam barreiras nos rios|Limpam o gelo|Proíbem a pesca|Fecham as praias|Travam o lixo antes do mar.

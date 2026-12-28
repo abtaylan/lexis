@@ -1,0 +1,50 @@
+=== l1 | Excerto 1: Na consulta médica
+Médica: Bom dia, o que o traz cá?
+Doente: Tenho tido dores de cabeça fortes há duas semanas, sobretudo ao fim do dia.
+Médica: Passa muito tempo ao computador?
+Doente: Sim, trabalho oito horas por dia e quase não faço pausas.
+Médica: Pode ser cansaço visual e tensão. Vou medir-lhe a tensão arterial. Está normal. Recomendo que faça pausas de dez minutos a cada hora e que consulte um oftalmologista.
+Doente: Preciso de tomar algum medicamento?
+Médica: Um analgésico simples, apenas quando tiver dor, no máximo três vezes por dia. Se as dores continuarem daqui a duas semanas, volte cá.
+Doente: Muito obrigado, doutora.
+---
+Q|main_idea|a|Porque vai o doente à consulta?|Tem dores de cabeça fortes|Tem febre|Tem dores nas costas|Quer uma receita|Queixa-se de dores de cabeça.
+Q|detail|a|Desde quando tem as dores?|Há duas semanas|Há dois dias|Há um ano|Desde ontem|Tem dores há duas semanas.
+Q|detail|a|O que faz o doente durante o dia?|Trabalha oito horas ao computador|Conduz|Faz desporto|Cuida de crianças|Quase não faz pausas Isto resulta do texto e da gramática.
+Q|detail|a|O que recomenda a médica?|Pausas a cada hora e uma consulta de oftalmologia|Uma operação|Uma dieta|Mais exercício|Recomenda pausas e consulta.
+Q|detail|a|Quando deve voltar o doente?|Se as dores continuarem daqui a duas semanas|Amanhã|Daqui a um ano|Nunca|Deve voltar se não melhorar.
+=== l2 | Excerto 2: No banco
+Funcionário: Boa tarde, posso ajudá-lo?
+Cliente: Boa tarde. Queria abrir uma conta, sou estudante estrangeiro.
+Funcionário: Com certeza. Precisa de um documento de identificação, do comprovativo de morada e do número de contribuinte.
+Cliente: Já tenho o passaporte e o número de contribuinte. Não tenho comprovativo de morada.
+Funcionário: Pode usar o contrato de arrendamento. Temos uma conta para jovens sem comissões até aos vinte e cinco anos.
+Cliente: Ótimo. E o cartão, quando o recebo?
+Funcionário: Em cerca de cinco dias úteis, por correio. Precisa de fazer um depósito inicial de vinte euros.
+Cliente: Está bem. Tenho aqui o contrato.
+---
+Q|main_idea|a|O que quer fazer o cliente?|Abrir uma conta bancária|Pedir um crédito|Fechar uma conta|Levantar dinheiro|Quer abrir uma conta Isto resulta do texto e da gramática.
+Q|detail|a|Que documento ainda lhe falta?|O comprovativo de morada|O passaporte|O contribuinte|O cartão|Não tem comprovativo de morada.
+Q|detail|a|O que pode usar em vez disso?|O contrato de arrendamento|Uma fatura de telemóvel|Uma carta|Um e-mail|O funcionário aceita o arrendamento.
+Q|detail|a|Que vantagem tem a conta para jovens?|Não tem comissões até aos vinte e cinco anos|Dá juros altos|Oferece um telemóvel|Dá um carro|É gratuita até aos 25 Isto resulta do texto e da gramática.
+Q|detail|a|Quanto tem de depositar inicialmente?|Vinte euros|Duzentos euros|Dois euros|Cinquenta euros|O depósito é de vinte euros.
+=== l3 | Excerto 3: Rádio — previsão do tempo
+Locutor: E agora a previsão do tempo, com a meteorologista Sofia Matos.
+Sofia: Boa tarde. Amanhã o dia começa com nevoeiro no litoral norte, que se dissipa a meio da manhã. À tarde o céu fica pouco nublado, com temperaturas entre os dezoito e os vinte e dois graus. No sul, o tempo será mais quente, com máximas de vinte e oito graus no Algarve.
+Locutor: E para o fim de semana?
+Sofia: Aproxima-se uma depressão vinda do Atlântico. No sábado há previsão de chuva forte no norte e centro, com vento até oitenta quilómetros por hora. No domingo, a chuva continua, mas de forma mais fraca. Recomenda-se prudência na condução.
+Locutor: Obrigado, Sofia.
+---
+Q|main_idea|a|Sobre o que fala a meteorologista?|A previsão do tempo para os próximos dias|A história do clima|O trânsito|As praias|Dá o boletim meteorológico.
+Q|detail|a|Como começa o dia de amanhã no litoral norte?|Com nevoeiro|Com chuva|Com sol|Com vento forte|O nevoeiro dissipa-se a meio da manhã.
+Q|detail|a|Qual será a temperatura máxima no Algarve?|Vinte e oito graus|Dezoito graus|Vinte e dois graus|Trinta e cinco graus|No Algarve será mais quente.
+Q|detail|a|O que se prevê para sábado?|Chuva forte e vento no norte e centro|Sol|Neve|Calor|Aproxima-se uma depressão.
+Q|detail|a|Que conselho dá a meteorologista?|Prudência na condução|Ficar em casa o mês inteiro|Comprar um guarda-chuva|Não viajar de avião|Aconselha prudência Isto resulta do texto e da gramática.
+=== l4 | Excerto 4: Palestra sobre energias renováveis
+Boa noite a todos. Portugal é um dos países europeus que mais produz eletricidade a partir de fontes renováveis. Em alguns dias do ano, mais de oitenta por cento da energia consumida vem do vento, da água e do sol. Esta transformação ajudou a reduzir a dependência de combustíveis importados e as emissões de dióxido de carbono. No entanto, existem desafios: a energia solar e eólica não é constante, por isso é necessário armazená-la em baterias ou em barragens. Além disso, os painéis solares ocupam grandes áreas de terreno, o que provoca por vezes oposição das populações locais. O futuro passará por soluções mais pequenas, como os painéis nos telhados das casas.
+---
+Q|main_idea|a|Sobre o que trata a palestra?|As energias renováveis em Portugal e os seus desafios|O preço da eletricidade|A construção de casas|O trânsito em Lisboa|Fala-se de energia renovável.
+Q|detail|a|De onde vem a energia renovável em Portugal?|Do vento, da água e do sol|Do carvão|Do petróleo|Do gás|Estas são as fontes referidas.
+Q|detail|a|Que benefício teve esta transformação?|Menos dependência de combustíveis importados|Mais poluição|Mais carvão|Mais importações|Também reduziu as emissões.
+Q|detail|a|Qual é um desafio da energia solar e eólica?|Não é constante e é preciso armazená-la|É muito cara|É perigosa|É ilegal|A produção varia Isto resulta do texto e da gramática.
+Q|detail|a|Que solução vê o orador para o futuro?|Painéis nos telhados das casas|Mais barragens|Mais carvão|Menos energia|Soluções mais pequenas Isto resulta do texto e da gramática.
