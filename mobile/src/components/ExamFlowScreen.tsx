@@ -314,7 +314,7 @@ export default function ExamFlowScreen({ variant }: { variant: 'resources' | 'ex
                   const type = info.exam_type;
                   const label = examDisplayName(type);
                   const hue = hues[n++ % hues.length];
-                  const hasMock = ['ielts', 'toefl', 'goethe', 'testdaf', 'dele', 'siele', 'delf', 'tcf', 'celi', 'cils', 'jlpt', 'hsk', 'topik', 'nt2', 'caple', 'celpe_bras', 'torfl'].includes(type);
+                  const hasMock = ['ielts', 'toefl', 'goethe', 'testdaf', 'dele', 'siele', 'delf', 'tcf', 'celi', 'cils', 'jlpt', 'hsk', 'topik', 'nt2', 'caple', 'celpe_bras', 'torfl', 'arabic_prof'].includes(type);
                   const note = info.playable
                     ? et.questionCountTpl.replace('{count}', String(info.question_count))
                     : info.your_language ? et.comingSoonLabel : (locale === 'tr' ? `${L(info.lang)} öğrenirken açılır` : `Opens when you learn ${L(info.lang)}`);

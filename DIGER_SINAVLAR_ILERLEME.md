@@ -131,3 +131,9 @@ IELTS 1-10 TAMAM (ielts-1..10.json). Siradaki: TOEFL 1.
 - Yapı (67 madde): Okuma 25 (5 metin x 5, 60 dk) + Dinleme 20 (4 x 5, 35 dk, TTS) + Leksika-Gramer 20 + Yazma 2 görev (110 dk; mektup 90 / kompozisyon 150 kelime alt sınır).
 - 10 deneme üretildi (`backend/app/data/cert_exams/torfl-1..10.json`), ön yüz bağlandı (`torfl: 'ru'`, hasMock).
 - Not: içerik ana dil incelemesinden geçmedi.
+
+## Arapça Yeterlilik (arabic_prof) — TAMAM
+- Anahtar: `arabic_prof` (ALPT/AUC tarzı, MSA; konuşma hariç). Resmî tek standart sınav yok, format uyarlandı.
+- Yapı (62 madde): Okuma 20 (45 dk) + Dinleme 20 (35 dk, TTS) + Dil bilgisi 20 + Yazma 2 görev (90 dk).
+- 10 deneme: `backend/app/data/cert_exams/arabic_prof-1..10.json` (1. ücretsiz, 2–10 premium).
+- Not: içerik Claude tarafından yazıldı; ana dili Arapça olan biri tarafından gözden geçirilmesi önerilir.
