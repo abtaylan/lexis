@@ -177,7 +177,7 @@ async def main():
     sem = asyncio.Semaphore(PARALLEL)
     out = HERE / ("ses_deneme" if a.deneme else "ses_cikti")
     out.mkdir(exist_ok=True)
-    yapilan, hatali = 0, []
+    yapilan, hatali, ardisik = 0, [], 0  # ardisik: ust uste hata sayisi
     if a.deneme and a.dil == "tr":  # sozlukteki adlarin okunusunu tek dosyada dinlemek icin
         import edge_tts
         adlar = ". ".join(dict.fromkeys(SOZLUK.values())) + "."
@@ -194,8 +194,9 @@ async def main():
             except Exception as e:
                 hatali.append(f"{series} {tag}: {e}")
                 print("HATA", hatali[-1], flush=True)
-                if len(hatali) >= 5:
-                    sys.exit("5 bolum hata verdi, duruyorum:\n" + "\n".join(hatali))
+                ardisik += 1
+                if ardisik >= 5:  # tek tek bozuk bolumler digerlerini durdurmasin
+                    sys.exit("Ust uste 5 bolum hata verdi, duruyorum:\n" + "\n".join(hatali))
                 continue
             if not a.deneme:
                 path = f"{series}/{a.dil}/{tag}.mp3"
@@ -209,6 +210,7 @@ async def main():
                         {"audio_path": path, "audio_duration_ms": int(sec * 1000), "timeline": timeline})
                 final.unlink()
             yapilan += 1
+            ardisik = 0
             print(f"ok {series} {tag} | {sec:.0f} sn", flush=True)
     print(f"Bitti: {yapilan} bolum, {len(hatali)} hata")
     if hatali or (a.deneme and not yapilan):
