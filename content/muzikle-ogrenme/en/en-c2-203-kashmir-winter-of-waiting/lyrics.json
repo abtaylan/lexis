@@ -1,0 +1,2495 @@
+{
+ "id": "en-c2-203-kashmir-winter-of-waiting",
+ "lang": "en",
+ "level": "C2",
+ "title": "Kashmir, Winter of Waiting",
+ "theme": "kashmir",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "The mountains are wrapped in white, the lake is frozen, the plane trees bare",
+   "section": "verse1",
+   "start": 12.64,
+   "end": 20.28,
+   "check": false,
+   "tr": "Dağlar beyaza bürünmüş, göl donmuş, çınarlar çıplak",
+   "target_words": [
+    "mountains",
+    "wrapped",
+    "white"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "mountains",
+     "distractors": [
+      "beaten",
+      "waiting",
+      "rivers"
+     ],
+     "pause_at": 12.88,
+     "resume_from": 12.88,
+     "word_end": 13.44
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "A city where even spring arrives with sorrow",
+   "section": "verse1",
+   "start": 20.4,
+   "end": 26.36,
+   "check": false,
+   "tr": "Baharın bile hüzünle geldiği bir şehir",
+   "target_words": [
+    "city",
+    "even",
+    "spring"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "spring",
+     "distractors": [
+      "time",
+      "children",
+      "gates"
+     ],
+     "pause_at": 21.92,
+     "resume_from": 21.92,
+     "word_end": 22.52
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Women at the windows, eyes fixed on the road",
+   "section": "verse1",
+   "start": 26.48,
+   "end": 30.84,
+   "check": false,
+   "tr": "Pencerelerde kadınlar, gözleri yolda",
+   "target_words": [
+    "windows",
+    "eyes",
+    "fixed"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "windows",
+     "distractors": [
+      "even",
+      "time",
+      "hearts"
+     ],
+     "pause_at": 27.52,
+     "resume_from": 27.52,
+     "word_end": 28.12
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Because some doors are waiting to be knocked",
+   "section": "verse1",
+   "start": 33.28,
+   "end": 39.96,
+   "check": false,
+   "tr": "Çünkü bazı kapılar çalınmayı bekliyor",
+   "target_words": [
+    "doors",
+    "waiting"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "waiting",
+     "distractors": [
+      "people's",
+      "passed",
+      "lost"
+     ],
+     "pause_at": 35.92,
+     "resume_from": 35.92,
+     "word_end": 36.52
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "A mother carries her son's picture on her chest",
+   "section": "verse2",
+   "start": 40.0,
+   "end": 43.81,
+   "check": false,
+   "tr": "Bir anne oğlunun resmini göğsünde taşıyor",
+   "target_words": [
+    "mother",
+    "carries",
+    "son's"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "mother",
+     "distractors": [
+      "lost",
+      "give",
+      "gates"
+     ],
+     "pause_at": 40.24,
+     "resume_from": 40.24,
+     "word_end": 40.68
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Years have passed, but she still brews tea for him",
+   "section": "verse2",
+   "start": 44.0,
+   "end": 47.32,
+   "check": false,
+   "tr": "Yıllar geçti ama o hâlâ onun için çay demliyor",
+   "target_words": [
+    "passed",
+    "brews"
+   ],
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "brews",
+     "distractors": [
+      "near",
+      "says",
+      "fixed"
+     ],
+     "pause_at": 45.92,
+     "resume_from": 45.92,
+     "word_end": 46.4
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "\"If he comes, let it be warm,\" she says",
+   "section": "verse2",
+   "start": 47.6,
+   "end": 51.88,
+   "check": false,
+   "tr": "\"Gelirse sıcak olsun,\" diyor",
+   "target_words": [
+    "comes",
+    "warm",
+    "says"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "comes",
+     "distractors": [
+      "longing",
+      "patient",
+      "knocked"
+     ],
+     "pause_at": 48.0,
+     "resume_from": 48.0,
+     "word_end": 48.96
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "And prays in silence",
+   "section": "verse2",
+   "start": 52.8,
+   "end": 56.36,
+   "check": false,
+   "tr": "Ve sessizce dua eder",
+   "target_words": [
+    "prays",
+    "silence"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "silence",
+     "distractors": [
+      "white",
+      "people",
+      "bring"
+     ],
+     "pause_at": 54.8,
+     "resume_from": 54.8,
+     "word_end": 56.36
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Snow is falling, hope is falling",
+   "section": "pre",
+   "start": 56.4,
+   "end": 59.64,
+   "check": false,
+   "tr": "Kar yağıyor, umut yağıyor",
+   "target_words": [
+    "falling",
+    "hope"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "falling",
+     "distractors": [
+      "patience",
+      "longing",
+      "spring"
+     ],
+     "pause_at": 57.52,
+     "resume_from": 57.52,
+     "word_end": 58.68
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "The waiting goes on",
+   "section": "pre",
+   "start": 59.75,
+   "end": 61.56,
+   "check": false,
+   "tr": "Bekleyiş sürüyor",
+   "target_words": [
+    "waiting",
+    "goes"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "goes",
+     "distractors": [
+      "carries",
+      "offer",
+      "snow"
+     ],
+     "pause_at": 60.96,
+     "resume_from": 60.96,
+     "word_end": 61.32
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Kashmir, winter of waiting, when will it end?",
+   "section": "chorus",
+   "start": 68.56,
+   "end": 74.28,
+   "check": false,
+   "tr": "Keşmir, bekleyiş kışı, ne zaman bitecek?",
+   "target_words": [
+    "winter",
+    "waiting"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "winter",
+     "distractors": [
+      "son's",
+      "near",
+      "road"
+     ],
+     "pause_at": 70.08,
+     "resume_from": 70.08,
+     "word_end": 70.6
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "The snow will melt, spring will come, the flowers will bloom",
+   "section": "chorus",
+   "start": 74.32,
+   "end": 79.4,
+   "check": false,
+   "tr": "Kar erecek, bahar gelecek, çiçekler açacak",
+   "target_words": [
+    "snow",
+    "melt",
+    "spring"
+   ],
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "come",
+     "distractors": [
+      "windows",
+      "hearts",
+      "carries"
+     ],
+     "pause_at": 77.04,
+     "resume_from": 77.04,
+     "word_end": 77.72
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Kashmir, winter of waiting, be patient",
+   "section": "chorus",
+   "start": 82.24,
+   "end": 86.36,
+   "check": false,
+   "tr": "Keşmir, bekleyiş kışı, sabret",
+   "target_words": [
+    "winter",
+    "waiting",
+    "patient"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "winter",
+     "distractors": [
+      "ones",
+      "arrives",
+      "want"
+     ],
+     "pause_at": 83.84,
+     "resume_from": 83.84,
+     "word_end": 84.36
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Because every winter is pregnant with a spring",
+   "section": "chorus",
+   "start": 87.36,
+   "end": 92.84,
+   "check": false,
+   "tr": "Çünkü her kış bir bahara gebedir",
+   "target_words": [
+    "winter",
+    "pregnant",
+    "spring"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "pregnant",
+     "distractors": [
+      "falling",
+      "sorrow",
+      "hospitable"
+     ],
+     "pause_at": 90.72,
+     "resume_from": 90.72,
+     "word_end": 91.32
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "They used to say, \"If there is a paradise on earth, it is here\"",
+   "section": "verse3",
+   "start": 95.36,
+   "end": 99.8,
+   "check": false,
+   "tr": "Derlerdi ki: \"Yeryüzünde cennet varsa, burasıdır\"",
+   "target_words": [
+    "used",
+    "paradise",
+    "earth"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "used",
+     "distractors": [
+      "flowers",
+      "son's",
+      "hearts"
+     ],
+     "pause_at": 95.6,
+     "resume_from": 95.6,
+     "word_end": 95.8
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "Now the gates of that paradise are closed",
+   "section": "verse3",
+   "start": 102.08,
+   "end": 108.32,
+   "check": false,
+   "tr": "Şimdi o cennetin kapıları kapalı",
+   "target_words": [
+    "gates",
+    "paradise",
+    "closed"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "paradise",
+     "distractors": [
+      "arrives",
+      "beaten",
+      "mountains"
+     ],
+     "pause_at": 104.72,
+     "resume_from": 104.72,
+     "word_end": 105.56
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "But the people inside are still hospitable",
+   "section": "verse3",
+   "start": 108.32,
+   "end": 113.16,
+   "check": false,
+   "tr": "Ama içerideki insanlar hâlâ misafirperver",
+   "target_words": [
+    "people",
+    "inside",
+    "hospitable"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "people",
+     "distractors": [
+      "years",
+      "roar",
+      "city"
+     ],
+     "pause_at": 108.88,
+     "resume_from": 108.88,
+     "word_end": 109.08
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "text": "And offer their tea to whoever passes by",
+   "section": "verse3",
+   "start": 114.48,
+   "end": 121.88,
+   "check": false,
+   "tr": "Ve yoldan geçene çaylarını ikram ederler",
+   "target_words": [
+    "offer",
+    "whoever",
+    "passes"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "whoever",
+     "distractors": [
+      "gates",
+      "come",
+      "waiting"
+     ],
+     "pause_at": 117.92,
+     "resume_from": 117.92,
+     "word_end": 118.44
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "text": "Children want to go to school, the young want work",
+   "section": "verse4",
+   "start": 122.0,
+   "end": 125.75,
+   "check": false,
+   "tr": "Çocuklar okula gitmek istiyor, gençler iş",
+   "target_words": [
+    "want",
+    "school",
+    "young"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "want",
+     "distractors": [
+      "picture",
+      "comes",
+      "passes"
+     ],
+     "pause_at": 122.56,
+     "resume_from": 122.56,
+     "word_end": 122.76
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "text": "The old want to see peace, once, one more time",
+   "section": "verse4",
+   "start": 125.76,
+   "end": 128.6,
+   "check": false,
+   "tr": "Yaşlılar barışı bir kez daha görmek istiyor",
+   "target_words": [
+    "want",
+    "peace",
+    "time"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "peace",
+     "distractors": [
+      "picture",
+      "pregnant",
+      "white"
+     ],
+     "pause_at": 126.8,
+     "resume_from": 126.8,
+     "word_end": 127.24
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "To live their rights in calm is a people's most natural longing",
+   "section": "verse4",
+   "start": 129.52,
+   "end": 136.32,
+   "check": false,
+   "tr": "Haklarını huzur içinde yaşamak bir halkın en doğal özlemidir",
+   "target_words": [
+    "live",
+    "rights",
+    "calm"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "live",
+     "distractors": [
+      "city",
+      "brews",
+      "rivers"
+     ],
+     "pause_at": 129.76,
+     "resume_from": 129.76,
+     "word_end": 130.04
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "text": "And this longing is not beaten by any winter",
+   "section": "verse4",
+   "start": 136.32,
+   "end": 144.52,
+   "check": false,
+   "tr": "Ve bu özlemi hiçbir kış yenemez",
+   "target_words": [
+    "longing",
+    "beaten"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "beaten",
+     "distractors": [
+      "bring",
+      "lake",
+      "used"
+     ],
+     "pause_at": 138.8,
+     "resume_from": 138.8,
+     "word_end": 139.32
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "text": "O Allah, give patience to the hearts of those who wait",
+   "section": "bridge",
+   "start": 144.56,
+   "end": 149.45,
+   "check": false,
+   "tr": "Allah'ım, bekleyenlerin kalbine sabır ver",
+   "target_words": [
+    "allah",
+    "give",
+    "patience"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "allah",
+     "distractors": [
+      "road",
+      "waiting",
+      "young"
+     ],
+     "pause_at": 144.89,
+     "resume_from": 144.89,
+     "word_end": 145.15
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "text": "Bring near the days that reunite them with their lost ones",
+   "section": "bridge",
+   "start": 149.68,
+   "end": 156.32,
+   "check": false,
+   "tr": "Onları kayıplarına kavuşturacak günleri yaklaştır",
+   "target_words": [
+    "near",
+    "days",
+    "reunite"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "reunite",
+     "distractors": [
+      "trees",
+      "used",
+      "allah"
+     ],
+     "pause_at": 151.76,
+     "resume_from": 151.76,
+     "word_end": 152.52
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Bring justice and peace to these valleys",
+   "section": "bridge",
+   "start": 156.32,
+   "end": 161.68,
+   "check": false,
+   "tr": "Bu vadilere adalet ve barış getir",
+   "target_words": [
+    "justice",
+    "peace"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "justice",
+     "distractors": [
+      "years",
+      "recede",
+      "people's"
+     ],
+     "pause_at": 156.88,
+     "resume_from": 156.88,
+     "word_end": 157.4
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "text": "And make the flowers bloom again",
+   "section": "bridge",
+   "start": 161.68,
+   "end": 164.36,
+   "check": false,
+   "tr": "Ve çiçekleri yeniden açtır",
+   "target_words": [
+    "make",
+    "flowers",
+    "bloom"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "flowers",
+     "distractors": [
+      "waiting",
+      "earth",
+      "knocked"
+     ],
+     "pause_at": 162.64,
+     "resume_from": 162.64,
+     "word_end": 163.24
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "text": "Kashmir, as the winter of waiting ends",
+   "section": "finalchorus",
+   "start": 164.65,
+   "end": 168.19,
+   "check": true,
+   "tr": "Keşmir, bekleyiş kışı sona ererken",
+   "target_words": [
+    "winter",
+    "waiting",
+    "ends"
+   ]
+  },
+  {
+   "i": 27,
+   "text": "The snow will recede, the rivers will roar",
+   "section": "finalchorus",
+   "start": 168.19,
+   "end": 169.96,
+   "check": true,
+   "tr": "Kar çekilecek, nehirler gürleyecek",
+   "target_words": [
+    "snow",
+    "recede",
+    "rivers"
+   ]
+  },
+  {
+   "i": 28,
+   "text": "Kashmir, as spring draws near",
+   "section": "finalchorus",
+   "start": 169.96,
+   "end": 176.85,
+   "check": true,
+   "tr": "Keşmir, bahar yaklaşırken",
+   "target_words": [
+    "draws",
+    "near"
+   ]
+  },
+  {
+   "i": 29,
+   "text": "And the plane trees will turn green again",
+   "section": "finalchorus",
+   "start": 177.36,
+   "end": 184.04,
+   "check": false,
+   "tr": "Ve çınarlar yeniden yeşerecek",
+   "target_words": [
+    "plane",
+    "trees",
+    "turn"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "turn",
+     "distractors": [
+      "inside",
+      "carries",
+      "prays"
+     ],
+     "pause_at": 180.16,
+     "resume_from": 180.16,
+     "word_end": 180.36
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "Spring is near",
+   "section": "outro",
+   "start": 184.16,
+   "end": 190.92,
+   "check": false,
+   "tr": "Bahar yakın",
+   "target_words": [
+    "spring",
+    "near"
+   ],
+   "blanks": [
+    {
+     "word_index": 0,
+     "answer": "spring",
+     "distractors": [
+      "bring",
+      "want",
+      "people's"
+     ],
+     "pause_at": 184.16,
+     "resume_from": 184.16,
+     "word_end": 184.68
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "text": "Spring is near",
+   "section": "outro",
+   "start": 191.04,
+   "end": 192.52,
+   "check": false,
+   "tr": "Bahar yakın",
+   "target_words": [
+    "near"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "near",
+     "distractors": [
+      "calm",
+      "offer",
+      "patient"
+     ],
+     "pause_at": 192.08,
+     "resume_from": 192.08,
+     "word_end": 192.52
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "line": 0,
+   "start": 12.64,
+   "end": 12.84
+  },
+  {
+   "w": "mountains",
+   "line": 0,
+   "start": 12.88,
+   "end": 13.44
+  },
+  {
+   "w": "are",
+   "line": 0,
+   "start": 13.44,
+   "end": 13.6
+  },
+  {
+   "w": "wrapped",
+   "line": 0,
+   "start": 13.6,
+   "end": 14.12
+  },
+  {
+   "w": "in",
+   "line": 0,
+   "start": 14.19,
+   "end": 14.33
+  },
+  {
+   "w": "white",
+   "line": 0,
+   "start": 14.4,
+   "end": 15.96
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "start": 16.0,
+   "end": 16.2
+  },
+  {
+   "w": "lake",
+   "line": 0,
+   "start": 16.24,
+   "end": 16.68
+  },
+  {
+   "w": "is",
+   "line": 0,
+   "start": 16.72,
+   "end": 16.92
+  },
+  {
+   "w": "frozen",
+   "line": 0,
+   "start": 16.96,
+   "end": 17.72
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "start": 17.76,
+   "end": 17.84
+  },
+  {
+   "w": "plane",
+   "line": 0,
+   "start": 17.84,
+   "end": 18.32
+  },
+  {
+   "w": "trees",
+   "line": 0,
+   "start": 18.32,
+   "end": 18.76
+  },
+  {
+   "w": "bare",
+   "line": 0,
+   "start": 18.88,
+   "end": 20.28
+  },
+  {
+   "w": "A",
+   "line": 1,
+   "start": 20.4,
+   "end": 20.56
+  },
+  {
+   "w": "city",
+   "line": 1,
+   "start": 20.56,
+   "end": 21.0
+  },
+  {
+   "w": "where",
+   "line": 1,
+   "start": 21.04,
+   "end": 21.24
+  },
+  {
+   "w": "even",
+   "line": 1,
+   "start": 21.52,
+   "end": 21.72
+  },
+  {
+   "w": "spring",
+   "line": 1,
+   "start": 21.92,
+   "end": 22.52
+  },
+  {
+   "w": "arrives",
+   "line": 1,
+   "start": 22.8,
+   "end": 23.4
+  },
+  {
+   "w": "with",
+   "line": 1,
+   "start": 23.52,
+   "end": 23.72
+  },
+  {
+   "w": "sorrow",
+   "line": 1,
+   "start": 23.92,
+   "end": 26.36
+  },
+  {
+   "w": "Women",
+   "line": 2,
+   "start": 26.48,
+   "end": 27.0
+  },
+  {
+   "w": "at",
+   "line": 2,
+   "start": 27.04,
+   "end": 27.24
+  },
+  {
+   "w": "the",
+   "line": 2,
+   "start": 27.28,
+   "end": 27.48
+  },
+  {
+   "w": "windows",
+   "line": 2,
+   "start": 27.52,
+   "end": 28.12
+  },
+  {
+   "w": "eyes",
+   "line": 2,
+   "start": 28.8,
+   "end": 29.32
+  },
+  {
+   "w": "fixed",
+   "line": 2,
+   "start": 29.52,
+   "end": 29.96
+  },
+  {
+   "w": "on",
+   "line": 2,
+   "start": 30.0,
+   "end": 30.2
+  },
+  {
+   "w": "the",
+   "line": 2,
+   "start": 30.25,
+   "end": 30.35
+  },
+  {
+   "w": "road",
+   "line": 2,
+   "start": 30.4,
+   "end": 30.84
+  },
+  {
+   "w": "Because",
+   "line": 3,
+   "start": 33.28,
+   "end": 33.64
+  },
+  {
+   "w": "some",
+   "line": 3,
+   "start": 33.76,
+   "end": 33.96
+  },
+  {
+   "w": "doors",
+   "line": 3,
+   "start": 34.16,
+   "end": 34.68
+  },
+  {
+   "w": "are",
+   "line": 3,
+   "start": 35.68,
+   "end": 35.88
+  },
+  {
+   "w": "waiting",
+   "line": 3,
+   "start": 35.92,
+   "end": 36.52
+  },
+  {
+   "w": "to",
+   "line": 3,
+   "start": 36.8,
+   "end": 37.0
+  },
+  {
+   "w": "be",
+   "line": 3,
+   "start": 37.12,
+   "end": 37.32
+  },
+  {
+   "w": "knocked",
+   "line": 3,
+   "start": 37.44,
+   "end": 39.96
+  },
+  {
+   "w": "A",
+   "line": 4,
+   "start": 40.0,
+   "end": 40.2
+  },
+  {
+   "w": "mother",
+   "line": 4,
+   "start": 40.24,
+   "end": 40.68
+  },
+  {
+   "w": "carries",
+   "line": 4,
+   "start": 40.72,
+   "end": 41.16
+  },
+  {
+   "w": "her",
+   "line": 4,
+   "start": 41.2,
+   "end": 41.4
+  },
+  {
+   "w": "son's",
+   "line": 4,
+   "start": 41.44,
+   "end": 42.04
+  },
+  {
+   "w": "picture",
+   "line": 4,
+   "start": 42.08,
+   "end": 42.6
+  },
+  {
+   "w": "on",
+   "line": 4,
+   "start": 42.72,
+   "end": 42.92
+  },
+  {
+   "w": "her",
+   "line": 4,
+   "start": 43.04,
+   "end": 43.24
+  },
+  {
+   "w": "chest",
+   "line": 4,
+   "start": 43.43,
+   "end": 43.81
+  },
+  {
+   "w": "Years",
+   "line": 5,
+   "start": 44.0,
+   "end": 44.2
+  },
+  {
+   "w": "have",
+   "line": 5,
+   "start": 44.32,
+   "end": 44.52
+  },
+  {
+   "w": "passed",
+   "line": 5,
+   "start": 44.56,
+   "end": 45.12
+  },
+  {
+   "w": "but",
+   "line": 5,
+   "start": 45.12,
+   "end": 45.32
+  },
+  {
+   "w": "she",
+   "line": 5,
+   "start": 45.36,
+   "end": 45.56
+  },
+  {
+   "w": "still",
+   "line": 5,
+   "start": 45.68,
+   "end": 45.88
+  },
+  {
+   "w": "brews",
+   "line": 5,
+   "start": 45.92,
+   "end": 46.4
+  },
+  {
+   "w": "tea",
+   "line": 5,
+   "start": 46.4,
+   "end": 46.84
+  },
+  {
+   "w": "for",
+   "line": 5,
+   "start": 46.88,
+   "end": 47.08
+  },
+  {
+   "w": "him",
+   "line": 5,
+   "start": 47.12,
+   "end": 47.32
+  },
+  {
+   "w": "\"If",
+   "line": 6,
+   "start": 47.6,
+   "end": 47.8
+  },
+  {
+   "w": "he",
+   "line": 6,
+   "start": 47.84,
+   "end": 48.0
+  },
+  {
+   "w": "comes",
+   "line": 6,
+   "start": 48.0,
+   "end": 48.96
+  },
+  {
+   "w": "let",
+   "line": 6,
+   "start": 48.96,
+   "end": 49.16
+  },
+  {
+   "w": "it",
+   "line": 6,
+   "start": 49.28,
+   "end": 49.48
+  },
+  {
+   "w": "be",
+   "line": 6,
+   "start": 49.52,
+   "end": 49.72
+  },
+  {
+   "w": "warm,\"",
+   "line": 6,
+   "start": 49.84,
+   "end": 50.92
+  },
+  {
+   "w": "she",
+   "line": 6,
+   "start": 50.96,
+   "end": 51.16
+  },
+  {
+   "w": "says",
+   "line": 6,
+   "start": 51.36,
+   "end": 51.88
+  },
+  {
+   "w": "And",
+   "line": 7,
+   "start": 52.8,
+   "end": 53.0
+  },
+  {
+   "w": "prays",
+   "line": 7,
+   "start": 53.2,
+   "end": 53.8
+  },
+  {
+   "w": "in",
+   "line": 7,
+   "start": 54.08,
+   "end": 54.28
+  },
+  {
+   "w": "silence",
+   "line": 7,
+   "start": 54.8,
+   "end": 56.36
+  },
+  {
+   "w": "Snow",
+   "line": 8,
+   "start": 56.4,
+   "end": 56.92
+  },
+  {
+   "w": "is",
+   "line": 8,
+   "start": 57.04,
+   "end": 57.24
+  },
+  {
+   "w": "falling",
+   "line": 8,
+   "start": 57.52,
+   "end": 58.68
+  },
+  {
+   "w": "hope",
+   "line": 8,
+   "start": 58.69,
+   "end": 58.71
+  },
+  {
+   "w": "is",
+   "line": 8,
+   "start": 58.72,
+   "end": 58.92
+  },
+  {
+   "w": "falling",
+   "line": 8,
+   "start": 59.12,
+   "end": 59.64
+  },
+  {
+   "w": "The",
+   "line": 9,
+   "start": 59.75,
+   "end": 59.97
+  },
+  {
+   "w": "waiting",
+   "line": 9,
+   "start": 60.08,
+   "end": 60.68
+  },
+  {
+   "w": "goes",
+   "line": 9,
+   "start": 60.96,
+   "end": 61.32
+  },
+  {
+   "w": "on",
+   "line": 9,
+   "start": 61.36,
+   "end": 61.56
+  },
+  {
+   "w": "Kashmir",
+   "line": 10,
+   "start": 68.56,
+   "end": 69.24
+  },
+  {
+   "w": "winter",
+   "line": 10,
+   "start": 70.08,
+   "end": 70.6
+  },
+  {
+   "w": "of",
+   "line": 10,
+   "start": 70.72,
+   "end": 70.92
+  },
+  {
+   "w": "waiting",
+   "line": 10,
+   "start": 70.96,
+   "end": 71.48
+  },
+  {
+   "w": "when",
+   "line": 10,
+   "start": 71.6,
+   "end": 71.8
+  },
+  {
+   "w": "will",
+   "line": 10,
+   "start": 71.92,
+   "end": 72.12
+  },
+  {
+   "w": "it",
+   "line": 10,
+   "start": 72.24,
+   "end": 72.44
+  },
+  {
+   "w": "end",
+   "line": 10,
+   "start": 72.56,
+   "end": 74.28
+  },
+  {
+   "w": "The",
+   "line": 11,
+   "start": 74.32,
+   "end": 74.48
+  },
+  {
+   "w": "snow",
+   "line": 11,
+   "start": 74.48,
+   "end": 74.92
+  },
+  {
+   "w": "will",
+   "line": 11,
+   "start": 75.04,
+   "end": 75.24
+  },
+  {
+   "w": "melt",
+   "line": 11,
+   "start": 75.44,
+   "end": 76.12
+  },
+  {
+   "w": "spring",
+   "line": 11,
+   "start": 76.16,
+   "end": 76.68
+  },
+  {
+   "w": "will",
+   "line": 11,
+   "start": 76.72,
+   "end": 76.92
+  },
+  {
+   "w": "come",
+   "line": 11,
+   "start": 77.04,
+   "end": 77.72
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 77.76,
+   "end": 77.96
+  },
+  {
+   "w": "flowers",
+   "line": 11,
+   "start": 78.0,
+   "end": 78.52
+  },
+  {
+   "w": "will",
+   "line": 11,
+   "start": 78.64,
+   "end": 78.84
+  },
+  {
+   "w": "bloom",
+   "line": 11,
+   "start": 78.96,
+   "end": 79.4
+  },
+  {
+   "w": "Kashmir",
+   "line": 12,
+   "start": 82.24,
+   "end": 83.0
+  },
+  {
+   "w": "winter",
+   "line": 12,
+   "start": 83.84,
+   "end": 84.36
+  },
+  {
+   "w": "of",
+   "line": 12,
+   "start": 84.48,
+   "end": 84.64
+  },
+  {
+   "w": "waiting",
+   "line": 12,
+   "start": 84.64,
+   "end": 85.16
+  },
+  {
+   "w": "be",
+   "line": 12,
+   "start": 85.36,
+   "end": 85.56
+  },
+  {
+   "w": "patient",
+   "line": 12,
+   "start": 85.76,
+   "end": 86.36
+  },
+  {
+   "w": "Because",
+   "line": 13,
+   "start": 87.36,
+   "end": 87.56
+  },
+  {
+   "w": "every",
+   "line": 13,
+   "start": 88.4,
+   "end": 88.6
+  },
+  {
+   "w": "winter",
+   "line": 13,
+   "start": 89.04,
+   "end": 89.56
+  },
+  {
+   "w": "is",
+   "line": 13,
+   "start": 90.32,
+   "end": 90.52
+  },
+  {
+   "w": "pregnant",
+   "line": 13,
+   "start": 90.72,
+   "end": 91.32
+  },
+  {
+   "w": "with",
+   "line": 13,
+   "start": 91.84,
+   "end": 92.04
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 92.11,
+   "end": 92.25
+  },
+  {
+   "w": "spring",
+   "line": 13,
+   "start": 92.32,
+   "end": 92.84
+  },
+  {
+   "w": "They",
+   "line": 14,
+   "start": 95.36,
+   "end": 95.56
+  },
+  {
+   "w": "used",
+   "line": 14,
+   "start": 95.6,
+   "end": 95.8
+  },
+  {
+   "w": "to",
+   "line": 14,
+   "start": 95.84,
+   "end": 96.04
+  },
+  {
+   "w": "say",
+   "line": 14,
+   "start": 96.08,
+   "end": 96.28
+  },
+  {
+   "w": "\"If",
+   "line": 14,
+   "start": 96.56,
+   "end": 96.76
+  },
+  {
+   "w": "there",
+   "line": 14,
+   "start": 96.88,
+   "end": 97.04
+  },
+  {
+   "w": "is",
+   "line": 14,
+   "start": 97.04,
+   "end": 97.24
+  },
+  {
+   "w": "a",
+   "line": 14,
+   "start": 97.36,
+   "end": 97.56
+  },
+  {
+   "w": "paradise",
+   "line": 14,
+   "start": 97.6,
+   "end": 98.36
+  },
+  {
+   "w": "on",
+   "line": 14,
+   "start": 98.4,
+   "end": 98.56
+  },
+  {
+   "w": "earth",
+   "line": 14,
+   "start": 98.56,
+   "end": 99.0
+  },
+  {
+   "w": "it",
+   "line": 14,
+   "start": 99.05,
+   "end": 99.15
+  },
+  {
+   "w": "is",
+   "line": 14,
+   "start": 99.2,
+   "end": 99.4
+  },
+  {
+   "w": "here\"",
+   "line": 14,
+   "start": 99.6,
+   "end": 99.8
+  },
+  {
+   "w": "Now",
+   "line": 15,
+   "start": 102.08,
+   "end": 102.28
+  },
+  {
+   "w": "the",
+   "line": 15,
+   "start": 102.48,
+   "end": 102.68
+  },
+  {
+   "w": "gates",
+   "line": 15,
+   "start": 102.72,
+   "end": 103.24
+  },
+  {
+   "w": "of",
+   "line": 15,
+   "start": 103.33,
+   "end": 103.51
+  },
+  {
+   "w": "that",
+   "line": 15,
+   "start": 103.6,
+   "end": 103.8
+  },
+  {
+   "w": "paradise",
+   "line": 15,
+   "start": 104.72,
+   "end": 105.56
+  },
+  {
+   "w": "are",
+   "line": 15,
+   "start": 105.84,
+   "end": 106.04
+  },
+  {
+   "w": "closed",
+   "line": 15,
+   "start": 106.56,
+   "end": 108.32
+  },
+  {
+   "w": "But",
+   "line": 16,
+   "start": 108.32,
+   "end": 108.52
+  },
+  {
+   "w": "the",
+   "line": 16,
+   "start": 108.64,
+   "end": 108.84
+  },
+  {
+   "w": "people",
+   "line": 16,
+   "start": 108.88,
+   "end": 109.08
+  },
+  {
+   "w": "inside",
+   "line": 16,
+   "start": 109.44,
+   "end": 109.96
+  },
+  {
+   "w": "are",
+   "line": 16,
+   "start": 110.48,
+   "end": 110.68
+  },
+  {
+   "w": "still",
+   "line": 16,
+   "start": 110.96,
+   "end": 111.16
+  },
+  {
+   "w": "hospitable",
+   "line": 16,
+   "start": 112.4,
+   "end": 113.16
+  },
+  {
+   "w": "And",
+   "line": 17,
+   "start": 114.48,
+   "end": 114.68
+  },
+  {
+   "w": "offer",
+   "line": 17,
+   "start": 114.88,
+   "end": 115.08
+  },
+  {
+   "w": "their",
+   "line": 17,
+   "start": 115.28,
+   "end": 115.8
+  },
+  {
+   "w": "tea",
+   "line": 17,
+   "start": 116.08,
+   "end": 116.28
+  },
+  {
+   "w": "to",
+   "line": 17,
+   "start": 117.6,
+   "end": 117.8
+  },
+  {
+   "w": "whoever",
+   "line": 17,
+   "start": 117.92,
+   "end": 118.44
+  },
+  {
+   "w": "passes",
+   "line": 17,
+   "start": 119.04,
+   "end": 119.56
+  },
+  {
+   "w": "by",
+   "line": 17,
+   "start": 119.84,
+   "end": 121.88
+  },
+  {
+   "w": "Children",
+   "line": 18,
+   "start": 122.0,
+   "end": 122.48
+  },
+  {
+   "w": "want",
+   "line": 18,
+   "start": 122.56,
+   "end": 122.76
+  },
+  {
+   "w": "to",
+   "line": 18,
+   "start": 122.8,
+   "end": 123.0
+  },
+  {
+   "w": "go",
+   "line": 18,
+   "start": 123.04,
+   "end": 123.2
+  },
+  {
+   "w": "to",
+   "line": 18,
+   "start": 123.2,
+   "end": 123.36
+  },
+  {
+   "w": "school",
+   "line": 18,
+   "start": 123.36,
+   "end": 124.08
+  },
+  {
+   "w": "the",
+   "line": 18,
+   "start": 124.08,
+   "end": 124.28
+  },
+  {
+   "w": "young",
+   "line": 18,
+   "start": 124.33,
+   "end": 124.43
+  },
+  {
+   "w": "want",
+   "line": 18,
+   "start": 124.48,
+   "end": 125.72
+  },
+  {
+   "w": "work",
+   "line": 18,
+   "start": 125.73,
+   "end": 125.75
+  },
+  {
+   "w": "The",
+   "line": 19,
+   "start": 125.76,
+   "end": 125.96
+  },
+  {
+   "w": "old",
+   "line": 19,
+   "start": 126.03,
+   "end": 126.17
+  },
+  {
+   "w": "want",
+   "line": 19,
+   "start": 126.24,
+   "end": 126.4
+  },
+  {
+   "w": "to",
+   "line": 19,
+   "start": 126.4,
+   "end": 126.56
+  },
+  {
+   "w": "see",
+   "line": 19,
+   "start": 126.56,
+   "end": 126.76
+  },
+  {
+   "w": "peace",
+   "line": 19,
+   "start": 126.8,
+   "end": 127.24
+  },
+  {
+   "w": "once",
+   "line": 19,
+   "start": 127.28,
+   "end": 127.64
+  },
+  {
+   "w": "one",
+   "line": 19,
+   "start": 127.68,
+   "end": 127.88
+  },
+  {
+   "w": "more",
+   "line": 19,
+   "start": 128.0,
+   "end": 128.2
+  },
+  {
+   "w": "time",
+   "line": 19,
+   "start": 128.4,
+   "end": 128.6
+  },
+  {
+   "w": "To",
+   "line": 20,
+   "start": 129.52,
+   "end": 129.76
+  },
+  {
+   "w": "live",
+   "line": 20,
+   "start": 129.76,
+   "end": 130.04
+  },
+  {
+   "w": "their",
+   "line": 20,
+   "start": 130.08,
+   "end": 130.24
+  },
+  {
+   "w": "rights",
+   "line": 20,
+   "start": 130.24,
+   "end": 130.68
+  },
+  {
+   "w": "in",
+   "line": 20,
+   "start": 130.73,
+   "end": 130.83
+  },
+  {
+   "w": "calm",
+   "line": 20,
+   "start": 130.88,
+   "end": 131.32
+  },
+  {
+   "w": "is",
+   "line": 20,
+   "start": 131.36,
+   "end": 131.56
+  },
+  {
+   "w": "a",
+   "line": 20,
+   "start": 131.6,
+   "end": 131.8
+  },
+  {
+   "w": "people's",
+   "line": 20,
+   "start": 131.84,
+   "end": 132.4
+  },
+  {
+   "w": "most",
+   "line": 20,
+   "start": 132.4,
+   "end": 132.6
+  },
+  {
+   "w": "natural",
+   "line": 20,
+   "start": 132.88,
+   "end": 133.48
+  },
+  {
+   "w": "longing",
+   "line": 20,
+   "start": 133.52,
+   "end": 136.32
+  },
+  {
+   "w": "And",
+   "line": 21,
+   "start": 136.32,
+   "end": 136.52
+  },
+  {
+   "w": "this",
+   "line": 21,
+   "start": 136.72,
+   "end": 136.92
+  },
+  {
+   "w": "longing",
+   "line": 21,
+   "start": 137.04,
+   "end": 137.56
+  },
+  {
+   "w": "is",
+   "line": 21,
+   "start": 138.16,
+   "end": 138.36
+  },
+  {
+   "w": "not",
+   "line": 21,
+   "start": 138.4,
+   "end": 138.6
+  },
+  {
+   "w": "beaten",
+   "line": 21,
+   "start": 138.8,
+   "end": 139.32
+  },
+  {
+   "w": "by",
+   "line": 21,
+   "start": 139.46,
+   "end": 139.74
+  },
+  {
+   "w": "any",
+   "line": 21,
+   "start": 139.74,
+   "end": 140.02
+  },
+  {
+   "w": "winter",
+   "line": 21,
+   "start": 140.16,
+   "end": 144.52
+  },
+  {
+   "w": "O",
+   "line": 22,
+   "start": 144.56,
+   "end": 144.76
+  },
+  {
+   "w": "Allah",
+   "line": 22,
+   "start": 144.89,
+   "end": 145.15
+  },
+  {
+   "w": "give",
+   "line": 22,
+   "start": 145.28,
+   "end": 145.48
+  },
+  {
+   "w": "patience",
+   "line": 22,
+   "start": 145.76,
+   "end": 146.36
+  },
+  {
+   "w": "to",
+   "line": 22,
+   "start": 146.48,
+   "end": 146.68
+  },
+  {
+   "w": "the",
+   "line": 22,
+   "start": 146.88,
+   "end": 147.08
+  },
+  {
+   "w": "hearts",
+   "line": 22,
+   "start": 147.28,
+   "end": 147.8
+  },
+  {
+   "w": "of",
+   "line": 22,
+   "start": 147.84,
+   "end": 148.04
+  },
+  {
+   "w": "those",
+   "line": 22,
+   "start": 148.08,
+   "end": 148.28
+  },
+  {
+   "w": "who",
+   "line": 22,
+   "start": 148.51,
+   "end": 148.98
+  },
+  {
+   "w": "wait",
+   "line": 22,
+   "start": 148.98,
+   "end": 149.45
+  },
+  {
+   "w": "Bring",
+   "line": 23,
+   "start": 149.68,
+   "end": 150.04
+  },
+  {
+   "w": "near",
+   "line": 23,
+   "start": 150.08,
+   "end": 150.36
+  },
+  {
+   "w": "the",
+   "line": 23,
+   "start": 150.48,
+   "end": 150.68
+  },
+  {
+   "w": "days",
+   "line": 23,
+   "start": 150.72,
+   "end": 151.16
+  },
+  {
+   "w": "that",
+   "line": 23,
+   "start": 151.28,
+   "end": 151.48
+  },
+  {
+   "w": "reunite",
+   "line": 23,
+   "start": 151.76,
+   "end": 152.52
+  },
+  {
+   "w": "them",
+   "line": 23,
+   "start": 152.96,
+   "end": 153.16
+  },
+  {
+   "w": "with",
+   "line": 23,
+   "start": 153.36,
+   "end": 153.56
+  },
+  {
+   "w": "their",
+   "line": 23,
+   "start": 153.76,
+   "end": 153.96
+  },
+  {
+   "w": "lost",
+   "line": 23,
+   "start": 154.16,
+   "end": 154.6
+  },
+  {
+   "w": "ones",
+   "line": 23,
+   "start": 154.72,
+   "end": 156.32
+  },
+  {
+   "w": "Bring",
+   "line": 24,
+   "start": 156.32,
+   "end": 156.76
+  },
+  {
+   "w": "justice",
+   "line": 24,
+   "start": 156.88,
+   "end": 157.4
+  },
+  {
+   "w": "and",
+   "line": 24,
+   "start": 157.52,
+   "end": 157.72
+  },
+  {
+   "w": "peace",
+   "line": 24,
+   "start": 157.84,
+   "end": 158.28
+  },
+  {
+   "w": "to",
+   "line": 24,
+   "start": 158.48,
+   "end": 158.68
+  },
+  {
+   "w": "these",
+   "line": 24,
+   "start": 158.88,
+   "end": 159.08
+  },
+  {
+   "w": "valleys",
+   "line": 24,
+   "start": 159.28,
+   "end": 161.68
+  },
+  {
+   "w": "And",
+   "line": 25,
+   "start": 161.68,
+   "end": 161.88
+  },
+  {
+   "w": "make",
+   "line": 25,
+   "start": 161.92,
+   "end": 162.28
+  },
+  {
+   "w": "the",
+   "line": 25,
+   "start": 162.32,
+   "end": 162.52
+  },
+  {
+   "w": "flowers",
+   "line": 25,
+   "start": 162.64,
+   "end": 163.24
+  },
+  {
+   "w": "bloom",
+   "line": 25,
+   "start": 163.6,
+   "end": 164.12
+  },
+  {
+   "w": "again",
+   "line": 25,
+   "start": 164.16,
+   "end": 164.36
+  },
+  {
+   "w": "Kashmir",
+   "line": 26,
+   "start": 164.65,
+   "end": 165.22
+  },
+  {
+   "w": "as",
+   "line": 26,
+   "start": 165.22,
+   "end": 165.79
+  },
+  {
+   "w": "the",
+   "line": 26,
+   "start": 166.08,
+   "end": 166.24
+  },
+  {
+   "w": "winter",
+   "line": 26,
+   "start": 166.24,
+   "end": 166.76
+  },
+  {
+   "w": "of",
+   "line": 26,
+   "start": 166.96,
+   "end": 167.37
+  },
+  {
+   "w": "waiting",
+   "line": 26,
+   "start": 167.37,
+   "end": 167.78
+  },
+  {
+   "w": "ends",
+   "line": 26,
+   "start": 167.78,
+   "end": 168.19
+  },
+  {
+   "w": "The",
+   "line": 27,
+   "start": 168.19,
+   "end": 168.6
+  },
+  {
+   "w": "snow",
+   "line": 27,
+   "start": 168.8,
+   "end": 169.24
+  },
+  {
+   "w": "will",
+   "line": 27,
+   "start": 169.3,
+   "end": 169.41
+  },
+  {
+   "w": "recede",
+   "line": 27,
+   "start": 169.41,
+   "end": 169.52
+  },
+  {
+   "w": "the",
+   "line": 27,
+   "start": 169.52,
+   "end": 169.63
+  },
+  {
+   "w": "rivers",
+   "line": 27,
+   "start": 169.63,
+   "end": 169.74
+  },
+  {
+   "w": "will",
+   "line": 27,
+   "start": 169.74,
+   "end": 169.85
+  },
+  {
+   "w": "roar",
+   "line": 27,
+   "start": 169.85,
+   "end": 169.96
+  },
+  {
+   "w": "Kashmir",
+   "line": 28,
+   "start": 169.96,
+   "end": 170.07
+  },
+  {
+   "w": "as",
+   "line": 28,
+   "start": 170.07,
+   "end": 170.18
+  },
+  {
+   "w": "spring",
+   "line": 28,
+   "start": 170.24,
+   "end": 174.28
+  },
+  {
+   "w": "draws",
+   "line": 28,
+   "start": 174.79,
+   "end": 175.82
+  },
+  {
+   "w": "near",
+   "line": 28,
+   "start": 175.82,
+   "end": 176.85
+  },
+  {
+   "w": "And",
+   "line": 29,
+   "start": 177.36,
+   "end": 177.56
+  },
+  {
+   "w": "the",
+   "line": 29,
+   "start": 177.84,
+   "end": 178.04
+  },
+  {
+   "w": "plane",
+   "line": 29,
+   "start": 178.08,
+   "end": 178.52
+  },
+  {
+   "w": "trees",
+   "line": 29,
+   "start": 178.72,
+   "end": 179.24
+  },
+  {
+   "w": "will",
+   "line": 29,
+   "start": 179.6,
+   "end": 179.8
+  },
+  {
+   "w": "turn",
+   "line": 29,
+   "start": 180.16,
+   "end": 180.36
+  },
+  {
+   "w": "green",
+   "line": 29,
+   "start": 180.8,
+   "end": 181.24
+  },
+  {
+   "w": "again",
+   "line": 29,
+   "start": 181.44,
+   "end": 184.04
+  },
+  {
+   "w": "Spring",
+   "line": 30,
+   "start": 184.16,
+   "end": 184.68
+  },
+  {
+   "w": "is",
+   "line": 30,
+   "start": 184.8,
+   "end": 185.0
+  },
+  {
+   "w": "near",
+   "line": 30,
+   "start": 185.2,
+   "end": 190.92
+  },
+  {
+   "w": "Spring",
+   "line": 31,
+   "start": 191.04,
+   "end": 191.64
+  },
+  {
+   "w": "is",
+   "line": 31,
+   "start": 191.76,
+   "end": 191.96
+  },
+  {
+   "w": "near",
+   "line": 31,
+   "start": 192.08,
+   "end": 192.52
+  }
+ ],
+ "align_tool": "sherpa-onnx nemo parakeet ctc 110m (offline)",
+ "title_tr": "Keşmir, Bekleyiş Kışı",
+ "glossary": {
+  "mountains": "dağlar",
+  "wrapped": "sarılı",
+  "white": "beyaz",
+  "city": "şehir",
+  "even": "bile",
+  "spring": "bahar",
+  "windows": "pencereler",
+  "eyes": "gözler",
+  "fixed": "sabitlenmiş",
+  "doors": "kapılar",
+  "waiting": "bekleyiş",
+  "mother": "anne",
+  "carries": "taşır",
+  "son's": "oğlun",
+  "passed": "geçti",
+  "brews": "demler",
+  "comes": "gelir",
+  "warm": "sıcak",
+  "says": "söyler",
+  "prays": "dua eder",
+  "silence": "sessizlik",
+  "falling": "düşen",
+  "hope": "umut",
+  "goes": "gider",
+  "winter": "kış",
+  "snow": "kar",
+  "melt": "erimek",
+  "come": "gelmek",
+  "patient": "sabırlı",
+  "pregnant": "gebe",
+  "used": "alışkın",
+  "paradise": "cennet",
+  "earth": "dünya, toprak",
+  "gates": "kapılar",
+  "closed": "kapalı",
+  "people": "insanlar",
+  "inside": "içinde",
+  "hospitable": "misafirperver",
+  "offer": "ikram etmek",
+  "whoever": "kim olursa",
+  "passes": "geçer",
+  "want": "istemek",
+  "school": "okul",
+  "young": "genç",
+  "peace": "barış",
+  "time": "zaman",
+  "live": "yaşamak",
+  "rights": "haklar",
+  "calm": "sakin",
+  "longing": "özlem",
+  "beaten": "dövülmüş",
+  "allah": "Allah",
+  "give": "vermek",
+  "patience": "sabır",
+  "near": "yakın",
+  "days": "günler",
+  "reunite": "kavuşturmak",
+  "justice": "adalet",
+  "make": "yapmak",
+  "flowers": "çiçekler",
+  "bloom": "çiçek açmak",
+  "plane": "çınar",
+  "trees": "ağaçlar",
+  "turn": "çevirmek"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

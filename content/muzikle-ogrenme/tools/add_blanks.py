@@ -12,7 +12,7 @@ def main():
     if os.path.exists(gp): glos = json.load(open(gp, encoding="utf-8"))
     need = {}
     listonly = "--list" in sys.argv
-    for p in sorted(glob.glob(os.path.join(ROOT, "en-*-10?-*", "lyrics.json"))):
+    for p in sorted(glob.glob(os.path.join(ROOT, "en-*-[12]0?-*", "lyrics.json"))):
         d = json.load(open(p, encoding="utf-8"))
         if not d.get("words"): continue
         rnd = random.Random(d["id"])

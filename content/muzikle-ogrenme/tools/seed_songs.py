@@ -60,7 +60,7 @@ def main():
     for folder, d, meta in songs(a.only):
         status = meta.get("status", "prototype_noncommercial")
         lic = "commercial_ok" if status == "commercial_ok" else "prototype_noncommercial"
-        publish = lic == "commercial_ok"
+        publish = lic == "commercial_ok" and not meta.get("hold_publish")
         dur = max(l["end"] for l in d["lines"])
         print(f"* {d['id']} ({d['lang']} {d['level']}) lisans={lic} yayin={publish}")
         n += 1

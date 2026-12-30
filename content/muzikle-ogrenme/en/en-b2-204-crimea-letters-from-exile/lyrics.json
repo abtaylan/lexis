@@ -1,0 +1,2128 @@
+{
+ "id": "en-b2-204-crimea-letters-from-exile",
+ "lang": "en",
+ "level": "B2",
+ "title": "Crimea, Letters from Exile",
+ "theme": "crimea",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Almond blossoms on the hillside, white as spring",
+   "section": "verse1",
+   "start": 3.08,
+   "end": 24.2,
+   "check": true,
+   "tr": "Yamaçta badem çiçekleri, bahar gibi beyaz",
+   "target_words": [
+    "hillside",
+    "white"
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Sea wind carries songs across the bay",
+   "section": "verse1",
+   "start": 24.41,
+   "end": 28.52,
+   "check": false,
+   "tr": "Deniz rüzgârı koy boyunca şarkıları taşıyor",
+   "target_words": [
+    "wind",
+    "carries",
+    "songs"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "songs",
+     "distractors": [
+      "spring",
+      "stone",
+      "leads"
+     ],
+     "pause_at": 26.32,
+     "resume_from": 26.32,
+     "word_end": 26.84
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Once a village full of voices",
+   "section": "verse1",
+   "start": 32.4,
+   "end": 35.8,
+   "check": false,
+   "tr": "Bir zamanlar seslerle dolu bir köy",
+   "target_words": [
+    "village",
+    "full",
+    "voices"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "village",
+     "distractors": [
+      "years",
+      "burn",
+      "cold"
+     ],
+     "pause_at": 33.28,
+     "resume_from": 33.28,
+     "word_end": 33.96
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Before the day they sent them away",
+   "section": "verse1",
+   "start": 36.32,
+   "end": 39.32,
+   "check": false,
+   "tr": "Onları gönderdikleri günden önce",
+   "target_words": [
+    "sent",
+    "away"
+   ],
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "away",
+     "distractors": [
+      "wait",
+      "sang",
+      "weeping"
+     ],
+     "pause_at": 39.12,
+     "resume_from": 39.12,
+     "word_end": 39.32
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Long, dark trains through snowy steppes",
+   "section": "verse2",
+   "start": 42.32,
+   "end": 46.2,
+   "check": false,
+   "tr": "Karlı bozkırlardan geçen uzun, karanlık trenler",
+   "target_words": [
+    "dark",
+    "trains",
+    "snowy"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "dark",
+     "distractors": [
+      "sang",
+      "light",
+      "exile"
+     ],
+     "pause_at": 42.64,
+     "resume_from": 42.64,
+     "word_end": 43.0
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Hunger, cold, and prayers unheard",
+   "section": "verse2",
+   "start": 46.24,
+   "end": 49.72,
+   "check": false,
+   "tr": "Açlık, soğuk ve duyulmayan dualar",
+   "target_words": [
+    "cold",
+    "prayers",
+    "unheard"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "prayers",
+     "distractors": [
+      "return",
+      "song",
+      "steppes"
+     ],
+     "pause_at": 48.16,
+     "resume_from": 48.16,
+     "word_end": 48.84
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Mothers sang the lullaby",
+   "section": "verse2",
+   "start": 50.24,
+   "end": 54.14,
+   "check": false,
+   "tr": "Anneler ninni söyledi",
+   "target_words": [
+    "sang",
+    "lullaby"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "sang",
+     "distractors": [
+      "memory",
+      "dark",
+      "ancient"
+     ],
+     "pause_at": 51.28,
+     "resume_from": 51.28,
+     "word_end": 51.72
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "In whispers, with no spoken word",
+   "section": "verse2",
+   "start": 54.14,
+   "end": 57.64,
+   "check": false,
+   "tr": "Fısıltılarla, söylenmemiş sözlerle",
+   "target_words": [
+    "whispers",
+    "spoken",
+    "word"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "spoken",
+     "distractors": [
+      "touches",
+      "sent",
+      "mothers"
+     ],
+     "pause_at": 56.24,
+     "resume_from": 56.24,
+     "word_end": 56.92
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Write a letter home, my friend",
+   "section": "pre",
+   "start": 58.16,
+   "end": 60.12,
+   "check": false,
+   "tr": "Eve bir mektup yaz dostum",
+   "target_words": [
+    "letter",
+    "home",
+    "friend"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "letter",
+     "distractors": [
+      "longing",
+      "word",
+      "exile"
+     ],
+     "pause_at": 58.88,
+     "resume_from": 58.88,
+     "word_end": 59.28
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Home will wait, home will wait",
+   "section": "pre",
+   "start": 62.32,
+   "end": 65.64,
+   "check": false,
+   "tr": "Ev bekleyecek, ev bekleyecek",
+   "target_words": [
+    "wait",
+    "home"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "home",
+     "distractors": [
+      "wind",
+      "burn",
+      "unheard"
+     ],
+     "pause_at": 64.4,
+     "resume_from": 64.4,
+     "word_end": 64.68
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Crimea, Crimea, hear my song",
+   "section": "chorus",
+   "start": 66.29,
+   "end": 70.89,
+   "check": false,
+   "tr": "Kırım, Kırım, şarkımı duy",
+   "target_words": [
+    "crimea",
+    "hear",
+    "song"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "crimea",
+     "distractors": [
+      "home",
+      "songs",
+      "hillside"
+     ],
+     "pause_at": 68.24,
+     "resume_from": 68.24,
+     "word_end": 69.08
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "I have carried it all along",
+   "section": "chorus",
+   "start": 70.89,
+   "end": 75.08,
+   "check": false,
+   "tr": "Hep onu taşıdım",
+   "target_words": [
+    "carried",
+    "along"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "along",
+     "distractors": [
+      "snowy",
+      "light",
+      "heart"
+     ],
+     "pause_at": 74.16,
+     "resume_from": 74.16,
+     "word_end": 75.08
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Crimea, Crimea, I return",
+   "section": "chorus",
+   "start": 75.35,
+   "end": 78.52,
+   "check": false,
+   "tr": "Kırım, Kırım, dönüyorum",
+   "target_words": [
+    "crimea",
+    "return"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "crimea",
+     "distractors": [
+      "songs",
+      "white",
+      "longing"
+     ],
+     "pause_at": 76.16,
+     "resume_from": 76.16,
+     "word_end": 77.08
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "In my heart the lanterns burn",
+   "section": "chorus",
+   "start": 79.36,
+   "end": 91.16,
+   "check": false,
+   "tr": "Kalbimde fenerler yanıyor",
+   "target_words": [
+    "heart",
+    "lanterns"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "lanterns",
+     "distractors": [
+      "memory",
+      "homeward",
+      "shore"
+     ],
+     "pause_at": 81.28,
+     "resume_from": 81.28,
+     "word_end": 82.04
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "Years in exile, years of longing",
+   "section": "verse3",
+   "start": 91.28,
+   "end": 94.52,
+   "check": false,
+   "tr": "Sürgünde yıllar, özlem dolu yıllar",
+   "target_words": [
+    "exile",
+    "years",
+    "longing"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "exile",
+     "distractors": [
+      "trains",
+      "wall",
+      "crimea"
+     ],
+     "pause_at": 92.16,
+     "resume_from": 92.16,
+     "word_end": 92.76
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "Children learn their mother tongue",
+   "section": "verse3",
+   "start": 95.28,
+   "end": 99.03,
+   "check": false,
+   "tr": "Çocuklar ana dillerini öğreniyor",
+   "target_words": [
+    "learn",
+    "mother",
+    "tongue"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "mother",
+     "distractors": [
+      "made",
+      "wind",
+      "lanterns"
+     ],
+     "pause_at": 97.44,
+     "resume_from": 97.44,
+     "word_end": 97.8
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "In the evening, at the table",
+   "section": "verse3",
+   "start": 99.44,
+   "end": 103.16,
+   "check": false,
+   "tr": "Akşam, sofrada",
+   "target_words": [
+    "evening",
+    "table"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "evening",
+     "distractors": [
+      "smiling",
+      "homeward",
+      "hillside"
+     ],
+     "pause_at": 100.24,
+     "resume_from": 100.24,
+     "word_end": 100.84
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "text": "The old songs are always sung",
+   "section": "verse3",
+   "start": 103.2,
+   "end": 107.2,
+   "check": false,
+   "tr": "Eski şarkılar hep söylenir",
+   "target_words": [
+    "songs",
+    "sung"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "sung",
+     "distractors": [
+      "bless",
+      "full",
+      "hear"
+     ],
+     "pause_at": 106.16,
+     "resume_from": 106.16,
+     "word_end": 107.2
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "text": "Then at last the road leads homeward",
+   "section": "verse4",
+   "start": 107.2,
+   "end": 109.88,
+   "check": false,
+   "tr": "Sonunda yol eve çıkıyor",
+   "target_words": [
+    "last",
+    "road",
+    "leads"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "last",
+     "distractors": [
+      "lord",
+      "wall",
+      "village"
+     ],
+     "pause_at": 107.68,
+     "resume_from": 107.68,
+     "word_end": 107.88
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "text": "Footsteps on the ancient shore",
+   "section": "verse4",
+   "start": 111.12,
+   "end": 114.92,
+   "check": false,
+   "tr": "Kadim kıyıda ayak sesleri",
+   "target_words": [
+    "ancient",
+    "shore"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "shore",
+     "distractors": [
+      "unheard",
+      "crimea",
+      "longing"
+     ],
+     "pause_at": 113.2,
+     "resume_from": 113.2,
+     "word_end": 114.92
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "Grandmother touches the old stone wall",
+   "section": "verse4",
+   "start": 115.2,
+   "end": 118.6,
+   "check": false,
+   "tr": "Nine eski taş duvara dokunuyor",
+   "target_words": [
+    "touches",
+    "stone",
+    "wall"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "touches",
+     "distractors": [
+      "memory",
+      "hear",
+      "across"
+     ],
+     "pause_at": 116.24,
+     "resume_from": 116.24,
+     "word_end": 116.84
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "text": "Weeping, smiling, evermore",
+   "section": "verse4",
+   "start": 119.28,
+   "end": 124.12,
+   "check": false,
+   "tr": "Ağlayarak, gülümseyerek, sonsuza dek",
+   "target_words": [
+    "smiling"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "smiling",
+     "distractors": [
+      "table",
+      "ones",
+      "wall"
+     ],
+     "pause_at": 120.32,
+     "resume_from": 120.32,
+     "word_end": 120.92
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "text": "Crimea, Crimea, hear my song",
+   "section": "chorus",
+   "start": 124.49,
+   "end": 127.8,
+   "check": false,
+   "tr": "Kırım, Kırım, şarkımı duy",
+   "target_words": [
+    "crimea",
+    "hear",
+    "song"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "crimea",
+     "distractors": [
+      "last",
+      "homeward",
+      "friend"
+     ],
+     "pause_at": 125.22,
+     "resume_from": 125.22,
+     "word_end": 125.95
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "text": "I have carried it all along",
+   "section": "chorus",
+   "start": 128.32,
+   "end": 132.12,
+   "check": false,
+   "tr": "Hep onu taşıdım",
+   "target_words": [
+    "carried",
+    "along"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "along",
+     "distractors": [
+      "heart",
+      "ancient",
+      "table"
+     ],
+     "pause_at": 131.12,
+     "resume_from": 131.12,
+     "word_end": 132.12
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Crimea, Crimea, I return",
+   "section": "chorus",
+   "start": 132.51,
+   "end": 135.48,
+   "check": true,
+   "tr": "Kırım, Kırım, dönüyorum",
+   "target_words": [
+    "crimea",
+    "return"
+   ]
+  },
+  {
+   "i": 25,
+   "text": "In my heart the lanterns burn",
+   "section": "chorus",
+   "start": 136.4,
+   "end": 139.8,
+   "check": false,
+   "tr": "Kalbimde fenerler yanıyor",
+   "target_words": [
+    "heart",
+    "lanterns",
+    "burn"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "lanterns",
+     "distractors": [
+      "footsteps",
+      "lullaby",
+      "prayers"
+     ],
+     "pause_at": 138.32,
+     "resume_from": 138.32,
+     "word_end": 139.08
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "text": "Lord, bless the ones who made the road",
+   "section": "bridge",
+   "start": 144.15,
+   "end": 160.2,
+   "check": false,
+   "tr": "Rabbim, yolu yapanlara bereket ver",
+   "target_words": [
+    "bless",
+    "ones",
+    "made"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "bless",
+     "distractors": [
+      "spring",
+      "wind",
+      "return"
+     ],
+     "pause_at": 157.2,
+     "resume_from": 157.2,
+     "word_end": 157.64
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "text": "Bless the ones who did not return",
+   "section": "bridge",
+   "start": 160.24,
+   "end": 164.12,
+   "check": false,
+   "tr": "Geri dönmeyenlere rahmet eyle",
+   "target_words": [
+    "ones",
+    "return"
+   ],
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "return",
+     "distractors": [
+      "table",
+      "sung",
+      "burn"
+     ],
+     "pause_at": 162.8,
+     "resume_from": 162.8,
+     "word_end": 164.12
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "text": "Let their memory be a light",
+   "section": "bridge",
+   "start": 164.4,
+   "end": 168.86,
+   "check": false,
+   "tr": "Anıları bir ışık olsun",
+   "target_words": [
+    "memory",
+    "light"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "memory",
+     "distractors": [
+      "song",
+      "last",
+      "lullaby"
+     ],
+     "pause_at": 165.36,
+     "resume_from": 165.36,
+     "word_end": 165.96
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "text": "For all of those who yearn",
+   "section": "bridge",
+   "start": 169.28,
+   "end": 171.8,
+   "check": false,
+   "tr": "Özlem duyan herkes için",
+   "target_words": [
+    "yearn"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "yearn",
+     "distractors": [
+      "full",
+      "crimea",
+      "bless"
+     ],
+     "pause_at": 171.6,
+     "resume_from": 171.6,
+     "word_end": 171.8
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "Crimea, Crimea, hear my song",
+   "section": "finalchorus",
+   "start": 172.33,
+   "end": 177.0,
+   "check": true,
+   "tr": "Kırım, Kırım, şarkımı duy",
+   "target_words": [
+    "crimea",
+    "hear",
+    "song"
+   ]
+  },
+  {
+   "i": 31,
+   "text": "I have carried it all along",
+   "section": "finalchorus",
+   "start": 177.26,
+   "end": 181.48,
+   "check": true,
+   "tr": "Hep onu taşıdım",
+   "target_words": [
+    "carried",
+    "along"
+   ]
+  },
+  {
+   "i": 32,
+   "text": "Crimea, Crimea, I return",
+   "section": "finalchorus",
+   "start": 181.87,
+   "end": 184.84,
+   "check": true,
+   "tr": "Kırım, Kırım, dönüyorum",
+   "target_words": [
+    "crimea",
+    "return"
+   ]
+  },
+  {
+   "i": 33,
+   "text": "In my heart the lanterns burn",
+   "section": "finalchorus",
+   "start": 185.6,
+   "end": 204.12,
+   "check": false,
+   "tr": "Kalbimde fenerler yanıyor",
+   "target_words": [
+    "heart",
+    "lanterns"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "lanterns",
+     "distractors": [
+      "table",
+      "homeward",
+      "light"
+     ],
+     "pause_at": 187.6,
+     "resume_from": 187.6,
+     "word_end": 188.36
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "text": "Crimea",
+   "section": "outro",
+   "start": 205.58,
+   "end": 208.5,
+   "check": true,
+   "tr": "Kırım",
+   "target_words": [
+    "crimea"
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Almond",
+   "line": 0,
+   "start": 3.08,
+   "end": 9.24
+  },
+  {
+   "w": "blossoms",
+   "line": 0,
+   "start": 9.24,
+   "end": 15.4
+  },
+  {
+   "w": "on",
+   "line": 0,
+   "start": 18.48,
+   "end": 18.68
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "start": 18.96,
+   "end": 19.16
+  },
+  {
+   "w": "hillside",
+   "line": 0,
+   "start": 19.2,
+   "end": 19.96
+  },
+  {
+   "w": "white",
+   "line": 0,
+   "start": 20.03,
+   "end": 20.18
+  },
+  {
+   "w": "as",
+   "line": 0,
+   "start": 20.18,
+   "end": 20.33
+  },
+  {
+   "w": "spring",
+   "line": 0,
+   "start": 20.4,
+   "end": 24.2
+  },
+  {
+   "w": "Sea",
+   "line": 1,
+   "start": 24.41,
+   "end": 24.82
+  },
+  {
+   "w": "wind",
+   "line": 1,
+   "start": 24.82,
+   "end": 25.23
+  },
+  {
+   "w": "carries",
+   "line": 1,
+   "start": 25.44,
+   "end": 25.8
+  },
+  {
+   "w": "songs",
+   "line": 1,
+   "start": 26.32,
+   "end": 26.84
+  },
+  {
+   "w": "across",
+   "line": 1,
+   "start": 27.12,
+   "end": 27.56
+  },
+  {
+   "w": "the",
+   "line": 1,
+   "start": 28.0,
+   "end": 28.2
+  },
+  {
+   "w": "bay",
+   "line": 1,
+   "start": 28.32,
+   "end": 28.52
+  },
+  {
+   "w": "Once",
+   "line": 2,
+   "start": 32.4,
+   "end": 32.76
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 32.89,
+   "end": 33.15
+  },
+  {
+   "w": "village",
+   "line": 2,
+   "start": 33.28,
+   "end": 33.96
+  },
+  {
+   "w": "full",
+   "line": 2,
+   "start": 34.24,
+   "end": 34.6
+  },
+  {
+   "w": "of",
+   "line": 2,
+   "start": 34.72,
+   "end": 34.92
+  },
+  {
+   "w": "voices",
+   "line": 2,
+   "start": 35.2,
+   "end": 35.8
+  },
+  {
+   "w": "Before",
+   "line": 3,
+   "start": 36.32,
+   "end": 36.52
+  },
+  {
+   "w": "the",
+   "line": 3,
+   "start": 37.04,
+   "end": 37.24
+  },
+  {
+   "w": "day",
+   "line": 3,
+   "start": 37.28,
+   "end": 37.48
+  },
+  {
+   "w": "they",
+   "line": 3,
+   "start": 37.92,
+   "end": 38.12
+  },
+  {
+   "w": "sent",
+   "line": 3,
+   "start": 38.24,
+   "end": 38.6
+  },
+  {
+   "w": "them",
+   "line": 3,
+   "start": 38.72,
+   "end": 38.92
+  },
+  {
+   "w": "away",
+   "line": 3,
+   "start": 39.12,
+   "end": 39.32
+  },
+  {
+   "w": "Long",
+   "line": 4,
+   "start": 42.32,
+   "end": 42.64
+  },
+  {
+   "w": "dark",
+   "line": 4,
+   "start": 42.64,
+   "end": 43.0
+  },
+  {
+   "w": "trains",
+   "line": 4,
+   "start": 43.28,
+   "end": 43.52
+  },
+  {
+   "w": "through",
+   "line": 4,
+   "start": 43.84,
+   "end": 44.12
+  },
+  {
+   "w": "snowy",
+   "line": 4,
+   "start": 44.16,
+   "end": 44.92
+  },
+  {
+   "w": "steppes",
+   "line": 4,
+   "start": 45.12,
+   "end": 46.2
+  },
+  {
+   "w": "Hunger",
+   "line": 5,
+   "start": 46.24,
+   "end": 46.84
+  },
+  {
+   "w": "cold",
+   "line": 5,
+   "start": 47.28,
+   "end": 47.8
+  },
+  {
+   "w": "and",
+   "line": 5,
+   "start": 47.92,
+   "end": 48.12
+  },
+  {
+   "w": "prayers",
+   "line": 5,
+   "start": 48.16,
+   "end": 48.84
+  },
+  {
+   "w": "unheard",
+   "line": 5,
+   "start": 48.96,
+   "end": 49.72
+  },
+  {
+   "w": "Mothers",
+   "line": 6,
+   "start": 50.24,
+   "end": 50.68
+  },
+  {
+   "w": "sang",
+   "line": 6,
+   "start": 51.28,
+   "end": 51.72
+  },
+  {
+   "w": "the",
+   "line": 6,
+   "start": 53.92,
+   "end": 54.12
+  },
+  {
+   "w": "lullaby",
+   "line": 6,
+   "start": 54.13,
+   "end": 54.14
+  },
+  {
+   "w": "In",
+   "line": 7,
+   "start": 54.14,
+   "end": 54.15
+  },
+  {
+   "w": "whispers",
+   "line": 7,
+   "start": 54.16,
+   "end": 54.92
+  },
+  {
+   "w": "with",
+   "line": 7,
+   "start": 55.28,
+   "end": 55.48
+  },
+  {
+   "w": "no",
+   "line": 7,
+   "start": 55.76,
+   "end": 55.96
+  },
+  {
+   "w": "spoken",
+   "line": 7,
+   "start": 56.24,
+   "end": 56.92
+  },
+  {
+   "w": "word",
+   "line": 7,
+   "start": 57.2,
+   "end": 57.64
+  },
+  {
+   "w": "Write",
+   "line": 8,
+   "start": 58.16,
+   "end": 58.68
+  },
+  {
+   "w": "a",
+   "line": 8,
+   "start": 58.8,
+   "end": 58.88
+  },
+  {
+   "w": "letter",
+   "line": 8,
+   "start": 58.88,
+   "end": 59.28
+  },
+  {
+   "w": "home",
+   "line": 8,
+   "start": 59.28,
+   "end": 59.48
+  },
+  {
+   "w": "my",
+   "line": 8,
+   "start": 59.68,
+   "end": 59.88
+  },
+  {
+   "w": "friend",
+   "line": 8,
+   "start": 59.92,
+   "end": 60.12
+  },
+  {
+   "w": "Home",
+   "line": 9,
+   "start": 62.32,
+   "end": 62.68
+  },
+  {
+   "w": "will",
+   "line": 9,
+   "start": 62.88,
+   "end": 63.08
+  },
+  {
+   "w": "wait",
+   "line": 9,
+   "start": 63.28,
+   "end": 63.64
+  },
+  {
+   "w": "home",
+   "line": 9,
+   "start": 64.4,
+   "end": 64.68
+  },
+  {
+   "w": "will",
+   "line": 9,
+   "start": 64.88,
+   "end": 65.08
+  },
+  {
+   "w": "wait",
+   "line": 9,
+   "start": 65.2,
+   "end": 65.64
+  },
+  {
+   "w": "Crimea",
+   "line": 10,
+   "start": 66.29,
+   "end": 67.59
+  },
+  {
+   "w": "Crimea",
+   "line": 10,
+   "start": 68.24,
+   "end": 69.08
+  },
+  {
+   "w": "hear",
+   "line": 10,
+   "start": 69.28,
+   "end": 69.48
+  },
+  {
+   "w": "my",
+   "line": 10,
+   "start": 69.84,
+   "end": 70.04
+  },
+  {
+   "w": "song",
+   "line": 10,
+   "start": 70.33,
+   "end": 70.89
+  },
+  {
+   "w": "I",
+   "line": 11,
+   "start": 70.89,
+   "end": 71.46
+  },
+  {
+   "w": "have",
+   "line": 11,
+   "start": 71.46,
+   "end": 72.03
+  },
+  {
+   "w": "carried",
+   "line": 11,
+   "start": 72.32,
+   "end": 72.84
+  },
+  {
+   "w": "it",
+   "line": 11,
+   "start": 73.04,
+   "end": 73.24
+  },
+  {
+   "w": "all",
+   "line": 11,
+   "start": 73.36,
+   "end": 73.56
+  },
+  {
+   "w": "along",
+   "line": 11,
+   "start": 74.16,
+   "end": 75.08
+  },
+  {
+   "w": "Crimea",
+   "line": 12,
+   "start": 75.35,
+   "end": 75.89
+  },
+  {
+   "w": "Crimea",
+   "line": 12,
+   "start": 76.16,
+   "end": 77.08
+  },
+  {
+   "w": "I",
+   "line": 12,
+   "start": 77.44,
+   "end": 77.64
+  },
+  {
+   "w": "return",
+   "line": 12,
+   "start": 78.0,
+   "end": 78.52
+  },
+  {
+   "w": "In",
+   "line": 13,
+   "start": 79.36,
+   "end": 79.56
+  },
+  {
+   "w": "my",
+   "line": 13,
+   "start": 79.76,
+   "end": 79.96
+  },
+  {
+   "w": "heart",
+   "line": 13,
+   "start": 80.16,
+   "end": 80.6
+  },
+  {
+   "w": "the",
+   "line": 13,
+   "start": 81.04,
+   "end": 81.24
+  },
+  {
+   "w": "lanterns",
+   "line": 13,
+   "start": 81.28,
+   "end": 82.04
+  },
+  {
+   "w": "burn",
+   "line": 13,
+   "start": 82.32,
+   "end": 91.16
+  },
+  {
+   "w": "Years",
+   "line": 14,
+   "start": 91.28,
+   "end": 91.72
+  },
+  {
+   "w": "in",
+   "line": 14,
+   "start": 91.84,
+   "end": 92.04
+  },
+  {
+   "w": "exile",
+   "line": 14,
+   "start": 92.16,
+   "end": 92.76
+  },
+  {
+   "w": "years",
+   "line": 14,
+   "start": 93.28,
+   "end": 93.48
+  },
+  {
+   "w": "of",
+   "line": 14,
+   "start": 93.76,
+   "end": 93.96
+  },
+  {
+   "w": "longing",
+   "line": 14,
+   "start": 94.0,
+   "end": 94.52
+  },
+  {
+   "w": "Children",
+   "line": 15,
+   "start": 95.28,
+   "end": 95.88
+  },
+  {
+   "w": "learn",
+   "line": 15,
+   "start": 96.32,
+   "end": 96.76
+  },
+  {
+   "w": "their",
+   "line": 15,
+   "start": 96.93,
+   "end": 97.27
+  },
+  {
+   "w": "mother",
+   "line": 15,
+   "start": 97.44,
+   "end": 97.8
+  },
+  {
+   "w": "tongue",
+   "line": 15,
+   "start": 98.21,
+   "end": 99.03
+  },
+  {
+   "w": "In",
+   "line": 16,
+   "start": 99.44,
+   "end": 99.64
+  },
+  {
+   "w": "the",
+   "line": 16,
+   "start": 99.92,
+   "end": 100.12
+  },
+  {
+   "w": "evening",
+   "line": 16,
+   "start": 100.24,
+   "end": 100.84
+  },
+  {
+   "w": "at",
+   "line": 16,
+   "start": 101.36,
+   "end": 101.56
+  },
+  {
+   "w": "the",
+   "line": 16,
+   "start": 101.68,
+   "end": 101.88
+  },
+  {
+   "w": "table",
+   "line": 16,
+   "start": 101.92,
+   "end": 103.16
+  },
+  {
+   "w": "The",
+   "line": 17,
+   "start": 103.2,
+   "end": 103.4
+  },
+  {
+   "w": "old",
+   "line": 17,
+   "start": 103.44,
+   "end": 103.64
+  },
+  {
+   "w": "songs",
+   "line": 17,
+   "start": 104.32,
+   "end": 104.92
+  },
+  {
+   "w": "are",
+   "line": 17,
+   "start": 105.04,
+   "end": 105.24
+  },
+  {
+   "w": "always",
+   "line": 17,
+   "start": 105.44,
+   "end": 105.64
+  },
+  {
+   "w": "sung",
+   "line": 17,
+   "start": 106.16,
+   "end": 107.2
+  },
+  {
+   "w": "Then",
+   "line": 18,
+   "start": 107.2,
+   "end": 107.48
+  },
+  {
+   "w": "at",
+   "line": 18,
+   "start": 107.52,
+   "end": 107.68
+  },
+  {
+   "w": "last",
+   "line": 18,
+   "start": 107.68,
+   "end": 107.88
+  },
+  {
+   "w": "the",
+   "line": 18,
+   "start": 108.08,
+   "end": 108.24
+  },
+  {
+   "w": "road",
+   "line": 18,
+   "start": 108.24,
+   "end": 108.6
+  },
+  {
+   "w": "leads",
+   "line": 18,
+   "start": 108.64,
+   "end": 109.16
+  },
+  {
+   "w": "homeward",
+   "line": 18,
+   "start": 109.28,
+   "end": 109.88
+  },
+  {
+   "w": "Footsteps",
+   "line": 19,
+   "start": 111.12,
+   "end": 111.88
+  },
+  {
+   "w": "on",
+   "line": 19,
+   "start": 111.92,
+   "end": 112.12
+  },
+  {
+   "w": "the",
+   "line": 19,
+   "start": 112.16,
+   "end": 112.36
+  },
+  {
+   "w": "ancient",
+   "line": 19,
+   "start": 112.4,
+   "end": 112.84
+  },
+  {
+   "w": "shore",
+   "line": 19,
+   "start": 113.2,
+   "end": 114.92
+  },
+  {
+   "w": "Grandmother",
+   "line": 20,
+   "start": 115.2,
+   "end": 115.96
+  },
+  {
+   "w": "touches",
+   "line": 20,
+   "start": 116.24,
+   "end": 116.84
+  },
+  {
+   "w": "the",
+   "line": 20,
+   "start": 116.96,
+   "end": 117.16
+  },
+  {
+   "w": "old",
+   "line": 20,
+   "start": 117.2,
+   "end": 117.4
+  },
+  {
+   "w": "stone",
+   "line": 20,
+   "start": 117.6,
+   "end": 118.04
+  },
+  {
+   "w": "wall",
+   "line": 20,
+   "start": 118.24,
+   "end": 118.6
+  },
+  {
+   "w": "Weeping",
+   "line": 21,
+   "start": 119.28,
+   "end": 119.88
+  },
+  {
+   "w": "smiling",
+   "line": 21,
+   "start": 120.32,
+   "end": 120.92
+  },
+  {
+   "w": "evermore",
+   "line": 21,
+   "start": 122.24,
+   "end": 124.12
+  },
+  {
+   "w": "Crimea",
+   "line": 22,
+   "start": 124.49,
+   "end": 125.22
+  },
+  {
+   "w": "Crimea",
+   "line": 22,
+   "start": 125.22,
+   "end": 125.95
+  },
+  {
+   "w": "hear",
+   "line": 22,
+   "start": 126.32,
+   "end": 126.68
+  },
+  {
+   "w": "my",
+   "line": 22,
+   "start": 126.88,
+   "end": 127.08
+  },
+  {
+   "w": "song",
+   "line": 22,
+   "start": 127.28,
+   "end": 127.8
+  },
+  {
+   "w": "I",
+   "line": 23,
+   "start": 128.32,
+   "end": 128.52
+  },
+  {
+   "w": "have",
+   "line": 23,
+   "start": 128.72,
+   "end": 128.92
+  },
+  {
+   "w": "carried",
+   "line": 23,
+   "start": 129.36,
+   "end": 129.88
+  },
+  {
+   "w": "it",
+   "line": 23,
+   "start": 130.0,
+   "end": 130.2
+  },
+  {
+   "w": "all",
+   "line": 23,
+   "start": 130.43,
+   "end": 130.89
+  },
+  {
+   "w": "along",
+   "line": 23,
+   "start": 131.12,
+   "end": 132.12
+  },
+  {
+   "w": "Crimea",
+   "line": 24,
+   "start": 132.51,
+   "end": 133.3
+  },
+  {
+   "w": "Crimea",
+   "line": 24,
+   "start": 133.3,
+   "end": 134.09
+  },
+  {
+   "w": "I",
+   "line": 24,
+   "start": 134.48,
+   "end": 134.68
+  },
+  {
+   "w": "return",
+   "line": 24,
+   "start": 135.04,
+   "end": 135.48
+  },
+  {
+   "w": "In",
+   "line": 25,
+   "start": 136.4,
+   "end": 136.6
+  },
+  {
+   "w": "my",
+   "line": 25,
+   "start": 136.8,
+   "end": 137.0
+  },
+  {
+   "w": "heart",
+   "line": 25,
+   "start": 137.12,
+   "end": 137.56
+  },
+  {
+   "w": "the",
+   "line": 25,
+   "start": 138.0,
+   "end": 138.2
+  },
+  {
+   "w": "lanterns",
+   "line": 25,
+   "start": 138.32,
+   "end": 139.08
+  },
+  {
+   "w": "burn",
+   "line": 25,
+   "start": 139.36,
+   "end": 139.8
+  },
+  {
+   "w": "Lord",
+   "line": 26,
+   "start": 144.15,
+   "end": 152.85
+  },
+  {
+   "w": "bless",
+   "line": 26,
+   "start": 157.2,
+   "end": 157.64
+  },
+  {
+   "w": "the",
+   "line": 26,
+   "start": 157.84,
+   "end": 158.0
+  },
+  {
+   "w": "ones",
+   "line": 26,
+   "start": 158.0,
+   "end": 158.52
+  },
+  {
+   "w": "who",
+   "line": 26,
+   "start": 158.56,
+   "end": 158.76
+  },
+  {
+   "w": "made",
+   "line": 26,
+   "start": 158.88,
+   "end": 159.08
+  },
+  {
+   "w": "the",
+   "line": 26,
+   "start": 159.2,
+   "end": 159.36
+  },
+  {
+   "w": "road",
+   "line": 26,
+   "start": 159.36,
+   "end": 160.2
+  },
+  {
+   "w": "Bless",
+   "line": 27,
+   "start": 160.24,
+   "end": 160.6
+  },
+  {
+   "w": "the",
+   "line": 27,
+   "start": 160.72,
+   "end": 160.88
+  },
+  {
+   "w": "ones",
+   "line": 27,
+   "start": 160.88,
+   "end": 161.32
+  },
+  {
+   "w": "who",
+   "line": 27,
+   "start": 161.44,
+   "end": 161.64
+  },
+  {
+   "w": "did",
+   "line": 27,
+   "start": 162.0,
+   "end": 162.2
+  },
+  {
+   "w": "not",
+   "line": 27,
+   "start": 162.4,
+   "end": 162.6
+  },
+  {
+   "w": "return",
+   "line": 27,
+   "start": 162.8,
+   "end": 164.12
+  },
+  {
+   "w": "Let",
+   "line": 28,
+   "start": 164.4,
+   "end": 164.6
+  },
+  {
+   "w": "their",
+   "line": 28,
+   "start": 164.88,
+   "end": 165.08
+  },
+  {
+   "w": "memory",
+   "line": 28,
+   "start": 165.36,
+   "end": 165.96
+  },
+  {
+   "w": "be",
+   "line": 28,
+   "start": 166.56,
+   "end": 166.76
+  },
+  {
+   "w": "a",
+   "line": 28,
+   "start": 167.18,
+   "end": 168.02
+  },
+  {
+   "w": "light",
+   "line": 28,
+   "start": 168.02,
+   "end": 168.86
+  },
+  {
+   "w": "For",
+   "line": 29,
+   "start": 169.28,
+   "end": 169.48
+  },
+  {
+   "w": "all",
+   "line": 29,
+   "start": 169.76,
+   "end": 169.96
+  },
+  {
+   "w": "of",
+   "line": 29,
+   "start": 170.16,
+   "end": 170.36
+  },
+  {
+   "w": "those",
+   "line": 29,
+   "start": 170.56,
+   "end": 170.76
+  },
+  {
+   "w": "who",
+   "line": 29,
+   "start": 171.12,
+   "end": 171.32
+  },
+  {
+   "w": "yearn",
+   "line": 29,
+   "start": 171.6,
+   "end": 171.8
+  },
+  {
+   "w": "Crimea",
+   "line": 30,
+   "start": 172.33,
+   "end": 173.4
+  },
+  {
+   "w": "Crimea",
+   "line": 30,
+   "start": 173.4,
+   "end": 174.47
+  },
+  {
+   "w": "hear",
+   "line": 30,
+   "start": 174.47,
+   "end": 175.54
+  },
+  {
+   "w": "my",
+   "line": 30,
+   "start": 176.08,
+   "end": 176.28
+  },
+  {
+   "w": "song",
+   "line": 30,
+   "start": 176.48,
+   "end": 177.0
+  },
+  {
+   "w": "I",
+   "line": 31,
+   "start": 177.26,
+   "end": 177.78
+  },
+  {
+   "w": "have",
+   "line": 31,
+   "start": 177.78,
+   "end": 178.3
+  },
+  {
+   "w": "carried",
+   "line": 31,
+   "start": 178.56,
+   "end": 179.16
+  },
+  {
+   "w": "it",
+   "line": 31,
+   "start": 179.31,
+   "end": 179.61
+  },
+  {
+   "w": "all",
+   "line": 31,
+   "start": 179.76,
+   "end": 179.96
+  },
+  {
+   "w": "along",
+   "line": 31,
+   "start": 180.4,
+   "end": 181.48
+  },
+  {
+   "w": "Crimea",
+   "line": 32,
+   "start": 181.87,
+   "end": 182.66
+  },
+  {
+   "w": "Crimea",
+   "line": 32,
+   "start": 182.66,
+   "end": 183.45
+  },
+  {
+   "w": "I",
+   "line": 32,
+   "start": 183.84,
+   "end": 184.04
+  },
+  {
+   "w": "return",
+   "line": 32,
+   "start": 184.32,
+   "end": 184.84
+  },
+  {
+   "w": "In",
+   "line": 33,
+   "start": 185.6,
+   "end": 185.8
+  },
+  {
+   "w": "my",
+   "line": 33,
+   "start": 186.08,
+   "end": 186.28
+  },
+  {
+   "w": "heart",
+   "line": 33,
+   "start": 186.4,
+   "end": 186.84
+  },
+  {
+   "w": "the",
+   "line": 33,
+   "start": 187.28,
+   "end": 187.48
+  },
+  {
+   "w": "lanterns",
+   "line": 33,
+   "start": 187.6,
+   "end": 188.36
+  },
+  {
+   "w": "burn",
+   "line": 33,
+   "start": 188.72,
+   "end": 204.12
+  },
+  {
+   "w": "Crimea",
+   "line": 34,
+   "start": 205.58,
+   "end": 208.5
+  }
+ ],
+ "align_tool": "sherpa-onnx nemo parakeet ctc 110m (offline)",
+ "title_tr": "Kırım, Sürgünden Mektuplar",
+ "glossary": {
+  "wind": "rüzgâr",
+  "carries": "taşır",
+  "songs": "şarkılar",
+  "village": "köy",
+  "full": "dolu",
+  "voices": "sesler",
+  "sent": "gönderdi",
+  "away": "uzakta",
+  "dark": "karanlık",
+  "trains": "trenler",
+  "snowy": "karlı",
+  "cold": "soğuk",
+  "prayers": "dualar",
+  "unheard": "duyulmamış",
+  "sang": "söyledi",
+  "lullaby": "ninni",
+  "whispers": "fısıltılar",
+  "spoken": "konuşulmuş",
+  "word": "söz",
+  "letter": "mektup",
+  "home": "ev, yuva",
+  "friend": "arkadaş",
+  "wait": "beklemek",
+  "crimea": "Kırım",
+  "hear": "duymak",
+  "song": "şarkı",
+  "carried": "taşıdı",
+  "along": "boyunca",
+  "return": "dönmek",
+  "heart": "kalp",
+  "lanterns": "fenerler",
+  "exile": "sürgün",
+  "years": "yıllar",
+  "longing": "özlem",
+  "learn": "öğrenmek",
+  "mother": "anne",
+  "tongue": "dil",
+  "evening": "akşam",
+  "table": "masa",
+  "sung": "söylenmiş",
+  "last": "son",
+  "road": "yol",
+  "leads": "götürür",
+  "ancient": "kadim",
+  "shore": "kıyı",
+  "touches": "dokunur",
+  "stone": "taş",
+  "wall": "duvar",
+  "smiling": "gülümseyen",
+  "burn": "yanmak",
+  "bless": "bereket vermek",
+  "ones": "olanlar",
+  "made": "yaptı",
+  "memory": "hafıza",
+  "light": "ışık",
+  "yearn": "özlemek"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

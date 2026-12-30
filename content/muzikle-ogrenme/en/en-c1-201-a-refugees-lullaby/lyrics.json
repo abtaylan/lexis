@@ -1,0 +1,2334 @@
+{
+ "id": "en-c1-201-a-refugees-lullaby",
+ "lang": "en",
+ "level": "C1",
+ "title": "A Refugee's Lullaby",
+ "theme": "refugees",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Sleep, my little one, sleep, our road is long",
+   "section": "verse1",
+   "start": 23.84,
+   "end": 29.4,
+   "check": false,
+   "tr": "Uyu yavrum, uyu, yolumuz uzun",
+   "target_words": [
+    "little",
+    "sleep",
+    "road"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "little",
+     "distractors": [
+      "heart",
+      "opening",
+      "refugee"
+     ],
+     "pause_at": 25.28,
+     "resume_from": 25.28,
+     "word_end": 25.48
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "A border, a boat, a bus, a night",
+   "section": "verse1",
+   "start": 30.56,
+   "end": 37.28,
+   "check": false,
+   "tr": "Bir sınır, bir tekne, bir otobüs, bir gece",
+   "target_words": [
+    "border",
+    "boat"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "boat",
+     "distractors": [
+      "taught",
+      "long",
+      "holds"
+     ],
+     "pause_at": 32.48,
+     "resume_from": 32.48,
+     "word_end": 32.92
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Your mother beside you, your father's prayer behind us",
+   "section": "verse1",
+   "start": 37.28,
+   "end": 43.08,
+   "check": false,
+   "tr": "Annen yanında, babanın duası arkamızda",
+   "target_words": [
+    "mother",
+    "beside",
+    "father's"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "mother",
+     "distractors": [
+      "sing",
+      "lips",
+      "dresses"
+     ],
+     "pause_at": 37.68,
+     "resume_from": 37.68,
+     "word_end": 38.04
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "And one day we will have a home",
+   "section": "verse1",
+   "start": 43.6,
+   "end": 50.68,
+   "check": false,
+   "tr": "Ve bir gün bir yuvamız olacak",
+   "target_words": [
+    "one",
+    "day",
+    "home"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "day",
+     "distractors": [
+      "safe",
+      "also",
+      "sung"
+     ],
+     "pause_at": 44.4,
+     "resume_from": 44.4,
+     "word_end": 44.6
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "One bag, three dresses, a toy bear",
+   "section": "verse2",
+   "start": 50.8,
+   "end": 56.84,
+   "check": false,
+   "tr": "Bir çanta, üç elbise, bir oyuncak ayı",
+   "target_words": [
+    "three",
+    "dresses"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "three",
+     "distractors": [
+      "window",
+      "holds",
+      "opening"
+     ],
+     "pause_at": 52.4,
+     "resume_from": 52.4,
+     "word_end": 52.6
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "The rest is left in memories, in photographs",
+   "section": "verse2",
+   "start": 56.88,
+   "end": 63.56,
+   "check": false,
+   "tr": "Gerisi hatıralarda, fotoğraflarda kalıyor",
+   "target_words": [
+    "rest",
+    "left",
+    "memories"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "left",
+     "distractors": [
+      "took",
+      "country",
+      "border"
+     ],
+     "pause_at": 57.52,
+     "resume_from": 57.52,
+     "word_end": 57.72
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "The child asks, \"Why did everything go?\"",
+   "section": "verse2",
+   "start": 63.76,
+   "end": 70.04,
+   "check": false,
+   "tr": "Çocuk soruyor: \"Her şey neden gitti?\"",
+   "target_words": [
+    "child",
+    "asks",
+    "everything"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "child",
+     "distractors": [
+      "sing",
+      "male",
+      "opening"
+     ],
+     "pause_at": 63.92,
+     "resume_from": 63.92,
+     "word_end": 64.12
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Mother cannot answer, she only holds him",
+   "section": "verse2",
+   "start": 70.24,
+   "end": 75.32,
+   "check": false,
+   "tr": "Anne cevap veremiyor, yalnızca ona sarılıyor",
+   "target_words": [
+    "cannot",
+    "answer",
+    "holds"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "answer",
+     "distractors": [
+      "travels",
+      "grew",
+      "father's"
+     ],
+     "pause_at": 71.52,
+     "resume_from": 71.52,
+     "word_end": 73.0
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Sleep, sleep",
+   "section": "pre",
+   "start": 78.32,
+   "end": 82.2,
+   "check": false,
+   "tr": "Uyu, uyu",
+   "target_words": [
+    "sleep"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "sleep",
+     "distractors": [
+      "left",
+      "safe",
+      "tomorrow"
+     ],
+     "pause_at": 81.68,
+     "resume_from": 81.68,
+     "word_end": 82.2
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Tomorrow is lovelier",
+   "section": "pre",
+   "start": 83.28,
+   "end": 85.16,
+   "check": false,
+   "tr": "Yarın daha güzel",
+   "target_words": [
+    "lovelier"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "lovelier",
+     "distractors": [
+      "opening",
+      "prayer",
+      "mercy"
+     ],
+     "pause_at": 84.4,
+     "resume_from": 84.4,
+     "word_end": 85.16
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "A refugee's lullaby, from the heart to the lips",
+   "section": "chorus",
+   "start": 85.81,
+   "end": 92.6,
+   "check": false,
+   "tr": "Bir mültecinin ninnisi, yürekten dudaklara",
+   "target_words": [
+    "refugee's",
+    "lullaby",
+    "heart"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "refugee's",
+     "distractors": [
+      "opening",
+      "language",
+      "travels"
+     ],
+     "pause_at": 87.76,
+     "resume_from": 87.76,
+     "word_end": 88.52
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "A voice that travels the world looking for a home",
+   "section": "chorus",
+   "start": 94.4,
+   "end": 101.08,
+   "check": false,
+   "tr": "Dünyayı dolaşıp bir yuva arayan bir ses",
+   "target_words": [
+    "voice",
+    "travels",
+    "world"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "world",
+     "distractors": [
+      "heart",
+      "mercy",
+      "long"
+     ],
+     "pause_at": 96.16,
+     "resume_from": 96.16,
+     "word_end": 96.36
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "A refugee's lullaby, one day it will be sung at home",
+   "section": "chorus",
+   "start": 101.15,
+   "end": 107.56,
+   "check": false,
+   "tr": "Bir mültecinin ninnisi, bir gün evde söylenecek",
+   "target_words": [
+    "refugee's",
+    "lullaby",
+    "sung"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "refugee's",
+     "distractors": [
+      "become",
+      "answer",
+      "little"
+     ],
+     "pause_at": 101.36,
+     "resume_from": 101.36,
+     "word_end": 102.12
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "By the window, on a quiet night",
+   "section": "chorus",
+   "start": 108.56,
+   "end": 115.56,
+   "check": false,
+   "tr": "Pencerenin yanında, sessiz bir gecede",
+   "target_words": [
+    "window",
+    "quiet"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "quiet",
+     "distractors": [
+      "bear",
+      "child",
+      "taught"
+     ],
+     "pause_at": 111.68,
+     "resume_from": 111.68,
+     "word_end": 112.12
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "A town took us in, a family gave us bread",
+   "section": "verse3",
+   "start": 115.68,
+   "end": 122.36,
+   "check": false,
+   "tr": "Bir kasaba bizi kabul etti, bir aile bize ekmek verdi",
+   "target_words": [
+    "town",
+    "took",
+    "family"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "town",
+     "distractors": [
+      "voice",
+      "beds",
+      "lullaby"
+     ],
+     "pause_at": 116.09,
+     "resume_from": 116.09,
+     "word_end": 116.51
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "A teacher taught the child his letters",
+   "section": "verse3",
+   "start": 122.48,
+   "end": 128.84,
+   "check": false,
+   "tr": "Bir öğretmen çocuğa harflerini öğretti",
+   "target_words": [
+    "teacher",
+    "taught",
+    "child"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "taught",
+     "distractors": [
+      "surely",
+      "humanity",
+      "also"
+     ],
+     "pause_at": 123.35,
+     "resume_from": 123.35,
+     "word_end": 123.74
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "Small kindnesses grew as big as mountains",
+   "section": "verse3",
+   "start": 128.96,
+   "end": 133.56,
+   "check": false,
+   "tr": "Küçük iyilikler dağlar kadar büyüdü",
+   "target_words": [
+    "kindnesses",
+    "grew",
+    "mountains"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "kindnesses",
+     "distractors": [
+      "teacher",
+      "memories",
+      "believed"
+     ],
+     "pause_at": 129.52,
+     "resume_from": 129.52,
+     "word_end": 130.36
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "text": "And I believed in humanity again",
+   "section": "verse3",
+   "start": 135.12,
+   "end": 142.2,
+   "check": false,
+   "tr": "Ve insanlığa yeniden inandım",
+   "target_words": [
+    "believed",
+    "humanity"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "humanity",
+     "distractors": [
+      "dresses",
+      "children",
+      "photographs"
+     ],
+     "pause_at": 137.76,
+     "resume_from": 137.76,
+     "word_end": 138.52
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "text": "Any of us could become a refugee one day",
+   "section": "verse4",
+   "start": 142.32,
+   "end": 146.44,
+   "check": false,
+   "tr": "Hepimiz bir gün mülteci olabiliriz",
+   "target_words": [
+    "become",
+    "refugee"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "become",
+     "distractors": [
+      "taught",
+      "road",
+      "left"
+     ],
+     "pause_at": 143.84,
+     "resume_from": 143.84,
+     "word_end": 144.2
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "text": "War, disaster, ruin are strangers to no country",
+   "section": "verse4",
+   "start": 147.23,
+   "end": 155.56,
+   "check": false,
+   "tr": "Savaş, felaket, yıkım hiçbir ülkeye yabancı değil",
+   "target_words": [
+    "disaster",
+    "ruin",
+    "strangers"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "ruin",
+     "distractors": [
+      "quiet",
+      "door",
+      "town"
+     ],
+     "pause_at": 150.56,
+     "resume_from": 150.56,
+     "word_end": 151.16
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "So opening a door is not only mercy",
+   "section": "verse4",
+   "start": 155.61,
+   "end": 160.44,
+   "check": false,
+   "tr": "Yani bir kapıyı açmak yalnızca merhamet değildir",
+   "target_words": [
+    "opening",
+    "door",
+    "mercy"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "opening",
+     "distractors": [
+      "taught",
+      "lovelier",
+      "everything"
+     ],
+     "pause_at": 155.76,
+     "resume_from": 155.76,
+     "word_end": 156.44
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "text": "It is also wisdom",
+   "section": "verse4",
+   "start": 163.68,
+   "end": 168.6,
+   "check": false,
+   "tr": "Aynı zamanda bilgeliktir",
+   "target_words": [
+    "also",
+    "wisdom"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "wisdom",
+     "distractors": [
+      "sleep",
+      "small",
+      "taught"
+     ],
+     "pause_at": 166.88,
+     "resume_from": 166.88,
+     "word_end": 168.6
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "text": "Female: Where are we going?",
+   "section": "bridge",
+   "start": 168.61,
+   "end": 170.68,
+   "check": false,
+   "tr": "Kadın: Nereye gidiyoruz?",
+   "target_words": [
+    "going"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "going",
+     "distractors": [
+      "sung",
+      "wisdom",
+      "surely"
+     ],
+     "pause_at": 170.48,
+     "resume_from": 170.48,
+     "word_end": 170.68
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "text": "Male: To a safe place",
+   "section": "bridge",
+   "start": 170.87,
+   "end": 172.84,
+   "check": false,
+   "tr": "Erkek: Güvenli bir yere",
+   "target_words": [
+    "safe",
+    "place"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "place",
+     "distractors": [
+      "surely",
+      "cannot",
+      "looking"
+     ],
+     "pause_at": 172.24,
+     "resume_from": 172.24,
+     "word_end": 172.84
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Female: Will we arrive?",
+   "section": "bridge",
+   "start": 172.85,
+   "end": 174.6,
+   "check": false,
+   "tr": "Kadın: Varacak mıyız?",
+   "target_words": [
+    "arrive"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "arrive",
+     "distractors": [
+      "country",
+      "window",
+      "both"
+     ],
+     "pause_at": 173.44,
+     "resume_from": 173.44,
+     "word_end": 174.6
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "text": "Male: Surely",
+   "section": "bridge",
+   "start": 174.61,
+   "end": 176.36,
+   "check": true,
+   "tr": "Erkek: Elbette",
+   "target_words": [
+    "surely"
+   ]
+  },
+  {
+   "i": 26,
+   "text": "Both: O Allah, protect the travelers",
+   "section": "bridge",
+   "start": 176.37,
+   "end": 180.68,
+   "check": false,
+   "tr": "İkisi: Ey Allahım, yolcuları koru",
+   "target_words": [
+    "allah",
+    "protect",
+    "travelers"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "allah",
+     "distractors": [
+      "disaster",
+      "looking",
+      "tomorrow"
+     ],
+     "pause_at": 177.23,
+     "resume_from": 177.23,
+     "word_end": 178.49
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "text": "A refugee's lullaby, let it be sung in every language",
+   "section": "finalchorus",
+   "start": 181.31,
+   "end": 189.8,
+   "check": false,
+   "tr": "Bir mültecinin ninnisi, her dilde söylensin",
+   "target_words": [
+    "refugee's",
+    "sung"
+   ],
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "sung",
+     "distractors": [
+      "beside",
+      "female",
+      "family"
+     ],
+     "pause_at": 186.56,
+     "resume_from": 186.56,
+     "word_end": 186.92
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "text": "Let every mother sing it, let every child sleep",
+   "section": "finalchorus",
+   "start": 189.84,
+   "end": 194.84,
+   "check": false,
+   "tr": "Her anne söylesin, her çocuk uyusun",
+   "target_words": [
+    "mother",
+    "sing",
+    "child"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "mother",
+     "distractors": [
+      "letters",
+      "mercy",
+      "family"
+     ],
+     "pause_at": 190.48,
+     "resume_from": 190.48,
+     "word_end": 190.84
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "text": "A refugee's lullaby, one day it will end",
+   "section": "finalchorus",
+   "start": 195.35,
+   "end": 203.29,
+   "check": false,
+   "tr": "Bir mültecinin ninnisi, bir gün bitecek",
+   "target_words": [
+    "refugee's",
+    "lullaby"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "lullaby",
+     "distractors": [
+      "wisdom",
+      "family",
+      "three"
+     ],
+     "pause_at": 197.76,
+     "resume_from": 197.76,
+     "word_end": 198.52
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "And the children will sleep in their own beds",
+   "section": "finalchorus",
+   "start": 204.0,
+   "end": 208.6,
+   "check": false,
+   "tr": "Ve çocuklar kendi yataklarında uyuyacak",
+   "target_words": [
+    "children",
+    "sleep",
+    "beds"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "children",
+     "distractors": [
+      "dresses",
+      "world",
+      "kindnesses"
+     ],
+     "pause_at": 204.72,
+     "resume_from": 204.72,
+     "word_end": 205.24
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "text": "Sleep, my little one",
+   "section": "outro",
+   "start": 211.6,
+   "end": 217.63,
+   "check": false,
+   "tr": "Uyu yavrum",
+   "target_words": [
+    "little"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "little",
+     "distractors": [
+      "teacher",
+      "quiet",
+      "also"
+     ],
+     "pause_at": 214.4,
+     "resume_from": 214.4,
+     "word_end": 214.6
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "text": "Sleep",
+   "section": "outro",
+   "start": 218.64,
+   "end": 219.16,
+   "check": false,
+   "tr": "Uyu",
+   "target_words": [
+    "sleep"
+   ],
+   "blanks": [
+    {
+     "word_index": 0,
+     "answer": "sleep",
+     "distractors": [
+      "mercy",
+      "disaster",
+      "three"
+     ],
+     "pause_at": 218.64,
+     "resume_from": 218.64,
+     "word_end": 219.16
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Sleep",
+   "line": 0,
+   "start": 23.84,
+   "end": 25.04
+  },
+  {
+   "w": "my",
+   "line": 0,
+   "start": 25.04,
+   "end": 25.24
+  },
+  {
+   "w": "little",
+   "line": 0,
+   "start": 25.28,
+   "end": 25.48
+  },
+  {
+   "w": "one",
+   "line": 0,
+   "start": 25.68,
+   "end": 27.16
+  },
+  {
+   "w": "sleep",
+   "line": 0,
+   "start": 27.2,
+   "end": 27.72
+  },
+  {
+   "w": "our",
+   "line": 0,
+   "start": 27.85,
+   "end": 28.11
+  },
+  {
+   "w": "road",
+   "line": 0,
+   "start": 28.24,
+   "end": 28.68
+  },
+  {
+   "w": "is",
+   "line": 0,
+   "start": 28.8,
+   "end": 29.0
+  },
+  {
+   "w": "long",
+   "line": 0,
+   "start": 29.2,
+   "end": 29.4
+  },
+  {
+   "w": "A",
+   "line": 1,
+   "start": 30.56,
+   "end": 30.76
+  },
+  {
+   "w": "border",
+   "line": 1,
+   "start": 30.8,
+   "end": 32.2
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 32.24,
+   "end": 32.44
+  },
+  {
+   "w": "boat",
+   "line": 1,
+   "start": 32.48,
+   "end": 32.92
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 33.12,
+   "end": 33.32
+  },
+  {
+   "w": "bus",
+   "line": 1,
+   "start": 33.36,
+   "end": 33.56
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 34.0,
+   "end": 34.2
+  },
+  {
+   "w": "night",
+   "line": 1,
+   "start": 34.24,
+   "end": 37.28
+  },
+  {
+   "w": "Your",
+   "line": 2,
+   "start": 37.28,
+   "end": 37.64
+  },
+  {
+   "w": "mother",
+   "line": 2,
+   "start": 37.68,
+   "end": 38.04
+  },
+  {
+   "w": "beside",
+   "line": 2,
+   "start": 38.8,
+   "end": 39.32
+  },
+  {
+   "w": "you",
+   "line": 2,
+   "start": 39.52,
+   "end": 40.24
+  },
+  {
+   "w": "your",
+   "line": 2,
+   "start": 40.24,
+   "end": 40.48
+  },
+  {
+   "w": "father's",
+   "line": 2,
+   "start": 40.48,
+   "end": 41.16
+  },
+  {
+   "w": "prayer",
+   "line": 2,
+   "start": 41.28,
+   "end": 41.64
+  },
+  {
+   "w": "behind",
+   "line": 2,
+   "start": 42.32,
+   "end": 42.76
+  },
+  {
+   "w": "us",
+   "line": 2,
+   "start": 42.88,
+   "end": 43.08
+  },
+  {
+   "w": "And",
+   "line": 3,
+   "start": 43.6,
+   "end": 44.08
+  },
+  {
+   "w": "one",
+   "line": 3,
+   "start": 44.08,
+   "end": 44.28
+  },
+  {
+   "w": "day",
+   "line": 3,
+   "start": 44.4,
+   "end": 44.6
+  },
+  {
+   "w": "we",
+   "line": 3,
+   "start": 46.16,
+   "end": 46.32
+  },
+  {
+   "w": "will",
+   "line": 3,
+   "start": 46.32,
+   "end": 46.52
+  },
+  {
+   "w": "have",
+   "line": 3,
+   "start": 46.88,
+   "end": 47.08
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 47.36,
+   "end": 47.56
+  },
+  {
+   "w": "home",
+   "line": 3,
+   "start": 47.68,
+   "end": 50.68
+  },
+  {
+   "w": "One",
+   "line": 4,
+   "start": 50.8,
+   "end": 51.08
+  },
+  {
+   "w": "bag",
+   "line": 4,
+   "start": 51.2,
+   "end": 52.36
+  },
+  {
+   "w": "three",
+   "line": 4,
+   "start": 52.4,
+   "end": 52.6
+  },
+  {
+   "w": "dresses",
+   "line": 4,
+   "start": 52.88,
+   "end": 53.88
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 54.0,
+   "end": 54.16
+  },
+  {
+   "w": "toy",
+   "line": 4,
+   "start": 54.16,
+   "end": 54.56
+  },
+  {
+   "w": "bear",
+   "line": 4,
+   "start": 54.56,
+   "end": 56.84
+  },
+  {
+   "w": "The",
+   "line": 5,
+   "start": 56.88,
+   "end": 57.04
+  },
+  {
+   "w": "rest",
+   "line": 5,
+   "start": 57.04,
+   "end": 57.24
+  },
+  {
+   "w": "is",
+   "line": 5,
+   "start": 57.36,
+   "end": 57.52
+  },
+  {
+   "w": "left",
+   "line": 5,
+   "start": 57.52,
+   "end": 57.72
+  },
+  {
+   "w": "in",
+   "line": 5,
+   "start": 57.84,
+   "end": 58.04
+  },
+  {
+   "w": "memories",
+   "line": 5,
+   "start": 58.16,
+   "end": 58.84
+  },
+  {
+   "w": "in",
+   "line": 5,
+   "start": 59.29,
+   "end": 60.19
+  },
+  {
+   "w": "photographs",
+   "line": 5,
+   "start": 60.64,
+   "end": 63.56
+  },
+  {
+   "w": "The",
+   "line": 6,
+   "start": 63.76,
+   "end": 63.92
+  },
+  {
+   "w": "child",
+   "line": 6,
+   "start": 63.92,
+   "end": 64.12
+  },
+  {
+   "w": "asks",
+   "line": 6,
+   "start": 64.48,
+   "end": 64.92
+  },
+  {
+   "w": "\"Why",
+   "line": 6,
+   "start": 65.36,
+   "end": 65.8
+  },
+  {
+   "w": "did",
+   "line": 6,
+   "start": 66.88,
+   "end": 67.08
+  },
+  {
+   "w": "everything",
+   "line": 6,
+   "start": 67.28,
+   "end": 67.48
+  },
+  {
+   "w": "go?\"",
+   "line": 6,
+   "start": 68.08,
+   "end": 70.04
+  },
+  {
+   "w": "Mother",
+   "line": 7,
+   "start": 70.24,
+   "end": 70.76
+  },
+  {
+   "w": "cannot",
+   "line": 7,
+   "start": 70.8,
+   "end": 71.32
+  },
+  {
+   "w": "answer",
+   "line": 7,
+   "start": 71.52,
+   "end": 73.0
+  },
+  {
+   "w": "she",
+   "line": 7,
+   "start": 73.12,
+   "end": 73.32
+  },
+  {
+   "w": "only",
+   "line": 7,
+   "start": 73.44,
+   "end": 73.64
+  },
+  {
+   "w": "holds",
+   "line": 7,
+   "start": 74.4,
+   "end": 74.92
+  },
+  {
+   "w": "him",
+   "line": 7,
+   "start": 75.12,
+   "end": 75.32
+  },
+  {
+   "w": "Sleep",
+   "line": 8,
+   "start": 78.32,
+   "end": 78.76
+  },
+  {
+   "w": "sleep",
+   "line": 8,
+   "start": 81.68,
+   "end": 82.2
+  },
+  {
+   "w": "Tomorrow",
+   "line": 9,
+   "start": 83.28,
+   "end": 83.68
+  },
+  {
+   "w": "is",
+   "line": 9,
+   "start": 84.0,
+   "end": 84.2
+  },
+  {
+   "w": "lovelier",
+   "line": 9,
+   "start": 84.4,
+   "end": 85.16
+  },
+  {
+   "w": "A",
+   "line": 10,
+   "start": 85.81,
+   "end": 87.11
+  },
+  {
+   "w": "refugee's",
+   "line": 10,
+   "start": 87.76,
+   "end": 88.52
+  },
+  {
+   "w": "lullaby",
+   "line": 10,
+   "start": 88.64,
+   "end": 89.4
+  },
+  {
+   "w": "from",
+   "line": 10,
+   "start": 90.64,
+   "end": 91.04
+  },
+  {
+   "w": "the",
+   "line": 10,
+   "start": 91.04,
+   "end": 91.2
+  },
+  {
+   "w": "heart",
+   "line": 10,
+   "start": 91.2,
+   "end": 91.56
+  },
+  {
+   "w": "to",
+   "line": 10,
+   "start": 91.68,
+   "end": 91.88
+  },
+  {
+   "w": "the",
+   "line": 10,
+   "start": 91.92,
+   "end": 92.08
+  },
+  {
+   "w": "lips",
+   "line": 10,
+   "start": 92.08,
+   "end": 92.6
+  },
+  {
+   "w": "A",
+   "line": 11,
+   "start": 94.4,
+   "end": 94.56
+  },
+  {
+   "w": "voice",
+   "line": 11,
+   "start": 94.56,
+   "end": 95.0
+  },
+  {
+   "w": "that",
+   "line": 11,
+   "start": 95.04,
+   "end": 95.24
+  },
+  {
+   "w": "travels",
+   "line": 11,
+   "start": 95.28,
+   "end": 95.88
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 95.92,
+   "end": 96.12
+  },
+  {
+   "w": "world",
+   "line": 11,
+   "start": 96.16,
+   "end": 96.36
+  },
+  {
+   "w": "looking",
+   "line": 11,
+   "start": 97.6,
+   "end": 97.88
+  },
+  {
+   "w": "for",
+   "line": 11,
+   "start": 98.08,
+   "end": 98.28
+  },
+  {
+   "w": "a",
+   "line": 11,
+   "start": 98.48,
+   "end": 98.68
+  },
+  {
+   "w": "home",
+   "line": 11,
+   "start": 98.72,
+   "end": 101.08
+  },
+  {
+   "w": "A",
+   "line": 12,
+   "start": 101.15,
+   "end": 101.29
+  },
+  {
+   "w": "refugee's",
+   "line": 12,
+   "start": 101.36,
+   "end": 102.12
+  },
+  {
+   "w": "lullaby",
+   "line": 12,
+   "start": 102.24,
+   "end": 103.0
+  },
+  {
+   "w": "one",
+   "line": 12,
+   "start": 103.6,
+   "end": 103.96
+  },
+  {
+   "w": "day",
+   "line": 12,
+   "start": 104.0,
+   "end": 104.2
+  },
+  {
+   "w": "it",
+   "line": 12,
+   "start": 104.4,
+   "end": 104.6
+  },
+  {
+   "w": "will",
+   "line": 12,
+   "start": 104.64,
+   "end": 104.84
+  },
+  {
+   "w": "be",
+   "line": 12,
+   "start": 105.12,
+   "end": 105.32
+  },
+  {
+   "w": "sung",
+   "line": 12,
+   "start": 105.76,
+   "end": 106.2
+  },
+  {
+   "w": "at",
+   "line": 12,
+   "start": 106.96,
+   "end": 107.16
+  },
+  {
+   "w": "home",
+   "line": 12,
+   "start": 107.36,
+   "end": 107.56
+  },
+  {
+   "w": "By",
+   "line": 13,
+   "start": 108.56,
+   "end": 108.76
+  },
+  {
+   "w": "the",
+   "line": 13,
+   "start": 108.88,
+   "end": 109.08
+  },
+  {
+   "w": "window",
+   "line": 13,
+   "start": 109.2,
+   "end": 109.72
+  },
+  {
+   "w": "on",
+   "line": 13,
+   "start": 111.12,
+   "end": 111.4
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "start": 111.44,
+   "end": 111.64
+  },
+  {
+   "w": "quiet",
+   "line": 13,
+   "start": 111.68,
+   "end": 112.12
+  },
+  {
+   "w": "night",
+   "line": 13,
+   "start": 112.32,
+   "end": 115.56
+  },
+  {
+   "w": "A",
+   "line": 14,
+   "start": 115.68,
+   "end": 115.88
+  },
+  {
+   "w": "town",
+   "line": 14,
+   "start": 116.09,
+   "end": 116.51
+  },
+  {
+   "w": "took",
+   "line": 14,
+   "start": 116.72,
+   "end": 117.0
+  },
+  {
+   "w": "us",
+   "line": 14,
+   "start": 117.11,
+   "end": 117.33
+  },
+  {
+   "w": "in",
+   "line": 14,
+   "start": 117.44,
+   "end": 117.64
+  },
+  {
+   "w": "a",
+   "line": 14,
+   "start": 118.64,
+   "end": 118.8
+  },
+  {
+   "w": "family",
+   "line": 14,
+   "start": 118.8,
+   "end": 119.0
+  },
+  {
+   "w": "gave",
+   "line": 14,
+   "start": 119.44,
+   "end": 119.88
+  },
+  {
+   "w": "us",
+   "line": 14,
+   "start": 120.56,
+   "end": 120.72
+  },
+  {
+   "w": "bread",
+   "line": 14,
+   "start": 120.72,
+   "end": 122.36
+  },
+  {
+   "w": "A",
+   "line": 15,
+   "start": 122.48,
+   "end": 122.64
+  },
+  {
+   "w": "teacher",
+   "line": 15,
+   "start": 122.64,
+   "end": 123.16
+  },
+  {
+   "w": "taught",
+   "line": 15,
+   "start": 123.35,
+   "end": 123.74
+  },
+  {
+   "w": "the",
+   "line": 15,
+   "start": 123.74,
+   "end": 124.13
+  },
+  {
+   "w": "child",
+   "line": 15,
+   "start": 124.32,
+   "end": 124.52
+  },
+  {
+   "w": "his",
+   "line": 15,
+   "start": 125.36,
+   "end": 125.56
+  },
+  {
+   "w": "letters",
+   "line": 15,
+   "start": 126.0,
+   "end": 128.84
+  },
+  {
+   "w": "Small",
+   "line": 16,
+   "start": 128.96,
+   "end": 129.4
+  },
+  {
+   "w": "kindnesses",
+   "line": 16,
+   "start": 129.52,
+   "end": 130.36
+  },
+  {
+   "w": "grew",
+   "line": 16,
+   "start": 130.72,
+   "end": 131.24
+  },
+  {
+   "w": "as",
+   "line": 16,
+   "start": 131.68,
+   "end": 131.88
+  },
+  {
+   "w": "big",
+   "line": 16,
+   "start": 132.0,
+   "end": 132.2
+  },
+  {
+   "w": "as",
+   "line": 16,
+   "start": 132.32,
+   "end": 132.52
+  },
+  {
+   "w": "mountains",
+   "line": 16,
+   "start": 133.04,
+   "end": 133.56
+  },
+  {
+   "w": "And",
+   "line": 17,
+   "start": 135.12,
+   "end": 135.32
+  },
+  {
+   "w": "I",
+   "line": 17,
+   "start": 135.52,
+   "end": 135.72
+  },
+  {
+   "w": "believed",
+   "line": 17,
+   "start": 136.0,
+   "end": 137.08
+  },
+  {
+   "w": "in",
+   "line": 17,
+   "start": 137.2,
+   "end": 137.4
+  },
+  {
+   "w": "humanity",
+   "line": 17,
+   "start": 137.76,
+   "end": 138.52
+  },
+  {
+   "w": "again",
+   "line": 17,
+   "start": 139.36,
+   "end": 142.2
+  },
+  {
+   "w": "Any",
+   "line": 18,
+   "start": 142.32,
+   "end": 142.68
+  },
+  {
+   "w": "of",
+   "line": 18,
+   "start": 142.72,
+   "end": 142.92
+  },
+  {
+   "w": "us",
+   "line": 18,
+   "start": 142.96,
+   "end": 143.16
+  },
+  {
+   "w": "could",
+   "line": 18,
+   "start": 143.44,
+   "end": 143.64
+  },
+  {
+   "w": "become",
+   "line": 18,
+   "start": 143.84,
+   "end": 144.2
+  },
+  {
+   "w": "a",
+   "line": 18,
+   "start": 144.4,
+   "end": 144.6
+  },
+  {
+   "w": "refugee",
+   "line": 18,
+   "start": 144.72,
+   "end": 145.4
+  },
+  {
+   "w": "one",
+   "line": 18,
+   "start": 145.92,
+   "end": 146.12
+  },
+  {
+   "w": "day",
+   "line": 18,
+   "start": 146.24,
+   "end": 146.44
+  },
+  {
+   "w": "War",
+   "line": 19,
+   "start": 147.23,
+   "end": 148.81
+  },
+  {
+   "w": "disaster",
+   "line": 19,
+   "start": 149.6,
+   "end": 150.2
+  },
+  {
+   "w": "ruin",
+   "line": 19,
+   "start": 150.56,
+   "end": 151.16
+  },
+  {
+   "w": "are",
+   "line": 19,
+   "start": 151.21,
+   "end": 151.31
+  },
+  {
+   "w": "strangers",
+   "line": 19,
+   "start": 151.36,
+   "end": 152.04
+  },
+  {
+   "w": "to",
+   "line": 19,
+   "start": 152.13,
+   "end": 152.31
+  },
+  {
+   "w": "no",
+   "line": 19,
+   "start": 152.4,
+   "end": 152.76
+  },
+  {
+   "w": "country",
+   "line": 19,
+   "start": 152.88,
+   "end": 155.56
+  },
+  {
+   "w": "So",
+   "line": 20,
+   "start": 155.61,
+   "end": 155.71
+  },
+  {
+   "w": "opening",
+   "line": 20,
+   "start": 155.76,
+   "end": 156.44
+  },
+  {
+   "w": "a",
+   "line": 20,
+   "start": 156.56,
+   "end": 156.72
+  },
+  {
+   "w": "door",
+   "line": 20,
+   "start": 156.72,
+   "end": 157.16
+  },
+  {
+   "w": "is",
+   "line": 20,
+   "start": 158.16,
+   "end": 158.36
+  },
+  {
+   "w": "not",
+   "line": 20,
+   "start": 158.56,
+   "end": 158.76
+  },
+  {
+   "w": "only",
+   "line": 20,
+   "start": 159.2,
+   "end": 159.4
+  },
+  {
+   "w": "mercy",
+   "line": 20,
+   "start": 159.84,
+   "end": 160.44
+  },
+  {
+   "w": "It",
+   "line": 21,
+   "start": 163.68,
+   "end": 164.12
+  },
+  {
+   "w": "is",
+   "line": 21,
+   "start": 164.8,
+   "end": 165.0
+  },
+  {
+   "w": "also",
+   "line": 21,
+   "start": 165.12,
+   "end": 165.32
+  },
+  {
+   "w": "wisdom",
+   "line": 21,
+   "start": 166.88,
+   "end": 168.6
+  },
+  {
+   "w": "Female",
+   "line": 22,
+   "start": 168.61,
+   "end": 168.63
+  },
+  {
+   "w": "Where",
+   "line": 22,
+   "start": 168.64,
+   "end": 169.0
+  },
+  {
+   "w": "are",
+   "line": 22,
+   "start": 169.28,
+   "end": 169.48
+  },
+  {
+   "w": "we",
+   "line": 22,
+   "start": 169.84,
+   "end": 170.04
+  },
+  {
+   "w": "going",
+   "line": 22,
+   "start": 170.48,
+   "end": 170.68
+  },
+  {
+   "w": "Male",
+   "line": 23,
+   "start": 170.87,
+   "end": 171.25
+  },
+  {
+   "w": "To",
+   "line": 23,
+   "start": 171.44,
+   "end": 171.64
+  },
+  {
+   "w": "a",
+   "line": 23,
+   "start": 171.68,
+   "end": 171.84
+  },
+  {
+   "w": "safe",
+   "line": 23,
+   "start": 171.84,
+   "end": 172.24
+  },
+  {
+   "w": "place",
+   "line": 23,
+   "start": 172.24,
+   "end": 172.84
+  },
+  {
+   "w": "Female",
+   "line": 24,
+   "start": 172.85,
+   "end": 172.87
+  },
+  {
+   "w": "Will",
+   "line": 24,
+   "start": 172.88,
+   "end": 173.16
+  },
+  {
+   "w": "we",
+   "line": 24,
+   "start": 173.2,
+   "end": 173.4
+  },
+  {
+   "w": "arrive",
+   "line": 24,
+   "start": 173.44,
+   "end": 174.6
+  },
+  {
+   "w": "Male",
+   "line": 25,
+   "start": 174.61,
+   "end": 174.63
+  },
+  {
+   "w": "Surely",
+   "line": 25,
+   "start": 174.64,
+   "end": 176.36
+  },
+  {
+   "w": "Both",
+   "line": 26,
+   "start": 176.37,
+   "end": 176.39
+  },
+  {
+   "w": "O",
+   "line": 26,
+   "start": 176.4,
+   "end": 176.6
+  },
+  {
+   "w": "Allah",
+   "line": 26,
+   "start": 177.23,
+   "end": 178.49
+  },
+  {
+   "w": "protect",
+   "line": 26,
+   "start": 179.12,
+   "end": 179.6
+  },
+  {
+   "w": "the",
+   "line": 26,
+   "start": 179.6,
+   "end": 179.8
+  },
+  {
+   "w": "travelers",
+   "line": 26,
+   "start": 179.92,
+   "end": 180.68
+  },
+  {
+   "w": "A",
+   "line": 27,
+   "start": 181.31,
+   "end": 182.57
+  },
+  {
+   "w": "refugee's",
+   "line": 27,
+   "start": 183.2,
+   "end": 184.04
+  },
+  {
+   "w": "lullaby",
+   "line": 27,
+   "start": 184.08,
+   "end": 185.96
+  },
+  {
+   "w": "let",
+   "line": 27,
+   "start": 186.0,
+   "end": 186.2
+  },
+  {
+   "w": "it",
+   "line": 27,
+   "start": 186.24,
+   "end": 186.4
+  },
+  {
+   "w": "be",
+   "line": 27,
+   "start": 186.4,
+   "end": 186.56
+  },
+  {
+   "w": "sung",
+   "line": 27,
+   "start": 186.56,
+   "end": 186.92
+  },
+  {
+   "w": "in",
+   "line": 27,
+   "start": 187.04,
+   "end": 187.24
+  },
+  {
+   "w": "every",
+   "line": 27,
+   "start": 187.28,
+   "end": 187.48
+  },
+  {
+   "w": "language",
+   "line": 27,
+   "start": 187.6,
+   "end": 189.8
+  },
+  {
+   "w": "Let",
+   "line": 28,
+   "start": 189.84,
+   "end": 190.04
+  },
+  {
+   "w": "every",
+   "line": 28,
+   "start": 190.24,
+   "end": 190.44
+  },
+  {
+   "w": "mother",
+   "line": 28,
+   "start": 190.48,
+   "end": 190.84
+  },
+  {
+   "w": "sing",
+   "line": 28,
+   "start": 190.96,
+   "end": 191.28
+  },
+  {
+   "w": "it",
+   "line": 28,
+   "start": 191.28,
+   "end": 192.76
+  },
+  {
+   "w": "let",
+   "line": 28,
+   "start": 192.8,
+   "end": 193.0
+  },
+  {
+   "w": "every",
+   "line": 28,
+   "start": 193.2,
+   "end": 193.4
+  },
+  {
+   "w": "child",
+   "line": 28,
+   "start": 193.6,
+   "end": 193.8
+  },
+  {
+   "w": "sleep",
+   "line": 28,
+   "start": 194.32,
+   "end": 194.84
+  },
+  {
+   "w": "A",
+   "line": 29,
+   "start": 195.35,
+   "end": 196.37
+  },
+  {
+   "w": "refugee's",
+   "line": 29,
+   "start": 196.88,
+   "end": 197.64
+  },
+  {
+   "w": "lullaby",
+   "line": 29,
+   "start": 197.76,
+   "end": 198.52
+  },
+  {
+   "w": "one",
+   "line": 29,
+   "start": 198.77,
+   "end": 199.27
+  },
+  {
+   "w": "day",
+   "line": 29,
+   "start": 199.52,
+   "end": 199.72
+  },
+  {
+   "w": "it",
+   "line": 29,
+   "start": 200.64,
+   "end": 200.84
+  },
+  {
+   "w": "will",
+   "line": 29,
+   "start": 200.96,
+   "end": 201.16
+  },
+  {
+   "w": "end",
+   "line": 29,
+   "start": 201.87,
+   "end": 203.29
+  },
+  {
+   "w": "And",
+   "line": 30,
+   "start": 204.0,
+   "end": 204.2
+  },
+  {
+   "w": "the",
+   "line": 30,
+   "start": 204.32,
+   "end": 204.52
+  },
+  {
+   "w": "children",
+   "line": 30,
+   "start": 204.72,
+   "end": 205.24
+  },
+  {
+   "w": "will",
+   "line": 30,
+   "start": 205.84,
+   "end": 206.04
+  },
+  {
+   "w": "sleep",
+   "line": 30,
+   "start": 206.24,
+   "end": 206.68
+  },
+  {
+   "w": "in",
+   "line": 30,
+   "start": 206.8,
+   "end": 207.0
+  },
+  {
+   "w": "their",
+   "line": 30,
+   "start": 207.12,
+   "end": 207.32
+  },
+  {
+   "w": "own",
+   "line": 30,
+   "start": 207.44,
+   "end": 207.64
+  },
+  {
+   "w": "beds",
+   "line": 30,
+   "start": 208.16,
+   "end": 208.6
+  },
+  {
+   "w": "Sleep",
+   "line": 31,
+   "start": 211.6,
+   "end": 212.12
+  },
+  {
+   "w": "my",
+   "line": 31,
+   "start": 214.0,
+   "end": 214.2
+  },
+  {
+   "w": "little",
+   "line": 31,
+   "start": 214.4,
+   "end": 214.6
+  },
+  {
+   "w": "one",
+   "line": 31,
+   "start": 215.61,
+   "end": 217.63
+  },
+  {
+   "w": "Sleep",
+   "line": 32,
+   "start": 218.64,
+   "end": 219.16
+  }
+ ],
+ "align_tool": "sherpa-onnx nemo parakeet ctc 110m (offline)",
+ "title_tr": "Bir Mültecinin Ninnisi",
+ "glossary": {
+  "little": "küçük",
+  "sleep": "uyumak",
+  "road": "yol",
+  "border": "sınır",
+  "boat": "tekne",
+  "mother": "anne",
+  "beside": "yanında",
+  "father's": "babanın",
+  "one": "bir",
+  "day": "gün",
+  "home": "ev, yuva",
+  "three": "üç",
+  "dresses": "elbiseler",
+  "rest": "dinlenmek",
+  "left": "ayrıldı, sol",
+  "memories": "anılar",
+  "child": "çocuk",
+  "asks": "soruyor",
+  "everything": "her şey",
+  "cannot": "yapamaz",
+  "answer": "cevap",
+  "holds": "tutar",
+  "lovelier": "daha güzel",
+  "refugee's": "mültecinin",
+  "lullaby": "ninni",
+  "heart": "kalp",
+  "voice": "ses",
+  "travels": "yolculuk eder",
+  "world": "dünya",
+  "sung": "söylenmiş",
+  "window": "pencere",
+  "quiet": "sessiz",
+  "town": "kasaba",
+  "took": "aldı",
+  "family": "aile",
+  "teacher": "öğretmen",
+  "taught": "öğretti",
+  "kindnesses": "iyilikler",
+  "grew": "büyüdü",
+  "mountains": "dağlar",
+  "believed": "inandı",
+  "humanity": "insanlık",
+  "become": "olmak",
+  "refugee": "mülteci",
+  "disaster": "felaket",
+  "ruin": "yıkıntı",
+  "strangers": "yabancılar",
+  "opening": "açılan",
+  "door": "kapı",
+  "mercy": "merhamet",
+  "also": "ayrıca",
+  "wisdom": "bilgelik",
+  "going": "giden",
+  "safe": "güvenli",
+  "place": "yer",
+  "arrive": "varmak",
+  "allah": "Allah",
+  "protect": "korumak",
+  "travelers": "yolcular",
+  "sing": "şarkı söylemek",
+  "children": "çocuklar",
+  "beds": "yataklar"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

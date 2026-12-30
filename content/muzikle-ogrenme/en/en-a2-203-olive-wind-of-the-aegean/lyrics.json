@@ -1,0 +1,2159 @@
+{
+ "id": "en-a2-203-olive-wind-of-the-aegean",
+ "lang": "en",
+ "level": "A2",
+ "title": "Olive Wind of the Aegean",
+ "theme": "aegean",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Silver leaves in morning sunlight",
+   "section": "verse1",
+   "start": 19.28,
+   "end": 23.96,
+   "check": false,
+   "tr": "Sabah güneşinde gümüş yapraklar",
+   "target_words": [
+    "leaves",
+    "morning",
+    "sunlight"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "leaves",
+     "distractors": [
+      "salt",
+      "water",
+      "cross"
+     ],
+     "pause_at": 20.0,
+     "resume_from": 20.0,
+     "word_end": 20.52
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Olive trees as old as time",
+   "section": "verse1",
+   "start": 24.0,
+   "end": 27.91,
+   "check": false,
+   "tr": "Zaman kadar yaşlı zeytin ağaçları",
+   "target_words": [
+    "trees",
+    "time"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "time",
+     "distractors": [
+      "hums",
+      "years",
+      "slow"
+     ],
+     "pause_at": 27.09,
+     "resume_from": 27.09,
+     "word_end": 27.91
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Salt wind from the Aegean water",
+   "section": "verse1",
+   "start": 28.32,
+   "end": 31.8,
+   "check": false,
+   "tr": "Ege suyundan tuzlu rüzgâr",
+   "target_words": [
+    "wind",
+    "aegean",
+    "water"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "wind",
+     "distractors": [
+      "road",
+      "cross",
+      "deeper"
+     ],
+     "pause_at": 29.21,
+     "resume_from": 29.21,
+     "word_end": 29.31
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Hums a slow and dusty rhyme",
+   "section": "verse1",
+   "start": 32.25,
+   "end": 37.07,
+   "check": true,
+   "tr": "Yavaş ve tozlu bir kafiye mırıldanıyor",
+   "target_words": [
+    "slow",
+    "dusty",
+    "rhyme"
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Grandfather's hands were rough as bark",
+   "section": "verse2",
+   "start": 37.52,
+   "end": 40.92,
+   "check": false,
+   "tr": "Dedemin elleri ağaç kabuğu gibi nasırlıydı",
+   "target_words": [
+    "hands",
+    "rough",
+    "bark"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "hands",
+     "distractors": [
+      "road",
+      "shade",
+      "water"
+     ],
+     "pause_at": 38.56,
+     "resume_from": 38.56,
+     "word_end": 39.0
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "He pressed the oil, he shared the bread",
+   "section": "verse2",
+   "start": 42.08,
+   "end": 46.45,
+   "check": false,
+   "tr": "Yağı sıktı, ekmeği paylaştı",
+   "target_words": [
+    "pressed",
+    "shared",
+    "bread"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "shared",
+     "distractors": [
+      "come",
+      "belong",
+      "carry"
+     ],
+     "pause_at": 44.24,
+     "resume_from": 44.24,
+     "word_end": 44.76
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Whoever came along the road",
+   "section": "verse2",
+   "start": 46.88,
+   "end": 50.36,
+   "check": false,
+   "tr": "Yoldan geçen herkes",
+   "target_words": [
+    "came",
+    "along",
+    "road"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "came",
+     "distractors": [
+      "tree's",
+      "free",
+      "shared"
+     ],
+     "pause_at": 47.76,
+     "resume_from": 47.76,
+     "word_end": 47.96
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Was welcome there, was always fed",
+   "section": "verse2",
+   "start": 50.72,
+   "end": 55.17,
+   "check": false,
+   "tr": "Orada hoş karşılandı, hep doyuruldu",
+   "target_words": [
+    "welcome"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "welcome",
+     "distractors": [
+      "square",
+      "water",
+      "harvest"
+     ],
+     "pause_at": 51.12,
+     "resume_from": 51.12,
+     "word_end": 51.64
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Slow the dance, my brother",
+   "section": "pre",
+   "start": 55.6,
+   "end": 59.56,
+   "check": false,
+   "tr": "Dansı yavaşlat kardeşim",
+   "target_words": [
+    "dance",
+    "brother"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "dance",
+     "distractors": [
+      "time",
+      "hums",
+      "came"
+     ],
+     "pause_at": 58.0,
+     "resume_from": 58.0,
+     "word_end": 58.44
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Slow the dance, my friend",
+   "section": "pre",
+   "start": 60.24,
+   "end": 63.88,
+   "check": false,
+   "tr": "Dansı yavaşlat dostum",
+   "target_words": [
+    "dance",
+    "friend"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "friend",
+     "distractors": [
+      "shade",
+      "keep",
+      "leaves"
+     ],
+     "pause_at": 63.68,
+     "resume_from": 63.68,
+     "word_end": 63.88
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Olive wind, carry my song",
+   "section": "chorus",
+   "start": 64.41,
+   "end": 69.22,
+   "check": false,
+   "tr": "Zeytin rüzgârı, şarkımı taşı",
+   "target_words": [
+    "wind",
+    "carry",
+    "song"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "wind",
+     "distractors": [
+      "fishing",
+      "poured",
+      "trees"
+     ],
+     "pause_at": 66.0,
+     "resume_from": 66.0,
+     "word_end": 66.36
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Over the islands, over the sea",
+   "section": "chorus",
+   "start": 69.22,
+   "end": 73.16,
+   "check": false,
+   "tr": "Adaların, denizin üzerinde",
+   "target_words": [
+    "islands"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "islands",
+     "distractors": [
+      "toward",
+      "bread",
+      "done"
+     ],
+     "pause_at": 70.64,
+     "resume_from": 70.64,
+     "word_end": 71.08
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Olive wind, we belong",
+   "section": "chorus",
+   "start": 73.73,
+   "end": 77.8,
+   "check": false,
+   "tr": "Zeytin rüzgârı, biz buraya aitiz",
+   "target_words": [
+    "wind",
+    "belong"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "wind",
+     "distractors": [
+      "rhyme",
+      "road",
+      "free"
+     ],
+     "pause_at": 75.44,
+     "resume_from": 75.44,
+     "word_end": 75.72
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "To this land where we are free",
+   "section": "chorus",
+   "start": 78.96,
+   "end": 90.03,
+   "check": false,
+   "tr": "Özgür olduğumuz bu topraklara",
+   "target_words": [
+    "land"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "land",
+     "distractors": [
+      "morning",
+      "poured",
+      "road"
+     ],
+     "pause_at": 79.6,
+     "resume_from": 79.6,
+     "word_end": 80.08
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "Fishing boats at dusk come home",
+   "section": "verse3",
+   "start": 92.88,
+   "end": 97.32,
+   "check": false,
+   "tr": "Alacakaranlıkta balıkçı tekneleri eve dönüyor",
+   "target_words": [
+    "boats",
+    "dusk",
+    "come"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "boats",
+     "distractors": [
+      "hums",
+      "bread",
+      "peace"
+     ],
+     "pause_at": 93.52,
+     "resume_from": 93.52,
+     "word_end": 94.04
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "Lanterns glowing on the quay",
+   "section": "verse3",
+   "start": 97.52,
+   "end": 101.59,
+   "check": false,
+   "tr": "Rıhtımda parlayan fenerler",
+   "target_words": [
+    "glowing",
+    "quay"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "quay",
+     "distractors": [
+      "softly",
+      "harvest",
+      "poured"
+     ],
+     "pause_at": 100.77,
+     "resume_from": 100.77,
+     "word_end": 101.59
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "The clarinet is crying softly",
+   "section": "verse3",
+   "start": 102.0,
+   "end": 105.72,
+   "check": false,
+   "tr": "Klarnet yumuşakça ağlıyor",
+   "target_words": [
+    "clarinet",
+    "crying",
+    "softly"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "clarinet",
+     "distractors": [
+      "years",
+      "pressed",
+      "shores"
+     ],
+     "pause_at": 102.24,
+     "resume_from": 102.24,
+     "word_end": 102.84
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "text": "For the ones who cross the sea",
+   "section": "verse3",
+   "start": 106.64,
+   "end": 110.75,
+   "check": false,
+   "tr": "Denizi geçenler için",
+   "target_words": [
+    "ones",
+    "cross"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "cross",
+     "distractors": [
+      "reach",
+      "slow",
+      "pressed"
+     ],
+     "pause_at": 108.48,
+     "resume_from": 108.48,
+     "word_end": 108.92
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "text": "A village square, a plane tree's shade",
+   "section": "verse4",
+   "start": 111.12,
+   "end": 115.64,
+   "check": false,
+   "tr": "Bir köy meydanı, bir çınar gölgesi",
+   "target_words": [
+    "village",
+    "square",
+    "plane"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "village",
+     "distractors": [
+      "poured",
+      "bread",
+      "leaves"
+     ],
+     "pause_at": 111.28,
+     "resume_from": 111.28,
+     "word_end": 111.72
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "text": "Old men play and children run",
+   "section": "verse4",
+   "start": 115.68,
+   "end": 119.77,
+   "check": false,
+   "tr": "Yaşlılar oynuyor, çocuklar koşuyor",
+   "target_words": [
+    "play",
+    "children"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "children",
+     "distractors": [
+      "poured",
+      "pressed",
+      "silver"
+     ],
+     "pause_at": 117.84,
+     "resume_from": 117.84,
+     "word_end": 118.36
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "Tea is poured, the stories flow",
+   "section": "verse4",
+   "start": 120.24,
+   "end": 124.12,
+   "check": false,
+   "tr": "Çay dökülüyor, hikâyeler akıyor",
+   "target_words": [
+    "poured",
+    "stories",
+    "flow"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "poured",
+     "distractors": [
+      "square",
+      "reach",
+      "trees"
+     ],
+     "pause_at": 121.12,
+     "resume_from": 121.12,
+     "word_end": 121.56
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "text": "Until the day is done",
+   "section": "verse4",
+   "start": 125.84,
+   "end": 128.12,
+   "check": false,
+   "tr": "Gün bitene kadar",
+   "target_words": [
+    "done"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "done",
+     "distractors": [
+      "welcome",
+      "bark",
+      "roots"
+     ],
+     "pause_at": 127.92,
+     "resume_from": 127.92,
+     "word_end": 128.12
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "text": "Olive wind, carry my song",
+   "section": "chorus",
+   "start": 128.67,
+   "end": 133.65,
+   "check": true,
+   "tr": "Zeytin rüzgârı, şarkımı taşı",
+   "target_words": [
+    "wind",
+    "carry",
+    "song"
+   ]
+  },
+  {
+   "i": 23,
+   "text": "Over the islands, over the sea",
+   "section": "chorus",
+   "start": 134.08,
+   "end": 137.48,
+   "check": false,
+   "tr": "Adaların, denizin üzerinde",
+   "target_words": [
+    "islands"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "islands",
+     "distractors": [
+      "until",
+      "hums",
+      "cross"
+     ],
+     "pause_at": 134.88,
+     "resume_from": 134.88,
+     "word_end": 135.32
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Olive wind, we belong",
+   "section": "chorus",
+   "start": 138.88,
+   "end": 141.72,
+   "check": true,
+   "tr": "Zeytin rüzgârı, biz buraya aitiz",
+   "target_words": [
+    "wind",
+    "belong"
+   ]
+  },
+  {
+   "i": 25,
+   "text": "To this land where we are free",
+   "section": "chorus",
+   "start": 143.2,
+   "end": 164.23,
+   "check": false,
+   "tr": "Özgür olduğumuz bu topraklara",
+   "target_words": [
+    "land"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "land",
+     "distractors": [
+      "until",
+      "glowing",
+      "dusk"
+     ],
+     "pause_at": 143.84,
+     "resume_from": 143.84,
+     "word_end": 144.36
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "text": "Roots go deeper than the years",
+   "section": "bridge",
+   "start": 170.4,
+   "end": 174.87,
+   "check": false,
+   "tr": "Kökler yıllardan daha derine iner",
+   "target_words": [
+    "deeper",
+    "years"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "deeper",
+     "distractors": [
+      "stories",
+      "trees",
+      "bread"
+     ],
+     "pause_at": 171.44,
+     "resume_from": 171.44,
+     "word_end": 171.96
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "text": "Branches reach toward the sky",
+   "section": "bridge",
+   "start": 175.28,
+   "end": 179.56,
+   "check": false,
+   "tr": "Dallar göğe uzanıyor",
+   "target_words": [
+    "reach",
+    "toward"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "toward",
+     "distractors": [
+      "salt",
+      "song",
+      "crying"
+     ],
+     "pause_at": 176.88,
+     "resume_from": 176.88,
+     "word_end": 177.32
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "text": "Lord, keep peace upon these shores",
+   "section": "bridge",
+   "start": 179.6,
+   "end": 184.12,
+   "check": false,
+   "tr": "Rabbim, bu kıyılarda barışı koru",
+   "target_words": [
+    "keep",
+    "peace",
+    "upon"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "keep",
+     "distractors": [
+      "morning",
+      "shared",
+      "softly"
+     ],
+     "pause_at": 180.16,
+     "resume_from": 180.16,
+     "word_end": 180.36
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "text": "Let no harvest pass us by",
+   "section": "bridge",
+   "start": 184.16,
+   "end": 187.4,
+   "check": false,
+   "tr": "Hiçbir hasat bizi teğet geçmesin",
+   "target_words": [
+    "harvest",
+    "pass"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "pass",
+     "distractors": [
+      "years",
+      "belong",
+      "along"
+     ],
+     "pause_at": 186.16,
+     "resume_from": 186.16,
+     "word_end": 186.36
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "Olive wind, carry my song",
+   "section": "finalchorus",
+   "start": 188.88,
+   "end": 192.66,
+   "check": false,
+   "tr": "Zeytin rüzgârı, şarkımı taşı",
+   "target_words": [
+    "wind",
+    "carry",
+    "song"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "wind",
+     "distractors": [
+      "pressed",
+      "reach",
+      "fishing"
+     ],
+     "pause_at": 190.09,
+     "resume_from": 190.09,
+     "word_end": 190.51
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "text": "Over the islands, over the sea",
+   "section": "finalchorus",
+   "start": 192.66,
+   "end": 197.96,
+   "check": false,
+   "tr": "Adaların, denizin üzerinde",
+   "target_words": [
+    "islands"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "islands",
+     "distractors": [
+      "road",
+      "quay",
+      "lanterns"
+     ],
+     "pause_at": 194.08,
+     "resume_from": 194.08,
+     "word_end": 194.6
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "text": "Olive wind, we belong",
+   "section": "finalchorus",
+   "start": 197.97,
+   "end": 201.16,
+   "check": true,
+   "tr": "Zeytin rüzgârı, biz buraya aitiz",
+   "target_words": [
+    "wind",
+    "belong"
+   ]
+  },
+  {
+   "i": 33,
+   "text": "To this land, to you and me",
+   "section": "finalchorus",
+   "start": 202.24,
+   "end": 210.32,
+   "check": false,
+   "tr": "Bu topraklara, sana ve bana",
+   "target_words": [
+    "land"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "land",
+     "distractors": [
+      "wind",
+      "song",
+      "glowing"
+     ],
+     "pause_at": 202.96,
+     "resume_from": 202.96,
+     "word_end": 204.12
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "text": "Olive wind",
+   "section": "outro",
+   "start": 210.32,
+   "end": 215.6,
+   "check": true,
+   "tr": "Zeytin rüzgârı",
+   "target_words": [
+    "olive",
+    "wind"
+   ]
+  },
+  {
+   "i": 35,
+   "text": "Olive wind",
+   "section": "outro",
+   "start": 215.6,
+   "end": 220.88,
+   "check": true,
+   "tr": "Zeytin rüzgârı",
+   "target_words": [
+    "olive",
+    "wind"
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Silver",
+   "line": 0,
+   "start": 19.28,
+   "end": 19.88
+  },
+  {
+   "w": "leaves",
+   "line": 0,
+   "start": 20.0,
+   "end": 20.52
+  },
+  {
+   "w": "in",
+   "line": 0,
+   "start": 20.72,
+   "end": 20.92
+  },
+  {
+   "w": "morning",
+   "line": 0,
+   "start": 21.2,
+   "end": 21.72
+  },
+  {
+   "w": "sunlight",
+   "line": 0,
+   "start": 22.4,
+   "end": 23.96
+  },
+  {
+   "w": "Olive",
+   "line": 1,
+   "start": 24.0,
+   "end": 24.6
+  },
+  {
+   "w": "trees",
+   "line": 1,
+   "start": 24.64,
+   "end": 25.16
+  },
+  {
+   "w": "as",
+   "line": 1,
+   "start": 25.6,
+   "end": 25.8
+  },
+  {
+   "w": "old",
+   "line": 1,
+   "start": 25.92,
+   "end": 26.12
+  },
+  {
+   "w": "as",
+   "line": 1,
+   "start": 26.48,
+   "end": 26.68
+  },
+  {
+   "w": "time",
+   "line": 1,
+   "start": 27.09,
+   "end": 27.91
+  },
+  {
+   "w": "Salt",
+   "line": 2,
+   "start": 28.32,
+   "end": 29.16
+  },
+  {
+   "w": "wind",
+   "line": 2,
+   "start": 29.21,
+   "end": 29.31
+  },
+  {
+   "w": "from",
+   "line": 2,
+   "start": 29.36,
+   "end": 29.56
+  },
+  {
+   "w": "the",
+   "line": 2,
+   "start": 29.84,
+   "end": 30.04
+  },
+  {
+   "w": "Aegean",
+   "line": 2,
+   "start": 30.43,
+   "end": 31.21
+  },
+  {
+   "w": "water",
+   "line": 2,
+   "start": 31.6,
+   "end": 31.8
+  },
+  {
+   "w": "Hums",
+   "line": 3,
+   "start": 32.25,
+   "end": 33.15
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 33.6,
+   "end": 33.76
+  },
+  {
+   "w": "slow",
+   "line": 3,
+   "start": 33.76,
+   "end": 34.28
+  },
+  {
+   "w": "and",
+   "line": 3,
+   "start": 34.64,
+   "end": 34.84
+  },
+  {
+   "w": "dusty",
+   "line": 3,
+   "start": 35.29,
+   "end": 36.18
+  },
+  {
+   "w": "rhyme",
+   "line": 3,
+   "start": 36.18,
+   "end": 37.07
+  },
+  {
+   "w": "Grandfather's",
+   "line": 4,
+   "start": 37.52,
+   "end": 38.52
+  },
+  {
+   "w": "hands",
+   "line": 4,
+   "start": 38.56,
+   "end": 39.0
+  },
+  {
+   "w": "were",
+   "line": 4,
+   "start": 39.2,
+   "end": 39.4
+  },
+  {
+   "w": "rough",
+   "line": 4,
+   "start": 39.52,
+   "end": 39.88
+  },
+  {
+   "w": "as",
+   "line": 4,
+   "start": 40.0,
+   "end": 40.2
+  },
+  {
+   "w": "bark",
+   "line": 4,
+   "start": 40.48,
+   "end": 40.92
+  },
+  {
+   "w": "He",
+   "line": 5,
+   "start": 42.08,
+   "end": 42.28
+  },
+  {
+   "w": "pressed",
+   "line": 5,
+   "start": 42.32,
+   "end": 42.72
+  },
+  {
+   "w": "the",
+   "line": 5,
+   "start": 42.72,
+   "end": 42.88
+  },
+  {
+   "w": "oil",
+   "line": 5,
+   "start": 42.96,
+   "end": 43.92
+  },
+  {
+   "w": "he",
+   "line": 5,
+   "start": 43.92,
+   "end": 44.12
+  },
+  {
+   "w": "shared",
+   "line": 5,
+   "start": 44.24,
+   "end": 44.76
+  },
+  {
+   "w": "the",
+   "line": 5,
+   "start": 44.96,
+   "end": 45.16
+  },
+  {
+   "w": "bread",
+   "line": 5,
+   "start": 45.59,
+   "end": 46.45
+  },
+  {
+   "w": "Whoever",
+   "line": 6,
+   "start": 46.88,
+   "end": 47.4
+  },
+  {
+   "w": "came",
+   "line": 6,
+   "start": 47.76,
+   "end": 47.96
+  },
+  {
+   "w": "along",
+   "line": 6,
+   "start": 48.64,
+   "end": 49.0
+  },
+  {
+   "w": "the",
+   "line": 6,
+   "start": 49.68,
+   "end": 49.88
+  },
+  {
+   "w": "road",
+   "line": 6,
+   "start": 49.92,
+   "end": 50.36
+  },
+  {
+   "w": "Was",
+   "line": 7,
+   "start": 50.72,
+   "end": 50.92
+  },
+  {
+   "w": "welcome",
+   "line": 7,
+   "start": 51.12,
+   "end": 51.64
+  },
+  {
+   "w": "there",
+   "line": 7,
+   "start": 51.92,
+   "end": 52.12
+  },
+  {
+   "w": "was",
+   "line": 7,
+   "start": 53.12,
+   "end": 53.32
+  },
+  {
+   "w": "always",
+   "line": 7,
+   "start": 53.68,
+   "end": 53.88
+  },
+  {
+   "w": "fed",
+   "line": 7,
+   "start": 54.31,
+   "end": 55.17
+  },
+  {
+   "w": "Slow",
+   "line": 8,
+   "start": 55.6,
+   "end": 56.04
+  },
+  {
+   "w": "the",
+   "line": 8,
+   "start": 57.68,
+   "end": 57.88
+  },
+  {
+   "w": "dance",
+   "line": 8,
+   "start": 58.0,
+   "end": 58.44
+  },
+  {
+   "w": "my",
+   "line": 8,
+   "start": 58.88,
+   "end": 59.08
+  },
+  {
+   "w": "brother",
+   "line": 8,
+   "start": 59.12,
+   "end": 59.56
+  },
+  {
+   "w": "Slow",
+   "line": 9,
+   "start": 60.24,
+   "end": 60.68
+  },
+  {
+   "w": "the",
+   "line": 9,
+   "start": 62.32,
+   "end": 62.52
+  },
+  {
+   "w": "dance",
+   "line": 9,
+   "start": 62.56,
+   "end": 63.0
+  },
+  {
+   "w": "my",
+   "line": 9,
+   "start": 63.36,
+   "end": 63.56
+  },
+  {
+   "w": "friend",
+   "line": 9,
+   "start": 63.68,
+   "end": 63.88
+  },
+  {
+   "w": "Olive",
+   "line": 10,
+   "start": 64.41,
+   "end": 65.47
+  },
+  {
+   "w": "wind",
+   "line": 10,
+   "start": 66.0,
+   "end": 66.36
+  },
+  {
+   "w": "carry",
+   "line": 10,
+   "start": 67.2,
+   "end": 67.72
+  },
+  {
+   "w": "my",
+   "line": 10,
+   "start": 67.92,
+   "end": 68.12
+  },
+  {
+   "w": "song",
+   "line": 10,
+   "start": 68.49,
+   "end": 69.22
+  },
+  {
+   "w": "Over",
+   "line": 11,
+   "start": 69.22,
+   "end": 69.95
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 70.32,
+   "end": 70.52
+  },
+  {
+   "w": "islands",
+   "line": 11,
+   "start": 70.64,
+   "end": 71.08
+  },
+  {
+   "w": "over",
+   "line": 11,
+   "start": 71.84,
+   "end": 72.04
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 72.4,
+   "end": 72.6
+  },
+  {
+   "w": "sea",
+   "line": 11,
+   "start": 72.72,
+   "end": 73.16
+  },
+  {
+   "w": "Olive",
+   "line": 12,
+   "start": 73.73,
+   "end": 74.87
+  },
+  {
+   "w": "wind",
+   "line": 12,
+   "start": 75.44,
+   "end": 75.72
+  },
+  {
+   "w": "we",
+   "line": 12,
+   "start": 76.48,
+   "end": 76.68
+  },
+  {
+   "w": "belong",
+   "line": 12,
+   "start": 77.44,
+   "end": 77.8
+  },
+  {
+   "w": "To",
+   "line": 13,
+   "start": 78.96,
+   "end": 79.16
+  },
+  {
+   "w": "this",
+   "line": 13,
+   "start": 79.36,
+   "end": 79.56
+  },
+  {
+   "w": "land",
+   "line": 13,
+   "start": 79.6,
+   "end": 80.08
+  },
+  {
+   "w": "where",
+   "line": 13,
+   "start": 80.48,
+   "end": 80.68
+  },
+  {
+   "w": "we",
+   "line": 13,
+   "start": 80.96,
+   "end": 81.16
+  },
+  {
+   "w": "are",
+   "line": 13,
+   "start": 81.28,
+   "end": 81.48
+  },
+  {
+   "w": "free",
+   "line": 13,
+   "start": 84.33,
+   "end": 90.03
+  },
+  {
+   "w": "Fishing",
+   "line": 14,
+   "start": 92.88,
+   "end": 93.48
+  },
+  {
+   "w": "boats",
+   "line": 14,
+   "start": 93.52,
+   "end": 94.04
+  },
+  {
+   "w": "at",
+   "line": 14,
+   "start": 94.4,
+   "end": 94.6
+  },
+  {
+   "w": "dusk",
+   "line": 14,
+   "start": 94.8,
+   "end": 95.0
+  },
+  {
+   "w": "come",
+   "line": 14,
+   "start": 95.36,
+   "end": 95.56
+  },
+  {
+   "w": "home",
+   "line": 14,
+   "start": 95.84,
+   "end": 97.32
+  },
+  {
+   "w": "Lanterns",
+   "line": 15,
+   "start": 97.52,
+   "end": 98.2
+  },
+  {
+   "w": "glowing",
+   "line": 15,
+   "start": 98.32,
+   "end": 98.92
+  },
+  {
+   "w": "on",
+   "line": 15,
+   "start": 99.68,
+   "end": 99.88
+  },
+  {
+   "w": "the",
+   "line": 15,
+   "start": 100.16,
+   "end": 100.36
+  },
+  {
+   "w": "quay",
+   "line": 15,
+   "start": 100.77,
+   "end": 101.59
+  },
+  {
+   "w": "The",
+   "line": 16,
+   "start": 102.0,
+   "end": 102.2
+  },
+  {
+   "w": "clarinet",
+   "line": 16,
+   "start": 102.24,
+   "end": 102.84
+  },
+  {
+   "w": "is",
+   "line": 16,
+   "start": 103.2,
+   "end": 103.4
+  },
+  {
+   "w": "crying",
+   "line": 16,
+   "start": 103.92,
+   "end": 104.6
+  },
+  {
+   "w": "softly",
+   "line": 16,
+   "start": 105.04,
+   "end": 105.72
+  },
+  {
+   "w": "For",
+   "line": 17,
+   "start": 106.64,
+   "end": 106.84
+  },
+  {
+   "w": "the",
+   "line": 17,
+   "start": 107.04,
+   "end": 107.2
+  },
+  {
+   "w": "ones",
+   "line": 17,
+   "start": 107.2,
+   "end": 107.72
+  },
+  {
+   "w": "who",
+   "line": 17,
+   "start": 107.92,
+   "end": 108.12
+  },
+  {
+   "w": "cross",
+   "line": 17,
+   "start": 108.48,
+   "end": 108.92
+  },
+  {
+   "w": "the",
+   "line": 17,
+   "start": 109.29,
+   "end": 110.02
+  },
+  {
+   "w": "sea",
+   "line": 17,
+   "start": 110.02,
+   "end": 110.75
+  },
+  {
+   "w": "A",
+   "line": 18,
+   "start": 111.12,
+   "end": 111.28
+  },
+  {
+   "w": "village",
+   "line": 18,
+   "start": 111.28,
+   "end": 111.72
+  },
+  {
+   "w": "square",
+   "line": 18,
+   "start": 111.84,
+   "end": 113.28
+  },
+  {
+   "w": "a",
+   "line": 18,
+   "start": 113.28,
+   "end": 113.44
+  },
+  {
+   "w": "plane",
+   "line": 18,
+   "start": 113.44,
+   "end": 113.84
+  },
+  {
+   "w": "tree's",
+   "line": 18,
+   "start": 113.84,
+   "end": 114.28
+  },
+  {
+   "w": "shade",
+   "line": 18,
+   "start": 114.4,
+   "end": 115.64
+  },
+  {
+   "w": "Old",
+   "line": 19,
+   "start": 115.68,
+   "end": 116.04
+  },
+  {
+   "w": "men",
+   "line": 19,
+   "start": 116.08,
+   "end": 116.44
+  },
+  {
+   "w": "play",
+   "line": 19,
+   "start": 116.72,
+   "end": 117.32
+  },
+  {
+   "w": "and",
+   "line": 19,
+   "start": 117.45,
+   "end": 117.71
+  },
+  {
+   "w": "children",
+   "line": 19,
+   "start": 117.84,
+   "end": 118.36
+  },
+  {
+   "w": "run",
+   "line": 19,
+   "start": 118.83,
+   "end": 119.77
+  },
+  {
+   "w": "Tea",
+   "line": 20,
+   "start": 120.24,
+   "end": 120.44
+  },
+  {
+   "w": "is",
+   "line": 20,
+   "start": 120.61,
+   "end": 120.95
+  },
+  {
+   "w": "poured",
+   "line": 20,
+   "start": 121.12,
+   "end": 121.56
+  },
+  {
+   "w": "the",
+   "line": 20,
+   "start": 122.0,
+   "end": 122.2
+  },
+  {
+   "w": "stories",
+   "line": 20,
+   "start": 122.24,
+   "end": 122.84
+  },
+  {
+   "w": "flow",
+   "line": 20,
+   "start": 123.28,
+   "end": 124.12
+  },
+  {
+   "w": "Until",
+   "line": 21,
+   "start": 125.84,
+   "end": 126.36
+  },
+  {
+   "w": "the",
+   "line": 21,
+   "start": 126.64,
+   "end": 126.84
+  },
+  {
+   "w": "day",
+   "line": 21,
+   "start": 126.88,
+   "end": 127.08
+  },
+  {
+   "w": "is",
+   "line": 21,
+   "start": 127.44,
+   "end": 127.64
+  },
+  {
+   "w": "done",
+   "line": 21,
+   "start": 127.92,
+   "end": 128.12
+  },
+  {
+   "w": "Olive",
+   "line": 22,
+   "start": 128.67,
+   "end": 129.78
+  },
+  {
+   "w": "wind",
+   "line": 22,
+   "start": 129.78,
+   "end": 130.89
+  },
+  {
+   "w": "carry",
+   "line": 22,
+   "start": 131.44,
+   "end": 131.96
+  },
+  {
+   "w": "my",
+   "line": 22,
+   "start": 132.16,
+   "end": 132.36
+  },
+  {
+   "w": "song",
+   "line": 22,
+   "start": 132.79,
+   "end": 133.65
+  },
+  {
+   "w": "Over",
+   "line": 23,
+   "start": 134.08,
+   "end": 134.28
+  },
+  {
+   "w": "the",
+   "line": 23,
+   "start": 134.56,
+   "end": 134.76
+  },
+  {
+   "w": "islands",
+   "line": 23,
+   "start": 134.88,
+   "end": 135.32
+  },
+  {
+   "w": "over",
+   "line": 23,
+   "start": 136.08,
+   "end": 136.28
+  },
+  {
+   "w": "the",
+   "line": 23,
+   "start": 136.64,
+   "end": 136.84
+  },
+  {
+   "w": "sea",
+   "line": 23,
+   "start": 136.96,
+   "end": 137.48
+  },
+  {
+   "w": "Olive",
+   "line": 24,
+   "start": 138.88,
+   "end": 139.4
+  },
+  {
+   "w": "wind",
+   "line": 24,
+   "start": 139.75,
+   "end": 140.46
+  },
+  {
+   "w": "we",
+   "line": 24,
+   "start": 140.46,
+   "end": 141.17
+  },
+  {
+   "w": "belong",
+   "line": 24,
+   "start": 141.52,
+   "end": 141.72
+  },
+  {
+   "w": "To",
+   "line": 25,
+   "start": 143.2,
+   "end": 143.4
+  },
+  {
+   "w": "this",
+   "line": 25,
+   "start": 143.6,
+   "end": 143.8
+  },
+  {
+   "w": "land",
+   "line": 25,
+   "start": 143.84,
+   "end": 144.36
+  },
+  {
+   "w": "where",
+   "line": 25,
+   "start": 144.72,
+   "end": 144.92
+  },
+  {
+   "w": "we",
+   "line": 25,
+   "start": 145.2,
+   "end": 145.4
+  },
+  {
+   "w": "are",
+   "line": 25,
+   "start": 145.52,
+   "end": 145.72
+  },
+  {
+   "w": "free",
+   "line": 25,
+   "start": 151.89,
+   "end": 164.23
+  },
+  {
+   "w": "Roots",
+   "line": 26,
+   "start": 170.4,
+   "end": 171.0
+  },
+  {
+   "w": "go",
+   "line": 26,
+   "start": 171.04,
+   "end": 171.24
+  },
+  {
+   "w": "deeper",
+   "line": 26,
+   "start": 171.44,
+   "end": 171.96
+  },
+  {
+   "w": "than",
+   "line": 26,
+   "start": 172.8,
+   "end": 173.0
+  },
+  {
+   "w": "the",
+   "line": 26,
+   "start": 173.44,
+   "end": 173.64
+  },
+  {
+   "w": "years",
+   "line": 26,
+   "start": 174.05,
+   "end": 174.87
+  },
+  {
+   "w": "Branches",
+   "line": 27,
+   "start": 175.28,
+   "end": 175.96
+  },
+  {
+   "w": "reach",
+   "line": 27,
+   "start": 176.08,
+   "end": 176.52
+  },
+  {
+   "w": "toward",
+   "line": 27,
+   "start": 176.88,
+   "end": 177.32
+  },
+  {
+   "w": "the",
+   "line": 27,
+   "start": 177.84,
+   "end": 178.04
+  },
+  {
+   "w": "sky",
+   "line": 27,
+   "start": 178.24,
+   "end": 179.56
+  },
+  {
+   "w": "Lord",
+   "line": 28,
+   "start": 179.6,
+   "end": 180.04
+  },
+  {
+   "w": "keep",
+   "line": 28,
+   "start": 180.16,
+   "end": 180.36
+  },
+  {
+   "w": "peace",
+   "line": 28,
+   "start": 180.64,
+   "end": 181.08
+  },
+  {
+   "w": "upon",
+   "line": 28,
+   "start": 181.52,
+   "end": 181.96
+  },
+  {
+   "w": "these",
+   "line": 28,
+   "start": 182.24,
+   "end": 182.44
+  },
+  {
+   "w": "shores",
+   "line": 28,
+   "start": 182.72,
+   "end": 184.12
+  },
+  {
+   "w": "Let",
+   "line": 29,
+   "start": 184.16,
+   "end": 184.36
+  },
+  {
+   "w": "no",
+   "line": 29,
+   "start": 184.64,
+   "end": 184.84
+  },
+  {
+   "w": "harvest",
+   "line": 29,
+   "start": 185.12,
+   "end": 185.8
+  },
+  {
+   "w": "pass",
+   "line": 29,
+   "start": 186.16,
+   "end": 186.36
+  },
+  {
+   "w": "us",
+   "line": 29,
+   "start": 186.8,
+   "end": 187.0
+  },
+  {
+   "w": "by",
+   "line": 29,
+   "start": 187.2,
+   "end": 187.4
+  },
+  {
+   "w": "Olive",
+   "line": 30,
+   "start": 188.88,
+   "end": 189.88
+  },
+  {
+   "w": "wind",
+   "line": 30,
+   "start": 190.09,
+   "end": 190.51
+  },
+  {
+   "w": "carry",
+   "line": 30,
+   "start": 190.72,
+   "end": 191.16
+  },
+  {
+   "w": "my",
+   "line": 30,
+   "start": 191.36,
+   "end": 191.56
+  },
+  {
+   "w": "song",
+   "line": 30,
+   "start": 191.93,
+   "end": 192.66
+  },
+  {
+   "w": "Over",
+   "line": 31,
+   "start": 192.66,
+   "end": 193.39
+  },
+  {
+   "w": "the",
+   "line": 31,
+   "start": 193.76,
+   "end": 193.96
+  },
+  {
+   "w": "islands",
+   "line": 31,
+   "start": 194.08,
+   "end": 194.6
+  },
+  {
+   "w": "over",
+   "line": 31,
+   "start": 195.28,
+   "end": 195.48
+  },
+  {
+   "w": "the",
+   "line": 31,
+   "start": 195.84,
+   "end": 196.04
+  },
+  {
+   "w": "sea",
+   "line": 31,
+   "start": 196.16,
+   "end": 197.96
+  },
+  {
+   "w": "Olive",
+   "line": 32,
+   "start": 197.97,
+   "end": 197.99
+  },
+  {
+   "w": "wind",
+   "line": 32,
+   "start": 198.0,
+   "end": 199.0
+  },
+  {
+   "w": "we",
+   "line": 32,
+   "start": 199.43,
+   "end": 200.29
+  },
+  {
+   "w": "belong",
+   "line": 32,
+   "start": 200.72,
+   "end": 201.16
+  },
+  {
+   "w": "To",
+   "line": 33,
+   "start": 202.24,
+   "end": 202.44
+  },
+  {
+   "w": "this",
+   "line": 33,
+   "start": 202.64,
+   "end": 202.84
+  },
+  {
+   "w": "land",
+   "line": 33,
+   "start": 202.96,
+   "end": 204.12
+  },
+  {
+   "w": "to",
+   "line": 33,
+   "start": 205.6,
+   "end": 205.8
+  },
+  {
+   "w": "you",
+   "line": 33,
+   "start": 205.92,
+   "end": 206.12
+  },
+  {
+   "w": "and",
+   "line": 33,
+   "start": 206.16,
+   "end": 206.36
+  },
+  {
+   "w": "me",
+   "line": 33,
+   "start": 207.68,
+   "end": 210.32
+  },
+  {
+   "w": "Olive",
+   "line": 34,
+   "start": 210.32,
+   "end": 212.96
+  },
+  {
+   "w": "wind",
+   "line": 34,
+   "start": 212.96,
+   "end": 215.6
+  },
+  {
+   "w": "Olive",
+   "line": 35,
+   "start": 215.6,
+   "end": 218.24
+  },
+  {
+   "w": "wind",
+   "line": 35,
+   "start": 218.24,
+   "end": 220.88
+  }
+ ],
+ "align_tool": "sherpa-onnx nemo parakeet ctc 110m (offline)",
+ "title_tr": "Ege'nin Zeytin Rüzgârı",
+ "glossary": {
+  "leaves": "yapraklar",
+  "morning": "sabah",
+  "sunlight": "güneş ışığı",
+  "trees": "ağaçlar",
+  "time": "zaman",
+  "wind": "rüzgâr",
+  "aegean": "Ege",
+  "water": "su",
+  "hands": "eller",
+  "rough": "nasırlı",
+  "bark": "kabuk",
+  "pressed": "bastı",
+  "shared": "paylaştı",
+  "bread": "ekmek",
+  "came": "geldi",
+  "along": "boyunca",
+  "road": "yol",
+  "welcome": "hoş geldin",
+  "dance": "dans",
+  "brother": "kardeş",
+  "friend": "arkadaş",
+  "carry": "taşımak",
+  "song": "şarkı",
+  "islands": "adalar",
+  "belong": "ait olmak",
+  "land": "toprak",
+  "boats": "tekneler",
+  "dusk": "alacakaranlık",
+  "come": "gelmek",
+  "glowing": "parlayan",
+  "quay": "rıhtım",
+  "clarinet": "klarnet",
+  "crying": "ağlayan",
+  "softly": "yumuşakça",
+  "ones": "olanlar",
+  "cross": "geçmek",
+  "village": "köy",
+  "square": "meydan",
+  "plane": "çınar",
+  "play": "oynamak",
+  "children": "çocuklar",
+  "poured": "döküldü",
+  "stories": "hikâyeler",
+  "flow": "akmak",
+  "done": "yapılmış",
+  "deeper": "daha derin",
+  "years": "yıllar",
+  "reach": "ulaşmak",
+  "toward": "doğru",
+  "keep": "tutmak, sürdürmek",
+  "peace": "barış",
+  "upon": "üzerinde",
+  "harvest": "hasat",
+  "pass": "geçmek"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

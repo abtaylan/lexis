@@ -1,0 +1,2390 @@
+{
+ "id": "en-b2-208-medina-city-of-light",
+ "lang": "en",
+ "level": "B2",
+ "title": "Medina, City of Light",
+ "theme": "prophet",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "An oasis in the middle of the desert, date groves, quiet streets",
+   "section": "verse1",
+   "start": 14.88,
+   "end": 20.68,
+   "check": false,
+   "tr": "Çölün ortasında bir vaha, hurmalıklar, sessiz sokaklar",
+   "target_words": [
+    "oasis",
+    "middle",
+    "desert"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "oasis",
+     "distractors": [
+      "house",
+      "look",
+      "stranger"
+     ],
+     "pause_at": 15.12,
+     "resume_from": 15.12,
+     "word_end": 15.88
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "A city that opened its gates to the weary travelers",
+   "section": "verse1",
+   "start": 20.72,
+   "end": 25.16,
+   "check": false,
+   "tr": "Yorgun yolculara kapılarını açan bir şehir",
+   "target_words": [
+    "city",
+    "opened",
+    "gates"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "gates",
+     "distractors": [
+      "branches",
+      "built",
+      "refugees"
+     ],
+     "pause_at": 22.4,
+     "resume_from": 22.4,
+     "word_end": 22.84
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Children climbed onto the rooftops and sang",
+   "section": "verse1",
+   "start": 25.28,
+   "end": 29.0,
+   "check": false,
+   "tr": "Çocuklar çatılara çıkıp şarkı söyledi",
+   "target_words": [
+    "climbed",
+    "rooftops",
+    "sang"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "climbed",
+     "distractors": [
+      "building",
+      "date",
+      "single"
+     ],
+     "pause_at": 26.08,
+     "resume_from": 26.08,
+     "word_end": 26.6
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "And a crowd welcomed them with joy",
+   "section": "verse1",
+   "start": 29.2,
+   "end": 34.24,
+   "check": false,
+   "tr": "Ve bir kalabalık onları sevinçle karşıladı",
+   "target_words": [
+    "crowd",
+    "welcomed"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "welcomed",
+     "distractors": [
+      "welcomes",
+      "hearts",
+      "single"
+     ],
+     "pause_at": 30.32,
+     "resume_from": 30.32,
+     "word_end": 30.92
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Every house took in a guest, every table became a sharing",
+   "section": "verse2",
+   "start": 34.24,
+   "end": 38.68,
+   "check": false,
+   "tr": "Her ev bir misafir ağırladı, her sofra bir paylaşım oldu",
+   "target_words": [
+    "house",
+    "took",
+    "guest"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "house",
+     "distractors": [
+      "quiet",
+      "today",
+      "spirit"
+     ],
+     "pause_at": 34.56,
+     "resume_from": 34.56,
+     "word_end": 34.84
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "No one asked who belonged to whom",
+   "section": "verse2",
+   "start": 39.04,
+   "end": 40.96,
+   "check": true,
+   "tr": "Kimse kimin kime ait olduğunu sormadı",
+   "target_words": [
+    "asked",
+    "belonged",
+    "whom"
+   ]
+  },
+  {
+   "i": 6,
+   "text": "The local became a brother to the stranger",
+   "section": "verse2",
+   "start": 40.96,
+   "end": 44.44,
+   "check": false,
+   "tr": "Yerli, yabancının kardeşi oldu",
+   "target_words": [
+    "local",
+    "became",
+    "brother"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "local",
+     "distractors": [
+      "prayer",
+      "door",
+      "guest"
+     ],
+     "pause_at": 41.28,
+     "resume_from": 41.28,
+     "word_end": 41.8
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "And a community was born again",
+   "section": "verse2",
+   "start": 44.78,
+   "end": 49.9,
+   "check": true,
+   "tr": "Ve bir topluluk yeniden doğdu",
+   "target_words": [
+    "community",
+    "born"
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Look at Medina, look at Medina",
+   "section": "pre",
+   "start": 49.9,
+   "end": 55.9,
+   "check": true,
+   "tr": "Medine'ye bak, Medine'ye bak",
+   "target_words": [
+    "medina",
+    "look"
+   ]
+  },
+  {
+   "i": 9,
+   "text": "There is light there",
+   "section": "pre",
+   "start": 56.4,
+   "end": 58.04,
+   "check": false,
+   "tr": "Orada ışık var",
+   "target_words": [
+    "light"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "light",
+     "distractors": [
+      "brother",
+      "rest",
+      "justice"
+     ],
+     "pause_at": 57.2,
+     "resume_from": 57.2,
+     "word_end": 57.4
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Medina, city of light, your doors are open",
+   "section": "chorus",
+   "start": 58.54,
+   "end": 65.4,
+   "check": true,
+   "tr": "Medine, ışık şehri, kapıların açık",
+   "target_words": [
+    "city",
+    "light",
+    "doors"
+   ]
+  },
+  {
+   "i": 11,
+   "text": "The home of mercy, brotherhood and justice",
+   "section": "chorus",
+   "start": 65.7,
+   "end": 70.36,
+   "check": true,
+   "tr": "Merhametin, kardeşliğin ve adaletin yuvası",
+   "target_words": [
+    "home",
+    "mercy",
+    "brotherhood"
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Medina, city of light, an example to the world",
+   "section": "chorus",
+   "start": 70.64,
+   "end": 75.08,
+   "check": true,
+   "tr": "Medine, ışık şehri, dünyaya örnek",
+   "target_words": [
+    "city",
+    "light",
+    "example"
+   ]
+  },
+  {
+   "i": 13,
+   "text": "A place where everyone belongs and no one is shut out",
+   "section": "chorus",
+   "start": 75.68,
+   "end": 82.05,
+   "check": false,
+   "tr": "Herkesin ait olduğu, kimsenin dışarıda kalmadığı bir yer",
+   "target_words": [
+    "place",
+    "everyone",
+    "belongs"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "everyone",
+     "distractors": [
+      "hearts",
+      "local",
+      "welcomed"
+     ],
+     "pause_at": 76.64,
+     "resume_from": 76.64,
+     "word_end": 77.08
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "There a mosque was built, of stone and palm branches",
+   "section": "verse3",
+   "start": 81.6,
+   "end": 86.44,
+   "check": false,
+   "tr": "Orada taştan ve hurma dalından bir cami yapıldı",
+   "target_words": [
+    "mosque",
+    "built",
+    "stone"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "mosque",
+     "distractors": [
+      "guest",
+      "light",
+      "home"
+     ],
+     "pause_at": 82.0,
+     "resume_from": 82.0,
+     "word_end": 82.48
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "Children, elders, rich and poor worked shoulder to shoulder",
+   "section": "verse3",
+   "start": 86.48,
+   "end": 90.6,
+   "check": false,
+   "tr": "Çocuklar, büyükler, zenginler ve yoksullar omuz omuza çalıştı",
+   "target_words": [
+    "elders",
+    "rich",
+    "poor"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "worked",
+     "distractors": [
+      "look",
+      "single",
+      "gives"
+     ],
+     "pause_at": 88.64,
+     "resume_from": 88.64,
+     "word_end": 88.84
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "And a people gathered around one table, one prayer",
+   "section": "verse3",
+   "start": 91.12,
+   "end": 95.64,
+   "check": false,
+   "tr": "Ve bir halk tek bir sofranın, tek bir duanın etrafında toplandı",
+   "target_words": [
+    "people",
+    "gathered",
+    "around"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "people",
+     "distractors": [
+      "community",
+      "spirit",
+      "welcomes"
+     ],
+     "pause_at": 91.52,
+     "resume_from": 91.52,
+     "word_end": 91.72
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "text": "The beauty of building together was there",
+   "section": "verse3",
+   "start": 96.08,
+   "end": 101.12,
+   "check": true,
+   "tr": "Birlikte inşa etmenin güzelliği oradaydı",
+   "target_words": [
+    "beauty",
+    "building",
+    "together"
+   ]
+  },
+  {
+   "i": 18,
+   "text": "Even today there are Medinas in the world",
+   "section": "verse4",
+   "start": 101.6,
+   "end": 105.24,
+   "check": false,
+   "tr": "Bugün bile dünyada Medineler var",
+   "target_words": [
+    "today",
+    "medinas",
+    "world"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "today",
+     "distractors": [
+      "built",
+      "elders",
+      "allah"
+     ],
+     "pause_at": 102.16,
+     "resume_from": 102.16,
+     "word_end": 102.36
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "text": "Every heart that opens a door to refugees, gives bread to the hungry",
+   "section": "verse4",
+   "start": 105.6,
+   "end": 110.84,
+   "check": false,
+   "tr": "Mültecilere kapı açan, aç olana ekmek veren her kalp",
+   "target_words": [
+    "heart",
+    "opens",
+    "door"
+   ],
+   "blanks": [
+    {
+     "word_index": 7,
+     "answer": "refugees",
+     "distractors": [
+      "example",
+      "medinas",
+      "quiet"
+     ],
+     "pause_at": 108.4,
+     "resume_from": 108.4,
+     "word_end": 109.08
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "That welcomes the stranger as a guest",
+   "section": "verse4",
+   "start": 111.12,
+   "end": 114.36,
+   "check": false,
+   "tr": "Yabancıyı misafir olarak karşılayan",
+   "target_words": [
+    "welcomes",
+    "stranger",
+    "guest"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "welcomes",
+     "distractors": [
+      "place",
+      "doors",
+      "belongs"
+     ],
+     "pause_at": 111.52,
+     "resume_from": 111.52,
+     "word_end": 112.12
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "text": "Is a little Medina",
+   "section": "verse4",
+   "start": 115.52,
+   "end": 122.0,
+   "check": false,
+   "tr": "Küçük bir Medine",
+   "target_words": [
+    "little"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "little",
+     "distractors": [
+      "homeless",
+      "desert",
+      "poor"
+     ],
+     "pause_at": 116.0,
+     "resume_from": 116.0,
+     "word_end": 116.2
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "text": "O Allah, make us among those who open doors",
+   "section": "bridge",
+   "start": 122.15,
+   "end": 125.2,
+   "check": false,
+   "tr": "Allah'ım, bizi kapı açanlardan eyle",
+   "target_words": [
+    "allah",
+    "make",
+    "among"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "allah",
+     "distractors": [
+      "children",
+      "branches",
+      "streets"
+     ],
+     "pause_at": 122.45,
+     "resume_from": 122.45,
+     "word_end": 122.75
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "text": "Let us be a home for the homeless, a table for the poor",
+   "section": "bridge",
+   "start": 125.2,
+   "end": 130.76,
+   "check": false,
+   "tr": "Evsizlere yuva, yoksullara sofra olalım",
+   "target_words": [
+    "home",
+    "homeless",
+    "table"
+   ],
+   "blanks": [
+    {
+     "word_index": 9,
+     "answer": "table",
+     "distractors": [
+      "among",
+      "shoulder",
+      "shade"
+     ],
+     "pause_at": 129.04,
+     "resume_from": 129.04,
+     "word_end": 129.48
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Place the spirit of Medina in our hearts",
+   "section": "bridge",
+   "start": 131.04,
+   "end": 135.64,
+   "check": false,
+   "tr": "Medine ruhunu kalplerimize yerleştir",
+   "target_words": [
+    "spirit",
+    "medina",
+    "hearts"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "spirit",
+     "distractors": [
+      "rich",
+      "brother",
+      "refugees"
+     ],
+     "pause_at": 132.0,
+     "resume_from": 132.0,
+     "word_end": 132.6
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "text": "And make peace in the world like in a single city",
+   "section": "bridge",
+   "start": 135.92,
+   "end": 140.52,
+   "check": false,
+   "tr": "Ve dünyada barışı tek bir şehirdeki gibi kur",
+   "target_words": [
+    "make",
+    "peace",
+    "world"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "world",
+     "distractors": [
+      "climbed",
+      "elders",
+      "gates"
+     ],
+     "pause_at": 137.36,
+     "resume_from": 137.36,
+     "word_end": 137.56
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "text": "Medina, city of light, your light still burns",
+   "section": "finalchorus",
+   "start": 140.56,
+   "end": 145.64,
+   "check": false,
+   "tr": "Medine, ışık şehri, ışığın hâlâ yanıyor",
+   "target_words": [
+    "city",
+    "light",
+    "burns"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "city",
+     "distractors": [
+      "asked",
+      "streets",
+      "opens"
+     ],
+     "pause_at": 141.52,
+     "resume_from": 141.52,
+     "word_end": 141.96
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "text": "In every open door, in every outstretched hand",
+   "section": "finalchorus",
+   "start": 145.89,
+   "end": 150.12,
+   "check": false,
+   "tr": "Her açık kapıda, her uzanan elde",
+   "target_words": [
+    "open",
+    "door",
+    "outstretched"
+   ],
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "outstretched",
+     "distractors": [
+      "brotherhood",
+      "travelers",
+      "community"
+     ],
+     "pause_at": 148.96,
+     "resume_from": 148.96,
+     "word_end": 149.8
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "text": "Medina, city of light, spread your light",
+   "section": "finalchorus",
+   "start": 150.64,
+   "end": 156.25,
+   "check": false,
+   "tr": "Medine, ışık şehri, ışığını yay",
+   "target_words": [
+    "city",
+    "light",
+    "spread"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "city",
+     "distractors": [
+      "little",
+      "crowd",
+      "hungry"
+     ],
+     "pause_at": 151.52,
+     "resume_from": 151.52,
+     "word_end": 151.96
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "text": "Let the whole world rest in your shade",
+   "section": "finalchorus",
+   "start": 156.72,
+   "end": 160.56,
+   "check": false,
+   "tr": "Bütün dünya senin gölgende dinlensin",
+   "target_words": [
+    "whole",
+    "world",
+    "rest"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "rest",
+     "distractors": [
+      "opens",
+      "justice",
+      "took"
+     ],
+     "pause_at": 158.64,
+     "resume_from": 158.64,
+     "word_end": 158.84
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "Medina",
+   "section": "outro",
+   "start": 160.56,
+   "end": 161.32,
+   "check": false,
+   "tr": "Medine",
+   "target_words": [
+    "medina"
+   ],
+   "blanks": [
+    {
+     "word_index": 0,
+     "answer": "medina",
+     "distractors": [
+      "city",
+      "climbed",
+      "open"
+     ],
+     "pause_at": 160.56,
+     "resume_from": 160.56,
+     "word_end": 161.32
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "text": "City of light",
+   "section": "outro",
+   "start": 163.85,
+   "end": 179.06,
+   "check": true,
+   "tr": "Işık şehri",
+   "target_words": [
+    "city",
+    "light"
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "An",
+   "line": 0,
+   "start": 14.88,
+   "end": 15.08
+  },
+  {
+   "w": "oasis",
+   "line": 0,
+   "start": 15.12,
+   "end": 15.88
+  },
+  {
+   "w": "in",
+   "line": 0,
+   "start": 16.08,
+   "end": 16.24
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "start": 16.24,
+   "end": 16.32
+  },
+  {
+   "w": "middle",
+   "line": 0,
+   "start": 16.32,
+   "end": 16.8
+  },
+  {
+   "w": "of",
+   "line": 0,
+   "start": 16.8,
+   "end": 16.96
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "start": 16.96,
+   "end": 17.12
+  },
+  {
+   "w": "desert",
+   "line": 0,
+   "start": 17.12,
+   "end": 17.64
+  },
+  {
+   "w": "date",
+   "line": 0,
+   "start": 17.79,
+   "end": 18.09
+  },
+  {
+   "w": "groves",
+   "line": 0,
+   "start": 18.24,
+   "end": 18.68
+  },
+  {
+   "w": "quiet",
+   "line": 0,
+   "start": 19.04,
+   "end": 19.48
+  },
+  {
+   "w": "streets",
+   "line": 0,
+   "start": 19.52,
+   "end": 20.68
+  },
+  {
+   "w": "A",
+   "line": 1,
+   "start": 20.72,
+   "end": 20.88
+  },
+  {
+   "w": "city",
+   "line": 1,
+   "start": 20.88,
+   "end": 21.24
+  },
+  {
+   "w": "that",
+   "line": 1,
+   "start": 21.28,
+   "end": 21.48
+  },
+  {
+   "w": "opened",
+   "line": 1,
+   "start": 21.6,
+   "end": 22.04
+  },
+  {
+   "w": "its",
+   "line": 1,
+   "start": 22.08,
+   "end": 22.28
+  },
+  {
+   "w": "gates",
+   "line": 1,
+   "start": 22.4,
+   "end": 22.84
+  },
+  {
+   "w": "to",
+   "line": 1,
+   "start": 22.96,
+   "end": 23.16
+  },
+  {
+   "w": "the",
+   "line": 1,
+   "start": 23.2,
+   "end": 23.36
+  },
+  {
+   "w": "weary",
+   "line": 1,
+   "start": 23.36,
+   "end": 23.88
+  },
+  {
+   "w": "travelers",
+   "line": 1,
+   "start": 23.92,
+   "end": 25.16
+  },
+  {
+   "w": "Children",
+   "line": 2,
+   "start": 25.28,
+   "end": 25.8
+  },
+  {
+   "w": "climbed",
+   "line": 2,
+   "start": 26.08,
+   "end": 26.6
+  },
+  {
+   "w": "onto",
+   "line": 2,
+   "start": 26.64,
+   "end": 26.84
+  },
+  {
+   "w": "the",
+   "line": 2,
+   "start": 27.36,
+   "end": 27.56
+  },
+  {
+   "w": "rooftops",
+   "line": 2,
+   "start": 27.6,
+   "end": 28.36
+  },
+  {
+   "w": "and",
+   "line": 2,
+   "start": 28.4,
+   "end": 28.56
+  },
+  {
+   "w": "sang",
+   "line": 2,
+   "start": 28.56,
+   "end": 29.0
+  },
+  {
+   "w": "And",
+   "line": 3,
+   "start": 29.2,
+   "end": 29.4
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 29.44,
+   "end": 29.6
+  },
+  {
+   "w": "crowd",
+   "line": 3,
+   "start": 29.6,
+   "end": 30.04
+  },
+  {
+   "w": "welcomed",
+   "line": 3,
+   "start": 30.32,
+   "end": 30.92
+  },
+  {
+   "w": "them",
+   "line": 3,
+   "start": 30.96,
+   "end": 31.16
+  },
+  {
+   "w": "with",
+   "line": 3,
+   "start": 32.08,
+   "end": 32.28
+  },
+  {
+   "w": "joy",
+   "line": 3,
+   "start": 32.48,
+   "end": 34.24
+  },
+  {
+   "w": "Every",
+   "line": 4,
+   "start": 34.24,
+   "end": 34.52
+  },
+  {
+   "w": "house",
+   "line": 4,
+   "start": 34.56,
+   "end": 34.84
+  },
+  {
+   "w": "took",
+   "line": 4,
+   "start": 34.88,
+   "end": 35.24
+  },
+  {
+   "w": "in",
+   "line": 4,
+   "start": 35.33,
+   "end": 35.51
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 35.6,
+   "end": 35.76
+  },
+  {
+   "w": "guest",
+   "line": 4,
+   "start": 35.76,
+   "end": 36.76
+  },
+  {
+   "w": "every",
+   "line": 4,
+   "start": 36.8,
+   "end": 37.04
+  },
+  {
+   "w": "table",
+   "line": 4,
+   "start": 37.04,
+   "end": 37.4
+  },
+  {
+   "w": "became",
+   "line": 4,
+   "start": 37.6,
+   "end": 38.04
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 38.08,
+   "end": 38.16
+  },
+  {
+   "w": "sharing",
+   "line": 4,
+   "start": 38.16,
+   "end": 38.68
+  },
+  {
+   "w": "No",
+   "line": 5,
+   "start": 39.04,
+   "end": 39.24
+  },
+  {
+   "w": "one",
+   "line": 5,
+   "start": 39.35,
+   "end": 39.55
+  },
+  {
+   "w": "asked",
+   "line": 5,
+   "start": 39.55,
+   "end": 39.76
+  },
+  {
+   "w": "who",
+   "line": 5,
+   "start": 39.76,
+   "end": 39.97
+  },
+  {
+   "w": "belonged",
+   "line": 5,
+   "start": 40.08,
+   "end": 40.44
+  },
+  {
+   "w": "to",
+   "line": 5,
+   "start": 40.54,
+   "end": 40.75
+  },
+  {
+   "w": "whom",
+   "line": 5,
+   "start": 40.75,
+   "end": 40.96
+  },
+  {
+   "w": "The",
+   "line": 6,
+   "start": 40.96,
+   "end": 41.17
+  },
+  {
+   "w": "local",
+   "line": 6,
+   "start": 41.28,
+   "end": 41.8
+  },
+  {
+   "w": "became",
+   "line": 6,
+   "start": 42.0,
+   "end": 42.36
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 42.48,
+   "end": 42.64
+  },
+  {
+   "w": "brother",
+   "line": 6,
+   "start": 42.64,
+   "end": 43.08
+  },
+  {
+   "w": "to",
+   "line": 6,
+   "start": 43.2,
+   "end": 43.36
+  },
+  {
+   "w": "the",
+   "line": 6,
+   "start": 43.36,
+   "end": 43.52
+  },
+  {
+   "w": "stranger",
+   "line": 6,
+   "start": 43.76,
+   "end": 44.44
+  },
+  {
+   "w": "And",
+   "line": 7,
+   "start": 44.78,
+   "end": 45.47
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 45.47,
+   "end": 46.16
+  },
+  {
+   "w": "community",
+   "line": 7,
+   "start": 46.16,
+   "end": 46.85
+  },
+  {
+   "w": "was",
+   "line": 7,
+   "start": 47.2,
+   "end": 47.4
+  },
+  {
+   "w": "born",
+   "line": 7,
+   "start": 47.9,
+   "end": 48.9
+  },
+  {
+   "w": "again",
+   "line": 7,
+   "start": 48.9,
+   "end": 49.9
+  },
+  {
+   "w": "Look",
+   "line": 8,
+   "start": 49.9,
+   "end": 50.9
+  },
+  {
+   "w": "at",
+   "line": 8,
+   "start": 50.9,
+   "end": 51.9
+  },
+  {
+   "w": "Medina",
+   "line": 8,
+   "start": 51.9,
+   "end": 52.9
+  },
+  {
+   "w": "look",
+   "line": 8,
+   "start": 52.9,
+   "end": 53.9
+  },
+  {
+   "w": "at",
+   "line": 8,
+   "start": 53.9,
+   "end": 54.9
+  },
+  {
+   "w": "Medina",
+   "line": 8,
+   "start": 54.9,
+   "end": 55.9
+  },
+  {
+   "w": "There",
+   "line": 9,
+   "start": 56.4,
+   "end": 56.6
+  },
+  {
+   "w": "is",
+   "line": 9,
+   "start": 56.64,
+   "end": 56.84
+  },
+  {
+   "w": "light",
+   "line": 9,
+   "start": 57.2,
+   "end": 57.4
+  },
+  {
+   "w": "there",
+   "line": 9,
+   "start": 57.84,
+   "end": 58.04
+  },
+  {
+   "w": "Medina",
+   "line": 10,
+   "start": 58.54,
+   "end": 59.53
+  },
+  {
+   "w": "city",
+   "line": 10,
+   "start": 59.53,
+   "end": 60.52
+  },
+  {
+   "w": "of",
+   "line": 10,
+   "start": 60.52,
+   "end": 61.52
+  },
+  {
+   "w": "light",
+   "line": 10,
+   "start": 61.52,
+   "end": 62.51
+  },
+  {
+   "w": "your",
+   "line": 10,
+   "start": 62.51,
+   "end": 63.5
+  },
+  {
+   "w": "doors",
+   "line": 10,
+   "start": 64.0,
+   "end": 64.52
+  },
+  {
+   "w": "are",
+   "line": 10,
+   "start": 64.72,
+   "end": 64.92
+  },
+  {
+   "w": "open",
+   "line": 10,
+   "start": 65.2,
+   "end": 65.4
+  },
+  {
+   "w": "The",
+   "line": 11,
+   "start": 65.7,
+   "end": 66.3
+  },
+  {
+   "w": "home",
+   "line": 11,
+   "start": 66.3,
+   "end": 66.9
+  },
+  {
+   "w": "of",
+   "line": 11,
+   "start": 66.9,
+   "end": 67.5
+  },
+  {
+   "w": "mercy",
+   "line": 11,
+   "start": 67.5,
+   "end": 68.1
+  },
+  {
+   "w": "brotherhood",
+   "line": 11,
+   "start": 68.4,
+   "end": 69.24
+  },
+  {
+   "w": "and",
+   "line": 11,
+   "start": 69.6,
+   "end": 69.8
+  },
+  {
+   "w": "justice",
+   "line": 11,
+   "start": 69.84,
+   "end": 70.36
+  },
+  {
+   "w": "Medina",
+   "line": 12,
+   "start": 70.64,
+   "end": 71.19
+  },
+  {
+   "w": "city",
+   "line": 12,
+   "start": 71.19,
+   "end": 71.74
+  },
+  {
+   "w": "of",
+   "line": 12,
+   "start": 71.74,
+   "end": 72.29
+  },
+  {
+   "w": "light",
+   "line": 12,
+   "start": 72.29,
+   "end": 72.84
+  },
+  {
+   "w": "an",
+   "line": 12,
+   "start": 73.12,
+   "end": 73.32
+  },
+  {
+   "w": "example",
+   "line": 12,
+   "start": 73.36,
+   "end": 73.88
+  },
+  {
+   "w": "to",
+   "line": 12,
+   "start": 74.0,
+   "end": 74.2
+  },
+  {
+   "w": "the",
+   "line": 12,
+   "start": 74.64,
+   "end": 74.84
+  },
+  {
+   "w": "world",
+   "line": 12,
+   "start": 74.88,
+   "end": 75.08
+  },
+  {
+   "w": "A",
+   "line": 13,
+   "start": 75.68,
+   "end": 75.84
+  },
+  {
+   "w": "place",
+   "line": 13,
+   "start": 75.84,
+   "end": 76.04
+  },
+  {
+   "w": "where",
+   "line": 13,
+   "start": 76.24,
+   "end": 76.44
+  },
+  {
+   "w": "everyone",
+   "line": 13,
+   "start": 76.64,
+   "end": 77.08
+  },
+  {
+   "w": "belongs",
+   "line": 13,
+   "start": 77.6,
+   "end": 78.12
+  },
+  {
+   "w": "and",
+   "line": 13,
+   "start": 78.32,
+   "end": 78.52
+  },
+  {
+   "w": "no",
+   "line": 13,
+   "start": 78.72,
+   "end": 78.92
+  },
+  {
+   "w": "one",
+   "line": 13,
+   "start": 78.96,
+   "end": 79.16
+  },
+  {
+   "w": "is",
+   "line": 13,
+   "start": 79.25,
+   "end": 79.43
+  },
+  {
+   "w": "shut",
+   "line": 13,
+   "start": 79.52,
+   "end": 81.6
+  },
+  {
+   "w": "out",
+   "line": 13,
+   "start": 81.75,
+   "end": 82.05
+  },
+  {
+   "w": "There",
+   "line": 14,
+   "start": 81.6,
+   "end": 81.92
+  },
+  {
+   "w": "a",
+   "line": 14,
+   "start": 81.92,
+   "end": 82.0
+  },
+  {
+   "w": "mosque",
+   "line": 14,
+   "start": 82.0,
+   "end": 82.48
+  },
+  {
+   "w": "was",
+   "line": 14,
+   "start": 82.48,
+   "end": 82.64
+  },
+  {
+   "w": "built",
+   "line": 14,
+   "start": 82.72,
+   "end": 83.08
+  },
+  {
+   "w": "of",
+   "line": 14,
+   "start": 83.68,
+   "end": 83.92
+  },
+  {
+   "w": "stone",
+   "line": 14,
+   "start": 83.92,
+   "end": 84.36
+  },
+  {
+   "w": "and",
+   "line": 14,
+   "start": 84.4,
+   "end": 84.6
+  },
+  {
+   "w": "palm",
+   "line": 14,
+   "start": 84.64,
+   "end": 85.08
+  },
+  {
+   "w": "branches",
+   "line": 14,
+   "start": 85.2,
+   "end": 86.44
+  },
+  {
+   "w": "Children",
+   "line": 15,
+   "start": 86.48,
+   "end": 86.92
+  },
+  {
+   "w": "elders",
+   "line": 15,
+   "start": 87.04,
+   "end": 87.64
+  },
+  {
+   "w": "rich",
+   "line": 15,
+   "start": 87.73,
+   "end": 87.91
+  },
+  {
+   "w": "and",
+   "line": 15,
+   "start": 88.0,
+   "end": 88.16
+  },
+  {
+   "w": "poor",
+   "line": 15,
+   "start": 88.16,
+   "end": 88.52
+  },
+  {
+   "w": "worked",
+   "line": 15,
+   "start": 88.64,
+   "end": 88.84
+  },
+  {
+   "w": "shoulder",
+   "line": 15,
+   "start": 89.12,
+   "end": 89.56
+  },
+  {
+   "w": "to",
+   "line": 15,
+   "start": 89.67,
+   "end": 89.89
+  },
+  {
+   "w": "shoulder",
+   "line": 15,
+   "start": 90.0,
+   "end": 90.6
+  },
+  {
+   "w": "And",
+   "line": 16,
+   "start": 91.12,
+   "end": 91.32
+  },
+  {
+   "w": "a",
+   "line": 16,
+   "start": 91.37,
+   "end": 91.47
+  },
+  {
+   "w": "people",
+   "line": 16,
+   "start": 91.52,
+   "end": 91.72
+  },
+  {
+   "w": "gathered",
+   "line": 16,
+   "start": 92.08,
+   "end": 92.52
+  },
+  {
+   "w": "around",
+   "line": 16,
+   "start": 92.64,
+   "end": 92.84
+  },
+  {
+   "w": "one",
+   "line": 16,
+   "start": 93.11,
+   "end": 93.65
+  },
+  {
+   "w": "table",
+   "line": 16,
+   "start": 93.92,
+   "end": 94.36
+  },
+  {
+   "w": "one",
+   "line": 16,
+   "start": 94.55,
+   "end": 94.93
+  },
+  {
+   "w": "prayer",
+   "line": 16,
+   "start": 95.12,
+   "end": 95.64
+  },
+  {
+   "w": "The",
+   "line": 17,
+   "start": 96.08,
+   "end": 96.24
+  },
+  {
+   "w": "beauty",
+   "line": 17,
+   "start": 96.24,
+   "end": 96.76
+  },
+  {
+   "w": "of",
+   "line": 17,
+   "start": 96.85,
+   "end": 97.03
+  },
+  {
+   "w": "building",
+   "line": 17,
+   "start": 97.12,
+   "end": 97.72
+  },
+  {
+   "w": "together",
+   "line": 17,
+   "start": 98.21,
+   "end": 99.18
+  },
+  {
+   "w": "was",
+   "line": 17,
+   "start": 99.18,
+   "end": 100.15
+  },
+  {
+   "w": "there",
+   "line": 17,
+   "start": 100.15,
+   "end": 101.12
+  },
+  {
+   "w": "Even",
+   "line": 18,
+   "start": 101.6,
+   "end": 101.96
+  },
+  {
+   "w": "today",
+   "line": 18,
+   "start": 102.16,
+   "end": 102.36
+  },
+  {
+   "w": "there",
+   "line": 18,
+   "start": 103.2,
+   "end": 103.36
+  },
+  {
+   "w": "are",
+   "line": 18,
+   "start": 103.36,
+   "end": 103.56
+  },
+  {
+   "w": "Medinas",
+   "line": 18,
+   "start": 103.76,
+   "end": 104.6
+  },
+  {
+   "w": "in",
+   "line": 18,
+   "start": 104.64,
+   "end": 104.84
+  },
+  {
+   "w": "the",
+   "line": 18,
+   "start": 104.88,
+   "end": 105.04
+  },
+  {
+   "w": "world",
+   "line": 18,
+   "start": 105.04,
+   "end": 105.24
+  },
+  {
+   "w": "Every",
+   "line": 19,
+   "start": 105.6,
+   "end": 105.92
+  },
+  {
+   "w": "heart",
+   "line": 19,
+   "start": 105.92,
+   "end": 106.28
+  },
+  {
+   "w": "that",
+   "line": 19,
+   "start": 106.4,
+   "end": 106.6
+  },
+  {
+   "w": "opens",
+   "line": 19,
+   "start": 106.64,
+   "end": 107.08
+  },
+  {
+   "w": "a",
+   "line": 19,
+   "start": 107.12,
+   "end": 107.28
+  },
+  {
+   "w": "door",
+   "line": 19,
+   "start": 107.28,
+   "end": 107.72
+  },
+  {
+   "w": "to",
+   "line": 19,
+   "start": 108.0,
+   "end": 108.2
+  },
+  {
+   "w": "refugees",
+   "line": 19,
+   "start": 108.4,
+   "end": 109.08
+  },
+  {
+   "w": "gives",
+   "line": 19,
+   "start": 109.2,
+   "end": 109.52
+  },
+  {
+   "w": "bread",
+   "line": 19,
+   "start": 109.52,
+   "end": 109.96
+  },
+  {
+   "w": "to",
+   "line": 19,
+   "start": 110.0,
+   "end": 110.16
+  },
+  {
+   "w": "the",
+   "line": 19,
+   "start": 110.16,
+   "end": 110.24
+  },
+  {
+   "w": "hungry",
+   "line": 19,
+   "start": 110.24,
+   "end": 110.84
+  },
+  {
+   "w": "That",
+   "line": 20,
+   "start": 111.12,
+   "end": 111.32
+  },
+  {
+   "w": "welcomes",
+   "line": 20,
+   "start": 111.52,
+   "end": 112.12
+  },
+  {
+   "w": "the",
+   "line": 20,
+   "start": 112.16,
+   "end": 112.36
+  },
+  {
+   "w": "stranger",
+   "line": 20,
+   "start": 112.4,
+   "end": 113.16
+  },
+  {
+   "w": "as",
+   "line": 20,
+   "start": 113.6,
+   "end": 113.8
+  },
+  {
+   "w": "a",
+   "line": 20,
+   "start": 113.84,
+   "end": 114.0
+  },
+  {
+   "w": "guest",
+   "line": 20,
+   "start": 114.0,
+   "end": 114.36
+  },
+  {
+   "w": "Is",
+   "line": 21,
+   "start": 115.52,
+   "end": 115.72
+  },
+  {
+   "w": "a",
+   "line": 21,
+   "start": 115.84,
+   "end": 116.0
+  },
+  {
+   "w": "little",
+   "line": 21,
+   "start": 116.0,
+   "end": 116.2
+  },
+  {
+   "w": "Medina",
+   "line": 21,
+   "start": 117.12,
+   "end": 122.0
+  },
+  {
+   "w": "O",
+   "line": 22,
+   "start": 122.15,
+   "end": 122.45
+  },
+  {
+   "w": "Allah",
+   "line": 22,
+   "start": 122.45,
+   "end": 122.75
+  },
+  {
+   "w": "make",
+   "line": 22,
+   "start": 122.0,
+   "end": 122.32
+  },
+  {
+   "w": "us",
+   "line": 22,
+   "start": 122.32,
+   "end": 122.52
+  },
+  {
+   "w": "among",
+   "line": 22,
+   "start": 122.64,
+   "end": 123.0
+  },
+  {
+   "w": "those",
+   "line": 22,
+   "start": 123.2,
+   "end": 123.36
+  },
+  {
+   "w": "who",
+   "line": 22,
+   "start": 123.68,
+   "end": 124.0
+  },
+  {
+   "w": "open",
+   "line": 22,
+   "start": 124.0,
+   "end": 124.2
+  },
+  {
+   "w": "doors",
+   "line": 22,
+   "start": 124.56,
+   "end": 125.2
+  },
+  {
+   "w": "Let",
+   "line": 23,
+   "start": 125.2,
+   "end": 125.4
+  },
+  {
+   "w": "us",
+   "line": 23,
+   "start": 125.44,
+   "end": 125.64
+  },
+  {
+   "w": "be",
+   "line": 23,
+   "start": 125.76,
+   "end": 125.96
+  },
+  {
+   "w": "a",
+   "line": 23,
+   "start": 126.24,
+   "end": 126.44
+  },
+  {
+   "w": "home",
+   "line": 23,
+   "start": 126.48,
+   "end": 126.68
+  },
+  {
+   "w": "for",
+   "line": 23,
+   "start": 127.28,
+   "end": 127.48
+  },
+  {
+   "w": "the",
+   "line": 23,
+   "start": 127.52,
+   "end": 127.72
+  },
+  {
+   "w": "homeless",
+   "line": 23,
+   "start": 127.76,
+   "end": 128.84
+  },
+  {
+   "w": "a",
+   "line": 23,
+   "start": 128.88,
+   "end": 129.04
+  },
+  {
+   "w": "table",
+   "line": 23,
+   "start": 129.04,
+   "end": 129.48
+  },
+  {
+   "w": "for",
+   "line": 23,
+   "start": 129.52,
+   "end": 129.72
+  },
+  {
+   "w": "the",
+   "line": 23,
+   "start": 129.92,
+   "end": 130.12
+  },
+  {
+   "w": "poor",
+   "line": 23,
+   "start": 130.24,
+   "end": 130.76
+  },
+  {
+   "w": "Place",
+   "line": 24,
+   "start": 131.04,
+   "end": 131.8
+  },
+  {
+   "w": "the",
+   "line": 24,
+   "start": 131.84,
+   "end": 132.0
+  },
+  {
+   "w": "spirit",
+   "line": 24,
+   "start": 132.0,
+   "end": 132.6
+  },
+  {
+   "w": "of",
+   "line": 24,
+   "start": 133.04,
+   "end": 133.24
+  },
+  {
+   "w": "Medina",
+   "line": 24,
+   "start": 133.36,
+   "end": 134.12
+  },
+  {
+   "w": "in",
+   "line": 24,
+   "start": 134.56,
+   "end": 134.76
+  },
+  {
+   "w": "our",
+   "line": 24,
+   "start": 134.88,
+   "end": 135.08
+  },
+  {
+   "w": "hearts",
+   "line": 24,
+   "start": 135.12,
+   "end": 135.64
+  },
+  {
+   "w": "And",
+   "line": 25,
+   "start": 135.92,
+   "end": 136.12
+  },
+  {
+   "w": "make",
+   "line": 25,
+   "start": 136.24,
+   "end": 136.44
+  },
+  {
+   "w": "peace",
+   "line": 25,
+   "start": 136.48,
+   "end": 136.88
+  },
+  {
+   "w": "in",
+   "line": 25,
+   "start": 136.88,
+   "end": 137.08
+  },
+  {
+   "w": "the",
+   "line": 25,
+   "start": 137.12,
+   "end": 137.32
+  },
+  {
+   "w": "world",
+   "line": 25,
+   "start": 137.36,
+   "end": 137.56
+  },
+  {
+   "w": "like",
+   "line": 25,
+   "start": 138.08,
+   "end": 138.44
+  },
+  {
+   "w": "in",
+   "line": 25,
+   "start": 138.48,
+   "end": 138.68
+  },
+  {
+   "w": "a",
+   "line": 25,
+   "start": 138.72,
+   "end": 138.92
+  },
+  {
+   "w": "single",
+   "line": 25,
+   "start": 138.96,
+   "end": 139.4
+  },
+  {
+   "w": "city",
+   "line": 25,
+   "start": 139.52,
+   "end": 140.52
+  },
+  {
+   "w": "Medina",
+   "line": 26,
+   "start": 140.56,
+   "end": 141.4
+  },
+  {
+   "w": "city",
+   "line": 26,
+   "start": 141.52,
+   "end": 141.96
+  },
+  {
+   "w": "of",
+   "line": 26,
+   "start": 142.08,
+   "end": 142.28
+  },
+  {
+   "w": "light",
+   "line": 26,
+   "start": 142.49,
+   "end": 142.91
+  },
+  {
+   "w": "your",
+   "line": 26,
+   "start": 143.12,
+   "end": 143.48
+  },
+  {
+   "w": "light",
+   "line": 26,
+   "start": 143.69,
+   "end": 144.11
+  },
+  {
+   "w": "still",
+   "line": 26,
+   "start": 144.32,
+   "end": 144.52
+  },
+  {
+   "w": "burns",
+   "line": 26,
+   "start": 144.96,
+   "end": 145.64
+  },
+  {
+   "w": "In",
+   "line": 27,
+   "start": 145.89,
+   "end": 146.39
+  },
+  {
+   "w": "every",
+   "line": 27,
+   "start": 146.64,
+   "end": 146.84
+  },
+  {
+   "w": "open",
+   "line": 27,
+   "start": 147.12,
+   "end": 147.32
+  },
+  {
+   "w": "door",
+   "line": 27,
+   "start": 147.52,
+   "end": 147.96
+  },
+  {
+   "w": "in",
+   "line": 27,
+   "start": 148.16,
+   "end": 148.36
+  },
+  {
+   "w": "every",
+   "line": 27,
+   "start": 148.4,
+   "end": 148.6
+  },
+  {
+   "w": "outstretched",
+   "line": 27,
+   "start": 148.96,
+   "end": 149.8
+  },
+  {
+   "w": "hand",
+   "line": 27,
+   "start": 149.92,
+   "end": 150.12
+  },
+  {
+   "w": "Medina",
+   "line": 28,
+   "start": 150.64,
+   "end": 151.24
+  },
+  {
+   "w": "city",
+   "line": 28,
+   "start": 151.52,
+   "end": 151.96
+  },
+  {
+   "w": "of",
+   "line": 28,
+   "start": 152.08,
+   "end": 152.28
+  },
+  {
+   "w": "light",
+   "line": 28,
+   "start": 152.4,
+   "end": 152.6
+  },
+  {
+   "w": "spread",
+   "line": 28,
+   "start": 153.6,
+   "end": 154.2
+  },
+  {
+   "w": "your",
+   "line": 28,
+   "start": 154.64,
+   "end": 154.84
+  },
+  {
+   "w": "light",
+   "line": 28,
+   "start": 155.31,
+   "end": 156.25
+  },
+  {
+   "w": "Let",
+   "line": 29,
+   "start": 156.72,
+   "end": 156.92
+  },
+  {
+   "w": "the",
+   "line": 29,
+   "start": 157.04,
+   "end": 157.24
+  },
+  {
+   "w": "whole",
+   "line": 29,
+   "start": 157.28,
+   "end": 157.48
+  },
+  {
+   "w": "world",
+   "line": 29,
+   "start": 158.0,
+   "end": 158.2
+  },
+  {
+   "w": "rest",
+   "line": 29,
+   "start": 158.64,
+   "end": 158.84
+  },
+  {
+   "w": "in",
+   "line": 29,
+   "start": 159.28,
+   "end": 159.48
+  },
+  {
+   "w": "your",
+   "line": 29,
+   "start": 159.52,
+   "end": 159.72
+  },
+  {
+   "w": "shade",
+   "line": 29,
+   "start": 159.76,
+   "end": 160.56
+  },
+  {
+   "w": "Medina",
+   "line": 30,
+   "start": 160.56,
+   "end": 161.32
+  },
+  {
+   "w": "City",
+   "line": 31,
+   "start": 163.85,
+   "end": 168.92
+  },
+  {
+   "w": "of",
+   "line": 31,
+   "start": 168.92,
+   "end": 173.99
+  },
+  {
+   "w": "light",
+   "line": 31,
+   "start": 173.99,
+   "end": 179.06
+  }
+ ],
+ "align_tool": "sherpa-onnx nemo parakeet ctc 110m (offline)",
+ "title_tr": "Medine, Işık Şehri",
+ "glossary": {
+  "oasis": "vaha",
+  "middle": "orta",
+  "desert": "çöl",
+  "city": "şehir",
+  "opened": "açtı",
+  "gates": "kapılar",
+  "climbed": "tırmandı",
+  "rooftops": "çatılar",
+  "sang": "söyledi",
+  "crowd": "kalabalık",
+  "welcomed": "karşıladı",
+  "house": "ev",
+  "took": "aldı",
+  "guest": "misafir",
+  "local": "yerel",
+  "became": "oldu",
+  "brother": "kardeş",
+  "light": "ışık",
+  "place": "yer",
+  "everyone": "herkes",
+  "belongs": "aittir",
+  "mosque": "cami",
+  "built": "inşa etti",
+  "stone": "taş",
+  "elders": "büyükler",
+  "rich": "zengin",
+  "poor": "fakir",
+  "worked": "çalıştı",
+  "people": "insanlar",
+  "gathered": "toplandı",
+  "around": "etrafında",
+  "today": "bugün",
+  "medinas": "Medineler",
+  "world": "dünya",
+  "heart": "kalp",
+  "opens": "açar",
+  "door": "kapı",
+  "refugees": "mülteciler",
+  "welcomes": "karşılar",
+  "stranger": "yabancı",
+  "little": "küçük",
+  "allah": "Allah",
+  "make": "yapmak",
+  "among": "arasında",
+  "home": "ev, yuva",
+  "homeless": "evsiz",
+  "table": "masa",
+  "spirit": "ruh",
+  "medina": "Medine",
+  "hearts": "kalpler",
+  "peace": "barış",
+  "burns": "yanar",
+  "open": "açık, açmak",
+  "outstretched": "uzanmış",
+  "spread": "yaymak",
+  "whole": "bütün",
+  "rest": "dinlenmek"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

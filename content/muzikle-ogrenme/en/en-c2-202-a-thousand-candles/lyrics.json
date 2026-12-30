@@ -1,0 +1,2242 @@
+{
+ "id": "en-c2-202-a-thousand-candles",
+ "lang": "en",
+ "level": "C2",
+ "title": "A Thousand Candles",
+ "theme": "solidarity",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "One evening I lit a candle and set it in the window",
+   "section": "verse1",
+   "start": 19.04,
+   "end": 26.12,
+   "check": false,
+   "tr": "Bir akşam bir mum yaktım ve pencereye koydum",
+   "target_words": [
+    "evening",
+    "candle",
+    "window"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "evening",
+     "distractors": [
+      "another",
+      "voices",
+      "multiplies"
+     ],
+     "pause_at": 19.52,
+     "resume_from": 19.52,
+     "word_end": 20.04
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "My neighbor saw it and lit one too",
+   "section": "verse1",
+   "start": 26.16,
+   "end": 31.41,
+   "check": false,
+   "tr": "Komşum gördü ve o da bir tane yaktı",
+   "target_words": [
+    "neighbor"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "neighbor",
+     "distractors": [
+      "presence",
+      "street",
+      "different"
+     ],
+     "pause_at": 26.32,
+     "resume_from": 26.32,
+     "word_end": 26.84
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Then another, and another",
+   "section": "verse1",
+   "start": 32.16,
+   "end": 34.36,
+   "check": false,
+   "tr": "Sonra bir tane daha, bir tane daha",
+   "target_words": [
+    "another"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "another",
+     "distractors": [
+      "evening",
+      "forgotten",
+      "mountains"
+     ],
+     "pause_at": 32.56,
+     "resume_from": 32.56,
+     "word_end": 32.76
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "And slowly the street filled with light",
+   "section": "verse1",
+   "start": 35.52,
+   "end": 41.96,
+   "check": false,
+   "tr": "Ve sokak yavaş yavaş ışıkla doldu",
+   "target_words": [
+    "slowly",
+    "street",
+    "filled"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "street",
+     "distractors": [
+      "want",
+      "squares",
+      "neighbor"
+     ],
+     "pause_at": 37.52,
+     "resume_from": 37.52,
+     "word_end": 37.96
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "One candle is small, the wind can blow it out",
+   "section": "verse2",
+   "start": 42.0,
+   "end": 46.92,
+   "check": false,
+   "tr": "Bir mum küçüktür, rüzgâr söndürebilir",
+   "target_words": [
+    "candle",
+    "small",
+    "wind"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "candle",
+     "distractors": [
+      "thousand",
+      "tired",
+      "gardens"
+     ],
+     "pause_at": 42.48,
+     "resume_from": 42.48,
+     "word_end": 43.0
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "But a thousand candles light a city",
+   "section": "verse2",
+   "start": 48.56,
+   "end": 53.65,
+   "check": false,
+   "tr": "Ama bin mum bir şehri aydınlatır",
+   "target_words": [
+    "thousand",
+    "candles",
+    "light"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "light",
+     "distractors": [
+      "accept",
+      "burns",
+      "blow"
+     ],
+     "pause_at": 51.04,
+     "resume_from": 51.04,
+     "word_end": 51.24
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "One heart alone may grow tired",
+   "section": "verse2",
+   "start": 54.32,
+   "end": 57.64,
+   "check": false,
+   "tr": "Tek bir kalp yorulabilir",
+   "target_words": [
+    "heart",
+    "alone",
+    "grow"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "heart",
+     "distractors": [
+      "lord",
+      "move",
+      "candles"
+     ],
+     "pause_at": 54.72,
+     "resume_from": 54.72,
+     "word_end": 55.16
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "But a thousand hearts move mountains",
+   "section": "verse2",
+   "start": 57.91,
+   "end": 62.84,
+   "check": false,
+   "tr": "Ama bin kalp dağları yerinden oynatır",
+   "target_words": [
+    "thousand",
+    "hearts",
+    "move"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "move",
+     "distractors": [
+      "homes",
+      "without",
+      "small"
+     ],
+     "pause_at": 61.44,
+     "resume_from": 61.44,
+     "word_end": 61.64
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Light it, light it, you light one too",
+   "section": "pre",
+   "start": 63.13,
+   "end": 67.77,
+   "check": true,
+   "tr": "Yak, yak, sen de bir tane yak",
+   "target_words": [
+    "light"
+   ]
+  },
+  {
+   "i": 9,
+   "text": "The light multiplies",
+   "section": "pre",
+   "start": 67.77,
+   "end": 71.57,
+   "check": true,
+   "tr": "Işık çoğalıyor",
+   "target_words": [
+    "light"
+   ]
+  },
+  {
+   "i": 10,
+   "text": "A thousand candles, a thousand prayers, a thousand hearts",
+   "section": "chorus",
+   "start": 72.48,
+   "end": 77.08,
+   "check": false,
+   "tr": "Bin mum, bin dua, bin kalp",
+   "target_words": [
+    "thousand",
+    "candles",
+    "prayers"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "thousand",
+     "distractors": [
+      "mosques",
+      "prayer",
+      "forgotten"
+     ],
+     "pause_at": 72.72,
+     "resume_from": 72.72,
+     "word_end": 72.92
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "United against the dark",
+   "section": "chorus",
+   "start": 79.6,
+   "end": 85.24,
+   "check": false,
+   "tr": "Karanlığa karşı birlik",
+   "target_words": [
+    "against"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "against",
+     "distractors": [
+      "move",
+      "defeated",
+      "candle"
+     ],
+     "pause_at": 82.08,
+     "resume_from": 82.08,
+     "word_end": 82.52
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "A thousand candles, a thousand hopes, a thousand voices",
+   "section": "chorus",
+   "start": 85.36,
+   "end": 90.2,
+   "check": false,
+   "tr": "Bin mum, bin umut, bin ses",
+   "target_words": [
+    "thousand",
+    "candles",
+    "hopes"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "thousand",
+     "distractors": [
+      "candle",
+      "gardens",
+      "world"
+     ],
+     "pause_at": 85.52,
+     "resume_from": 85.52,
+     "word_end": 85.72
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "And each one burns for someone oppressed",
+   "section": "chorus",
+   "start": 92.48,
+   "end": 96.36,
+   "check": false,
+   "tr": "Ve her biri bir mazlum için yanıyor",
+   "target_words": [
+    "burns",
+    "someone",
+    "oppressed"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "someone",
+     "distractors": [
+      "people",
+      "lord",
+      "make"
+     ],
+     "pause_at": 95.12,
+     "resume_from": 95.12,
+     "word_end": 95.56
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "In squares, in homes, in mosques, in church gardens",
+   "section": "verse3",
+   "start": 98.72,
+   "end": 104.6,
+   "check": false,
+   "tr": "Meydanlarda, evlerde, camilerde, kilise bahçelerinde",
+   "target_words": [
+    "squares",
+    "homes",
+    "mosques"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "squares",
+     "distractors": [
+      "intention",
+      "alone",
+      "without"
+     ],
+     "pause_at": 99.04,
+     "resume_from": 99.04,
+     "word_end": 99.64
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "In different languages, with the same intention",
+   "section": "verse3",
+   "start": 104.64,
+   "end": 111.32,
+   "check": false,
+   "tr": "Farklı dillerde, aynı niyetle",
+   "target_words": [
+    "different",
+    "languages"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "languages",
+     "distractors": [
+      "defeated",
+      "church",
+      "accept"
+     ],
+     "pause_at": 105.52,
+     "resume_from": 105.52,
+     "word_end": 106.44
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "People want to say something",
+   "section": "verse3",
+   "start": 111.36,
+   "end": 114.56,
+   "check": false,
+   "tr": "İnsanlar bir şey söylemek istiyor",
+   "target_words": [
+    "want",
+    "something"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "want",
+     "distractors": [
+      "candles",
+      "bring",
+      "make"
+     ],
+     "pause_at": 111.84,
+     "resume_from": 111.84,
+     "word_end": 112.04
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "text": "\"We saw the pain, we have not forgotten, we are with you\"",
+   "section": "verse3",
+   "start": 114.56,
+   "end": 125.55,
+   "check": false,
+   "tr": "\"Acıyı gördük, unutmadık, sizinleyiz\"",
+   "target_words": [
+    "saw",
+    "pain",
+    "forgotten"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "pain",
+     "distractors": [
+      "tired",
+      "heavy",
+      "gardens"
+     ],
+     "pause_at": 115.52,
+     "resume_from": 115.52,
+     "word_end": 117.72
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "text": "The world is big, the problems are heavy",
+   "section": "verse4",
+   "start": 125.84,
+   "end": 130.44,
+   "check": false,
+   "tr": "Dünya büyük, dertler ağır",
+   "target_words": [
+    "world",
+    "problems",
+    "heavy"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "world",
+     "distractors": [
+      "slowly",
+      "gardens",
+      "church"
+     ],
+     "pause_at": 126.0,
+     "resume_from": 126.0,
+     "word_end": 126.2
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "text": "But even one candle can change the world",
+   "section": "verse4",
+   "start": 130.72,
+   "end": 135.16,
+   "check": false,
+   "tr": "Ama tek bir mum bile dünyayı değiştirebilir",
+   "target_words": [
+    "even",
+    "candle",
+    "change"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "change",
+     "distractors": [
+      "mosques",
+      "move",
+      "bring"
+     ],
+     "pause_at": 134.16,
+     "resume_from": 134.16,
+     "word_end": 134.6
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "If it is shared, if it multiplies",
+   "section": "verse4",
+   "start": 136.47,
+   "end": 143.08,
+   "check": true,
+   "tr": "Paylaşılırsa, çoğalırsa",
+   "target_words": [
+    "shared",
+    "multiplies"
+   ]
+  },
+  {
+   "i": 21,
+   "text": "And if it is passed on without going out",
+   "section": "verse4",
+   "start": 143.2,
+   "end": 150.69,
+   "check": false,
+   "tr": "Ve eğer sönmeden aktarılırsa",
+   "target_words": [
+    "passed",
+    "without"
+   ],
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "without",
+     "distractors": [
+      "neighbor",
+      "heart",
+      "against"
+     ],
+     "pause_at": 146.64,
+     "resume_from": 146.64,
+     "word_end": 147.08
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "text": "My Lord, accept these candles",
+   "section": "bridge",
+   "start": 150.72,
+   "end": 156.4,
+   "check": false,
+   "tr": "Rabbim, bu mumları kabul et",
+   "target_words": [
+    "accept"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "accept",
+     "distractors": [
+      "someone",
+      "candle",
+      "light"
+     ],
+     "pause_at": 153.28,
+     "resume_from": 153.28,
+     "word_end": 153.8
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "text": "Let every prayer echo in Your presence",
+   "section": "bridge",
+   "start": 156.4,
+   "end": 161.4,
+   "check": false,
+   "tr": "Her dua Senin huzurunda yankılansın",
+   "target_words": [
+    "prayer",
+    "echo",
+    "presence"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "echo",
+     "distractors": [
+      "prayers",
+      "whole",
+      "even"
+     ],
+     "pause_at": 157.68,
+     "resume_from": 157.68,
+     "word_end": 158.2
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Make light prevail over darkness",
+   "section": "bridge",
+   "start": 162.72,
+   "end": 167.4,
+   "check": false,
+   "tr": "Işığı karanlığa galip kıl",
+   "target_words": [
+    "light",
+    "prevail",
+    "darkness"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "light",
+     "distractors": [
+      "burns",
+      "homes",
+      "prayers"
+     ],
+     "pause_at": 163.2,
+     "resume_from": 163.2,
+     "word_end": 163.36
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "text": "And bring the oppressed to safety",
+   "section": "bridge",
+   "start": 169.36,
+   "end": 173.56,
+   "check": false,
+   "tr": "Ve mazlumları güvene çıkar",
+   "target_words": [
+    "bring",
+    "oppressed",
+    "safety"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "oppressed",
+     "distractors": [
+      "shared",
+      "defeated",
+      "languages"
+     ],
+     "pause_at": 170.4,
+     "resume_from": 170.4,
+     "word_end": 170.6
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "text": "A thousand candles, thousands, millions",
+   "section": "finalchorus",
+   "start": 176.0,
+   "end": 178.92,
+   "check": false,
+   "tr": "Bin mum, binlerce, milyonlarca",
+   "target_words": [
+    "thousand",
+    "candles",
+    "thousands"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "thousand",
+     "distractors": [
+      "change",
+      "world",
+      "become"
+     ],
+     "pause_at": 176.24,
+     "resume_from": 176.24,
+     "word_end": 176.44
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "text": "Let the whole world become a sea of light",
+   "section": "finalchorus",
+   "start": 179.04,
+   "end": 182.38,
+   "check": false,
+   "tr": "Bütün dünya bir ışık denizine dönüşsün",
+   "target_words": [
+    "whole",
+    "world",
+    "become"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "become",
+     "distractors": [
+      "without",
+      "move",
+      "gardens"
+     ],
+     "pause_at": 180.48,
+     "resume_from": 180.48,
+     "word_end": 180.84
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "text": "A thousand candles, all of us carry them",
+   "section": "finalchorus",
+   "start": 182.38,
+   "end": 185.88,
+   "check": false,
+   "tr": "Bin mum, hepimiz onları taşıyoruz",
+   "target_words": [
+    "thousand",
+    "candles",
+    "carry"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "thousand",
+     "distractors": [
+      "neighbor",
+      "problems",
+      "another"
+     ],
+     "pause_at": 182.77,
+     "resume_from": 182.77,
+     "word_end": 183.16
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "text": "And the darkness will be defeated at last",
+   "section": "finalchorus",
+   "start": 186.24,
+   "end": 204.34,
+   "check": false,
+   "tr": "Ve karanlık sonunda yenilecek",
+   "target_words": [
+    "darkness",
+    "last"
+   ],
+   "blanks": [
+    {
+     "word_index": 7,
+     "answer": "last",
+     "distractors": [
+      "homes",
+      "world",
+      "shared"
+     ],
+     "pause_at": 204.25,
+     "resume_from": 204.25,
+     "word_end": 204.34
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "One more candle",
+   "section": "outro",
+   "start": 204.34,
+   "end": 204.6,
+   "check": true,
+   "tr": "Bir mum daha",
+   "target_words": [
+    "candle"
+   ]
+  },
+  {
+   "i": 31,
+   "text": "One more candle",
+   "section": "outro",
+   "start": 204.64,
+   "end": 210.12,
+   "check": false,
+   "tr": "Bir mum daha",
+   "target_words": [
+    "one",
+    "candle"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "candle",
+     "distractors": [
+      "united",
+      "mosques",
+      "prayers"
+     ],
+     "pause_at": 205.6,
+     "resume_from": 205.6,
+     "word_end": 210.12
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "One",
+   "line": 0,
+   "start": 19.04,
+   "end": 19.32
+  },
+  {
+   "w": "evening",
+   "line": 0,
+   "start": 19.52,
+   "end": 20.04
+  },
+  {
+   "w": "I",
+   "line": 0,
+   "start": 21.28,
+   "end": 21.44
+  },
+  {
+   "w": "lit",
+   "line": 0,
+   "start": 21.44,
+   "end": 21.76
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 21.76,
+   "end": 21.96
+  },
+  {
+   "w": "candle",
+   "line": 0,
+   "start": 22.0,
+   "end": 22.52
+  },
+  {
+   "w": "and",
+   "line": 0,
+   "start": 23.2,
+   "end": 23.4
+  },
+  {
+   "w": "set",
+   "line": 0,
+   "start": 23.44,
+   "end": 23.64
+  },
+  {
+   "w": "it",
+   "line": 0,
+   "start": 23.76,
+   "end": 23.96
+  },
+  {
+   "w": "in",
+   "line": 0,
+   "start": 24.0,
+   "end": 24.16
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "start": 24.16,
+   "end": 24.36
+  },
+  {
+   "w": "window",
+   "line": 0,
+   "start": 24.4,
+   "end": 26.12
+  },
+  {
+   "w": "My",
+   "line": 1,
+   "start": 26.16,
+   "end": 26.32
+  },
+  {
+   "w": "neighbor",
+   "line": 1,
+   "start": 26.32,
+   "end": 26.84
+  },
+  {
+   "w": "saw",
+   "line": 1,
+   "start": 26.88,
+   "end": 27.4
+  },
+  {
+   "w": "it",
+   "line": 1,
+   "start": 27.59,
+   "end": 27.97
+  },
+  {
+   "w": "and",
+   "line": 1,
+   "start": 28.16,
+   "end": 28.36
+  },
+  {
+   "w": "lit",
+   "line": 1,
+   "start": 28.48,
+   "end": 28.84
+  },
+  {
+   "w": "one",
+   "line": 1,
+   "start": 28.96,
+   "end": 29.16
+  },
+  {
+   "w": "too",
+   "line": 1,
+   "start": 29.91,
+   "end": 31.41
+  },
+  {
+   "w": "Then",
+   "line": 2,
+   "start": 32.16,
+   "end": 32.36
+  },
+  {
+   "w": "another",
+   "line": 2,
+   "start": 32.56,
+   "end": 32.76
+  },
+  {
+   "w": "and",
+   "line": 2,
+   "start": 33.76,
+   "end": 33.96
+  },
+  {
+   "w": "another",
+   "line": 2,
+   "start": 34.16,
+   "end": 34.36
+  },
+  {
+   "w": "And",
+   "line": 3,
+   "start": 35.52,
+   "end": 35.72
+  },
+  {
+   "w": "slowly",
+   "line": 3,
+   "start": 35.84,
+   "end": 36.44
+  },
+  {
+   "w": "the",
+   "line": 3,
+   "start": 37.28,
+   "end": 37.48
+  },
+  {
+   "w": "street",
+   "line": 3,
+   "start": 37.52,
+   "end": 37.96
+  },
+  {
+   "w": "filled",
+   "line": 3,
+   "start": 38.32,
+   "end": 38.76
+  },
+  {
+   "w": "with",
+   "line": 3,
+   "start": 38.8,
+   "end": 39.0
+  },
+  {
+   "w": "light",
+   "line": 3,
+   "start": 39.2,
+   "end": 41.96
+  },
+  {
+   "w": "One",
+   "line": 4,
+   "start": 42.0,
+   "end": 42.36
+  },
+  {
+   "w": "candle",
+   "line": 4,
+   "start": 42.48,
+   "end": 43.0
+  },
+  {
+   "w": "is",
+   "line": 4,
+   "start": 43.12,
+   "end": 43.32
+  },
+  {
+   "w": "small",
+   "line": 4,
+   "start": 43.44,
+   "end": 45.0
+  },
+  {
+   "w": "the",
+   "line": 4,
+   "start": 45.01,
+   "end": 45.03
+  },
+  {
+   "w": "wind",
+   "line": 4,
+   "start": 45.04,
+   "end": 45.64
+  },
+  {
+   "w": "can",
+   "line": 4,
+   "start": 45.68,
+   "end": 45.88
+  },
+  {
+   "w": "blow",
+   "line": 4,
+   "start": 46.08,
+   "end": 46.48
+  },
+  {
+   "w": "it",
+   "line": 4,
+   "start": 46.48,
+   "end": 46.68
+  },
+  {
+   "w": "out",
+   "line": 4,
+   "start": 46.72,
+   "end": 46.92
+  },
+  {
+   "w": "But",
+   "line": 5,
+   "start": 48.56,
+   "end": 48.76
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 48.96,
+   "end": 49.16
+  },
+  {
+   "w": "thousand",
+   "line": 5,
+   "start": 49.2,
+   "end": 49.4
+  },
+  {
+   "w": "candles",
+   "line": 5,
+   "start": 50.32,
+   "end": 50.92
+  },
+  {
+   "w": "light",
+   "line": 5,
+   "start": 51.04,
+   "end": 51.24
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 51.44,
+   "end": 51.64
+  },
+  {
+   "w": "city",
+   "line": 5,
+   "start": 52.31,
+   "end": 53.65
+  },
+  {
+   "w": "One",
+   "line": 6,
+   "start": 54.32,
+   "end": 54.6
+  },
+  {
+   "w": "heart",
+   "line": 6,
+   "start": 54.72,
+   "end": 55.16
+  },
+  {
+   "w": "alone",
+   "line": 6,
+   "start": 55.28,
+   "end": 55.8
+  },
+  {
+   "w": "may",
+   "line": 6,
+   "start": 56.32,
+   "end": 56.92
+  },
+  {
+   "w": "grow",
+   "line": 6,
+   "start": 56.99,
+   "end": 57.13
+  },
+  {
+   "w": "tired",
+   "line": 6,
+   "start": 57.2,
+   "end": 57.64
+  },
+  {
+   "w": "But",
+   "line": 7,
+   "start": 57.91,
+   "end": 58.45
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "start": 58.72,
+   "end": 58.88
+  },
+  {
+   "w": "thousand",
+   "line": 7,
+   "start": 58.88,
+   "end": 59.08
+  },
+  {
+   "w": "hearts",
+   "line": 7,
+   "start": 59.6,
+   "end": 60.28
+  },
+  {
+   "w": "move",
+   "line": 7,
+   "start": 61.44,
+   "end": 61.64
+  },
+  {
+   "w": "mountains",
+   "line": 7,
+   "start": 62.16,
+   "end": 62.84
+  },
+  {
+   "w": "Light",
+   "line": 8,
+   "start": 63.13,
+   "end": 63.71
+  },
+  {
+   "w": "it",
+   "line": 8,
+   "start": 63.71,
+   "end": 64.29
+  },
+  {
+   "w": "light",
+   "line": 8,
+   "start": 64.29,
+   "end": 64.87
+  },
+  {
+   "w": "it",
+   "line": 8,
+   "start": 64.87,
+   "end": 65.45
+  },
+  {
+   "w": "you",
+   "line": 8,
+   "start": 65.45,
+   "end": 66.03
+  },
+  {
+   "w": "light",
+   "line": 8,
+   "start": 66.03,
+   "end": 66.61
+  },
+  {
+   "w": "one",
+   "line": 8,
+   "start": 66.61,
+   "end": 67.19
+  },
+  {
+   "w": "too",
+   "line": 8,
+   "start": 67.19,
+   "end": 67.77
+  },
+  {
+   "w": "The",
+   "line": 9,
+   "start": 67.77,
+   "end": 68.35
+  },
+  {
+   "w": "light",
+   "line": 9,
+   "start": 68.64,
+   "end": 68.84
+  },
+  {
+   "w": "multiplies",
+   "line": 9,
+   "start": 69.75,
+   "end": 71.57
+  },
+  {
+   "w": "A",
+   "line": 10,
+   "start": 72.48,
+   "end": 72.68
+  },
+  {
+   "w": "thousand",
+   "line": 10,
+   "start": 72.72,
+   "end": 72.92
+  },
+  {
+   "w": "candles",
+   "line": 10,
+   "start": 73.44,
+   "end": 74.16
+  },
+  {
+   "w": "a",
+   "line": 10,
+   "start": 74.16,
+   "end": 74.32
+  },
+  {
+   "w": "thousand",
+   "line": 10,
+   "start": 74.32,
+   "end": 74.52
+  },
+  {
+   "w": "prayers",
+   "line": 10,
+   "start": 74.8,
+   "end": 75.64
+  },
+  {
+   "w": "a",
+   "line": 10,
+   "start": 75.68,
+   "end": 75.88
+  },
+  {
+   "w": "thousand",
+   "line": 10,
+   "start": 75.92,
+   "end": 76.12
+  },
+  {
+   "w": "hearts",
+   "line": 10,
+   "start": 76.48,
+   "end": 77.08
+  },
+  {
+   "w": "United",
+   "line": 11,
+   "start": 79.6,
+   "end": 80.2
+  },
+  {
+   "w": "against",
+   "line": 11,
+   "start": 82.08,
+   "end": 82.52
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 82.64,
+   "end": 82.84
+  },
+  {
+   "w": "dark",
+   "line": 11,
+   "start": 82.88,
+   "end": 85.24
+  },
+  {
+   "w": "A",
+   "line": 12,
+   "start": 85.36,
+   "end": 85.52
+  },
+  {
+   "w": "thousand",
+   "line": 12,
+   "start": 85.52,
+   "end": 85.72
+  },
+  {
+   "w": "candles",
+   "line": 12,
+   "start": 86.08,
+   "end": 86.96
+  },
+  {
+   "w": "a",
+   "line": 12,
+   "start": 86.96,
+   "end": 87.12
+  },
+  {
+   "w": "thousand",
+   "line": 12,
+   "start": 87.12,
+   "end": 87.32
+  },
+  {
+   "w": "hopes",
+   "line": 12,
+   "start": 87.6,
+   "end": 88.52
+  },
+  {
+   "w": "a",
+   "line": 12,
+   "start": 88.56,
+   "end": 88.76
+  },
+  {
+   "w": "thousand",
+   "line": 12,
+   "start": 88.8,
+   "end": 89.0
+  },
+  {
+   "w": "voices",
+   "line": 12,
+   "start": 89.6,
+   "end": 90.2
+  },
+  {
+   "w": "And",
+   "line": 13,
+   "start": 92.48,
+   "end": 92.68
+  },
+  {
+   "w": "each",
+   "line": 13,
+   "start": 92.72,
+   "end": 92.92
+  },
+  {
+   "w": "one",
+   "line": 13,
+   "start": 93.23,
+   "end": 93.86
+  },
+  {
+   "w": "burns",
+   "line": 13,
+   "start": 93.86,
+   "end": 94.49
+  },
+  {
+   "w": "for",
+   "line": 13,
+   "start": 94.8,
+   "end": 95.0
+  },
+  {
+   "w": "someone",
+   "line": 13,
+   "start": 95.12,
+   "end": 95.56
+  },
+  {
+   "w": "oppressed",
+   "line": 13,
+   "start": 95.76,
+   "end": 96.36
+  },
+  {
+   "w": "In",
+   "line": 14,
+   "start": 98.72,
+   "end": 98.92
+  },
+  {
+   "w": "squares",
+   "line": 14,
+   "start": 99.04,
+   "end": 99.64
+  },
+  {
+   "w": "in",
+   "line": 14,
+   "start": 99.73,
+   "end": 99.91
+  },
+  {
+   "w": "homes",
+   "line": 14,
+   "start": 100.0,
+   "end": 100.52
+  },
+  {
+   "w": "in",
+   "line": 14,
+   "start": 100.56,
+   "end": 100.76
+  },
+  {
+   "w": "mosques",
+   "line": 14,
+   "start": 100.8,
+   "end": 101.32
+  },
+  {
+   "w": "in",
+   "line": 14,
+   "start": 101.39,
+   "end": 101.53
+  },
+  {
+   "w": "church",
+   "line": 14,
+   "start": 101.6,
+   "end": 102.04
+  },
+  {
+   "w": "gardens",
+   "line": 14,
+   "start": 102.08,
+   "end": 104.6
+  },
+  {
+   "w": "In",
+   "line": 15,
+   "start": 104.64,
+   "end": 104.84
+  },
+  {
+   "w": "different",
+   "line": 15,
+   "start": 104.88,
+   "end": 105.08
+  },
+  {
+   "w": "languages",
+   "line": 15,
+   "start": 105.52,
+   "end": 106.44
+  },
+  {
+   "w": "with",
+   "line": 15,
+   "start": 106.88,
+   "end": 107.08
+  },
+  {
+   "w": "the",
+   "line": 15,
+   "start": 107.28,
+   "end": 107.48
+  },
+  {
+   "w": "same",
+   "line": 15,
+   "start": 107.6,
+   "end": 107.8
+  },
+  {
+   "w": "intention",
+   "line": 15,
+   "start": 108.8,
+   "end": 111.32
+  },
+  {
+   "w": "People",
+   "line": 16,
+   "start": 111.36,
+   "end": 111.8
+  },
+  {
+   "w": "want",
+   "line": 16,
+   "start": 111.84,
+   "end": 112.04
+  },
+  {
+   "w": "to",
+   "line": 16,
+   "start": 112.08,
+   "end": 112.28
+  },
+  {
+   "w": "say",
+   "line": 16,
+   "start": 112.32,
+   "end": 112.52
+  },
+  {
+   "w": "something",
+   "line": 16,
+   "start": 112.96,
+   "end": 114.56
+  },
+  {
+   "w": "\"We",
+   "line": 17,
+   "start": 114.56,
+   "end": 114.76
+  },
+  {
+   "w": "saw",
+   "line": 17,
+   "start": 114.8,
+   "end": 115.24
+  },
+  {
+   "w": "the",
+   "line": 17,
+   "start": 115.28,
+   "end": 115.48
+  },
+  {
+   "w": "pain",
+   "line": 17,
+   "start": 115.52,
+   "end": 117.72
+  },
+  {
+   "w": "we",
+   "line": 17,
+   "start": 117.92,
+   "end": 118.08
+  },
+  {
+   "w": "have",
+   "line": 17,
+   "start": 118.08,
+   "end": 118.28
+  },
+  {
+   "w": "not",
+   "line": 17,
+   "start": 118.32,
+   "end": 118.52
+  },
+  {
+   "w": "forgotten",
+   "line": 17,
+   "start": 118.56,
+   "end": 121.08
+  },
+  {
+   "w": "we",
+   "line": 17,
+   "start": 121.2,
+   "end": 121.36
+  },
+  {
+   "w": "are",
+   "line": 17,
+   "start": 121.36,
+   "end": 124.12
+  },
+  {
+   "w": "with",
+   "line": 17,
+   "start": 124.41,
+   "end": 124.98
+  },
+  {
+   "w": "you\"",
+   "line": 17,
+   "start": 124.98,
+   "end": 125.55
+  },
+  {
+   "w": "The",
+   "line": 18,
+   "start": 125.84,
+   "end": 126.0
+  },
+  {
+   "w": "world",
+   "line": 18,
+   "start": 126.0,
+   "end": 126.2
+  },
+  {
+   "w": "is",
+   "line": 18,
+   "start": 126.48,
+   "end": 126.68
+  },
+  {
+   "w": "big",
+   "line": 18,
+   "start": 126.8,
+   "end": 127.44
+  },
+  {
+   "w": "the",
+   "line": 18,
+   "start": 127.44,
+   "end": 127.64
+  },
+  {
+   "w": "problems",
+   "line": 18,
+   "start": 129.2,
+   "end": 129.76
+  },
+  {
+   "w": "are",
+   "line": 18,
+   "start": 129.76,
+   "end": 129.96
+  },
+  {
+   "w": "heavy",
+   "line": 18,
+   "start": 130.0,
+   "end": 130.44
+  },
+  {
+   "w": "But",
+   "line": 19,
+   "start": 130.72,
+   "end": 130.92
+  },
+  {
+   "w": "even",
+   "line": 19,
+   "start": 131.04,
+   "end": 131.24
+  },
+  {
+   "w": "one",
+   "line": 19,
+   "start": 131.36,
+   "end": 131.56
+  },
+  {
+   "w": "candle",
+   "line": 19,
+   "start": 131.76,
+   "end": 133.08
+  },
+  {
+   "w": "can",
+   "line": 19,
+   "start": 133.76,
+   "end": 133.96
+  },
+  {
+   "w": "change",
+   "line": 19,
+   "start": 134.16,
+   "end": 134.6
+  },
+  {
+   "w": "the",
+   "line": 19,
+   "start": 134.72,
+   "end": 134.92
+  },
+  {
+   "w": "world",
+   "line": 19,
+   "start": 134.96,
+   "end": 135.16
+  },
+  {
+   "w": "If",
+   "line": 20,
+   "start": 136.47,
+   "end": 139.09
+  },
+  {
+   "w": "it",
+   "line": 20,
+   "start": 140.4,
+   "end": 140.6
+  },
+  {
+   "w": "is",
+   "line": 20,
+   "start": 140.76,
+   "end": 141.09
+  },
+  {
+   "w": "shared",
+   "line": 20,
+   "start": 141.09,
+   "end": 141.42
+  },
+  {
+   "w": "if",
+   "line": 20,
+   "start": 141.42,
+   "end": 141.75
+  },
+  {
+   "w": "it",
+   "line": 20,
+   "start": 141.75,
+   "end": 142.08
+  },
+  {
+   "w": "multiplies",
+   "line": 20,
+   "start": 142.24,
+   "end": 143.08
+  },
+  {
+   "w": "And",
+   "line": 21,
+   "start": 143.2,
+   "end": 143.4
+  },
+  {
+   "w": "if",
+   "line": 21,
+   "start": 143.52,
+   "end": 143.72
+  },
+  {
+   "w": "it",
+   "line": 21,
+   "start": 143.76,
+   "end": 143.92
+  },
+  {
+   "w": "is",
+   "line": 21,
+   "start": 143.92,
+   "end": 144.12
+  },
+  {
+   "w": "passed",
+   "line": 21,
+   "start": 144.72,
+   "end": 145.08
+  },
+  {
+   "w": "on",
+   "line": 21,
+   "start": 145.47,
+   "end": 146.25
+  },
+  {
+   "w": "without",
+   "line": 21,
+   "start": 146.64,
+   "end": 147.08
+  },
+  {
+   "w": "going",
+   "line": 21,
+   "start": 147.28,
+   "end": 150.6
+  },
+  {
+   "w": "out",
+   "line": 21,
+   "start": 150.63,
+   "end": 150.69
+  },
+  {
+   "w": "My",
+   "line": 22,
+   "start": 150.72,
+   "end": 150.92
+  },
+  {
+   "w": "Lord",
+   "line": 22,
+   "start": 151.04,
+   "end": 153.24
+  },
+  {
+   "w": "accept",
+   "line": 22,
+   "start": 153.28,
+   "end": 153.8
+  },
+  {
+   "w": "these",
+   "line": 22,
+   "start": 153.92,
+   "end": 154.12
+  },
+  {
+   "w": "candles",
+   "line": 22,
+   "start": 154.24,
+   "end": 156.4
+  },
+  {
+   "w": "Let",
+   "line": 23,
+   "start": 156.4,
+   "end": 156.6
+  },
+  {
+   "w": "every",
+   "line": 23,
+   "start": 156.8,
+   "end": 157.0
+  },
+  {
+   "w": "prayer",
+   "line": 23,
+   "start": 157.04,
+   "end": 157.56
+  },
+  {
+   "w": "echo",
+   "line": 23,
+   "start": 157.68,
+   "end": 158.2
+  },
+  {
+   "w": "in",
+   "line": 23,
+   "start": 159.52,
+   "end": 159.72
+  },
+  {
+   "w": "Your",
+   "line": 23,
+   "start": 159.84,
+   "end": 160.04
+  },
+  {
+   "w": "presence",
+   "line": 23,
+   "start": 160.8,
+   "end": 161.4
+  },
+  {
+   "w": "Make",
+   "line": 24,
+   "start": 162.72,
+   "end": 163.12
+  },
+  {
+   "w": "light",
+   "line": 24,
+   "start": 163.2,
+   "end": 163.36
+  },
+  {
+   "w": "prevail",
+   "line": 24,
+   "start": 163.44,
+   "end": 164.2
+  },
+  {
+   "w": "over",
+   "line": 24,
+   "start": 166.08,
+   "end": 166.44
+  },
+  {
+   "w": "darkness",
+   "line": 24,
+   "start": 166.56,
+   "end": 167.4
+  },
+  {
+   "w": "And",
+   "line": 25,
+   "start": 169.36,
+   "end": 169.56
+  },
+  {
+   "w": "bring",
+   "line": 25,
+   "start": 169.6,
+   "end": 169.96
+  },
+  {
+   "w": "the",
+   "line": 25,
+   "start": 170.07,
+   "end": 170.29
+  },
+  {
+   "w": "oppressed",
+   "line": 25,
+   "start": 170.4,
+   "end": 170.6
+  },
+  {
+   "w": "to",
+   "line": 25,
+   "start": 172.48,
+   "end": 172.68
+  },
+  {
+   "w": "safety",
+   "line": 25,
+   "start": 172.96,
+   "end": 173.56
+  },
+  {
+   "w": "A",
+   "line": 26,
+   "start": 176.0,
+   "end": 176.2
+  },
+  {
+   "w": "thousand",
+   "line": 26,
+   "start": 176.24,
+   "end": 176.44
+  },
+  {
+   "w": "candles",
+   "line": 26,
+   "start": 176.88,
+   "end": 177.48
+  },
+  {
+   "w": "thousands",
+   "line": 26,
+   "start": 177.84,
+   "end": 178.04
+  },
+  {
+   "w": "millions",
+   "line": 26,
+   "start": 178.4,
+   "end": 178.92
+  },
+  {
+   "w": "Let",
+   "line": 27,
+   "start": 179.04,
+   "end": 179.24
+  },
+  {
+   "w": "the",
+   "line": 27,
+   "start": 179.36,
+   "end": 179.52
+  },
+  {
+   "w": "whole",
+   "line": 27,
+   "start": 179.52,
+   "end": 179.72
+  },
+  {
+   "w": "world",
+   "line": 27,
+   "start": 179.84,
+   "end": 180.04
+  },
+  {
+   "w": "become",
+   "line": 27,
+   "start": 180.48,
+   "end": 180.84
+  },
+  {
+   "w": "a",
+   "line": 27,
+   "start": 180.88,
+   "end": 181.04
+  },
+  {
+   "w": "sea",
+   "line": 27,
+   "start": 181.04,
+   "end": 181.4
+  },
+  {
+   "w": "of",
+   "line": 27,
+   "start": 181.6,
+   "end": 181.99
+  },
+  {
+   "w": "light",
+   "line": 27,
+   "start": 181.99,
+   "end": 182.38
+  },
+  {
+   "w": "A",
+   "line": 28,
+   "start": 182.38,
+   "end": 182.77
+  },
+  {
+   "w": "thousand",
+   "line": 28,
+   "start": 182.77,
+   "end": 183.16
+  },
+  {
+   "w": "candles",
+   "line": 28,
+   "start": 183.36,
+   "end": 183.96
+  },
+  {
+   "w": "all",
+   "line": 28,
+   "start": 184.13,
+   "end": 184.47
+  },
+  {
+   "w": "of",
+   "line": 28,
+   "start": 184.64,
+   "end": 184.8
+  },
+  {
+   "w": "us",
+   "line": 28,
+   "start": 184.8,
+   "end": 185.0
+  },
+  {
+   "w": "carry",
+   "line": 28,
+   "start": 185.12,
+   "end": 185.56
+  },
+  {
+   "w": "them",
+   "line": 28,
+   "start": 185.68,
+   "end": 185.88
+  },
+  {
+   "w": "And",
+   "line": 29,
+   "start": 186.24,
+   "end": 186.44
+  },
+  {
+   "w": "the",
+   "line": 29,
+   "start": 186.56,
+   "end": 186.72
+  },
+  {
+   "w": "darkness",
+   "line": 29,
+   "start": 186.72,
+   "end": 187.48
+  },
+  {
+   "w": "will",
+   "line": 29,
+   "start": 187.68,
+   "end": 187.88
+  },
+  {
+   "w": "be",
+   "line": 29,
+   "start": 187.92,
+   "end": 188.12
+  },
+  {
+   "w": "defeated",
+   "line": 29,
+   "start": 188.16,
+   "end": 204.12
+  },
+  {
+   "w": "at",
+   "line": 29,
+   "start": 204.16,
+   "end": 204.25
+  },
+  {
+   "w": "last",
+   "line": 29,
+   "start": 204.25,
+   "end": 204.34
+  },
+  {
+   "w": "One",
+   "line": 30,
+   "start": 204.34,
+   "end": 204.42
+  },
+  {
+   "w": "more",
+   "line": 30,
+   "start": 204.42,
+   "end": 204.51
+  },
+  {
+   "w": "candle",
+   "line": 30,
+   "start": 204.51,
+   "end": 204.6
+  },
+  {
+   "w": "One",
+   "line": 31,
+   "start": 204.64,
+   "end": 204.92
+  },
+  {
+   "w": "more",
+   "line": 31,
+   "start": 205.04,
+   "end": 205.24
+  },
+  {
+   "w": "candle",
+   "line": 31,
+   "start": 205.6,
+   "end": 210.12
+  }
+ ],
+ "align_tool": "sherpa-onnx nemo parakeet ctc 110m (offline)",
+ "title_tr": "Bin Mum",
+ "glossary": {
+  "evening": "akşam",
+  "candle": "mum",
+  "window": "pencere",
+  "neighbor": "komşu",
+  "another": "başka bir",
+  "slowly": "yavaşça",
+  "street": "sokak",
+  "filled": "doldu",
+  "small": "küçük",
+  "wind": "rüzgâr",
+  "thousand": "bin",
+  "candles": "mumlar",
+  "light": "ışık",
+  "heart": "kalp",
+  "alone": "yalnız",
+  "grow": "büyümek",
+  "hearts": "kalpler",
+  "move": "hareket etmek",
+  "prayers": "dualar",
+  "against": "karşı",
+  "hopes": "umutlar",
+  "burns": "yanar",
+  "someone": "birisi",
+  "oppressed": "mazlum",
+  "squares": "meydanlar",
+  "homes": "evler",
+  "mosques": "camiler",
+  "different": "farklı",
+  "languages": "diller",
+  "want": "istemek",
+  "something": "bir şey",
+  "saw": "gördü",
+  "pain": "acı",
+  "forgotten": "unutulmuş",
+  "world": "dünya",
+  "problems": "sorunlar",
+  "heavy": "ağır",
+  "even": "bile",
+  "change": "değiştirmek",
+  "passed": "geçti",
+  "without": "...sız",
+  "accept": "kabul etmek",
+  "prayer": "dua, namaz",
+  "echo": "yankı",
+  "presence": "huzur, varlık",
+  "prevail": "galip gelmek",
+  "darkness": "karanlık",
+  "bring": "getirmek",
+  "safety": "güvenlik",
+  "thousands": "binlerce",
+  "whole": "bütün",
+  "become": "olmak",
+  "carry": "taşımak",
+  "last": "son",
+  "one": "bir"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

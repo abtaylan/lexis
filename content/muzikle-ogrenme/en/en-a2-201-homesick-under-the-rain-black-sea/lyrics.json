@@ -1,0 +1,2357 @@
+{
+ "id": "en-a2-201-homesick-under-the-rain-black-sea",
+ "lang": "en",
+ "level": "A2",
+ "title": "Homesick Under the Rain, Black Sea",
+ "theme": "black-sea",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Rain on the window, the city is loud",
+   "section": "verse1",
+   "start": 29.36,
+   "end": 32.79,
+   "check": false,
+   "tr": "Pencerede yağmur, şehir gürültülü",
+   "target_words": [
+    "window",
+    "city",
+    "loud"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "window",
+     "distractors": [
+      "teach",
+      "road",
+      "rivers"
+     ],
+     "pause_at": 30.32,
+     "resume_from": 30.32,
+     "word_end": 30.84
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Concrete and neon, a lonely crowd",
+   "section": "verse1",
+   "start": 33.12,
+   "end": 36.28,
+   "check": false,
+   "tr": "Beton ve neon, yalnız bir kalabalık",
+   "target_words": [
+    "neon",
+    "lonely",
+    "crowd"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "lonely",
+     "distractors": [
+      "heavy",
+      "open",
+      "road"
+     ],
+     "pause_at": 34.96,
+     "resume_from": 34.96,
+     "word_end": 35.56
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "But in my pocket a small tea leaf",
+   "section": "verse1",
+   "start": 36.96,
+   "end": 40.17,
+   "check": false,
+   "tr": "Ama cebimde küçük bir çay yaprağı var",
+   "target_words": [
+    "pocket",
+    "small",
+    "leaf"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "pocket",
+     "distractors": [
+      "doorbell",
+      "road",
+      "heavy"
+     ],
+     "pause_at": 37.68,
+     "resume_from": 37.68,
+     "word_end": 38.2
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "From the green hills of my home belief",
+   "section": "verse1",
+   "start": 40.4,
+   "end": 46.69,
+   "check": false,
+   "tr": "Evimin yeşil tepelerinden, inancımdan",
+   "target_words": [
+    "green",
+    "hills",
+    "belief"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "hills",
+     "distractors": [
+      "neon",
+      "well",
+      "rivers"
+     ],
+     "pause_at": 41.44,
+     "resume_from": 41.44,
+     "word_end": 41.88
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "I close my eyes and the road appears",
+   "section": "verse2",
+   "start": 46.72,
+   "end": 50.12,
+   "check": false,
+   "tr": "Gözlerimi kapatıyorum ve yol beliriyor",
+   "target_words": [
+    "close",
+    "eyes",
+    "road"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "close",
+     "distractors": [
+      "heavy",
+      "hills",
+      "open"
+     ],
+     "pause_at": 47.04,
+     "resume_from": 47.04,
+     "word_end": 47.48
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Mountains and rivers, the sound of years",
+   "section": "verse2",
+   "start": 50.4,
+   "end": 53.72,
+   "check": false,
+   "tr": "Dağlar ve nehirler, yılların sesi",
+   "target_words": [
+    "rivers",
+    "sound",
+    "years"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "sound",
+     "distractors": [
+      "beside",
+      "call",
+      "green"
+     ],
+     "pause_at": 52.56,
+     "resume_from": 52.56,
+     "word_end": 52.92
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "My mother's voice in the morning air",
+   "section": "verse2",
+   "start": 54.24,
+   "end": 57.24,
+   "check": false,
+   "tr": "Sabah havasında annemin sesi",
+   "target_words": [
+    "mother's",
+    "voice",
+    "morning"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "mother's",
+     "distractors": [
+      "heavy",
+      "belief",
+      "they're"
+     ],
+     "pause_at": 54.48,
+     "resume_from": 54.48,
+     "word_end": 55.08
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Calling my name from the kitchen stair",
+   "section": "verse2",
+   "start": 58.0,
+   "end": 61.95,
+   "check": false,
+   "tr": "Mutfak merdiveninden adımı çağırıyor",
+   "target_words": [
+    "name",
+    "kitchen",
+    "stair"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "kitchen",
+     "distractors": [
+      "appears",
+      "city",
+      "hear"
+     ],
+     "pause_at": 59.92,
+     "resume_from": 59.92,
+     "word_end": 60.44
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Gurbet, gurbet, heavy and long",
+   "section": "pre",
+   "start": 61.95,
+   "end": 65.64,
+   "check": false,
+   "tr": "Gurbet, gurbet, ağır ve uzun",
+   "target_words": [
+    "gurbet",
+    "heavy",
+    "long"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "gurbet",
+     "distractors": [
+      "sunday",
+      "belief",
+      "heart"
+     ],
+     "pause_at": 62.96,
+     "resume_from": 62.96,
+     "word_end": 63.97
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Teach my heart a homeward song",
+   "section": "pre",
+   "start": 66.24,
+   "end": 71.64,
+   "check": false,
+   "tr": "Kalbime bir eve dönüş şarkısı öğret",
+   "target_words": [
+    "heart",
+    "homeward"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "homeward",
+     "distractors": [
+      "small",
+      "sunday",
+      "stair"
+     ],
+     "pause_at": 68.16,
+     "resume_from": 68.16,
+     "word_end": 68.68
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Take me home, Black Sea rain",
+   "section": "chorus",
+   "start": 71.84,
+   "end": 75.0,
+   "check": false,
+   "tr": "Beni eve götür, Karadeniz yağmuru",
+   "target_words": [
+    "home",
+    "black",
+    "rain"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "home",
+     "distractors": [
+      "sunday",
+      "lord",
+      "untrue"
+     ],
+     "pause_at": 72.8,
+     "resume_from": 72.8,
+     "word_end": 73.0
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Wash away the distance and the pain",
+   "section": "chorus",
+   "start": 75.36,
+   "end": 78.89,
+   "check": false,
+   "tr": "Mesafeyi ve acıyı yıka",
+   "target_words": [
+    "away",
+    "distance",
+    "pain"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "distance",
+     "distractors": [
+      "window",
+      "voices",
+      "underneath"
+     ],
+     "pause_at": 76.48,
+     "resume_from": 76.48,
+     "word_end": 77.08
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Take me home, kemençe sound",
+   "section": "chorus",
+   "start": 79.2,
+   "end": 82.28,
+   "check": false,
+   "tr": "Beni eve götür, kemençe sesi",
+   "target_words": [
+    "home",
+    "kemene",
+    "sound"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "home",
+     "distractors": [
+      "they're",
+      "name",
+      "well"
+     ],
+     "pause_at": 80.08,
+     "resume_from": 80.08,
+     "word_end": 80.08
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Where my heart is, where I'm found",
+   "section": "chorus",
+   "start": 82.72,
+   "end": 89.27,
+   "check": false,
+   "tr": "Kalbimin olduğu yerde, kendimi bulduğum yerde",
+   "target_words": [
+    "heart"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "heart",
+     "distractors": [
+      "home",
+      "lord",
+      "appears"
+     ],
+     "pause_at": 83.6,
+     "resume_from": 83.6,
+     "word_end": 84.12
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "I send my money, I send my love",
+   "section": "verse3",
+   "start": 90.64,
+   "end": 94.68,
+   "check": false,
+   "tr": "Param gönderiyorum, sevgimi gönderiyorum",
+   "target_words": [
+    "send",
+    "money",
+    "love"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "send",
+     "distractors": [
+      "voices",
+      "stair",
+      "open"
+     ],
+     "pause_at": 90.96,
+     "resume_from": 90.96,
+     "word_end": 91.32
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "Every Sunday, a call above",
+   "section": "verse3",
+   "start": 94.72,
+   "end": 97.69,
+   "check": false,
+   "tr": "Her pazar, yukarıdan bir arama",
+   "target_words": [
+    "sunday",
+    "call",
+    "above"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "call",
+     "distractors": [
+      "stair",
+      "know",
+      "city"
+     ],
+     "pause_at": 96.56,
+     "resume_from": 96.56,
+     "word_end": 96.76
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "They say they're fine, and I say it too",
+   "section": "verse3",
+   "start": 98.0,
+   "end": 102.13,
+   "check": false,
+   "tr": "İyiyiz diyorlar, ben de diyorum",
+   "target_words": [
+    "they're",
+    "fine"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "they're",
+     "distractors": [
+      "shorten",
+      "hills",
+      "kemene"
+     ],
+     "pause_at": 98.72,
+     "resume_from": 98.72,
+     "word_end": 99.08
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "text": "But both our voices know it's untrue",
+   "section": "verse3",
+   "start": 101.68,
+   "end": 105.4,
+   "check": false,
+   "tr": "Ama ikimizin de sesi bunun doğru olmadığını biliyor",
+   "target_words": [
+    "both",
+    "voices",
+    "know"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "know",
+     "distractors": [
+      "hear",
+      "lonely",
+      "lord"
+     ],
+     "pause_at": 103.66,
+     "resume_from": 103.66,
+     "word_end": 104.18
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "text": "One day I'll climb that misty road",
+   "section": "verse4",
+   "start": 108.48,
+   "end": 112.76,
+   "check": false,
+   "tr": "Bir gün o puslu yola çıkacağım",
+   "target_words": [
+    "i'll",
+    "climb",
+    "misty"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "i'll",
+     "distractors": [
+      "sound",
+      "name",
+      "send"
+     ],
+     "pause_at": 109.2,
+     "resume_from": 109.2,
+     "word_end": 109.64
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "text": "Lay down every heavy load",
+   "section": "verse4",
+   "start": 112.88,
+   "end": 116.36,
+   "check": false,
+   "tr": "Her ağır yükü bırak",
+   "target_words": [
+    "heavy",
+    "load"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "load",
+     "distractors": [
+      "years",
+      "neon",
+      "above"
+     ],
+     "pause_at": 115.28,
+     "resume_from": 115.28,
+     "word_end": 116.36
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "Sit beside the stream and cry",
+   "section": "verse4",
+   "start": 116.48,
+   "end": 118.92,
+   "check": false,
+   "tr": "Dere kıyısına otur ve ağla",
+   "target_words": [
+    "beside",
+    "stream"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "beside",
+     "distractors": [
+      "heart",
+      "home",
+      "rivers"
+     ],
+     "pause_at": 116.88,
+     "resume_from": 116.88,
+     "word_end": 117.32
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "text": "Underneath the open sky",
+   "section": "verse4",
+   "start": 120.32,
+   "end": 124.12,
+   "check": false,
+   "tr": "Açık gökyüzünün altında",
+   "target_words": [
+    "open"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "open",
+     "distractors": [
+      "leaf",
+      "i'll",
+      "call"
+     ],
+     "pause_at": 121.36,
+     "resume_from": 121.36,
+     "word_end": 121.56
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "text": "Take me home, Black Sea rain",
+   "section": "chorus",
+   "start": 125.84,
+   "end": 129.0,
+   "check": false,
+   "tr": "Beni eve götür, Karadeniz yağmuru",
+   "target_words": [
+    "home",
+    "black",
+    "rain"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "home",
+     "distractors": [
+      "call",
+      "wash",
+      "kemene"
+     ],
+     "pause_at": 126.8,
+     "resume_from": 126.8,
+     "word_end": 127.0
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "text": "Wash away the distance and the pain",
+   "section": "chorus",
+   "start": 129.28,
+   "end": 132.81,
+   "check": false,
+   "tr": "Mesafeyi ve acıyı yıka",
+   "target_words": [
+    "away",
+    "distance",
+    "pain"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "distance",
+     "distractors": [
+      "mother's",
+      "calling",
+      "belief"
+     ],
+     "pause_at": 130.4,
+     "resume_from": 130.4,
+     "word_end": 131.0
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Take me home, kemençe sound",
+   "section": "chorus",
+   "start": 133.12,
+   "end": 136.31,
+   "check": false,
+   "tr": "Beni eve götür, kemençe sesi",
+   "target_words": [
+    "home",
+    "kemene",
+    "sound"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "home",
+     "distractors": [
+      "untrue",
+      "shorten",
+      "pocket"
+     ],
+     "pause_at": 134.08,
+     "resume_from": 134.08,
+     "word_end": 134.28
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "text": "Where my heart is, where I'm found",
+   "section": "chorus",
+   "start": 136.72,
+   "end": 139.64,
+   "check": false,
+   "tr": "Kalbimin olduğu yerde, kendimi bulduğum yerde",
+   "target_words": [
+    "heart",
+    "found"
+   ],
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "found",
+     "distractors": [
+      "calling",
+      "kemene",
+      "love"
+     ],
+     "pause_at": 139.44,
+     "resume_from": 139.44,
+     "word_end": 139.64
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "text": "Lord, keep my family well",
+   "section": "bridge",
+   "start": 143.89,
+   "end": 158.6,
+   "check": false,
+   "tr": "Rabbim, ailemi sağlıklı tut",
+   "target_words": [
+    "keep",
+    "family",
+    "well"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "keep",
+     "distractors": [
+      "name",
+      "window",
+      "black"
+     ],
+     "pause_at": 156.64,
+     "resume_from": 156.64,
+     "word_end": 156.84
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "text": "Lord, shorten this long road",
+   "section": "bridge",
+   "start": 159.85,
+   "end": 167.72,
+   "check": false,
+   "tr": "Rabbim, bu uzun yolu kısalt",
+   "target_words": [
+    "shorten",
+    "long"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "long",
+     "distractors": [
+      "heavy",
+      "wash",
+      "sound"
+     ],
+     "pause_at": 165.12,
+     "resume_from": 165.12,
+     "word_end": 165.32
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "text": "Let me hear the old doorbell",
+   "section": "bridge",
+   "start": 167.84,
+   "end": 171.01,
+   "check": false,
+   "tr": "Eski kapı zilini duymama izin ver",
+   "target_words": [
+    "hear",
+    "doorbell"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "hear",
+     "distractors": [
+      "call",
+      "neon",
+      "shorten"
+     ],
+     "pause_at": 168.4,
+     "resume_from": 168.4,
+     "word_end": 168.68
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "text": "And set down this heavy load",
+   "section": "bridge",
+   "start": 171.52,
+   "end": 176.71,
+   "check": false,
+   "tr": "Ve bu ağır yükü bırak",
+   "target_words": [
+    "heavy",
+    "load"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "load",
+     "distractors": [
+      "family",
+      "kitchen",
+      "loud"
+     ],
+     "pause_at": 175.09,
+     "resume_from": 175.09,
+     "word_end": 176.71
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "Take me home, Black Sea rain",
+   "section": "finalchorus",
+   "start": 177.52,
+   "end": 180.68,
+   "check": false,
+   "tr": "Beni eve götür, Karadeniz yağmuru",
+   "target_words": [
+    "home",
+    "black",
+    "rain"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "home",
+     "distractors": [
+      "lonely",
+      "voice",
+      "window"
+     ],
+     "pause_at": 178.48,
+     "resume_from": 178.48,
+     "word_end": 178.68
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "text": "Wash away the distance and the pain",
+   "section": "finalchorus",
+   "start": 180.87,
+   "end": 184.43,
+   "check": true,
+   "tr": "Mesafeyi ve acıyı yıka",
+   "target_words": [
+    "away",
+    "distance",
+    "pain"
+   ]
+  },
+  {
+   "i": 32,
+   "text": "Take me home, kemençe sound",
+   "section": "finalchorus",
+   "start": 184.72,
+   "end": 187.91,
+   "check": false,
+   "tr": "Beni eve götür, kemençe sesi",
+   "target_words": [
+    "home",
+    "kemene",
+    "sound"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "home",
+     "distractors": [
+      "lord",
+      "away",
+      "kitchen"
+     ],
+     "pause_at": 185.68,
+     "resume_from": 185.68,
+     "word_end": 185.88
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "text": "Where my heart is, I'm found",
+   "section": "finalchorus",
+   "start": 188.32,
+   "end": 194.79,
+   "check": false,
+   "tr": "Kalbimin olduğu yerde kendimi buluyorum",
+   "target_words": [
+    "heart",
+    "found"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "found",
+     "distractors": [
+      "song",
+      "city",
+      "hear"
+     ],
+     "pause_at": 193.17,
+     "resume_from": 193.17,
+     "word_end": 194.79
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "text": "Take me home",
+   "section": "outro",
+   "start": 195.6,
+   "end": 204.12,
+   "check": false,
+   "tr": "Beni eve götür",
+   "target_words": [
+    "take",
+    "home"
+   ],
+   "blanks": [
+    {
+     "word_index": 0,
+     "answer": "take",
+     "distractors": [
+      "leaf",
+      "belief",
+      "untrue"
+     ],
+     "pause_at": 195.6,
+     "resume_from": 195.6,
+     "word_end": 196.04
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Rain",
+   "line": 0,
+   "start": 29.36,
+   "end": 29.8
+  },
+  {
+   "w": "on",
+   "line": 0,
+   "start": 29.84,
+   "end": 30.04
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "start": 30.08,
+   "end": 30.28
+  },
+  {
+   "w": "window",
+   "line": 0,
+   "start": 30.32,
+   "end": 30.84
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "start": 31.04,
+   "end": 31.2
+  },
+  {
+   "w": "city",
+   "line": 0,
+   "start": 31.2,
+   "end": 31.6
+  },
+  {
+   "w": "is",
+   "line": 0,
+   "start": 31.6,
+   "end": 31.8
+  },
+  {
+   "w": "loud",
+   "line": 0,
+   "start": 32.13,
+   "end": 32.79
+  },
+  {
+   "w": "Concrete",
+   "line": 1,
+   "start": 33.12,
+   "end": 33.72
+  },
+  {
+   "w": "and",
+   "line": 1,
+   "start": 33.84,
+   "end": 34.04
+  },
+  {
+   "w": "neon",
+   "line": 1,
+   "start": 34.4,
+   "end": 34.6
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "start": 34.72,
+   "end": 34.92
+  },
+  {
+   "w": "lonely",
+   "line": 1,
+   "start": 34.96,
+   "end": 35.56
+  },
+  {
+   "w": "crowd",
+   "line": 1,
+   "start": 35.76,
+   "end": 36.28
+  },
+  {
+   "w": "But",
+   "line": 2,
+   "start": 36.96,
+   "end": 37.16
+  },
+  {
+   "w": "in",
+   "line": 2,
+   "start": 37.28,
+   "end": 37.48
+  },
+  {
+   "w": "my",
+   "line": 2,
+   "start": 37.52,
+   "end": 37.68
+  },
+  {
+   "w": "pocket",
+   "line": 2,
+   "start": 37.68,
+   "end": 38.2
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "start": 38.31,
+   "end": 38.53
+  },
+  {
+   "w": "small",
+   "line": 2,
+   "start": 38.64,
+   "end": 38.84
+  },
+  {
+   "w": "tea",
+   "line": 2,
+   "start": 39.28,
+   "end": 39.48
+  },
+  {
+   "w": "leaf",
+   "line": 2,
+   "start": 39.71,
+   "end": 40.17
+  },
+  {
+   "w": "From",
+   "line": 3,
+   "start": 40.4,
+   "end": 40.48
+  },
+  {
+   "w": "the",
+   "line": 3,
+   "start": 40.8,
+   "end": 40.96
+  },
+  {
+   "w": "green",
+   "line": 3,
+   "start": 40.96,
+   "end": 41.4
+  },
+  {
+   "w": "hills",
+   "line": 3,
+   "start": 41.44,
+   "end": 41.88
+  },
+  {
+   "w": "of",
+   "line": 3,
+   "start": 41.92,
+   "end": 42.12
+  },
+  {
+   "w": "my",
+   "line": 3,
+   "start": 42.24,
+   "end": 42.44
+  },
+  {
+   "w": "home",
+   "line": 3,
+   "start": 42.56,
+   "end": 46.6
+  },
+  {
+   "w": "belief",
+   "line": 3,
+   "start": 46.63,
+   "end": 46.69
+  },
+  {
+   "w": "I",
+   "line": 4,
+   "start": 46.72,
+   "end": 46.92
+  },
+  {
+   "w": "close",
+   "line": 4,
+   "start": 47.04,
+   "end": 47.48
+  },
+  {
+   "w": "my",
+   "line": 4,
+   "start": 47.68,
+   "end": 47.88
+  },
+  {
+   "w": "eyes",
+   "line": 4,
+   "start": 47.92,
+   "end": 48.36
+  },
+  {
+   "w": "and",
+   "line": 4,
+   "start": 48.4,
+   "end": 48.6
+  },
+  {
+   "w": "the",
+   "line": 4,
+   "start": 48.72,
+   "end": 48.88
+  },
+  {
+   "w": "road",
+   "line": 4,
+   "start": 48.88,
+   "end": 49.24
+  },
+  {
+   "w": "appears",
+   "line": 4,
+   "start": 49.44,
+   "end": 50.12
+  },
+  {
+   "w": "Mountains",
+   "line": 5,
+   "start": 50.4,
+   "end": 51.08
+  },
+  {
+   "w": "and",
+   "line": 5,
+   "start": 51.2,
+   "end": 51.4
+  },
+  {
+   "w": "rivers",
+   "line": 5,
+   "start": 51.52,
+   "end": 52.12
+  },
+  {
+   "w": "the",
+   "line": 5,
+   "start": 52.32,
+   "end": 52.52
+  },
+  {
+   "w": "sound",
+   "line": 5,
+   "start": 52.56,
+   "end": 52.92
+  },
+  {
+   "w": "of",
+   "line": 5,
+   "start": 53.04,
+   "end": 53.24
+  },
+  {
+   "w": "years",
+   "line": 5,
+   "start": 53.28,
+   "end": 53.72
+  },
+  {
+   "w": "My",
+   "line": 6,
+   "start": 54.24,
+   "end": 54.44
+  },
+  {
+   "w": "mother's",
+   "line": 6,
+   "start": 54.48,
+   "end": 55.08
+  },
+  {
+   "w": "voice",
+   "line": 6,
+   "start": 55.28,
+   "end": 55.72
+  },
+  {
+   "w": "in",
+   "line": 6,
+   "start": 55.84,
+   "end": 56.04
+  },
+  {
+   "w": "the",
+   "line": 6,
+   "start": 56.08,
+   "end": 56.28
+  },
+  {
+   "w": "morning",
+   "line": 6,
+   "start": 56.32,
+   "end": 56.84
+  },
+  {
+   "w": "air",
+   "line": 6,
+   "start": 56.88,
+   "end": 57.24
+  },
+  {
+   "w": "Calling",
+   "line": 7,
+   "start": 58.0,
+   "end": 58.52
+  },
+  {
+   "w": "my",
+   "line": 7,
+   "start": 58.64,
+   "end": 58.84
+  },
+  {
+   "w": "name",
+   "line": 7,
+   "start": 58.88,
+   "end": 59.08
+  },
+  {
+   "w": "from",
+   "line": 7,
+   "start": 59.28,
+   "end": 59.48
+  },
+  {
+   "w": "the",
+   "line": 7,
+   "start": 59.6,
+   "end": 59.8
+  },
+  {
+   "w": "kitchen",
+   "line": 7,
+   "start": 59.92,
+   "end": 60.44
+  },
+  {
+   "w": "stair",
+   "line": 7,
+   "start": 60.94,
+   "end": 61.95
+  },
+  {
+   "w": "Gurbet",
+   "line": 8,
+   "start": 61.95,
+   "end": 62.96
+  },
+  {
+   "w": "gurbet",
+   "line": 8,
+   "start": 62.96,
+   "end": 63.97
+  },
+  {
+   "w": "heavy",
+   "line": 8,
+   "start": 64.48,
+   "end": 65.0
+  },
+  {
+   "w": "and",
+   "line": 8,
+   "start": 65.04,
+   "end": 65.24
+  },
+  {
+   "w": "long",
+   "line": 8,
+   "start": 65.44,
+   "end": 65.64
+  },
+  {
+   "w": "Teach",
+   "line": 9,
+   "start": 66.24,
+   "end": 66.68
+  },
+  {
+   "w": "my",
+   "line": 9,
+   "start": 66.8,
+   "end": 67.0
+  },
+  {
+   "w": "heart",
+   "line": 9,
+   "start": 67.12,
+   "end": 67.56
+  },
+  {
+   "w": "a",
+   "line": 9,
+   "start": 67.76,
+   "end": 67.96
+  },
+  {
+   "w": "homeward",
+   "line": 9,
+   "start": 68.16,
+   "end": 68.68
+  },
+  {
+   "w": "song",
+   "line": 9,
+   "start": 69.28,
+   "end": 71.64
+  },
+  {
+   "w": "Take",
+   "line": 10,
+   "start": 71.84,
+   "end": 72.2
+  },
+  {
+   "w": "me",
+   "line": 10,
+   "start": 72.24,
+   "end": 72.44
+  },
+  {
+   "w": "home",
+   "line": 10,
+   "start": 72.8,
+   "end": 73.0
+  },
+  {
+   "w": "Black",
+   "line": 10,
+   "start": 73.52,
+   "end": 73.96
+  },
+  {
+   "w": "Sea",
+   "line": 10,
+   "start": 74.0,
+   "end": 74.44
+  },
+  {
+   "w": "rain",
+   "line": 10,
+   "start": 74.56,
+   "end": 75.0
+  },
+  {
+   "w": "Wash",
+   "line": 11,
+   "start": 75.36,
+   "end": 75.72
+  },
+  {
+   "w": "away",
+   "line": 11,
+   "start": 75.84,
+   "end": 76.04
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 76.24,
+   "end": 76.44
+  },
+  {
+   "w": "distance",
+   "line": 11,
+   "start": 76.48,
+   "end": 77.08
+  },
+  {
+   "w": "and",
+   "line": 11,
+   "start": 77.36,
+   "end": 77.56
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 77.76,
+   "end": 77.96
+  },
+  {
+   "w": "pain",
+   "line": 11,
+   "start": 78.27,
+   "end": 78.89
+  },
+  {
+   "w": "Take",
+   "line": 12,
+   "start": 79.2,
+   "end": 79.56
+  },
+  {
+   "w": "me",
+   "line": 12,
+   "start": 79.6,
+   "end": 79.8
+  },
+  {
+   "w": "home",
+   "line": 12,
+   "start": 80.08,
+   "end": 80.08
+  },
+  {
+   "w": "kemençe",
+   "line": 12,
+   "start": 80.52,
+   "end": 81.4
+  },
+  {
+   "w": "sound",
+   "line": 12,
+   "start": 81.4,
+   "end": 82.28
+  },
+  {
+   "w": "Where",
+   "line": 13,
+   "start": 82.72,
+   "end": 82.92
+  },
+  {
+   "w": "my",
+   "line": 13,
+   "start": 83.2,
+   "end": 83.36
+  },
+  {
+   "w": "heart",
+   "line": 13,
+   "start": 83.6,
+   "end": 84.12
+  },
+  {
+   "w": "is",
+   "line": 13,
+   "start": 84.24,
+   "end": 84.44
+  },
+  {
+   "w": "where",
+   "line": 13,
+   "start": 84.56,
+   "end": 84.76
+  },
+  {
+   "w": "I'm",
+   "line": 13,
+   "start": 84.96,
+   "end": 85.16
+  },
+  {
+   "w": "found",
+   "line": 13,
+   "start": 86.53,
+   "end": 89.27
+  },
+  {
+   "w": "I",
+   "line": 14,
+   "start": 90.64,
+   "end": 90.84
+  },
+  {
+   "w": "send",
+   "line": 14,
+   "start": 90.96,
+   "end": 91.32
+  },
+  {
+   "w": "my",
+   "line": 14,
+   "start": 91.52,
+   "end": 91.72
+  },
+  {
+   "w": "money",
+   "line": 14,
+   "start": 91.84,
+   "end": 92.44
+  },
+  {
+   "w": "I",
+   "line": 14,
+   "start": 92.48,
+   "end": 92.68
+  },
+  {
+   "w": "send",
+   "line": 14,
+   "start": 92.8,
+   "end": 93.16
+  },
+  {
+   "w": "my",
+   "line": 14,
+   "start": 93.36,
+   "end": 93.56
+  },
+  {
+   "w": "love",
+   "line": 14,
+   "start": 93.6,
+   "end": 94.68
+  },
+  {
+   "w": "Every",
+   "line": 15,
+   "start": 94.72,
+   "end": 95.0
+  },
+  {
+   "w": "Sunday",
+   "line": 15,
+   "start": 95.12,
+   "end": 95.8
+  },
+  {
+   "w": "a",
+   "line": 15,
+   "start": 96.24,
+   "end": 96.44
+  },
+  {
+   "w": "call",
+   "line": 15,
+   "start": 96.56,
+   "end": 96.76
+  },
+  {
+   "w": "above",
+   "line": 15,
+   "start": 97.07,
+   "end": 97.69
+  },
+  {
+   "w": "They",
+   "line": 16,
+   "start": 98.0,
+   "end": 98.2
+  },
+  {
+   "w": "say",
+   "line": 16,
+   "start": 98.32,
+   "end": 98.52
+  },
+  {
+   "w": "they're",
+   "line": 16,
+   "start": 98.72,
+   "end": 99.08
+  },
+  {
+   "w": "fine",
+   "line": 16,
+   "start": 99.2,
+   "end": 99.56
+  },
+  {
+   "w": "and",
+   "line": 16,
+   "start": 99.68,
+   "end": 99.88
+  },
+  {
+   "w": "I",
+   "line": 16,
+   "start": 100.0,
+   "end": 100.2
+  },
+  {
+   "w": "say",
+   "line": 16,
+   "start": 100.24,
+   "end": 100.44
+  },
+  {
+   "w": "it",
+   "line": 16,
+   "start": 100.56,
+   "end": 101.68
+  },
+  {
+   "w": "too",
+   "line": 16,
+   "start": 101.83,
+   "end": 102.13
+  },
+  {
+   "w": "But",
+   "line": 17,
+   "start": 101.68,
+   "end": 101.88
+  },
+  {
+   "w": "both",
+   "line": 17,
+   "start": 102.0,
+   "end": 102.2
+  },
+  {
+   "w": "our",
+   "line": 17,
+   "start": 102.48,
+   "end": 102.68
+  },
+  {
+   "w": "voices",
+   "line": 17,
+   "start": 102.88,
+   "end": 103.4
+  },
+  {
+   "w": "know",
+   "line": 17,
+   "start": 103.66,
+   "end": 104.18
+  },
+  {
+   "w": "it's",
+   "line": 17,
+   "start": 104.18,
+   "end": 104.7
+  },
+  {
+   "w": "untrue",
+   "line": 17,
+   "start": 104.96,
+   "end": 105.4
+  },
+  {
+   "w": "One",
+   "line": 18,
+   "start": 108.48,
+   "end": 108.76
+  },
+  {
+   "w": "day",
+   "line": 18,
+   "start": 108.8,
+   "end": 109.0
+  },
+  {
+   "w": "I'll",
+   "line": 18,
+   "start": 109.2,
+   "end": 109.64
+  },
+  {
+   "w": "climb",
+   "line": 18,
+   "start": 109.68,
+   "end": 110.12
+  },
+  {
+   "w": "that",
+   "line": 18,
+   "start": 110.64,
+   "end": 110.84
+  },
+  {
+   "w": "misty",
+   "line": 18,
+   "start": 111.2,
+   "end": 111.72
+  },
+  {
+   "w": "road",
+   "line": 18,
+   "start": 111.76,
+   "end": 112.76
+  },
+  {
+   "w": "Lay",
+   "line": 19,
+   "start": 112.88,
+   "end": 113.32
+  },
+  {
+   "w": "down",
+   "line": 19,
+   "start": 113.36,
+   "end": 113.56
+  },
+  {
+   "w": "every",
+   "line": 19,
+   "start": 114.08,
+   "end": 114.28
+  },
+  {
+   "w": "heavy",
+   "line": 19,
+   "start": 114.72,
+   "end": 115.24
+  },
+  {
+   "w": "load",
+   "line": 19,
+   "start": 115.28,
+   "end": 116.36
+  },
+  {
+   "w": "Sit",
+   "line": 20,
+   "start": 116.48,
+   "end": 116.84
+  },
+  {
+   "w": "beside",
+   "line": 20,
+   "start": 116.88,
+   "end": 117.32
+  },
+  {
+   "w": "the",
+   "line": 20,
+   "start": 117.36,
+   "end": 117.52
+  },
+  {
+   "w": "stream",
+   "line": 20,
+   "start": 117.52,
+   "end": 118.04
+  },
+  {
+   "w": "and",
+   "line": 20,
+   "start": 118.08,
+   "end": 118.28
+  },
+  {
+   "w": "cry",
+   "line": 20,
+   "start": 118.4,
+   "end": 118.92
+  },
+  {
+   "w": "Underneath",
+   "line": 21,
+   "start": 120.32,
+   "end": 120.84
+  },
+  {
+   "w": "the",
+   "line": 21,
+   "start": 121.04,
+   "end": 121.24
+  },
+  {
+   "w": "open",
+   "line": 21,
+   "start": 121.36,
+   "end": 121.56
+  },
+  {
+   "w": "sky",
+   "line": 21,
+   "start": 122.48,
+   "end": 124.12
+  },
+  {
+   "w": "Take",
+   "line": 22,
+   "start": 125.84,
+   "end": 126.2
+  },
+  {
+   "w": "me",
+   "line": 22,
+   "start": 126.24,
+   "end": 126.44
+  },
+  {
+   "w": "home",
+   "line": 22,
+   "start": 126.8,
+   "end": 127.0
+  },
+  {
+   "w": "Black",
+   "line": 22,
+   "start": 127.44,
+   "end": 127.88
+  },
+  {
+   "w": "Sea",
+   "line": 22,
+   "start": 127.92,
+   "end": 128.36
+  },
+  {
+   "w": "rain",
+   "line": 22,
+   "start": 128.56,
+   "end": 129.0
+  },
+  {
+   "w": "Wash",
+   "line": 23,
+   "start": 129.28,
+   "end": 129.48
+  },
+  {
+   "w": "away",
+   "line": 23,
+   "start": 129.65,
+   "end": 129.99
+  },
+  {
+   "w": "the",
+   "line": 23,
+   "start": 130.16,
+   "end": 130.36
+  },
+  {
+   "w": "distance",
+   "line": 23,
+   "start": 130.4,
+   "end": 131.0
+  },
+  {
+   "w": "and",
+   "line": 23,
+   "start": 131.28,
+   "end": 131.48
+  },
+  {
+   "w": "the",
+   "line": 23,
+   "start": 131.68,
+   "end": 131.88
+  },
+  {
+   "w": "pain",
+   "line": 23,
+   "start": 132.19,
+   "end": 132.81
+  },
+  {
+   "w": "Take",
+   "line": 24,
+   "start": 133.12,
+   "end": 133.48
+  },
+  {
+   "w": "me",
+   "line": 24,
+   "start": 133.52,
+   "end": 133.72
+  },
+  {
+   "w": "home",
+   "line": 24,
+   "start": 134.08,
+   "end": 134.28
+  },
+  {
+   "w": "kemençe",
+   "line": 24,
+   "start": 134.69,
+   "end": 135.5
+  },
+  {
+   "w": "sound",
+   "line": 24,
+   "start": 135.5,
+   "end": 136.31
+  },
+  {
+   "w": "Where",
+   "line": 25,
+   "start": 136.72,
+   "end": 136.92
+  },
+  {
+   "w": "my",
+   "line": 25,
+   "start": 137.28,
+   "end": 137.48
+  },
+  {
+   "w": "heart",
+   "line": 25,
+   "start": 137.52,
+   "end": 137.88
+  },
+  {
+   "w": "is",
+   "line": 25,
+   "start": 138.08,
+   "end": 138.28
+  },
+  {
+   "w": "where",
+   "line": 25,
+   "start": 138.48,
+   "end": 138.68
+  },
+  {
+   "w": "I'm",
+   "line": 25,
+   "start": 138.88,
+   "end": 139.24
+  },
+  {
+   "w": "found",
+   "line": 25,
+   "start": 139.44,
+   "end": 139.64
+  },
+  {
+   "w": "Lord",
+   "line": 26,
+   "start": 143.89,
+   "end": 152.39
+  },
+  {
+   "w": "keep",
+   "line": 26,
+   "start": 156.64,
+   "end": 156.84
+  },
+  {
+   "w": "my",
+   "line": 26,
+   "start": 157.12,
+   "end": 157.32
+  },
+  {
+   "w": "family",
+   "line": 26,
+   "start": 157.52,
+   "end": 157.72
+  },
+  {
+   "w": "well",
+   "line": 26,
+   "start": 158.4,
+   "end": 158.6
+  },
+  {
+   "w": "Lord",
+   "line": 27,
+   "start": 159.85,
+   "end": 162.35
+  },
+  {
+   "w": "shorten",
+   "line": 27,
+   "start": 163.6,
+   "end": 164.28
+  },
+  {
+   "w": "this",
+   "line": 27,
+   "start": 164.8,
+   "end": 165.0
+  },
+  {
+   "w": "long",
+   "line": 27,
+   "start": 165.12,
+   "end": 165.32
+  },
+  {
+   "w": "road",
+   "line": 27,
+   "start": 165.6,
+   "end": 167.72
+  },
+  {
+   "w": "Let",
+   "line": 28,
+   "start": 167.84,
+   "end": 168.04
+  },
+  {
+   "w": "me",
+   "line": 28,
+   "start": 168.16,
+   "end": 168.36
+  },
+  {
+   "w": "hear",
+   "line": 28,
+   "start": 168.4,
+   "end": 168.68
+  },
+  {
+   "w": "the",
+   "line": 28,
+   "start": 168.88,
+   "end": 169.08
+  },
+  {
+   "w": "old",
+   "line": 28,
+   "start": 169.28,
+   "end": 169.48
+  },
+  {
+   "w": "doorbell",
+   "line": 28,
+   "start": 169.99,
+   "end": 171.01
+  },
+  {
+   "w": "And",
+   "line": 29,
+   "start": 171.52,
+   "end": 171.72
+  },
+  {
+   "w": "set",
+   "line": 29,
+   "start": 172.0,
+   "end": 172.2
+  },
+  {
+   "w": "down",
+   "line": 29,
+   "start": 172.48,
+   "end": 172.68
+  },
+  {
+   "w": "this",
+   "line": 29,
+   "start": 173.36,
+   "end": 173.56
+  },
+  {
+   "w": "heavy",
+   "line": 29,
+   "start": 173.76,
+   "end": 174.28
+  },
+  {
+   "w": "load",
+   "line": 29,
+   "start": 175.09,
+   "end": 176.71
+  },
+  {
+   "w": "Take",
+   "line": 30,
+   "start": 177.52,
+   "end": 177.88
+  },
+  {
+   "w": "me",
+   "line": 30,
+   "start": 178.0,
+   "end": 178.2
+  },
+  {
+   "w": "home",
+   "line": 30,
+   "start": 178.48,
+   "end": 178.68
+  },
+  {
+   "w": "Black",
+   "line": 30,
+   "start": 179.2,
+   "end": 179.56
+  },
+  {
+   "w": "Sea",
+   "line": 30,
+   "start": 179.6,
+   "end": 180.04
+  },
+  {
+   "w": "rain",
+   "line": 30,
+   "start": 180.24,
+   "end": 180.68
+  },
+  {
+   "w": "Wash",
+   "line": 31,
+   "start": 180.87,
+   "end": 181.26
+  },
+  {
+   "w": "away",
+   "line": 31,
+   "start": 181.26,
+   "end": 181.65
+  },
+  {
+   "w": "the",
+   "line": 31,
+   "start": 181.84,
+   "end": 182.04
+  },
+  {
+   "w": "distance",
+   "line": 31,
+   "start": 182.08,
+   "end": 182.68
+  },
+  {
+   "w": "and",
+   "line": 31,
+   "start": 182.96,
+   "end": 183.16
+  },
+  {
+   "w": "the",
+   "line": 31,
+   "start": 183.36,
+   "end": 183.56
+  },
+  {
+   "w": "pain",
+   "line": 31,
+   "start": 183.85,
+   "end": 184.43
+  },
+  {
+   "w": "Take",
+   "line": 32,
+   "start": 184.72,
+   "end": 185.08
+  },
+  {
+   "w": "me",
+   "line": 32,
+   "start": 185.2,
+   "end": 185.4
+  },
+  {
+   "w": "home",
+   "line": 32,
+   "start": 185.68,
+   "end": 185.88
+  },
+  {
+   "w": "kemençe",
+   "line": 32,
+   "start": 186.29,
+   "end": 187.1
+  },
+  {
+   "w": "sound",
+   "line": 32,
+   "start": 187.1,
+   "end": 187.91
+  },
+  {
+   "w": "Where",
+   "line": 33,
+   "start": 188.32,
+   "end": 188.52
+  },
+  {
+   "w": "my",
+   "line": 33,
+   "start": 188.8,
+   "end": 189.0
+  },
+  {
+   "w": "heart",
+   "line": 33,
+   "start": 189.2,
+   "end": 189.64
+  },
+  {
+   "w": "is",
+   "line": 33,
+   "start": 189.76,
+   "end": 189.96
+  },
+  {
+   "w": "I'm",
+   "line": 33,
+   "start": 192.16,
+   "end": 192.36
+  },
+  {
+   "w": "found",
+   "line": 33,
+   "start": 193.17,
+   "end": 194.79
+  },
+  {
+   "w": "Take",
+   "line": 34,
+   "start": 195.6,
+   "end": 196.04
+  },
+  {
+   "w": "me",
+   "line": 34,
+   "start": 196.08,
+   "end": 196.28
+  },
+  {
+   "w": "home",
+   "line": 34,
+   "start": 196.64,
+   "end": 204.12
+  }
+ ],
+ "align_tool": "sherpa-onnx nemo parakeet ctc 110m (offline)",
+ "title_tr": "Yağmur Altında Hasret, Karadeniz",
+ "glossary": {
+  "window": "pencere",
+  "city": "şehir",
+  "loud": "gürültülü",
+  "neon": "neon",
+  "lonely": "yalnız",
+  "crowd": "kalabalık",
+  "pocket": "cep",
+  "small": "küçük",
+  "leaf": "yaprak",
+  "green": "yeşil",
+  "hills": "tepeler",
+  "belief": "inanç",
+  "close": "yakın",
+  "eyes": "gözler",
+  "road": "yol",
+  "rivers": "nehirler",
+  "sound": "ses",
+  "years": "yıllar",
+  "mother's": "annenin",
+  "voice": "ses",
+  "morning": "sabah",
+  "name": "isim",
+  "kitchen": "mutfak",
+  "stair": "merdiven",
+  "gurbet": "gurbet",
+  "heavy": "ağır",
+  "long": "uzun",
+  "heart": "kalp",
+  "homeward": "eve doğru",
+  "home": "ev, yuva",
+  "black": "siyah",
+  "rain": "yağmur",
+  "away": "uzakta",
+  "distance": "mesafe",
+  "pain": "acı",
+  "kemene": "kemençe",
+  "send": "göndermek",
+  "money": "para",
+  "love": "sevgi",
+  "sunday": "pazar",
+  "call": "çağrı",
+  "above": "yukarıda",
+  "they're": "onlar ...dır",
+  "fine": "iyi",
+  "both": "ikisi de",
+  "voices": "sesler",
+  "know": "bilmek",
+  "i'll": "ben ...ğım",
+  "climb": "tırmanmak",
+  "misty": "puslu",
+  "load": "yük",
+  "beside": "yanında",
+  "stream": "dere",
+  "open": "açık, açmak",
+  "found": "buldu",
+  "keep": "tutmak, sürdürmek",
+  "family": "aile",
+  "well": "iyi",
+  "shorten": "kısaltmak",
+  "hear": "duymak",
+  "doorbell": "kapı zili",
+  "take": "almak"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

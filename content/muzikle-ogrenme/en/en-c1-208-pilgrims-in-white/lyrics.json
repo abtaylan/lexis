@@ -1,0 +1,2290 @@
+{
+ "id": "en-c1-208-pilgrims-in-white",
+ "lang": "en",
+ "level": "C1",
+ "title": "Pilgrims in White",
+ "theme": "hajj",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Millions of people wrapped in white",
+   "section": "verse1",
+   "start": 16.08,
+   "end": 19.88,
+   "check": false,
+   "tr": "Beyazlara bürünmüş milyonlarca insan",
+   "target_words": [
+    "people",
+    "wrapped",
+    "white"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "people",
+     "distractors": [
+      "young",
+      "lives",
+      "said"
+     ],
+     "pause_at": 17.44,
+     "resume_from": 17.44,
+     "word_end": 17.64
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Turned toward the same direction, praying in the same tongue",
+   "section": "verse1",
+   "start": 20.72,
+   "end": 26.28,
+   "check": false,
+   "tr": "Aynı yöne dönmüş, aynı dilde dua ediyorlar",
+   "target_words": [
+    "toward",
+    "direction",
+    "praying"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "praying",
+     "distractors": [
+      "money",
+      "chasing",
+      "house"
+     ],
+     "pause_at": 23.04,
+     "resume_from": 23.04,
+     "word_end": 23.64
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Rich, poor, young, old, all in the same cloth",
+   "section": "verse1",
+   "start": 26.49,
+   "end": 30.91,
+   "check": true,
+   "tr": "Zengin, fakir, genç, yaşlı, hepsi aynı kumaşta",
+   "target_words": [
+    "poor",
+    "young",
+    "cloth"
+   ]
+  },
+  {
+   "i": 3,
+   "text": "With the same humility, with the same tears",
+   "section": "verse1",
+   "start": 31.2,
+   "end": 35.6,
+   "check": true,
+   "tr": "Aynı tevazuyla, aynı gözyaşlarıyla",
+   "target_words": [
+    "humility",
+    "tears"
+   ]
+  },
+  {
+   "i": 4,
+   "text": "They came from distant lands, saving for years",
+   "section": "verse2",
+   "start": 35.92,
+   "end": 40.31,
+   "check": true,
+   "tr": "Uzak diyarlardan geldiler, yıllarca biriktirerek",
+   "target_words": [
+    "came",
+    "distant",
+    "lands"
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Chasing a dream, chasing a promise",
+   "section": "verse2",
+   "start": 40.64,
+   "end": 45.16,
+   "check": false,
+   "tr": "Bir hayalin peşinde, bir sözün peşinde",
+   "target_words": [
+    "dream",
+    "chasing",
+    "promise"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "chasing",
+     "distractors": [
+      "toward",
+      "counts",
+      "white"
+     ],
+     "pause_at": 43.28,
+     "resume_from": 43.28,
+     "word_end": 44.08
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "My mother wished to go one day too",
+   "section": "verse2",
+   "start": 46.32,
+   "end": 50.08,
+   "check": false,
+   "tr": "Annem de bir gün gitmek istedi",
+   "target_words": [
+    "mother",
+    "wished"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "mother",
+     "distractors": [
+      "suits",
+      "chasing",
+      "light"
+     ],
+     "pause_at": 46.64,
+     "resume_from": 46.64,
+     "word_end": 47.0
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Her eyes lit up, \"One day,\" she said, \"if Allah grants it\"",
+   "section": "verse2",
+   "start": 50.08,
+   "end": 55.97,
+   "check": false,
+   "tr": "Gözleri parladı, \"Bir gün,\" dedi, \"Allah nasip ederse\"",
+   "target_words": [
+    "eyes",
+    "said",
+    "allah"
+   ],
+   "blanks": [
+    {
+     "word_index": 9,
+     "answer": "allah",
+     "distractors": [
+      "unity",
+      "bring",
+      "near"
+     ],
+     "pause_at": 53.76,
+     "resume_from": 53.76,
+     "word_end": 53.96
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Hearts turned toward the Kaaba",
+   "section": "pre",
+   "start": 56.32,
+   "end": 61.32,
+   "check": false,
+   "tr": "Kalpler Kâbe'ye yöneldi",
+   "target_words": [
+    "turned",
+    "toward",
+    "kaaba"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "turned",
+     "distractors": [
+      "cloth",
+      "poor",
+      "home"
+     ],
+     "pause_at": 57.04,
+     "resume_from": 57.04,
+     "word_end": 57.48
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "All as one",
+   "section": "pre",
+   "start": 61.32,
+   "end": 64.85,
+   "check": true,
+   "tr": "Hepsi bir",
+   "target_words": [
+    "one"
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Pilgrims in white, set out on the same road",
+   "section": "chorus",
+   "start": 65.44,
+   "end": 70.52,
+   "check": false,
+   "tr": "Beyazlı hacılar, aynı yolda yola çıktı",
+   "target_words": [
+    "white",
+    "road"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "white",
+     "distractors": [
+      "grants",
+      "world",
+      "title"
+     ],
+     "pause_at": 66.94,
+     "resume_from": 66.94,
+     "word_end": 67.43
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Some from the east, some from the west, all brothers",
+   "section": "chorus",
+   "start": 70.63,
+   "end": 75.08,
+   "check": false,
+   "tr": "Kimi doğudan, kimi batıdan, hepsi kardeş",
+   "target_words": [
+    "east",
+    "west",
+    "brothers"
+   ],
+   "blanks": [
+    {
+     "word_index": 7,
+     "answer": "west",
+     "distractors": [
+      "tears",
+      "hope",
+      "upon"
+     ],
+     "pause_at": 73.28,
+     "resume_from": 73.28,
+     "word_end": 74.04
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Pilgrims in white, at the same door",
+   "section": "chorus",
+   "start": 75.84,
+   "end": 78.68,
+   "check": false,
+   "tr": "Beyazlı hacılar, aynı kapıda",
+   "target_words": [
+    "white",
+    "door"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "white",
+     "distractors": [
+      "hearts",
+      "return",
+      "mother"
+     ],
+     "pause_at": 76.88,
+     "resume_from": 76.88,
+     "word_end": 77.24
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "All servants of the same Lord, all with the same hope",
+   "section": "chorus",
+   "start": 78.72,
+   "end": 90.52,
+   "check": false,
+   "tr": "Hepsi aynı Rabbin kulları, hepsi aynı umutla",
+   "target_words": [
+    "servants"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "servants",
+     "distractors": [
+      "patience",
+      "kaaba",
+      "grant"
+     ],
+     "pause_at": 79.2,
+     "resume_from": 79.2,
+     "word_end": 79.8
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "There no one asks your title, no one counts your money",
+   "section": "verse3",
+   "start": 90.64,
+   "end": 96.4,
+   "check": false,
+   "tr": "Orada kimse unvanını sormaz, kimse paranı saymaz",
+   "target_words": [
+    "asks",
+    "title",
+    "counts"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "asks",
+     "distractors": [
+      "able",
+      "unite",
+      "poor"
+     ],
+     "pause_at": 91.6,
+     "resume_from": 91.6,
+     "word_end": 92.04
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "Only your intention and your heart matter",
+   "section": "verse3",
+   "start": 96.4,
+   "end": 100.45,
+   "check": false,
+   "tr": "Yalnızca niyetin ve kalbin önemli",
+   "target_words": [
+    "intention",
+    "heart",
+    "matter"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "heart",
+     "distractors": [
+      "world",
+      "grants",
+      "bring"
+     ],
+     "pause_at": 99.44,
+     "resume_from": 99.44,
+     "word_end": 99.88
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "Patience, humility, unity, forgiveness",
+   "section": "verse3",
+   "start": 100.64,
+   "end": 105.37,
+   "check": true,
+   "tr": "Sabır, tevazu, birlik, bağışlama",
+   "target_words": [
+    "humility",
+    "unity",
+    "forgiveness"
+   ]
+  },
+  {
+   "i": 17,
+   "text": "A pilgrim returns as if born again into the world",
+   "section": "verse3",
+   "start": 105.76,
+   "end": 111.8,
+   "check": false,
+   "tr": "Bir hacı dünyaya yeniden doğmuş gibi döner",
+   "target_words": [
+    "pilgrim",
+    "returns",
+    "born"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "born",
+     "distractors": [
+      "shining",
+      "toward",
+      "accept"
+     ],
+     "pause_at": 108.56,
+     "resume_from": 108.56,
+     "word_end": 109.0
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "text": "Those who return tell it, their eyes still shining",
+   "section": "verse4",
+   "start": 111.84,
+   "end": 116.2,
+   "check": true,
+   "tr": "Dönenler anlatır, gözleri hâlâ parlayarak",
+   "target_words": [
+    "return",
+    "tell",
+    "eyes"
+   ]
+  },
+  {
+   "i": 19,
+   "text": "\"I saw brotherhood there,\" they say",
+   "section": "verse4",
+   "start": 116.8,
+   "end": 121.15,
+   "check": false,
+   "tr": "\"Orada kardeşliği gördüm,\" diyorlar",
+   "target_words": [
+    "brotherhood"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "brotherhood",
+     "distractors": [
+      "patience",
+      "forgiveness",
+      "understood"
+     ],
+     "pause_at": 117.6,
+     "resume_from": 117.6,
+     "word_end": 118.36
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "\"There I understood my smallness and the greatness of Allah\"",
+   "section": "verse4",
+   "start": 121.6,
+   "end": 127.08,
+   "check": false,
+   "tr": "\"Orada kendi küçüklüğümü ve Allah'ın büyüklüğünü anladım\"",
+   "target_words": [
+    "understood",
+    "smallness",
+    "greatness"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "understood",
+     "distractors": [
+      "returns",
+      "servants",
+      "humility"
+     ],
+     "pause_at": 122.48,
+     "resume_from": 122.48,
+     "word_end": 123.08
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "text": "And their lives change",
+   "section": "verse4",
+   "start": 127.76,
+   "end": 133.72,
+   "check": false,
+   "tr": "Ve hayatları değişir",
+   "target_words": [
+    "lives"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "lives",
+     "distractors": [
+      "people",
+      "tongues",
+      "east"
+     ],
+     "pause_at": 129.05,
+     "resume_from": 129.05,
+     "word_end": 130.43
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "text": "O Lord, accept those who were able to go",
+   "section": "bridge",
+   "start": 133.83,
+   "end": 137.16,
+   "check": false,
+   "tr": "Rabbim, gidebilenleri kabul et",
+   "target_words": [
+    "lord",
+    "accept",
+    "able"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "lord",
+     "distractors": [
+      "asks",
+      "praying",
+      "peace"
+     ],
+     "pause_at": 134.06,
+     "resume_from": 134.06,
+     "word_end": 134.29
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "text": "And grant those who could not what suits Your will",
+   "section": "bridge",
+   "start": 138.16,
+   "end": 142.6,
+   "check": false,
+   "tr": "Ve yapamayanlara Senin iraden neyi gerektiriyorsa onu ver",
+   "target_words": [
+    "grant",
+    "suits"
+   ],
+   "blanks": [
+    {
+     "word_index": 7,
+     "answer": "suits",
+     "distractors": [
+      "upon",
+      "near",
+      "allah"
+     ],
+     "pause_at": 141.74,
+     "resume_from": 141.74,
+     "word_end": 141.81
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Bring every heart near to Your House and to You",
+   "section": "bridge",
+   "start": 143.44,
+   "end": 147.56,
+   "check": false,
+   "tr": "Her kalbi Senin evine ve Sana yaklaştır",
+   "target_words": [
+    "heart",
+    "near",
+    "house"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "heart",
+     "distractors": [
+      "counts",
+      "came",
+      "poor"
+     ],
+     "pause_at": 144.64,
+     "resume_from": 144.64,
+     "word_end": 145.08
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "text": "And unite the whole community in peace",
+   "section": "bridge",
+   "start": 148.32,
+   "end": 154.74,
+   "check": false,
+   "tr": "Ve bütün ümmeti barış içinde birleştir",
+   "target_words": [
+    "unite",
+    "whole",
+    "community"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "community",
+     "distractors": [
+      "patience",
+      "wished",
+      "grants"
+     ],
+     "pause_at": 151.44,
+     "resume_from": 151.44,
+     "word_end": 152.12
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "text": "Pilgrims in white, may your return be blessed",
+   "section": "finalchorus",
+   "start": 154.74,
+   "end": 160.68,
+   "check": false,
+   "tr": "Beyazlı hacılar, dönüşünüz mübarek olsun",
+   "target_words": [
+    "white",
+    "return",
+    "blessed"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "white",
+     "distractors": [
+      "hope",
+      "near",
+      "peace"
+     ],
+     "pause_at": 156.83,
+     "resume_from": 156.83,
+     "word_end": 157.88
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "text": "Peace in your hearts, thanks upon your tongues",
+   "section": "finalchorus",
+   "start": 161.04,
+   "end": 166.59,
+   "check": true,
+   "tr": "Kalplerinizde huzur, dilinizde şükür",
+   "target_words": [
+    "thanks",
+    "upon",
+    "tongues"
+   ]
+  },
+  {
+   "i": 28,
+   "text": "Pilgrims in white, go on along your way",
+   "section": "finalchorus",
+   "start": 166.59,
+   "end": 170.92,
+   "check": true,
+   "tr": "Beyazlı hacılar, yolunuza devam edin",
+   "target_words": [
+    "white",
+    "along"
+   ]
+  },
+  {
+   "i": 29,
+   "text": "And carry the light home to your houses",
+   "section": "finalchorus",
+   "start": 171.44,
+   "end": 196.6,
+   "check": false,
+   "tr": "Ve ışığı evlerinize taşıyın",
+   "target_words": [
+    "carry"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "carry",
+     "distractors": [
+      "return",
+      "unity",
+      "chasing"
+     ],
+     "pause_at": 171.76,
+     "resume_from": 171.76,
+     "word_end": 172.2
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "All as one",
+   "section": "outro",
+   "start": 196.75,
+   "end": 197.65,
+   "check": true,
+   "tr": "Hepsi bir",
+   "target_words": [
+    "one"
+   ]
+  },
+  {
+   "i": 31,
+   "text": "All as one",
+   "section": "outro",
+   "start": 197.65,
+   "end": 198.55,
+   "check": true,
+   "tr": "Hepsi bir",
+   "target_words": [
+    "one"
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Millions",
+   "line": 0,
+   "start": 16.08,
+   "end": 16.68
+  },
+  {
+   "w": "of",
+   "line": 0,
+   "start": 16.88,
+   "end": 17.08
+  },
+  {
+   "w": "people",
+   "line": 0,
+   "start": 17.44,
+   "end": 17.64
+  },
+  {
+   "w": "wrapped",
+   "line": 0,
+   "start": 18.4,
+   "end": 19.08
+  },
+  {
+   "w": "in",
+   "line": 0,
+   "start": 19.12,
+   "end": 19.32
+  },
+  {
+   "w": "white",
+   "line": 0,
+   "start": 19.52,
+   "end": 19.88
+  },
+  {
+   "w": "Turned",
+   "line": 1,
+   "start": 20.72,
+   "end": 21.16
+  },
+  {
+   "w": "toward",
+   "line": 1,
+   "start": 21.2,
+   "end": 21.48
+  },
+  {
+   "w": "the",
+   "line": 1,
+   "start": 21.68,
+   "end": 21.84
+  },
+  {
+   "w": "same",
+   "line": 1,
+   "start": 21.84,
+   "end": 22.04
+  },
+  {
+   "w": "direction",
+   "line": 1,
+   "start": 22.16,
+   "end": 22.76
+  },
+  {
+   "w": "praying",
+   "line": 1,
+   "start": 23.04,
+   "end": 23.64
+  },
+  {
+   "w": "in",
+   "line": 1,
+   "start": 23.76,
+   "end": 23.96
+  },
+  {
+   "w": "the",
+   "line": 1,
+   "start": 24.08,
+   "end": 24.24
+  },
+  {
+   "w": "same",
+   "line": 1,
+   "start": 24.24,
+   "end": 24.44
+  },
+  {
+   "w": "tongue",
+   "line": 1,
+   "start": 24.64,
+   "end": 26.28
+  },
+  {
+   "w": "Rich",
+   "line": 2,
+   "start": 26.49,
+   "end": 26.92
+  },
+  {
+   "w": "poor",
+   "line": 2,
+   "start": 26.92,
+   "end": 27.35
+  },
+  {
+   "w": "young",
+   "line": 2,
+   "start": 27.35,
+   "end": 27.78
+  },
+  {
+   "w": "old",
+   "line": 2,
+   "start": 27.78,
+   "end": 28.21
+  },
+  {
+   "w": "all",
+   "line": 2,
+   "start": 28.21,
+   "end": 28.64
+  },
+  {
+   "w": "in",
+   "line": 2,
+   "start": 28.64,
+   "end": 29.07
+  },
+  {
+   "w": "the",
+   "line": 2,
+   "start": 29.28,
+   "end": 29.48
+  },
+  {
+   "w": "same",
+   "line": 2,
+   "start": 29.77,
+   "end": 30.34
+  },
+  {
+   "w": "cloth",
+   "line": 2,
+   "start": 30.34,
+   "end": 30.91
+  },
+  {
+   "w": "With",
+   "line": 3,
+   "start": 31.2,
+   "end": 31.4
+  },
+  {
+   "w": "the",
+   "line": 3,
+   "start": 31.52,
+   "end": 31.68
+  },
+  {
+   "w": "same",
+   "line": 3,
+   "start": 31.68,
+   "end": 31.88
+  },
+  {
+   "w": "humility",
+   "line": 3,
+   "start": 32.08,
+   "end": 32.76
+  },
+  {
+   "w": "with",
+   "line": 3,
+   "start": 33.08,
+   "end": 33.71
+  },
+  {
+   "w": "the",
+   "line": 3,
+   "start": 33.71,
+   "end": 34.34
+  },
+  {
+   "w": "same",
+   "line": 3,
+   "start": 34.34,
+   "end": 34.97
+  },
+  {
+   "w": "tears",
+   "line": 3,
+   "start": 34.97,
+   "end": 35.6
+  },
+  {
+   "w": "They",
+   "line": 4,
+   "start": 35.92,
+   "end": 36.12
+  },
+  {
+   "w": "came",
+   "line": 4,
+   "start": 36.16,
+   "end": 36.36
+  },
+  {
+   "w": "from",
+   "line": 4,
+   "start": 36.4,
+   "end": 36.6
+  },
+  {
+   "w": "distant",
+   "line": 4,
+   "start": 36.8,
+   "end": 37.32
+  },
+  {
+   "w": "lands",
+   "line": 4,
+   "start": 37.65,
+   "end": 38.32
+  },
+  {
+   "w": "saving",
+   "line": 4,
+   "start": 38.32,
+   "end": 38.98
+  },
+  {
+   "w": "for",
+   "line": 4,
+   "start": 38.98,
+   "end": 39.64
+  },
+  {
+   "w": "years",
+   "line": 4,
+   "start": 39.64,
+   "end": 40.31
+  },
+  {
+   "w": "Chasing",
+   "line": 5,
+   "start": 40.64,
+   "end": 41.32
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 41.44,
+   "end": 41.64
+  },
+  {
+   "w": "dream",
+   "line": 5,
+   "start": 41.68,
+   "end": 42.12
+  },
+  {
+   "w": "chasing",
+   "line": 5,
+   "start": 43.28,
+   "end": 44.08
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 44.08,
+   "end": 44.28
+  },
+  {
+   "w": "promise",
+   "line": 5,
+   "start": 44.48,
+   "end": 45.16
+  },
+  {
+   "w": "My",
+   "line": 6,
+   "start": 46.32,
+   "end": 46.52
+  },
+  {
+   "w": "mother",
+   "line": 6,
+   "start": 46.64,
+   "end": 47.0
+  },
+  {
+   "w": "wished",
+   "line": 6,
+   "start": 47.12,
+   "end": 47.56
+  },
+  {
+   "w": "to",
+   "line": 6,
+   "start": 47.6,
+   "end": 47.76
+  },
+  {
+   "w": "go",
+   "line": 6,
+   "start": 47.76,
+   "end": 47.96
+  },
+  {
+   "w": "one",
+   "line": 6,
+   "start": 48.32,
+   "end": 48.52
+  },
+  {
+   "w": "day",
+   "line": 6,
+   "start": 48.8,
+   "end": 49.0
+  },
+  {
+   "w": "too",
+   "line": 6,
+   "start": 49.44,
+   "end": 50.08
+  },
+  {
+   "w": "Her",
+   "line": 7,
+   "start": 50.08,
+   "end": 50.32
+  },
+  {
+   "w": "eyes",
+   "line": 7,
+   "start": 50.32,
+   "end": 50.76
+  },
+  {
+   "w": "lit",
+   "line": 7,
+   "start": 50.8,
+   "end": 51.2
+  },
+  {
+   "w": "up",
+   "line": 7,
+   "start": 51.2,
+   "end": 51.4
+  },
+  {
+   "w": "\"One",
+   "line": 7,
+   "start": 51.57,
+   "end": 51.91
+  },
+  {
+   "w": "day,\"",
+   "line": 7,
+   "start": 52.08,
+   "end": 52.28
+  },
+  {
+   "w": "she",
+   "line": 7,
+   "start": 52.72,
+   "end": 52.92
+  },
+  {
+   "w": "said",
+   "line": 7,
+   "start": 53.04,
+   "end": 53.24
+  },
+  {
+   "w": "\"if",
+   "line": 7,
+   "start": 53.37,
+   "end": 53.63
+  },
+  {
+   "w": "Allah",
+   "line": 7,
+   "start": 53.76,
+   "end": 53.96
+  },
+  {
+   "w": "grants",
+   "line": 7,
+   "start": 54.48,
+   "end": 54.92
+  },
+  {
+   "w": "it\"",
+   "line": 7,
+   "start": 55.27,
+   "end": 55.97
+  },
+  {
+   "w": "Hearts",
+   "line": 8,
+   "start": 56.32,
+   "end": 56.92
+  },
+  {
+   "w": "turned",
+   "line": 8,
+   "start": 57.04,
+   "end": 57.48
+  },
+  {
+   "w": "toward",
+   "line": 8,
+   "start": 57.95,
+   "end": 58.89
+  },
+  {
+   "w": "the",
+   "line": 8,
+   "start": 59.36,
+   "end": 59.56
+  },
+  {
+   "w": "Kaaba",
+   "line": 8,
+   "start": 60.15,
+   "end": 61.32
+  },
+  {
+   "w": "All",
+   "line": 9,
+   "start": 61.32,
+   "end": 62.5
+  },
+  {
+   "w": "as",
+   "line": 9,
+   "start": 62.5,
+   "end": 63.68
+  },
+  {
+   "w": "one",
+   "line": 9,
+   "start": 63.68,
+   "end": 64.85
+  },
+  {
+   "w": "Pilgrims",
+   "line": 10,
+   "start": 65.44,
+   "end": 66.2
+  },
+  {
+   "w": "in",
+   "line": 10,
+   "start": 66.45,
+   "end": 66.94
+  },
+  {
+   "w": "white",
+   "line": 10,
+   "start": 66.94,
+   "end": 67.43
+  },
+  {
+   "w": "set",
+   "line": 10,
+   "start": 67.68,
+   "end": 67.88
+  },
+  {
+   "w": "out",
+   "line": 10,
+   "start": 68.0,
+   "end": 68.2
+  },
+  {
+   "w": "on",
+   "line": 10,
+   "start": 68.32,
+   "end": 68.52
+  },
+  {
+   "w": "the",
+   "line": 10,
+   "start": 68.56,
+   "end": 68.72
+  },
+  {
+   "w": "same",
+   "line": 10,
+   "start": 68.72,
+   "end": 68.92
+  },
+  {
+   "w": "road",
+   "line": 10,
+   "start": 69.04,
+   "end": 70.52
+  },
+  {
+   "w": "Some",
+   "line": 11,
+   "start": 70.63,
+   "end": 70.85
+  },
+  {
+   "w": "from",
+   "line": 11,
+   "start": 70.96,
+   "end": 71.16
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 71.44,
+   "end": 71.6
+  },
+  {
+   "w": "east",
+   "line": 11,
+   "start": 71.6,
+   "end": 72.24
+  },
+  {
+   "w": "some",
+   "line": 11,
+   "start": 72.24,
+   "end": 72.44
+  },
+  {
+   "w": "from",
+   "line": 11,
+   "start": 72.64,
+   "end": 72.84
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 73.04,
+   "end": 73.24
+  },
+  {
+   "w": "west",
+   "line": 11,
+   "start": 73.28,
+   "end": 74.04
+  },
+  {
+   "w": "all",
+   "line": 11,
+   "start": 74.08,
+   "end": 74.28
+  },
+  {
+   "w": "brothers",
+   "line": 11,
+   "start": 74.64,
+   "end": 75.08
+  },
+  {
+   "w": "Pilgrims",
+   "line": 12,
+   "start": 75.84,
+   "end": 76.6
+  },
+  {
+   "w": "in",
+   "line": 12,
+   "start": 76.67,
+   "end": 76.81
+  },
+  {
+   "w": "white",
+   "line": 12,
+   "start": 76.88,
+   "end": 77.24
+  },
+  {
+   "w": "at",
+   "line": 12,
+   "start": 77.52,
+   "end": 77.72
+  },
+  {
+   "w": "the",
+   "line": 12,
+   "start": 77.76,
+   "end": 77.84
+  },
+  {
+   "w": "same",
+   "line": 12,
+   "start": 77.84,
+   "end": 78.04
+  },
+  {
+   "w": "door",
+   "line": 12,
+   "start": 78.08,
+   "end": 78.68
+  },
+  {
+   "w": "All",
+   "line": 13,
+   "start": 78.72,
+   "end": 78.92
+  },
+  {
+   "w": "servants",
+   "line": 13,
+   "start": 79.2,
+   "end": 79.8
+  },
+  {
+   "w": "of",
+   "line": 13,
+   "start": 80.08,
+   "end": 80.16
+  },
+  {
+   "w": "the",
+   "line": 13,
+   "start": 80.32,
+   "end": 80.4
+  },
+  {
+   "w": "same",
+   "line": 13,
+   "start": 80.4,
+   "end": 80.6
+  },
+  {
+   "w": "Lord",
+   "line": 13,
+   "start": 80.64,
+   "end": 84.08
+  },
+  {
+   "w": "all",
+   "line": 13,
+   "start": 84.23,
+   "end": 84.53
+  },
+  {
+   "w": "with",
+   "line": 13,
+   "start": 84.08,
+   "end": 84.28
+  },
+  {
+   "w": "the",
+   "line": 13,
+   "start": 84.4,
+   "end": 84.56
+  },
+  {
+   "w": "same",
+   "line": 13,
+   "start": 84.56,
+   "end": 84.76
+  },
+  {
+   "w": "hope",
+   "line": 13,
+   "start": 85.12,
+   "end": 90.52
+  },
+  {
+   "w": "There",
+   "line": 14,
+   "start": 90.64,
+   "end": 91.0
+  },
+  {
+   "w": "no",
+   "line": 14,
+   "start": 91.04,
+   "end": 91.24
+  },
+  {
+   "w": "one",
+   "line": 14,
+   "start": 91.28,
+   "end": 91.48
+  },
+  {
+   "w": "asks",
+   "line": 14,
+   "start": 91.6,
+   "end": 92.04
+  },
+  {
+   "w": "your",
+   "line": 14,
+   "start": 92.08,
+   "end": 92.28
+  },
+  {
+   "w": "title",
+   "line": 14,
+   "start": 92.72,
+   "end": 93.48
+  },
+  {
+   "w": "no",
+   "line": 14,
+   "start": 93.6,
+   "end": 93.8
+  },
+  {
+   "w": "one",
+   "line": 14,
+   "start": 93.84,
+   "end": 94.04
+  },
+  {
+   "w": "counts",
+   "line": 14,
+   "start": 94.16,
+   "end": 94.6
+  },
+  {
+   "w": "your",
+   "line": 14,
+   "start": 94.72,
+   "end": 94.92
+  },
+  {
+   "w": "money",
+   "line": 14,
+   "start": 95.12,
+   "end": 96.4
+  },
+  {
+   "w": "Only",
+   "line": 15,
+   "start": 96.4,
+   "end": 96.84
+  },
+  {
+   "w": "your",
+   "line": 15,
+   "start": 96.88,
+   "end": 97.08
+  },
+  {
+   "w": "intention",
+   "line": 15,
+   "start": 97.76,
+   "end": 98.52
+  },
+  {
+   "w": "and",
+   "line": 15,
+   "start": 98.8,
+   "end": 99.0
+  },
+  {
+   "w": "your",
+   "line": 15,
+   "start": 99.04,
+   "end": 99.24
+  },
+  {
+   "w": "heart",
+   "line": 15,
+   "start": 99.44,
+   "end": 99.88
+  },
+  {
+   "w": "matter",
+   "line": 15,
+   "start": 100.07,
+   "end": 100.45
+  },
+  {
+   "w": "Patience",
+   "line": 16,
+   "start": 100.64,
+   "end": 102.6
+  },
+  {
+   "w": "humility",
+   "line": 16,
+   "start": 102.99,
+   "end": 103.78
+  },
+  {
+   "w": "unity",
+   "line": 16,
+   "start": 103.78,
+   "end": 104.58
+  },
+  {
+   "w": "forgiveness",
+   "line": 16,
+   "start": 104.58,
+   "end": 105.37
+  },
+  {
+   "w": "A",
+   "line": 17,
+   "start": 105.76,
+   "end": 105.92
+  },
+  {
+   "w": "pilgrim",
+   "line": 17,
+   "start": 105.92,
+   "end": 106.6
+  },
+  {
+   "w": "returns",
+   "line": 17,
+   "start": 107.12,
+   "end": 107.72
+  },
+  {
+   "w": "as",
+   "line": 17,
+   "start": 108.08,
+   "end": 108.24
+  },
+  {
+   "w": "if",
+   "line": 17,
+   "start": 108.24,
+   "end": 108.44
+  },
+  {
+   "w": "born",
+   "line": 17,
+   "start": 108.56,
+   "end": 109.0
+  },
+  {
+   "w": "again",
+   "line": 17,
+   "start": 109.12,
+   "end": 109.32
+  },
+  {
+   "w": "into",
+   "line": 17,
+   "start": 110.08,
+   "end": 110.28
+  },
+  {
+   "w": "the",
+   "line": 17,
+   "start": 110.8,
+   "end": 111.0
+  },
+  {
+   "w": "world",
+   "line": 17,
+   "start": 111.04,
+   "end": 111.8
+  },
+  {
+   "w": "Those",
+   "line": 18,
+   "start": 111.84,
+   "end": 112.12
+  },
+  {
+   "w": "who",
+   "line": 18,
+   "start": 112.16,
+   "end": 112.36
+  },
+  {
+   "w": "return",
+   "line": 18,
+   "start": 112.4,
+   "end": 112.84
+  },
+  {
+   "w": "tell",
+   "line": 18,
+   "start": 113.04,
+   "end": 113.45
+  },
+  {
+   "w": "it",
+   "line": 18,
+   "start": 113.45,
+   "end": 113.86
+  },
+  {
+   "w": "their",
+   "line": 18,
+   "start": 113.86,
+   "end": 114.27
+  },
+  {
+   "w": "eyes",
+   "line": 18,
+   "start": 114.48,
+   "end": 114.92
+  },
+  {
+   "w": "still",
+   "line": 18,
+   "start": 115.11,
+   "end": 115.49
+  },
+  {
+   "w": "shining",
+   "line": 18,
+   "start": 115.68,
+   "end": 116.2
+  },
+  {
+   "w": "\"I",
+   "line": 19,
+   "start": 116.8,
+   "end": 116.96
+  },
+  {
+   "w": "saw",
+   "line": 19,
+   "start": 116.96,
+   "end": 117.32
+  },
+  {
+   "w": "brotherhood",
+   "line": 19,
+   "start": 117.6,
+   "end": 118.36
+  },
+  {
+   "w": "there,\"",
+   "line": 19,
+   "start": 118.72,
+   "end": 118.92
+  },
+  {
+   "w": "they",
+   "line": 19,
+   "start": 119.37,
+   "end": 120.26
+  },
+  {
+   "w": "say",
+   "line": 19,
+   "start": 120.26,
+   "end": 121.15
+  },
+  {
+   "w": "\"There",
+   "line": 20,
+   "start": 121.6,
+   "end": 121.8
+  },
+  {
+   "w": "I",
+   "line": 20,
+   "start": 122.08,
+   "end": 122.28
+  },
+  {
+   "w": "understood",
+   "line": 20,
+   "start": 122.48,
+   "end": 123.08
+  },
+  {
+   "w": "my",
+   "line": 20,
+   "start": 123.92,
+   "end": 124.12
+  },
+  {
+   "w": "smallness",
+   "line": 20,
+   "start": 124.16,
+   "end": 125.0
+  },
+  {
+   "w": "and",
+   "line": 20,
+   "start": 125.12,
+   "end": 125.32
+  },
+  {
+   "w": "the",
+   "line": 20,
+   "start": 125.36,
+   "end": 125.52
+  },
+  {
+   "w": "greatness",
+   "line": 20,
+   "start": 125.52,
+   "end": 126.12
+  },
+  {
+   "w": "of",
+   "line": 20,
+   "start": 126.24,
+   "end": 126.44
+  },
+  {
+   "w": "Allah\"",
+   "line": 20,
+   "start": 126.48,
+   "end": 127.08
+  },
+  {
+   "w": "And",
+   "line": 21,
+   "start": 127.76,
+   "end": 127.96
+  },
+  {
+   "w": "their",
+   "line": 21,
+   "start": 128.16,
+   "end": 128.36
+  },
+  {
+   "w": "lives",
+   "line": 21,
+   "start": 129.05,
+   "end": 130.43
+  },
+  {
+   "w": "change",
+   "line": 21,
+   "start": 131.12,
+   "end": 133.72
+  },
+  {
+   "w": "O",
+   "line": 22,
+   "start": 133.83,
+   "end": 134.06
+  },
+  {
+   "w": "Lord",
+   "line": 22,
+   "start": 134.06,
+   "end": 134.29
+  },
+  {
+   "w": "accept",
+   "line": 22,
+   "start": 134.4,
+   "end": 134.84
+  },
+  {
+   "w": "those",
+   "line": 22,
+   "start": 135.04,
+   "end": 135.24
+  },
+  {
+   "w": "who",
+   "line": 22,
+   "start": 135.36,
+   "end": 135.56
+  },
+  {
+   "w": "were",
+   "line": 22,
+   "start": 135.68,
+   "end": 135.88
+  },
+  {
+   "w": "able",
+   "line": 22,
+   "start": 136.16,
+   "end": 136.36
+  },
+  {
+   "w": "to",
+   "line": 22,
+   "start": 136.56,
+   "end": 136.76
+  },
+  {
+   "w": "go",
+   "line": 22,
+   "start": 136.96,
+   "end": 137.16
+  },
+  {
+   "w": "And",
+   "line": 23,
+   "start": 138.16,
+   "end": 138.36
+  },
+  {
+   "w": "grant",
+   "line": 23,
+   "start": 138.48,
+   "end": 138.92
+  },
+  {
+   "w": "those",
+   "line": 23,
+   "start": 139.12,
+   "end": 139.32
+  },
+  {
+   "w": "who",
+   "line": 23,
+   "start": 139.52,
+   "end": 139.72
+  },
+  {
+   "w": "could",
+   "line": 23,
+   "start": 139.84,
+   "end": 140.04
+  },
+  {
+   "w": "not",
+   "line": 23,
+   "start": 140.24,
+   "end": 141.64
+  },
+  {
+   "w": "what",
+   "line": 23,
+   "start": 141.67,
+   "end": 141.74
+  },
+  {
+   "w": "suits",
+   "line": 23,
+   "start": 141.74,
+   "end": 141.81
+  },
+  {
+   "w": "Your",
+   "line": 23,
+   "start": 141.84,
+   "end": 142.04
+  },
+  {
+   "w": "will",
+   "line": 23,
+   "start": 142.4,
+   "end": 142.6
+  },
+  {
+   "w": "Bring",
+   "line": 24,
+   "start": 143.44,
+   "end": 143.8
+  },
+  {
+   "w": "every",
+   "line": 24,
+   "start": 143.92,
+   "end": 144.12
+  },
+  {
+   "w": "heart",
+   "line": 24,
+   "start": 144.64,
+   "end": 145.08
+  },
+  {
+   "w": "near",
+   "line": 24,
+   "start": 145.36,
+   "end": 145.68
+  },
+  {
+   "w": "to",
+   "line": 24,
+   "start": 145.68,
+   "end": 145.88
+  },
+  {
+   "w": "Your",
+   "line": 24,
+   "start": 146.0,
+   "end": 146.2
+  },
+  {
+   "w": "House",
+   "line": 24,
+   "start": 146.32,
+   "end": 146.68
+  },
+  {
+   "w": "and",
+   "line": 24,
+   "start": 146.72,
+   "end": 146.92
+  },
+  {
+   "w": "to",
+   "line": 24,
+   "start": 147.04,
+   "end": 147.24
+  },
+  {
+   "w": "You",
+   "line": 24,
+   "start": 147.36,
+   "end": 147.56
+  },
+  {
+   "w": "And",
+   "line": 25,
+   "start": 148.32,
+   "end": 148.52
+  },
+  {
+   "w": "unite",
+   "line": 25,
+   "start": 148.88,
+   "end": 149.4
+  },
+  {
+   "w": "the",
+   "line": 25,
+   "start": 150.08,
+   "end": 150.28
+  },
+  {
+   "w": "whole",
+   "line": 25,
+   "start": 150.4,
+   "end": 150.6
+  },
+  {
+   "w": "community",
+   "line": 25,
+   "start": 151.44,
+   "end": 152.12
+  },
+  {
+   "w": "in",
+   "line": 25,
+   "start": 152.64,
+   "end": 153.69
+  },
+  {
+   "w": "peace",
+   "line": 25,
+   "start": 153.69,
+   "end": 154.74
+  },
+  {
+   "w": "Pilgrims",
+   "line": 26,
+   "start": 154.74,
+   "end": 155.78
+  },
+  {
+   "w": "in",
+   "line": 26,
+   "start": 155.78,
+   "end": 156.83
+  },
+  {
+   "w": "white",
+   "line": 26,
+   "start": 156.83,
+   "end": 157.88
+  },
+  {
+   "w": "may",
+   "line": 26,
+   "start": 158.4,
+   "end": 158.6
+  },
+  {
+   "w": "your",
+   "line": 26,
+   "start": 158.8,
+   "end": 159.0
+  },
+  {
+   "w": "return",
+   "line": 26,
+   "start": 159.2,
+   "end": 159.72
+  },
+  {
+   "w": "be",
+   "line": 26,
+   "start": 159.92,
+   "end": 160.12
+  },
+  {
+   "w": "blessed",
+   "line": 26,
+   "start": 160.24,
+   "end": 160.68
+  },
+  {
+   "w": "Peace",
+   "line": 27,
+   "start": 161.04,
+   "end": 161.44
+  },
+  {
+   "w": "in",
+   "line": 27,
+   "start": 161.44,
+   "end": 161.64
+  },
+  {
+   "w": "your",
+   "line": 27,
+   "start": 161.76,
+   "end": 161.96
+  },
+  {
+   "w": "hearts",
+   "line": 27,
+   "start": 162.0,
+   "end": 164.12
+  },
+  {
+   "w": "thanks",
+   "line": 27,
+   "start": 164.39,
+   "end": 164.94
+  },
+  {
+   "w": "upon",
+   "line": 27,
+   "start": 164.94,
+   "end": 165.49
+  },
+  {
+   "w": "your",
+   "line": 27,
+   "start": 165.49,
+   "end": 166.04
+  },
+  {
+   "w": "tongues",
+   "line": 27,
+   "start": 166.04,
+   "end": 166.59
+  },
+  {
+   "w": "Pilgrims",
+   "line": 28,
+   "start": 166.59,
+   "end": 167.14
+  },
+  {
+   "w": "in",
+   "line": 28,
+   "start": 167.14,
+   "end": 167.69
+  },
+  {
+   "w": "white",
+   "line": 28,
+   "start": 167.69,
+   "end": 168.24
+  },
+  {
+   "w": "go",
+   "line": 28,
+   "start": 168.24,
+   "end": 168.79
+  },
+  {
+   "w": "on",
+   "line": 28,
+   "start": 168.79,
+   "end": 169.34
+  },
+  {
+   "w": "along",
+   "line": 28,
+   "start": 169.34,
+   "end": 169.89
+  },
+  {
+   "w": "your",
+   "line": 28,
+   "start": 169.89,
+   "end": 170.44
+  },
+  {
+   "w": "way",
+   "line": 28,
+   "start": 170.72,
+   "end": 170.92
+  },
+  {
+   "w": "And",
+   "line": 29,
+   "start": 171.44,
+   "end": 171.64
+  },
+  {
+   "w": "carry",
+   "line": 29,
+   "start": 171.76,
+   "end": 172.2
+  },
+  {
+   "w": "the",
+   "line": 29,
+   "start": 172.32,
+   "end": 172.52
+  },
+  {
+   "w": "light",
+   "line": 29,
+   "start": 173.59,
+   "end": 175.74
+  },
+  {
+   "w": "home",
+   "line": 29,
+   "start": 175.74,
+   "end": 177.89
+  },
+  {
+   "w": "to",
+   "line": 29,
+   "start": 178.96,
+   "end": 179.16
+  },
+  {
+   "w": "your",
+   "line": 29,
+   "start": 179.36,
+   "end": 179.56
+  },
+  {
+   "w": "houses",
+   "line": 29,
+   "start": 179.84,
+   "end": 196.6
+  },
+  {
+   "w": "All",
+   "line": 30,
+   "start": 196.75,
+   "end": 197.05
+  },
+  {
+   "w": "as",
+   "line": 30,
+   "start": 197.05,
+   "end": 197.35
+  },
+  {
+   "w": "one",
+   "line": 30,
+   "start": 197.35,
+   "end": 197.65
+  },
+  {
+   "w": "All",
+   "line": 31,
+   "start": 197.65,
+   "end": 197.95
+  },
+  {
+   "w": "as",
+   "line": 31,
+   "start": 197.95,
+   "end": 198.25
+  },
+  {
+   "w": "one",
+   "line": 31,
+   "start": 198.25,
+   "end": 198.55
+  }
+ ],
+ "align_tool": "sherpa-onnx nemo parakeet ctc 110m (offline)",
+ "title_tr": "Beyazlı Hacılar",
+ "glossary": {
+  "people": "insanlar",
+  "wrapped": "sarılı",
+  "white": "beyaz",
+  "toward": "doğru",
+  "direction": "yön",
+  "praying": "dua eden",
+  "dream": "hayal",
+  "chasing": "peşinde",
+  "promise": "söz",
+  "mother": "anne",
+  "wished": "diledi",
+  "eyes": "gözler",
+  "said": "dedi",
+  "allah": "Allah",
+  "turned": "döndü",
+  "kaaba": "Kâbe",
+  "road": "yol",
+  "east": "doğu",
+  "west": "batı",
+  "brothers": "erkek kardeşler",
+  "door": "kapı",
+  "servants": "kullar",
+  "asks": "soruyor",
+  "title": "unvan",
+  "counts": "sayar",
+  "intention": "niyet",
+  "heart": "kalp",
+  "matter": "önemli olmak",
+  "pilgrim": "hacı",
+  "returns": "döner",
+  "born": "doğmuş",
+  "brotherhood": "kardeşlik",
+  "understood": "anladı",
+  "smallness": "küçüklük",
+  "greatness": "büyüklük",
+  "lives": "yaşar",
+  "lord": "Rab",
+  "accept": "kabul etmek",
+  "able": "yapabilen",
+  "grant": "vermek, nasip etmek",
+  "suits": "yakışır",
+  "near": "yakın",
+  "house": "ev",
+  "unite": "birleştirmek",
+  "whole": "bütün",
+  "community": "topluluk",
+  "return": "dönmek",
+  "blessed": "mübarek",
+  "carry": "taşımak"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

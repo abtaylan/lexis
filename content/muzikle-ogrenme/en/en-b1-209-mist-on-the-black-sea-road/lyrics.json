@@ -1,0 +1,2225 @@
+{
+ "id": "en-b1-209-mist-on-the-black-sea-road",
+ "lang": "en",
+ "level": "B1",
+ "title": "Mist on the Black Sea Road",
+ "theme": "black-sea",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Morning climbs the green hills slowly",
+   "section": "verse1",
+   "start": 24.88,
+   "end": 28.12,
+   "check": false,
+   "tr": "Sabah yeşil tepelere yavaşça tırmanıyor",
+   "target_words": [
+    "climbs",
+    "green",
+    "hills"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "climbs",
+     "distractors": [
+      "alone",
+      "take",
+      "road"
+     ],
+     "pause_at": 25.44,
+     "resume_from": 25.44,
+     "word_end": 26.04
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Mist is sleeping on the tea",
+   "section": "verse1",
+   "start": 28.43,
+   "end": 31.72,
+   "check": false,
+   "tr": "Sis çayın üzerinde uyuyor",
+   "target_words": [
+    "sleeping"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "sleeping",
+     "distractors": [
+      "window",
+      "country",
+      "climbs"
+     ],
+     "pause_at": 30.0,
+     "resume_from": 30.0,
+     "word_end": 30.6
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "A grandmother hums by the window",
+   "section": "verse1",
+   "start": 32.32,
+   "end": 35.32,
+   "check": false,
+   "tr": "Bir nine pencerenin kenarında mırıldanıyor",
+   "target_words": [
+    "grandmother",
+    "hums",
+    "window"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "grandmother",
+     "distractors": [
+      "fishermen",
+      "mountains",
+      "sleeping"
+     ],
+     "pause_at": 32.56,
+     "resume_from": 32.56,
+     "word_end": 33.32
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Waiting for the boats from sea",
+   "section": "verse1",
+   "start": 36.32,
+   "end": 41.32,
+   "check": false,
+   "tr": "Denizden gelecek tekneleri bekleyerek",
+   "target_words": [
+    "boats"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "boats",
+     "distractors": [
+      "softly",
+      "note",
+      "hills"
+     ],
+     "pause_at": 37.44,
+     "resume_from": 37.44,
+     "word_end": 37.96
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Rain is writing on the rooftops",
+   "section": "verse2",
+   "start": 41.44,
+   "end": 44.76,
+   "check": false,
+   "tr": "Yağmur çatılara yazıyor",
+   "target_words": [
+    "writing",
+    "rooftops"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "writing",
+     "distractors": [
+      "children",
+      "stone",
+      "land"
+     ],
+     "pause_at": 42.08,
+     "resume_from": 42.08,
+     "word_end": 42.6
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Rivers sing down every stone",
+   "section": "verse2",
+   "start": 44.88,
+   "end": 48.36,
+   "check": false,
+   "tr": "Nehirler her taşın üzerinden şarkı söyler",
+   "target_words": [
+    "sing",
+    "stone"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "stone",
+     "distractors": [
+      "leads",
+      "someone",
+      "children"
+     ],
+     "pause_at": 46.72,
+     "resume_from": 46.72,
+     "word_end": 48.36
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Every road here leads to someone",
+   "section": "verse2",
+   "start": 48.48,
+   "end": 51.8,
+   "check": false,
+   "tr": "Buradaki her yol birine çıkar",
+   "target_words": [
+    "road",
+    "leads",
+    "someone"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "road",
+     "distractors": [
+      "home",
+      "morning",
+      "bring"
+     ],
+     "pause_at": 48.88,
+     "resume_from": 48.88,
+     "word_end": 49.24
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "No one walks these hills alone",
+   "section": "verse2",
+   "start": 51.84,
+   "end": 55.27,
+   "check": false,
+   "tr": "Bu tepelerde kimse yalnız yürümez",
+   "target_words": [
+    "walks",
+    "alone"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "alone",
+     "distractors": [
+      "comes",
+      "boats",
+      "across"
+     ],
+     "pause_at": 55.25,
+     "resume_from": 55.25,
+     "word_end": 55.27
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Hear the kemençe calling",
+   "section": "pre",
+   "start": 55.28,
+   "end": 57.88,
+   "check": false,
+   "tr": "Kemençenin çağırışını duy",
+   "target_words": [
+    "kemene",
+    "calling"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "kemene",
+     "distractors": [
+      "someone",
+      "black",
+      "give"
+     ],
+     "pause_at": 56.21,
+     "resume_from": 56.21,
+     "word_end": 56.87
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Hear it calling you home",
+   "section": "pre",
+   "start": 58.64,
+   "end": 60.76,
+   "check": false,
+   "tr": "Seni eve çağırdığını duy",
+   "target_words": [
+    "calling",
+    "home"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "home",
+     "distractors": [
+      "hold",
+      "walks",
+      "forget"
+     ],
+     "pause_at": 60.56,
+     "resume_from": 60.56,
+     "word_end": 60.76
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Oh Black Sea, sing me softly",
+   "section": "chorus",
+   "start": 61.15,
+   "end": 65.85,
+   "check": true,
+   "tr": "Ey Karadeniz, bana yumuşakça şarkı söyle",
+   "target_words": [
+    "black",
+    "sing",
+    "softly"
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Through the fog and through the rain",
+   "section": "chorus",
+   "start": 66.24,
+   "end": 68.92,
+   "check": false,
+   "tr": "Sisin ve yağmurun içinden",
+   "target_words": [
+    "rain"
+   ],
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "rain",
+     "distractors": [
+      "someone",
+      "green",
+      "hills"
+     ],
+     "pause_at": 68.48,
+     "resume_from": 68.48,
+     "word_end": 68.92
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Oh Black Sea, hold my people",
+   "section": "chorus",
+   "start": 70.88,
+   "end": 72.28,
+   "check": true,
+   "tr": "Ey Karadeniz, halkımı koru",
+   "target_words": [
+    "black",
+    "hold",
+    "people"
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Till the sun comes up again",
+   "section": "chorus",
+   "start": 72.96,
+   "end": 84.12,
+   "check": false,
+   "tr": "Güneş yeniden doğana kadar",
+   "target_words": [
+    "comes"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "comes",
+     "distractors": [
+      "hums",
+      "small",
+      "young"
+     ],
+     "pause_at": 74.24,
+     "resume_from": 74.24,
+     "word_end": 74.76
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "Fishermen bring in the morning",
+   "section": "verse3",
+   "start": 98.16,
+   "end": 100.6,
+   "check": false,
+   "tr": "Balıkçılar sabahı getiriyor",
+   "target_words": [
+    "bring",
+    "morning"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "bring",
+     "distractors": [
+      "home",
+      "children",
+      "clouds"
+     ],
+     "pause_at": 99.04,
+     "resume_from": 99.04,
+     "word_end": 99.4
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "Silver nets and salty hands",
+   "section": "verse3",
+   "start": 101.04,
+   "end": 103.8,
+   "check": false,
+   "tr": "Gümüş ağlar ve tuzlu eller",
+   "target_words": [
+    "nets",
+    "salty",
+    "hands"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "salty",
+     "distractors": [
+      "away",
+      "teach",
+      "across"
+     ],
+     "pause_at": 102.16,
+     "resume_from": 102.16,
+     "word_end": 102.76
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "Children dance upon the meadow",
+   "section": "verse3",
+   "start": 103.92,
+   "end": 106.04,
+   "check": false,
+   "tr": "Çocuklar çayırda dans ediyor",
+   "target_words": [
+    "dance",
+    "upon",
+    "meadow"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "dance",
+     "distractors": [
+      "hills",
+      "land",
+      "climbs"
+     ],
+     "pause_at": 104.48,
+     "resume_from": 104.48,
+     "word_end": 104.92
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "text": "Hand in hand across the land",
+   "section": "verse3",
+   "start": 106.24,
+   "end": 108.92,
+   "check": false,
+   "tr": "Bu toprakta el ele",
+   "target_words": [
+    "hand",
+    "across",
+    "land"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "across",
+     "distractors": [
+      "softly",
+      "village",
+      "live"
+     ],
+     "pause_at": 107.28,
+     "resume_from": 107.28,
+     "word_end": 107.64
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "text": "Far from home the young ones travel",
+   "section": "verse4",
+   "start": 108.96,
+   "end": 111.56,
+   "check": false,
+   "tr": "Evden uzakta gençler yolculuğa çıkıyor",
+   "target_words": [
+    "home",
+    "young",
+    "ones"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "home",
+     "distractors": [
+      "take",
+      "note",
+      "meadow"
+     ],
+     "pause_at": 109.6,
+     "resume_from": 109.6,
+     "word_end": 109.8
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "text": "But a song can find the way",
+   "section": "verse4",
+   "start": 112.48,
+   "end": 115.0,
+   "check": false,
+   "tr": "Ama bir şarkı yolunu bulabilir",
+   "target_words": [
+    "song",
+    "find"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "find",
+     "distractors": [
+      "stone",
+      "rain",
+      "slowly"
+     ],
+     "pause_at": 114.08,
+     "resume_from": 114.08,
+     "word_end": 114.28
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "Every note is a small doorway",
+   "section": "verse4",
+   "start": 116.0,
+   "end": 118.68,
+   "check": false,
+   "tr": "Her nota küçük bir kapı",
+   "target_words": [
+    "note",
+    "small",
+    "doorway"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "note",
+     "distractors": [
+      "take",
+      "window",
+      "softly"
+     ],
+     "pause_at": 116.56,
+     "resume_from": 116.56,
+     "word_end": 117.0
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "text": "To a village far away",
+   "section": "verse4",
+   "start": 119.36,
+   "end": 122.4,
+   "check": false,
+   "tr": "Uzaktaki bir köye",
+   "target_words": [
+    "village",
+    "away"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "away",
+     "distractors": [
+      "across",
+      "country",
+      "climbs"
+     ],
+     "pause_at": 121.54,
+     "resume_from": 121.54,
+     "word_end": 122.4
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "text": "Oh Black Sea, sing me softly",
+   "section": "chorus",
+   "start": 122.4,
+   "end": 127.0,
+   "check": false,
+   "tr": "Ey Karadeniz, bana yumuşakça şarkı söyle",
+   "target_words": [
+    "black",
+    "sing",
+    "softly"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "black",
+     "distractors": [
+      "climbs",
+      "stone",
+      "someone"
+     ],
+     "pause_at": 123.26,
+     "resume_from": 123.26,
+     "word_end": 124.13
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "text": "Through the fog and through the rain",
+   "section": "chorus",
+   "start": 127.36,
+   "end": 130.2,
+   "check": false,
+   "tr": "Sisin ve yağmurun içinden",
+   "target_words": [
+    "rain"
+   ],
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "rain",
+     "distractors": [
+      "village",
+      "window",
+      "keep"
+     ],
+     "pause_at": 129.68,
+     "resume_from": 129.68,
+     "word_end": 130.2
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Oh Black Sea, hold my people",
+   "section": "chorus",
+   "start": 130.39,
+   "end": 133.48,
+   "check": false,
+   "tr": "Ey Karadeniz, halkımı koru",
+   "target_words": [
+    "black",
+    "hold",
+    "people"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "black",
+     "distractors": [
+      "give",
+      "kemene",
+      "silver"
+     ],
+     "pause_at": 130.78,
+     "resume_from": 130.78,
+     "word_end": 131.17
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "text": "Till the sun comes up again",
+   "section": "chorus",
+   "start": 134.08,
+   "end": 136.6,
+   "check": false,
+   "tr": "Güneş yeniden doğana kadar",
+   "target_words": [
+    "comes"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "comes",
+     "distractors": [
+      "find",
+      "alone",
+      "window"
+     ],
+     "pause_at": 135.44,
+     "resume_from": 135.44,
+     "word_end": 135.88
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "text": "Mountains keep what we forget",
+   "section": "bridge",
+   "start": 143.84,
+   "end": 147.08,
+   "check": false,
+   "tr": "Dağlar unuttuklarımızı saklar",
+   "target_words": [
+    "keep",
+    "forget"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "keep",
+     "distractors": [
+      "morning",
+      "hills",
+      "away"
+     ],
+     "pause_at": 144.61,
+     "resume_from": 144.61,
+     "word_end": 144.95
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "text": "Rivers carry what we give",
+   "section": "bridge",
+   "start": 147.2,
+   "end": 150.43,
+   "check": false,
+   "tr": "Nehirler verdiğimizi taşır",
+   "target_words": [
+    "carry",
+    "give"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "give",
+     "distractors": [
+      "nets",
+      "hand",
+      "home"
+     ],
+     "pause_at": 149.85,
+     "resume_from": 149.85,
+     "word_end": 150.43
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "text": "One more dance beneath the clouds",
+   "section": "bridge",
+   "start": 150.72,
+   "end": 154.12,
+   "check": false,
+   "tr": "Bulutların altında bir dans daha",
+   "target_words": [
+    "dance",
+    "beneath",
+    "clouds"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "dance",
+     "distractors": [
+      "children",
+      "rain",
+      "hear"
+     ],
+     "pause_at": 151.36,
+     "resume_from": 151.36,
+     "word_end": 151.72
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "text": "Teach us how to live",
+   "section": "bridge",
+   "start": 154.24,
+   "end": 159.11,
+   "check": false,
+   "tr": "Bize nasıl yaşayacağımızı öğret",
+   "target_words": [
+    "live"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "live",
+     "distractors": [
+      "boats",
+      "mist",
+      "salty"
+     ],
+     "pause_at": 157.87,
+     "resume_from": 157.87,
+     "word_end": 159.11
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "Oh Black Sea, sing me softly",
+   "section": "finalchorus",
+   "start": 159.11,
+   "end": 163.92,
+   "check": false,
+   "tr": "Ey Karadeniz, bana yumuşakça şarkı söyle",
+   "target_words": [
+    "black",
+    "sing",
+    "softly"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "black",
+     "distractors": [
+      "take",
+      "live",
+      "hear"
+     ],
+     "pause_at": 160.36,
+     "resume_from": 160.36,
+     "word_end": 161.61
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "text": "Through the fog and through the rain",
+   "section": "finalchorus",
+   "start": 165.04,
+   "end": 167.96,
+   "check": false,
+   "tr": "Sisin ve yağmurun içinden",
+   "target_words": [
+    "rain"
+   ],
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "rain",
+     "distractors": [
+      "doorway",
+      "land",
+      "village"
+     ],
+     "pause_at": 167.44,
+     "resume_from": 167.44,
+     "word_end": 167.96
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "text": "Oh Black Sea, you are my country",
+   "section": "finalchorus",
+   "start": 168.14,
+   "end": 171.48,
+   "check": true,
+   "tr": "Ey Karadeniz, sen benim vatanımsın",
+   "target_words": [
+    "black",
+    "country"
+   ]
+  },
+  {
+   "i": 33,
+   "text": "Take me home again",
+   "section": "finalchorus",
+   "start": 173.04,
+   "end": 174.84,
+   "check": false,
+   "tr": "Beni yine eve götür",
+   "target_words": [
+    "home"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "home",
+     "distractors": [
+      "village",
+      "clouds",
+      "people"
+     ],
+     "pause_at": 174.16,
+     "resume_from": 174.16,
+     "word_end": 174.36
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "text": "Mist on the road",
+   "section": "outro",
+   "start": 175.01,
+   "end": 176.37,
+   "check": true,
+   "tr": "Yolda sis",
+   "target_words": [
+    "road"
+   ]
+  },
+  {
+   "i": 35,
+   "text": "Mist on the road",
+   "section": "outro",
+   "start": 176.37,
+   "end": 177.96,
+   "check": false,
+   "tr": "Yolda sis",
+   "target_words": [
+    "road"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "road",
+     "distractors": [
+      "nets",
+      "village",
+      "hand"
+     ],
+     "pause_at": 177.52,
+     "resume_from": 177.52,
+     "word_end": 177.96
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Morning",
+   "line": 0,
+   "start": 24.88,
+   "end": 25.4
+  },
+  {
+   "w": "climbs",
+   "line": 0,
+   "start": 25.44,
+   "end": 26.04
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "start": 26.16,
+   "end": 26.36
+  },
+  {
+   "w": "green",
+   "line": 0,
+   "start": 26.56,
+   "end": 27.0
+  },
+  {
+   "w": "hills",
+   "line": 0,
+   "start": 27.12,
+   "end": 27.56
+  },
+  {
+   "w": "slowly",
+   "line": 0,
+   "start": 27.76,
+   "end": 28.12
+  },
+  {
+   "w": "Mist",
+   "line": 1,
+   "start": 28.43,
+   "end": 29.06
+  },
+  {
+   "w": "is",
+   "line": 1,
+   "start": 29.06,
+   "end": 29.69
+  },
+  {
+   "w": "sleeping",
+   "line": 1,
+   "start": 30.0,
+   "end": 30.6
+  },
+  {
+   "w": "on",
+   "line": 1,
+   "start": 30.72,
+   "end": 30.92
+  },
+  {
+   "w": "the",
+   "line": 1,
+   "start": 31.04,
+   "end": 31.24
+  },
+  {
+   "w": "tea",
+   "line": 1,
+   "start": 31.28,
+   "end": 31.72
+  },
+  {
+   "w": "A",
+   "line": 2,
+   "start": 32.32,
+   "end": 32.52
+  },
+  {
+   "w": "grandmother",
+   "line": 2,
+   "start": 32.56,
+   "end": 33.32
+  },
+  {
+   "w": "hums",
+   "line": 2,
+   "start": 33.52,
+   "end": 33.96
+  },
+  {
+   "w": "by",
+   "line": 2,
+   "start": 34.08,
+   "end": 34.28
+  },
+  {
+   "w": "the",
+   "line": 2,
+   "start": 34.4,
+   "end": 34.6
+  },
+  {
+   "w": "window",
+   "line": 2,
+   "start": 34.8,
+   "end": 35.32
+  },
+  {
+   "w": "Waiting",
+   "line": 3,
+   "start": 36.32,
+   "end": 36.88
+  },
+  {
+   "w": "for",
+   "line": 3,
+   "start": 36.88,
+   "end": 37.08
+  },
+  {
+   "w": "the",
+   "line": 3,
+   "start": 37.2,
+   "end": 37.4
+  },
+  {
+   "w": "boats",
+   "line": 3,
+   "start": 37.44,
+   "end": 37.96
+  },
+  {
+   "w": "from",
+   "line": 3,
+   "start": 38.11,
+   "end": 38.41
+  },
+  {
+   "w": "sea",
+   "line": 3,
+   "start": 38.56,
+   "end": 41.32
+  },
+  {
+   "w": "Rain",
+   "line": 4,
+   "start": 41.44,
+   "end": 41.84
+  },
+  {
+   "w": "is",
+   "line": 4,
+   "start": 41.84,
+   "end": 42.04
+  },
+  {
+   "w": "writing",
+   "line": 4,
+   "start": 42.08,
+   "end": 42.6
+  },
+  {
+   "w": "on",
+   "line": 4,
+   "start": 42.72,
+   "end": 42.92
+  },
+  {
+   "w": "the",
+   "line": 4,
+   "start": 42.96,
+   "end": 43.12
+  },
+  {
+   "w": "rooftops",
+   "line": 4,
+   "start": 43.28,
+   "end": 44.76
+  },
+  {
+   "w": "Rivers",
+   "line": 5,
+   "start": 44.88,
+   "end": 45.44
+  },
+  {
+   "w": "sing",
+   "line": 5,
+   "start": 45.44,
+   "end": 45.8
+  },
+  {
+   "w": "down",
+   "line": 5,
+   "start": 45.84,
+   "end": 46.04
+  },
+  {
+   "w": "every",
+   "line": 5,
+   "start": 46.32,
+   "end": 46.52
+  },
+  {
+   "w": "stone",
+   "line": 5,
+   "start": 46.72,
+   "end": 48.36
+  },
+  {
+   "w": "Every",
+   "line": 6,
+   "start": 48.48,
+   "end": 48.76
+  },
+  {
+   "w": "road",
+   "line": 6,
+   "start": 48.88,
+   "end": 49.24
+  },
+  {
+   "w": "here",
+   "line": 6,
+   "start": 49.28,
+   "end": 49.48
+  },
+  {
+   "w": "leads",
+   "line": 6,
+   "start": 49.52,
+   "end": 49.92
+  },
+  {
+   "w": "to",
+   "line": 6,
+   "start": 49.92,
+   "end": 50.12
+  },
+  {
+   "w": "someone",
+   "line": 6,
+   "start": 50.32,
+   "end": 51.8
+  },
+  {
+   "w": "No",
+   "line": 7,
+   "start": 51.84,
+   "end": 52.04
+  },
+  {
+   "w": "one",
+   "line": 7,
+   "start": 52.08,
+   "end": 52.28
+  },
+  {
+   "w": "walks",
+   "line": 7,
+   "start": 52.32,
+   "end": 52.76
+  },
+  {
+   "w": "these",
+   "line": 7,
+   "start": 52.8,
+   "end": 52.96
+  },
+  {
+   "w": "hills",
+   "line": 7,
+   "start": 52.96,
+   "end": 55.24
+  },
+  {
+   "w": "alone",
+   "line": 7,
+   "start": 55.25,
+   "end": 55.27
+  },
+  {
+   "w": "Hear",
+   "line": 8,
+   "start": 55.28,
+   "end": 55.64
+  },
+  {
+   "w": "the",
+   "line": 8,
+   "start": 55.68,
+   "end": 55.88
+  },
+  {
+   "w": "kemençe",
+   "line": 8,
+   "start": 56.21,
+   "end": 56.87
+  },
+  {
+   "w": "calling",
+   "line": 8,
+   "start": 57.2,
+   "end": 57.88
+  },
+  {
+   "w": "Hear",
+   "line": 9,
+   "start": 58.64,
+   "end": 59.0
+  },
+  {
+   "w": "it",
+   "line": 9,
+   "start": 59.04,
+   "end": 59.4
+  },
+  {
+   "w": "calling",
+   "line": 9,
+   "start": 59.44,
+   "end": 59.96
+  },
+  {
+   "w": "you",
+   "line": 9,
+   "start": 60.08,
+   "end": 60.28
+  },
+  {
+   "w": "home",
+   "line": 9,
+   "start": 60.56,
+   "end": 60.76
+  },
+  {
+   "w": "Oh",
+   "line": 10,
+   "start": 61.15,
+   "end": 61.93
+  },
+  {
+   "w": "Black",
+   "line": 10,
+   "start": 61.93,
+   "end": 62.72
+  },
+  {
+   "w": "Sea",
+   "line": 10,
+   "start": 62.72,
+   "end": 63.5
+  },
+  {
+   "w": "sing",
+   "line": 10,
+   "start": 63.5,
+   "end": 64.28
+  },
+  {
+   "w": "me",
+   "line": 10,
+   "start": 64.28,
+   "end": 65.07
+  },
+  {
+   "w": "softly",
+   "line": 10,
+   "start": 65.07,
+   "end": 65.85
+  },
+  {
+   "w": "Through",
+   "line": 11,
+   "start": 66.24,
+   "end": 66.44
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 66.56,
+   "end": 66.76
+  },
+  {
+   "w": "fog",
+   "line": 11,
+   "start": 66.88,
+   "end": 67.32
+  },
+  {
+   "w": "and",
+   "line": 11,
+   "start": 67.44,
+   "end": 67.64
+  },
+  {
+   "w": "through",
+   "line": 11,
+   "start": 67.84,
+   "end": 68.04
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 68.32,
+   "end": 68.48
+  },
+  {
+   "w": "rain",
+   "line": 11,
+   "start": 68.48,
+   "end": 68.92
+  },
+  {
+   "w": "Oh",
+   "line": 12,
+   "start": 70.88,
+   "end": 71.08
+  },
+  {
+   "w": "Black",
+   "line": 12,
+   "start": 71.14,
+   "end": 71.27
+  },
+  {
+   "w": "Sea",
+   "line": 12,
+   "start": 71.27,
+   "end": 71.4
+  },
+  {
+   "w": "hold",
+   "line": 12,
+   "start": 71.4,
+   "end": 71.53
+  },
+  {
+   "w": "my",
+   "line": 12,
+   "start": 71.6,
+   "end": 71.8
+  },
+  {
+   "w": "people",
+   "line": 12,
+   "start": 72.08,
+   "end": 72.28
+  },
+  {
+   "w": "Till",
+   "line": 13,
+   "start": 72.96,
+   "end": 73.4
+  },
+  {
+   "w": "the",
+   "line": 13,
+   "start": 73.44,
+   "end": 73.6
+  },
+  {
+   "w": "sun",
+   "line": 13,
+   "start": 73.6,
+   "end": 74.04
+  },
+  {
+   "w": "comes",
+   "line": 13,
+   "start": 74.24,
+   "end": 74.76
+  },
+  {
+   "w": "up",
+   "line": 13,
+   "start": 74.8,
+   "end": 75.0
+  },
+  {
+   "w": "again",
+   "line": 13,
+   "start": 75.28,
+   "end": 84.12
+  },
+  {
+   "w": "Fishermen",
+   "line": 14,
+   "start": 98.16,
+   "end": 99.0
+  },
+  {
+   "w": "bring",
+   "line": 14,
+   "start": 99.04,
+   "end": 99.4
+  },
+  {
+   "w": "in",
+   "line": 14,
+   "start": 99.52,
+   "end": 99.72
+  },
+  {
+   "w": "the",
+   "line": 14,
+   "start": 99.76,
+   "end": 99.96
+  },
+  {
+   "w": "morning",
+   "line": 14,
+   "start": 100.08,
+   "end": 100.6
+  },
+  {
+   "w": "Silver",
+   "line": 15,
+   "start": 101.04,
+   "end": 101.52
+  },
+  {
+   "w": "nets",
+   "line": 15,
+   "start": 101.52,
+   "end": 101.96
+  },
+  {
+   "w": "and",
+   "line": 15,
+   "start": 102.0,
+   "end": 102.16
+  },
+  {
+   "w": "salty",
+   "line": 15,
+   "start": 102.16,
+   "end": 102.76
+  },
+  {
+   "w": "hands",
+   "line": 15,
+   "start": 102.8,
+   "end": 103.8
+  },
+  {
+   "w": "Children",
+   "line": 16,
+   "start": 103.92,
+   "end": 104.44
+  },
+  {
+   "w": "dance",
+   "line": 16,
+   "start": 104.48,
+   "end": 104.92
+  },
+  {
+   "w": "upon",
+   "line": 16,
+   "start": 104.96,
+   "end": 105.32
+  },
+  {
+   "w": "the",
+   "line": 16,
+   "start": 105.36,
+   "end": 105.52
+  },
+  {
+   "w": "meadow",
+   "line": 16,
+   "start": 105.52,
+   "end": 106.04
+  },
+  {
+   "w": "Hand",
+   "line": 17,
+   "start": 106.24,
+   "end": 106.44
+  },
+  {
+   "w": "in",
+   "line": 17,
+   "start": 106.56,
+   "end": 106.76
+  },
+  {
+   "w": "hand",
+   "line": 17,
+   "start": 106.8,
+   "end": 107.0
+  },
+  {
+   "w": "across",
+   "line": 17,
+   "start": 107.28,
+   "end": 107.64
+  },
+  {
+   "w": "the",
+   "line": 17,
+   "start": 107.76,
+   "end": 107.92
+  },
+  {
+   "w": "land",
+   "line": 17,
+   "start": 107.92,
+   "end": 108.92
+  },
+  {
+   "w": "Far",
+   "line": 18,
+   "start": 108.96,
+   "end": 109.32
+  },
+  {
+   "w": "from",
+   "line": 18,
+   "start": 109.36,
+   "end": 109.56
+  },
+  {
+   "w": "home",
+   "line": 18,
+   "start": 109.6,
+   "end": 109.8
+  },
+  {
+   "w": "the",
+   "line": 18,
+   "start": 110.08,
+   "end": 110.16
+  },
+  {
+   "w": "young",
+   "line": 18,
+   "start": 110.16,
+   "end": 110.48
+  },
+  {
+   "w": "ones",
+   "line": 18,
+   "start": 110.48,
+   "end": 110.92
+  },
+  {
+   "w": "travel",
+   "line": 18,
+   "start": 111.04,
+   "end": 111.56
+  },
+  {
+   "w": "But",
+   "line": 19,
+   "start": 112.48,
+   "end": 112.68
+  },
+  {
+   "w": "a",
+   "line": 19,
+   "start": 112.8,
+   "end": 112.96
+  },
+  {
+   "w": "song",
+   "line": 19,
+   "start": 112.96,
+   "end": 113.4
+  },
+  {
+   "w": "can",
+   "line": 19,
+   "start": 113.52,
+   "end": 113.72
+  },
+  {
+   "w": "find",
+   "line": 19,
+   "start": 114.08,
+   "end": 114.28
+  },
+  {
+   "w": "the",
+   "line": 19,
+   "start": 114.41,
+   "end": 114.67
+  },
+  {
+   "w": "way",
+   "line": 19,
+   "start": 114.8,
+   "end": 115.0
+  },
+  {
+   "w": "Every",
+   "line": 20,
+   "start": 116.0,
+   "end": 116.36
+  },
+  {
+   "w": "note",
+   "line": 20,
+   "start": 116.56,
+   "end": 117.0
+  },
+  {
+   "w": "is",
+   "line": 20,
+   "start": 117.2,
+   "end": 117.4
+  },
+  {
+   "w": "a",
+   "line": 20,
+   "start": 117.52,
+   "end": 117.68
+  },
+  {
+   "w": "small",
+   "line": 20,
+   "start": 117.68,
+   "end": 117.88
+  },
+  {
+   "w": "doorway",
+   "line": 20,
+   "start": 118.24,
+   "end": 118.68
+  },
+  {
+   "w": "To",
+   "line": 21,
+   "start": 119.36,
+   "end": 119.56
+  },
+  {
+   "w": "a",
+   "line": 21,
+   "start": 119.68,
+   "end": 119.88
+  },
+  {
+   "w": "village",
+   "line": 21,
+   "start": 119.92,
+   "end": 120.24
+  },
+  {
+   "w": "far",
+   "line": 21,
+   "start": 120.67,
+   "end": 121.54
+  },
+  {
+   "w": "away",
+   "line": 21,
+   "start": 121.54,
+   "end": 122.4
+  },
+  {
+   "w": "Oh",
+   "line": 22,
+   "start": 122.4,
+   "end": 123.26
+  },
+  {
+   "w": "Black",
+   "line": 22,
+   "start": 123.26,
+   "end": 124.13
+  },
+  {
+   "w": "Sea",
+   "line": 22,
+   "start": 124.56,
+   "end": 124.76
+  },
+  {
+   "w": "sing",
+   "line": 22,
+   "start": 125.12,
+   "end": 125.4
+  },
+  {
+   "w": "me",
+   "line": 22,
+   "start": 125.6,
+   "end": 125.8
+  },
+  {
+   "w": "softly",
+   "line": 22,
+   "start": 126.24,
+   "end": 127.0
+  },
+  {
+   "w": "Through",
+   "line": 23,
+   "start": 127.36,
+   "end": 127.64
+  },
+  {
+   "w": "the",
+   "line": 23,
+   "start": 127.68,
+   "end": 127.88
+  },
+  {
+   "w": "fog",
+   "line": 23,
+   "start": 128.08,
+   "end": 128.44
+  },
+  {
+   "w": "and",
+   "line": 23,
+   "start": 128.56,
+   "end": 128.76
+  },
+  {
+   "w": "through",
+   "line": 23,
+   "start": 129.04,
+   "end": 129.24
+  },
+  {
+   "w": "the",
+   "line": 23,
+   "start": 129.44,
+   "end": 129.64
+  },
+  {
+   "w": "rain",
+   "line": 23,
+   "start": 129.68,
+   "end": 130.2
+  },
+  {
+   "w": "Oh",
+   "line": 24,
+   "start": 130.39,
+   "end": 130.78
+  },
+  {
+   "w": "Black",
+   "line": 24,
+   "start": 130.78,
+   "end": 131.17
+  },
+  {
+   "w": "Sea",
+   "line": 24,
+   "start": 131.36,
+   "end": 131.56
+  },
+  {
+   "w": "hold",
+   "line": 24,
+   "start": 132.0,
+   "end": 132.36
+  },
+  {
+   "w": "my",
+   "line": 24,
+   "start": 132.72,
+   "end": 132.92
+  },
+  {
+   "w": "people",
+   "line": 24,
+   "start": 133.28,
+   "end": 133.48
+  },
+  {
+   "w": "Till",
+   "line": 25,
+   "start": 134.08,
+   "end": 134.44
+  },
+  {
+   "w": "the",
+   "line": 25,
+   "start": 134.56,
+   "end": 134.72
+  },
+  {
+   "w": "sun",
+   "line": 25,
+   "start": 134.72,
+   "end": 135.16
+  },
+  {
+   "w": "comes",
+   "line": 25,
+   "start": 135.44,
+   "end": 135.88
+  },
+  {
+   "w": "up",
+   "line": 25,
+   "start": 135.92,
+   "end": 136.12
+  },
+  {
+   "w": "again",
+   "line": 25,
+   "start": 136.4,
+   "end": 136.6
+  },
+  {
+   "w": "Mountains",
+   "line": 26,
+   "start": 143.84,
+   "end": 144.44
+  },
+  {
+   "w": "keep",
+   "line": 26,
+   "start": 144.61,
+   "end": 144.95
+  },
+  {
+   "w": "what",
+   "line": 26,
+   "start": 145.12,
+   "end": 145.32
+  },
+  {
+   "w": "we",
+   "line": 26,
+   "start": 145.68,
+   "end": 145.88
+  },
+  {
+   "w": "forget",
+   "line": 26,
+   "start": 146.0,
+   "end": 147.08
+  },
+  {
+   "w": "Rivers",
+   "line": 27,
+   "start": 147.2,
+   "end": 147.8
+  },
+  {
+   "w": "carry",
+   "line": 27,
+   "start": 148.0,
+   "end": 148.44
+  },
+  {
+   "w": "what",
+   "line": 27,
+   "start": 149.04,
+   "end": 149.24
+  },
+  {
+   "w": "we",
+   "line": 27,
+   "start": 149.36,
+   "end": 149.56
+  },
+  {
+   "w": "give",
+   "line": 27,
+   "start": 149.85,
+   "end": 150.43
+  },
+  {
+   "w": "One",
+   "line": 28,
+   "start": 150.72,
+   "end": 151.0
+  },
+  {
+   "w": "more",
+   "line": 28,
+   "start": 151.04,
+   "end": 151.24
+  },
+  {
+   "w": "dance",
+   "line": 28,
+   "start": 151.36,
+   "end": 151.72
+  },
+  {
+   "w": "beneath",
+   "line": 28,
+   "start": 152.08,
+   "end": 152.68
+  },
+  {
+   "w": "the",
+   "line": 28,
+   "start": 152.8,
+   "end": 152.96
+  },
+  {
+   "w": "clouds",
+   "line": 28,
+   "start": 152.96,
+   "end": 154.12
+  },
+  {
+   "w": "Teach",
+   "line": 29,
+   "start": 154.24,
+   "end": 154.68
+  },
+  {
+   "w": "us",
+   "line": 29,
+   "start": 154.72,
+   "end": 154.92
+  },
+  {
+   "w": "how",
+   "line": 29,
+   "start": 156.0,
+   "end": 156.2
+  },
+  {
+   "w": "to",
+   "line": 29,
+   "start": 157.04,
+   "end": 157.24
+  },
+  {
+   "w": "live",
+   "line": 29,
+   "start": 157.87,
+   "end": 159.11
+  },
+  {
+   "w": "Oh",
+   "line": 30,
+   "start": 159.11,
+   "end": 160.36
+  },
+  {
+   "w": "Black",
+   "line": 30,
+   "start": 160.36,
+   "end": 161.61
+  },
+  {
+   "w": "Sea",
+   "line": 30,
+   "start": 162.24,
+   "end": 162.44
+  },
+  {
+   "w": "sing",
+   "line": 30,
+   "start": 162.8,
+   "end": 163.08
+  },
+  {
+   "w": "me",
+   "line": 30,
+   "start": 163.36,
+   "end": 163.56
+  },
+  {
+   "w": "softly",
+   "line": 30,
+   "start": 163.6,
+   "end": 163.92
+  },
+  {
+   "w": "Through",
+   "line": 31,
+   "start": 165.04,
+   "end": 165.24
+  },
+  {
+   "w": "the",
+   "line": 31,
+   "start": 165.36,
+   "end": 165.56
+  },
+  {
+   "w": "fog",
+   "line": 31,
+   "start": 165.68,
+   "end": 166.12
+  },
+  {
+   "w": "and",
+   "line": 31,
+   "start": 166.24,
+   "end": 166.44
+  },
+  {
+   "w": "through",
+   "line": 31,
+   "start": 166.72,
+   "end": 166.92
+  },
+  {
+   "w": "the",
+   "line": 31,
+   "start": 167.12,
+   "end": 167.32
+  },
+  {
+   "w": "rain",
+   "line": 31,
+   "start": 167.44,
+   "end": 167.96
+  },
+  {
+   "w": "Oh",
+   "line": 32,
+   "start": 168.14,
+   "end": 168.5
+  },
+  {
+   "w": "Black",
+   "line": 32,
+   "start": 168.5,
+   "end": 168.86
+  },
+  {
+   "w": "Sea",
+   "line": 32,
+   "start": 169.04,
+   "end": 169.24
+  },
+  {
+   "w": "you",
+   "line": 32,
+   "start": 169.42,
+   "end": 169.78
+  },
+  {
+   "w": "are",
+   "line": 32,
+   "start": 169.78,
+   "end": 170.14
+  },
+  {
+   "w": "my",
+   "line": 32,
+   "start": 170.32,
+   "end": 170.52
+  },
+  {
+   "w": "country",
+   "line": 32,
+   "start": 170.96,
+   "end": 171.48
+  },
+  {
+   "w": "Take",
+   "line": 33,
+   "start": 173.04,
+   "end": 173.4
+  },
+  {
+   "w": "me",
+   "line": 33,
+   "start": 173.6,
+   "end": 173.8
+  },
+  {
+   "w": "home",
+   "line": 33,
+   "start": 174.16,
+   "end": 174.36
+  },
+  {
+   "w": "again",
+   "line": 33,
+   "start": 174.64,
+   "end": 174.84
+  },
+  {
+   "w": "Mist",
+   "line": 34,
+   "start": 175.01,
+   "end": 175.35
+  },
+  {
+   "w": "on",
+   "line": 34,
+   "start": 175.35,
+   "end": 175.69
+  },
+  {
+   "w": "the",
+   "line": 34,
+   "start": 175.69,
+   "end": 176.03
+  },
+  {
+   "w": "road",
+   "line": 34,
+   "start": 176.03,
+   "end": 176.37
+  },
+  {
+   "w": "Mist",
+   "line": 35,
+   "start": 176.37,
+   "end": 176.71
+  },
+  {
+   "w": "on",
+   "line": 35,
+   "start": 176.88,
+   "end": 177.08
+  },
+  {
+   "w": "the",
+   "line": 35,
+   "start": 177.28,
+   "end": 177.48
+  },
+  {
+   "w": "road",
+   "line": 35,
+   "start": 177.52,
+   "end": 177.96
+  }
+ ],
+ "align_tool": "sherpa-onnx nemo parakeet ctc 110m (offline)",
+ "title_tr": "Karadeniz Yolunda Sis",
+ "glossary": {
+  "climbs": "tırmanır",
+  "green": "yeşil",
+  "hills": "tepeler",
+  "sleeping": "uyuyan",
+  "grandmother": "büyükanne",
+  "hums": "mırıldanır",
+  "window": "pencere",
+  "boats": "tekneler",
+  "writing": "yazan",
+  "rooftops": "çatılar",
+  "sing": "şarkı söylemek",
+  "stone": "taş",
+  "road": "yol",
+  "leads": "götürür",
+  "someone": "birisi",
+  "walks": "yürür",
+  "alone": "yalnız",
+  "kemene": "kemençe",
+  "calling": "çağıran",
+  "home": "ev, yuva",
+  "rain": "yağmur",
+  "comes": "gelir",
+  "bring": "getirmek",
+  "morning": "sabah",
+  "nets": "ağlar",
+  "salty": "tuzlu",
+  "hands": "eller",
+  "dance": "dans",
+  "upon": "üzerinde",
+  "meadow": "çayır",
+  "hand": "el",
+  "across": "karşısında, boyunca",
+  "land": "toprak",
+  "young": "genç",
+  "ones": "olanlar",
+  "song": "şarkı",
+  "find": "bulmak",
+  "note": "nota",
+  "small": "küçük",
+  "doorway": "kapı aralığı",
+  "village": "köy",
+  "away": "uzakta",
+  "black": "siyah",
+  "softly": "yumuşakça",
+  "hold": "tutmak",
+  "people": "insanlar",
+  "keep": "tutmak, sürdürmek",
+  "forget": "unutmak",
+  "carry": "taşımak",
+  "give": "vermek",
+  "beneath": "altında",
+  "clouds": "bulutlar",
+  "live": "yaşamak"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

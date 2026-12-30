@@ -1,0 +1,2001 @@
+{
+ "id": "en-c1-204-bosphorus-lantern",
+ "lang": "en",
+ "level": "C1",
+ "title": "Bosphorus Lantern",
+ "theme": "anatolia",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Evening settles on the water",
+   "section": "verse1",
+   "start": 17.44,
+   "end": 20.36,
+   "check": false,
+   "tr": "Akşam suyun üstüne iniyor",
+   "target_words": [
+    "settles",
+    "water"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "settles",
+     "distractors": [
+      "pier",
+      "continents",
+      "mile"
+     ],
+     "pause_at": 18.24,
+     "resume_from": 18.24,
+     "word_end": 18.92
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Ferries glide in golden light",
+   "section": "verse1",
+   "start": 21.52,
+   "end": 25.41,
+   "check": false,
+   "tr": "Vapurlar altın ışıkta süzülüyor",
+   "target_words": [
+    "glide",
+    "golden",
+    "light"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "golden",
+     "distractors": [
+      "stone",
+      "strait",
+      "kanun"
+     ],
+     "pause_at": 23.44,
+     "resume_from": 23.44,
+     "word_end": 24.12
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Minarets and lanterns trembling",
+   "section": "verse1",
+   "start": 25.84,
+   "end": 29.59,
+   "check": false,
+   "tr": "Titreyen minareler ve fenerler",
+   "target_words": [
+    "lanterns",
+    "trembling"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "lanterns",
+     "distractors": [
+      "bridges",
+      "seagulls",
+      "awhile"
+     ],
+     "pause_at": 27.52,
+     "resume_from": 27.52,
+     "word_end": 28.36
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "On the quiet face of night",
+   "section": "verse1",
+   "start": 30.0,
+   "end": 33.89,
+   "check": false,
+   "tr": "Gecenin sessiz yüzünde",
+   "target_words": [
+    "quiet",
+    "face",
+    "night"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "face",
+     "distractors": [
+      "ferries",
+      "small",
+      "many"
+     ],
+     "pause_at": 31.76,
+     "resume_from": 31.76,
+     "word_end": 32.2
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Seagulls circle old stone shorelines",
+   "section": "verse2",
+   "start": 34.32,
+   "end": 37.48,
+   "check": false,
+   "tr": "Martılar eski taş kıyılarda daireler çiziyor",
+   "target_words": [
+    "circle",
+    "stone",
+    "shorelines"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "circle",
+     "distractors": [
+      "kanun",
+      "fishermen",
+      "settles"
+     ],
+     "pause_at": 35.28,
+     "resume_from": 35.28,
+     "word_end": 35.88
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Fishermen hold patient lines",
+   "section": "verse2",
+   "start": 38.64,
+   "end": 42.37,
+   "check": false,
+   "tr": "Balıkçılar sabırla oltalarını tutuyor",
+   "target_words": [
+    "hold",
+    "patient",
+    "lines"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "patient",
+     "distractors": [
+      "letter",
+      "heart",
+      "city"
+     ],
+     "pause_at": 40.48,
+     "resume_from": 40.48,
+     "word_end": 41.08
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Somewhere, a kanun is rippling",
+   "section": "verse2",
+   "start": 42.8,
+   "end": 46.28,
+   "check": false,
+   "tr": "Bir yerlerde bir kanun dalgalanıyor",
+   "target_words": [
+    "kanun",
+    "rippling"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "kanun",
+     "distractors": [
+      "tongue",
+      "season",
+      "seagulls"
+     ],
+     "pause_at": 44.45,
+     "resume_from": 44.45,
+     "word_end": 44.95
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Like the moon on the water shines",
+   "section": "verse2",
+   "start": 46.88,
+   "end": 51.24,
+   "check": false,
+   "tr": "Suyun üzerindeki ay gibi parlar",
+   "target_words": [
+    "moon",
+    "water",
+    "shines"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "water",
+     "distractors": [
+      "season",
+      "tongue",
+      "single"
+     ],
+     "pause_at": 48.88,
+     "resume_from": 48.88,
+     "word_end": 49.08
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Let the city breathe awhile",
+   "section": "pre",
+   "start": 51.28,
+   "end": 55.07,
+   "check": false,
+   "tr": "Şehir bir süre nefes alsın",
+   "target_words": [
+    "city",
+    "breathe",
+    "awhile"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "city",
+     "distractors": [
+      "share",
+      "pier",
+      "forever"
+     ],
+     "pause_at": 52.0,
+     "resume_from": 52.0,
+     "word_end": 52.44
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Let the heart forget its mile",
+   "section": "pre",
+   "start": 55.44,
+   "end": 59.9,
+   "check": false,
+   "tr": "Kalp yolunu unutsun",
+   "target_words": [
+    "heart",
+    "forget",
+    "mile"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "forget",
+     "distractors": [
+      "love",
+      "bosphorus",
+      "trembling"
+     ],
+     "pause_at": 56.96,
+     "resume_from": 56.96,
+     "word_end": 57.48
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Bosphorus, carry my lantern",
+   "section": "chorus",
+   "start": 59.9,
+   "end": 63.16,
+   "check": false,
+   "tr": "Boğaz, fenerimi taşı",
+   "target_words": [
+    "carry",
+    "lantern"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "carry",
+     "distractors": [
+      "glass",
+      "hearts",
+      "water"
+     ],
+     "pause_at": 61.36,
+     "resume_from": 61.36,
+     "word_end": 61.96
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Over the water, over the years",
+   "section": "chorus",
+   "start": 63.76,
+   "end": 68.26,
+   "check": false,
+   "tr": "Suyun, yılların üzerinde",
+   "target_words": [
+    "water",
+    "years"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "years",
+     "distractors": [
+      "blue",
+      "lines",
+      "carry"
+     ],
+     "pause_at": 67.15,
+     "resume_from": 67.15,
+     "word_end": 68.26
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Bosphorus, hold my country",
+   "section": "chorus",
+   "start": 68.26,
+   "end": 71.56,
+   "check": false,
+   "tr": "Boğaz, ülkemi tut",
+   "target_words": [
+    "hold",
+    "country"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "hold",
+     "distractors": [
+      "moon",
+      "kanun",
+      "forever"
+     ],
+     "pause_at": 69.92,
+     "resume_from": 69.92,
+     "word_end": 70.36
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "In your gentle, silver tears",
+   "section": "chorus",
+   "start": 72.24,
+   "end": 89.02,
+   "check": false,
+   "tr": "Senin yumuşak, gümüşi gözyaşlarında",
+   "target_words": [
+    "gentle"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "gentle",
+     "distractors": [
+      "rippling",
+      "glide",
+      "together"
+     ],
+     "pause_at": 73.04,
+     "resume_from": 73.04,
+     "word_end": 73.64
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "Tea in thin glass on the pier",
+   "section": "verse3",
+   "start": 89.02,
+   "end": 101.25,
+   "check": true,
+   "tr": "İskelede ince belli bardakta çay",
+   "target_words": [
+    "thin",
+    "glass",
+    "pier"
+   ]
+  },
+  {
+   "i": 15,
+   "text": "Neighbors share their stories slow",
+   "section": "verse3",
+   "start": 101.6,
+   "end": 105.65,
+   "check": false,
+   "tr": "Komşular hikâyelerini yavaşça paylaşıyor",
+   "target_words": [
+    "share",
+    "stories",
+    "slow"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "stories",
+     "distractors": [
+      "many",
+      "tongue",
+      "trembling"
+     ],
+     "pause_at": 103.52,
+     "resume_from": 103.52,
+     "word_end": 104.12
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "Every wave is a small letter",
+   "section": "verse3",
+   "start": 106.16,
+   "end": 109.24,
+   "check": false,
+   "tr": "Her dalga küçük bir mektup",
+   "target_words": [
+    "wave",
+    "small",
+    "letter"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "wave",
+     "distractors": [
+      "ferries",
+      "mile",
+      "many"
+     ],
+     "pause_at": 106.72,
+     "resume_from": 106.72,
+     "word_end": 107.16
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "text": "From the places we all know",
+   "section": "verse3",
+   "start": 110.0,
+   "end": 114.05,
+   "check": false,
+   "tr": "Hepimizin bildiği yerlerden",
+   "target_words": [
+    "places",
+    "know"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "know",
+     "distractors": [
+      "mile",
+      "shines",
+      "strait"
+     ],
+     "pause_at": 113.99,
+     "resume_from": 113.99,
+     "word_end": 114.05
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "text": "Two continents beneath the bridges",
+   "section": "verse4",
+   "start": 114.08,
+   "end": 117.72,
+   "check": false,
+   "tr": "Köprülerin altında iki kıta",
+   "target_words": [
+    "continents",
+    "beneath",
+    "bridges"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "continents",
+     "distractors": [
+      "shorelines",
+      "stories",
+      "settles"
+     ],
+     "pause_at": 114.56,
+     "resume_from": 114.56,
+     "word_end": 115.32
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "text": "Yet a single sky above",
+   "section": "verse4",
+   "start": 118.56,
+   "end": 122.39,
+   "check": false,
+   "tr": "Yine de tepede tek bir gökyüzü",
+   "target_words": [
+    "single",
+    "above"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "above",
+     "distractors": [
+      "mile",
+      "night",
+      "tears"
+     ],
+     "pause_at": 121.25,
+     "resume_from": 121.25,
+     "word_end": 122.39
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "Every tongue and every season",
+   "section": "verse4",
+   "start": 122.96,
+   "end": 126.2,
+   "check": false,
+   "tr": "Her dil ve her mevsim",
+   "target_words": [
+    "tongue",
+    "season"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "tongue",
+     "distractors": [
+      "fishermen",
+      "kanun",
+      "quiet"
+     ],
+     "pause_at": 123.36,
+     "resume_from": 123.36,
+     "word_end": 124.12
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "text": "Comes together here in love",
+   "section": "verse4",
+   "start": 126.88,
+   "end": 131.33,
+   "check": true,
+   "tr": "Burada sevgiyle bir araya geliyor",
+   "target_words": [
+    "together",
+    "love"
+   ]
+  },
+  {
+   "i": 22,
+   "text": "Bosphorus, carry my lantern",
+   "section": "chorus",
+   "start": 131.33,
+   "end": 134.68,
+   "check": false,
+   "tr": "Boğaz, fenerimi taşı",
+   "target_words": [
+    "carry",
+    "lantern"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "carry",
+     "distractors": [
+      "settles",
+      "blue",
+      "thin"
+     ],
+     "pause_at": 132.88,
+     "resume_from": 132.88,
+     "word_end": 133.4
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "text": "Over the water, over the years",
+   "section": "chorus",
+   "start": 134.97,
+   "end": 138.52,
+   "check": false,
+   "tr": "Suyun, yılların üzerinde",
+   "target_words": [
+    "water",
+    "years"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "years",
+     "distractors": [
+      "minarets",
+      "kanun",
+      "settles"
+     ],
+     "pause_at": 138.16,
+     "resume_from": 138.16,
+     "word_end": 138.52
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Bosphorus, hold my country",
+   "section": "chorus",
+   "start": 139.25,
+   "end": 143.08,
+   "check": false,
+   "tr": "Boğaz, ülkemi tut",
+   "target_words": [
+    "hold",
+    "country"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "hold",
+     "distractors": [
+      "forget",
+      "breathe",
+      "lantern"
+     ],
+     "pause_at": 141.44,
+     "resume_from": 141.44,
+     "word_end": 141.88
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "text": "In your gentle, silver tears",
+   "section": "chorus",
+   "start": 143.82,
+   "end": 151.18,
+   "check": true,
+   "tr": "Senin yumuşak, gümüşi gözyaşlarında",
+   "target_words": [
+    "gentle",
+    "silver",
+    "tears"
+   ]
+  },
+  {
+   "i": 26,
+   "text": "Lord, keep the city gentle",
+   "section": "bridge",
+   "start": 151.92,
+   "end": 158.36,
+   "check": false,
+   "tr": "Rabbim, şehri nazik tut",
+   "target_words": [
+    "keep",
+    "city"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "keep",
+     "distractors": [
+      "forever",
+      "stone",
+      "carry"
+     ],
+     "pause_at": 154.4,
+     "resume_from": 154.4,
+     "word_end": 154.6
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "text": "Keep the strait forever blue",
+   "section": "bridge",
+   "start": 158.48,
+   "end": 162.13,
+   "check": false,
+   "tr": "Boğazı ilelebet mavi tut",
+   "target_words": [
+    "strait",
+    "forever",
+    "blue"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "forever",
+     "distractors": [
+      "heart",
+      "shines",
+      "letter"
+     ],
+     "pause_at": 160.16,
+     "resume_from": 160.16,
+     "word_end": 160.6
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "text": "Let the bridges join the hearts",
+   "section": "bridge",
+   "start": 162.64,
+   "end": 166.92,
+   "check": false,
+   "tr": "Köprüler kalpleri birleştirsin",
+   "target_words": [
+    "bridges",
+    "join",
+    "hearts"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "bridges",
+     "distractors": [
+      "evening",
+      "mile",
+      "shines"
+     ],
+     "pause_at": 163.2,
+     "resume_from": 163.2,
+     "word_end": 164.12
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "text": "Of the many, and the few",
+   "section": "bridge",
+   "start": 167.12,
+   "end": 170.04,
+   "check": false,
+   "tr": "Çoğunun ve azının",
+   "target_words": [
+    "many"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "many",
+     "distractors": [
+      "stories",
+      "city",
+      "glass"
+     ],
+     "pause_at": 167.6,
+     "resume_from": 167.6,
+     "word_end": 167.8
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "Bosphorus, carry my lantern",
+   "section": "finalchorus",
+   "start": 171.81,
+   "end": 178.1,
+   "check": true,
+   "tr": "Boğaz, fenerimi taşı",
+   "target_words": [
+    "carry",
+    "lantern"
+   ]
+  },
+  {
+   "i": 31,
+   "text": "Over the water, over the years",
+   "section": "finalchorus",
+   "start": 178.1,
+   "end": 182.6,
+   "check": true,
+   "tr": "Suyun, yılların üzerinde",
+   "target_words": [
+    "water",
+    "years"
+   ]
+  },
+  {
+   "i": 32,
+   "text": "Bosphorus, hold my country",
+   "section": "finalchorus",
+   "start": 183.35,
+   "end": 187.24,
+   "check": false,
+   "tr": "Boğaz, ülkemi tut",
+   "target_words": [
+    "hold",
+    "country"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "hold",
+     "distractors": [
+      "many",
+      "stone",
+      "face"
+     ],
+     "pause_at": 185.6,
+     "resume_from": 185.6,
+     "word_end": 186.12
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "text": "Through the light and through the tears",
+   "section": "finalchorus",
+   "start": 187.52,
+   "end": 204.12,
+   "check": true,
+   "tr": "Işığın ve gözyaşlarının içinden",
+   "target_words": [
+    "light"
+   ]
+  },
+  {
+   "i": 34,
+   "text": "Bosphorus",
+   "section": "outro",
+   "start": 207.49,
+   "end": 214.23,
+   "check": true,
+   "tr": "Boğaz",
+   "target_words": [
+    "bosphorus"
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Evening",
+   "line": 0,
+   "start": 17.44,
+   "end": 17.96
+  },
+  {
+   "w": "settles",
+   "line": 0,
+   "start": 18.24,
+   "end": 18.92
+  },
+  {
+   "w": "on",
+   "line": 0,
+   "start": 19.28,
+   "end": 19.48
+  },
+  {
+   "w": "the",
+   "line": 0,
+   "start": 19.76,
+   "end": 19.96
+  },
+  {
+   "w": "water",
+   "line": 0,
+   "start": 20.16,
+   "end": 20.36
+  },
+  {
+   "w": "Ferries",
+   "line": 1,
+   "start": 21.52,
+   "end": 22.12
+  },
+  {
+   "w": "glide",
+   "line": 1,
+   "start": 22.24,
+   "end": 22.68
+  },
+  {
+   "w": "in",
+   "line": 1,
+   "start": 22.88,
+   "end": 23.08
+  },
+  {
+   "w": "golden",
+   "line": 1,
+   "start": 23.44,
+   "end": 24.12
+  },
+  {
+   "w": "light",
+   "line": 1,
+   "start": 24.55,
+   "end": 25.41
+  },
+  {
+   "w": "Minarets",
+   "line": 2,
+   "start": 25.84,
+   "end": 26.92
+  },
+  {
+   "w": "and",
+   "line": 2,
+   "start": 27.04,
+   "end": 27.24
+  },
+  {
+   "w": "lanterns",
+   "line": 2,
+   "start": 27.52,
+   "end": 28.36
+  },
+  {
+   "w": "trembling",
+   "line": 2,
+   "start": 28.77,
+   "end": 29.59
+  },
+  {
+   "w": "On",
+   "line": 3,
+   "start": 30.0,
+   "end": 30.2
+  },
+  {
+   "w": "the",
+   "line": 3,
+   "start": 30.4,
+   "end": 30.6
+  },
+  {
+   "w": "quiet",
+   "line": 3,
+   "start": 30.8,
+   "end": 31.32
+  },
+  {
+   "w": "face",
+   "line": 3,
+   "start": 31.76,
+   "end": 32.2
+  },
+  {
+   "w": "of",
+   "line": 3,
+   "start": 32.4,
+   "end": 32.6
+  },
+  {
+   "w": "night",
+   "line": 3,
+   "start": 33.03,
+   "end": 33.89
+  },
+  {
+   "w": "Seagulls",
+   "line": 4,
+   "start": 34.32,
+   "end": 35.08
+  },
+  {
+   "w": "circle",
+   "line": 4,
+   "start": 35.28,
+   "end": 35.88
+  },
+  {
+   "w": "old",
+   "line": 4,
+   "start": 36.08,
+   "end": 36.28
+  },
+  {
+   "w": "stone",
+   "line": 4,
+   "start": 36.48,
+   "end": 36.92
+  },
+  {
+   "w": "shorelines",
+   "line": 4,
+   "start": 37.12,
+   "end": 37.48
+  },
+  {
+   "w": "Fishermen",
+   "line": 5,
+   "start": 38.64,
+   "end": 39.48
+  },
+  {
+   "w": "hold",
+   "line": 5,
+   "start": 39.76,
+   "end": 40.0
+  },
+  {
+   "w": "patient",
+   "line": 5,
+   "start": 40.48,
+   "end": 41.08
+  },
+  {
+   "w": "lines",
+   "line": 5,
+   "start": 41.51,
+   "end": 42.37
+  },
+  {
+   "w": "Somewhere",
+   "line": 6,
+   "start": 42.8,
+   "end": 44.0
+  },
+  {
+   "w": "a",
+   "line": 6,
+   "start": 44.0,
+   "end": 44.2
+  },
+  {
+   "w": "kanun",
+   "line": 6,
+   "start": 44.45,
+   "end": 44.95
+  },
+  {
+   "w": "is",
+   "line": 6,
+   "start": 45.2,
+   "end": 45.4
+  },
+  {
+   "w": "rippling",
+   "line": 6,
+   "start": 45.52,
+   "end": 46.28
+  },
+  {
+   "w": "Like",
+   "line": 7,
+   "start": 46.88,
+   "end": 47.16
+  },
+  {
+   "w": "the",
+   "line": 7,
+   "start": 47.36,
+   "end": 47.56
+  },
+  {
+   "w": "moon",
+   "line": 7,
+   "start": 47.6,
+   "end": 48.04
+  },
+  {
+   "w": "on",
+   "line": 7,
+   "start": 48.16,
+   "end": 48.36
+  },
+  {
+   "w": "the",
+   "line": 7,
+   "start": 48.56,
+   "end": 48.76
+  },
+  {
+   "w": "water",
+   "line": 7,
+   "start": 48.88,
+   "end": 49.08
+  },
+  {
+   "w": "shines",
+   "line": 7,
+   "start": 49.92,
+   "end": 51.24
+  },
+  {
+   "w": "Let",
+   "line": 8,
+   "start": 51.28,
+   "end": 51.48
+  },
+  {
+   "w": "the",
+   "line": 8,
+   "start": 51.68,
+   "end": 51.88
+  },
+  {
+   "w": "city",
+   "line": 8,
+   "start": 52.0,
+   "end": 52.44
+  },
+  {
+   "w": "breathe",
+   "line": 8,
+   "start": 53.76,
+   "end": 53.96
+  },
+  {
+   "w": "awhile",
+   "line": 8,
+   "start": 54.33,
+   "end": 55.07
+  },
+  {
+   "w": "Let",
+   "line": 9,
+   "start": 55.44,
+   "end": 55.64
+  },
+  {
+   "w": "the",
+   "line": 9,
+   "start": 55.84,
+   "end": 56.04
+  },
+  {
+   "w": "heart",
+   "line": 9,
+   "start": 56.08,
+   "end": 56.52
+  },
+  {
+   "w": "forget",
+   "line": 9,
+   "start": 56.96,
+   "end": 57.48
+  },
+  {
+   "w": "its",
+   "line": 9,
+   "start": 57.96,
+   "end": 58.93
+  },
+  {
+   "w": "mile",
+   "line": 9,
+   "start": 58.93,
+   "end": 59.9
+  },
+  {
+   "w": "Bosphorus",
+   "line": 10,
+   "start": 59.9,
+   "end": 60.87
+  },
+  {
+   "w": "carry",
+   "line": 10,
+   "start": 61.36,
+   "end": 61.96
+  },
+  {
+   "w": "my",
+   "line": 10,
+   "start": 62.08,
+   "end": 62.28
+  },
+  {
+   "w": "lantern",
+   "line": 10,
+   "start": 62.56,
+   "end": 63.16
+  },
+  {
+   "w": "Over",
+   "line": 11,
+   "start": 63.76,
+   "end": 63.96
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 64.32,
+   "end": 64.52
+  },
+  {
+   "w": "water",
+   "line": 11,
+   "start": 64.64,
+   "end": 64.84
+  },
+  {
+   "w": "over",
+   "line": 11,
+   "start": 65.76,
+   "end": 65.96
+  },
+  {
+   "w": "the",
+   "line": 11,
+   "start": 66.4,
+   "end": 66.6
+  },
+  {
+   "w": "years",
+   "line": 11,
+   "start": 67.15,
+   "end": 68.26
+  },
+  {
+   "w": "Bosphorus",
+   "line": 12,
+   "start": 68.26,
+   "end": 69.37
+  },
+  {
+   "w": "hold",
+   "line": 12,
+   "start": 69.92,
+   "end": 70.36
+  },
+  {
+   "w": "my",
+   "line": 12,
+   "start": 70.72,
+   "end": 70.92
+  },
+  {
+   "w": "country",
+   "line": 12,
+   "start": 71.04,
+   "end": 71.56
+  },
+  {
+   "w": "In",
+   "line": 13,
+   "start": 72.24,
+   "end": 72.44
+  },
+  {
+   "w": "your",
+   "line": 13,
+   "start": 72.64,
+   "end": 72.84
+  },
+  {
+   "w": "gentle",
+   "line": 13,
+   "start": 73.04,
+   "end": 73.64
+  },
+  {
+   "w": "silver",
+   "line": 13,
+   "start": 74.08,
+   "end": 84.12
+  },
+  {
+   "w": "tears",
+   "line": 13,
+   "start": 85.75,
+   "end": 89.02
+  },
+  {
+   "w": "Tea",
+   "line": 14,
+   "start": 89.02,
+   "end": 92.29
+  },
+  {
+   "w": "in",
+   "line": 14,
+   "start": 92.29,
+   "end": 95.56
+  },
+  {
+   "w": "thin",
+   "line": 14,
+   "start": 97.2,
+   "end": 99.0
+  },
+  {
+   "w": "glass",
+   "line": 14,
+   "start": 99.12,
+   "end": 99.56
+  },
+  {
+   "w": "on",
+   "line": 14,
+   "start": 99.76,
+   "end": 99.96
+  },
+  {
+   "w": "the",
+   "line": 14,
+   "start": 100.0,
+   "end": 100.2
+  },
+  {
+   "w": "pier",
+   "line": 14,
+   "start": 100.55,
+   "end": 101.25
+  },
+  {
+   "w": "Neighbors",
+   "line": 15,
+   "start": 101.6,
+   "end": 102.28
+  },
+  {
+   "w": "share",
+   "line": 15,
+   "start": 102.48,
+   "end": 102.84
+  },
+  {
+   "w": "their",
+   "line": 15,
+   "start": 102.96,
+   "end": 103.16
+  },
+  {
+   "w": "stories",
+   "line": 15,
+   "start": 103.52,
+   "end": 104.12
+  },
+  {
+   "w": "slow",
+   "line": 15,
+   "start": 104.63,
+   "end": 105.65
+  },
+  {
+   "w": "Every",
+   "line": 16,
+   "start": 106.16,
+   "end": 106.44
+  },
+  {
+   "w": "wave",
+   "line": 16,
+   "start": 106.72,
+   "end": 107.16
+  },
+  {
+   "w": "is",
+   "line": 16,
+   "start": 107.44,
+   "end": 107.64
+  },
+  {
+   "w": "a",
+   "line": 16,
+   "start": 107.76,
+   "end": 107.96
+  },
+  {
+   "w": "small",
+   "line": 16,
+   "start": 108.08,
+   "end": 108.28
+  },
+  {
+   "w": "letter",
+   "line": 16,
+   "start": 108.72,
+   "end": 109.24
+  },
+  {
+   "w": "From",
+   "line": 17,
+   "start": 110.0,
+   "end": 110.2
+  },
+  {
+   "w": "the",
+   "line": 17,
+   "start": 110.48,
+   "end": 110.68
+  },
+  {
+   "w": "places",
+   "line": 17,
+   "start": 110.88,
+   "end": 111.48
+  },
+  {
+   "w": "we",
+   "line": 17,
+   "start": 111.92,
+   "end": 112.12
+  },
+  {
+   "w": "all",
+   "line": 17,
+   "start": 112.24,
+   "end": 113.96
+  },
+  {
+   "w": "know",
+   "line": 17,
+   "start": 113.99,
+   "end": 114.05
+  },
+  {
+   "w": "Two",
+   "line": 18,
+   "start": 114.08,
+   "end": 114.52
+  },
+  {
+   "w": "continents",
+   "line": 18,
+   "start": 114.56,
+   "end": 115.32
+  },
+  {
+   "w": "beneath",
+   "line": 18,
+   "start": 116.32,
+   "end": 116.84
+  },
+  {
+   "w": "the",
+   "line": 18,
+   "start": 116.88,
+   "end": 117.04
+  },
+  {
+   "w": "bridges",
+   "line": 18,
+   "start": 117.04,
+   "end": 117.72
+  },
+  {
+   "w": "Yet",
+   "line": 19,
+   "start": 118.56,
+   "end": 118.92
+  },
+  {
+   "w": "a",
+   "line": 19,
+   "start": 119.04,
+   "end": 119.24
+  },
+  {
+   "w": "single",
+   "line": 19,
+   "start": 119.28,
+   "end": 119.8
+  },
+  {
+   "w": "sky",
+   "line": 19,
+   "start": 120.24,
+   "end": 120.68
+  },
+  {
+   "w": "above",
+   "line": 19,
+   "start": 121.25,
+   "end": 122.39
+  },
+  {
+   "w": "Every",
+   "line": 20,
+   "start": 122.96,
+   "end": 123.24
+  },
+  {
+   "w": "tongue",
+   "line": 20,
+   "start": 123.36,
+   "end": 124.12
+  },
+  {
+   "w": "and",
+   "line": 20,
+   "start": 124.32,
+   "end": 124.52
+  },
+  {
+   "w": "every",
+   "line": 20,
+   "start": 124.96,
+   "end": 125.16
+  },
+  {
+   "w": "season",
+   "line": 20,
+   "start": 125.6,
+   "end": 126.2
+  },
+  {
+   "w": "Comes",
+   "line": 21,
+   "start": 126.88,
+   "end": 127.32
+  },
+  {
+   "w": "together",
+   "line": 21,
+   "start": 127.52,
+   "end": 127.72
+  },
+  {
+   "w": "here",
+   "line": 21,
+   "start": 128.24,
+   "end": 129.27
+  },
+  {
+   "w": "in",
+   "line": 21,
+   "start": 129.27,
+   "end": 130.3
+  },
+  {
+   "w": "love",
+   "line": 21,
+   "start": 130.3,
+   "end": 131.33
+  },
+  {
+   "w": "Bosphorus",
+   "line": 22,
+   "start": 131.33,
+   "end": 132.36
+  },
+  {
+   "w": "carry",
+   "line": 22,
+   "start": 132.88,
+   "end": 133.4
+  },
+  {
+   "w": "my",
+   "line": 22,
+   "start": 133.6,
+   "end": 133.8
+  },
+  {
+   "w": "lantern",
+   "line": 22,
+   "start": 134.0,
+   "end": 134.68
+  },
+  {
+   "w": "Over",
+   "line": 23,
+   "start": 134.97,
+   "end": 135.55
+  },
+  {
+   "w": "the",
+   "line": 23,
+   "start": 135.84,
+   "end": 136.04
+  },
+  {
+   "w": "water",
+   "line": 23,
+   "start": 136.16,
+   "end": 136.36
+  },
+  {
+   "w": "over",
+   "line": 23,
+   "start": 137.36,
+   "end": 137.56
+  },
+  {
+   "w": "the",
+   "line": 23,
+   "start": 137.92,
+   "end": 138.12
+  },
+  {
+   "w": "years",
+   "line": 23,
+   "start": 138.16,
+   "end": 138.52
+  },
+  {
+   "w": "Bosphorus",
+   "line": 24,
+   "start": 139.25,
+   "end": 140.71
+  },
+  {
+   "w": "hold",
+   "line": 24,
+   "start": 141.44,
+   "end": 141.88
+  },
+  {
+   "w": "my",
+   "line": 24,
+   "start": 142.24,
+   "end": 142.44
+  },
+  {
+   "w": "country",
+   "line": 24,
+   "start": 142.56,
+   "end": 143.08
+  },
+  {
+   "w": "In",
+   "line": 25,
+   "start": 143.82,
+   "end": 145.29
+  },
+  {
+   "w": "your",
+   "line": 25,
+   "start": 145.29,
+   "end": 146.76
+  },
+  {
+   "w": "gentle",
+   "line": 25,
+   "start": 146.76,
+   "end": 148.24
+  },
+  {
+   "w": "silver",
+   "line": 25,
+   "start": 148.24,
+   "end": 149.71
+  },
+  {
+   "w": "tears",
+   "line": 25,
+   "start": 149.71,
+   "end": 151.18
+  },
+  {
+   "w": "Lord",
+   "line": 26,
+   "start": 151.92,
+   "end": 154.36
+  },
+  {
+   "w": "keep",
+   "line": 26,
+   "start": 154.4,
+   "end": 154.6
+  },
+  {
+   "w": "the",
+   "line": 26,
+   "start": 154.8,
+   "end": 154.96
+  },
+  {
+   "w": "city",
+   "line": 26,
+   "start": 154.96,
+   "end": 155.4
+  },
+  {
+   "w": "gentle",
+   "line": 26,
+   "start": 155.6,
+   "end": 158.36
+  },
+  {
+   "w": "Keep",
+   "line": 27,
+   "start": 158.48,
+   "end": 158.84
+  },
+  {
+   "w": "the",
+   "line": 27,
+   "start": 158.88,
+   "end": 159.08
+  },
+  {
+   "w": "strait",
+   "line": 27,
+   "start": 159.2,
+   "end": 159.64
+  },
+  {
+   "w": "forever",
+   "line": 27,
+   "start": 160.16,
+   "end": 160.6
+  },
+  {
+   "w": "blue",
+   "line": 27,
+   "start": 161.11,
+   "end": 162.13
+  },
+  {
+   "w": "Let",
+   "line": 28,
+   "start": 162.64,
+   "end": 162.84
+  },
+  {
+   "w": "the",
+   "line": 28,
+   "start": 163.04,
+   "end": 163.2
+  },
+  {
+   "w": "bridges",
+   "line": 28,
+   "start": 163.2,
+   "end": 164.12
+  },
+  {
+   "w": "join",
+   "line": 28,
+   "start": 164.56,
+   "end": 165.0
+  },
+  {
+   "w": "the",
+   "line": 28,
+   "start": 165.28,
+   "end": 165.48
+  },
+  {
+   "w": "hearts",
+   "line": 28,
+   "start": 165.68,
+   "end": 166.92
+  },
+  {
+   "w": "Of",
+   "line": 29,
+   "start": 167.12,
+   "end": 167.32
+  },
+  {
+   "w": "the",
+   "line": 29,
+   "start": 167.36,
+   "end": 167.56
+  },
+  {
+   "w": "many",
+   "line": 29,
+   "start": 167.6,
+   "end": 167.8
+  },
+  {
+   "w": "and",
+   "line": 29,
+   "start": 168.96,
+   "end": 169.16
+  },
+  {
+   "w": "the",
+   "line": 29,
+   "start": 169.52,
+   "end": 169.72
+  },
+  {
+   "w": "few",
+   "line": 29,
+   "start": 169.84,
+   "end": 170.04
+  },
+  {
+   "w": "Bosphorus",
+   "line": 30,
+   "start": 171.81,
+   "end": 175.35
+  },
+  {
+   "w": "carry",
+   "line": 30,
+   "start": 177.12,
+   "end": 177.64
+  },
+  {
+   "w": "my",
+   "line": 30,
+   "start": 177.76,
+   "end": 177.96
+  },
+  {
+   "w": "lantern",
+   "line": 30,
+   "start": 178.01,
+   "end": 178.1
+  },
+  {
+   "w": "Over",
+   "line": 31,
+   "start": 178.1,
+   "end": 178.18
+  },
+  {
+   "w": "the",
+   "line": 31,
+   "start": 178.18,
+   "end": 178.27
+  },
+  {
+   "w": "water",
+   "line": 31,
+   "start": 178.32,
+   "end": 178.84
+  },
+  {
+   "w": "over",
+   "line": 31,
+   "start": 179.65,
+   "end": 181.27
+  },
+  {
+   "w": "the",
+   "line": 31,
+   "start": 182.08,
+   "end": 182.28
+  },
+  {
+   "w": "years",
+   "line": 31,
+   "start": 182.4,
+   "end": 182.6
+  },
+  {
+   "w": "Bosphorus",
+   "line": 32,
+   "start": 183.35,
+   "end": 184.85
+  },
+  {
+   "w": "hold",
+   "line": 32,
+   "start": 185.6,
+   "end": 186.12
+  },
+  {
+   "w": "my",
+   "line": 32,
+   "start": 186.4,
+   "end": 186.6
+  },
+  {
+   "w": "country",
+   "line": 32,
+   "start": 186.72,
+   "end": 187.24
+  },
+  {
+   "w": "Through",
+   "line": 33,
+   "start": 187.52,
+   "end": 188.09
+  },
+  {
+   "w": "the",
+   "line": 33,
+   "start": 188.09,
+   "end": 188.66
+  },
+  {
+   "w": "light",
+   "line": 33,
+   "start": 188.66,
+   "end": 189.23
+  },
+  {
+   "w": "and",
+   "line": 33,
+   "start": 189.52,
+   "end": 189.72
+  },
+  {
+   "w": "through",
+   "line": 33,
+   "start": 190.0,
+   "end": 190.2
+  },
+  {
+   "w": "the",
+   "line": 33,
+   "start": 190.56,
+   "end": 190.76
+  },
+  {
+   "w": "tears",
+   "line": 33,
+   "start": 190.88,
+   "end": 204.12
+  },
+  {
+   "w": "Bosphorus",
+   "line": 34,
+   "start": 207.49,
+   "end": 214.23
+  }
+ ],
+ "align_tool": "sherpa-onnx nemo parakeet ctc 110m (offline)",
+ "title_tr": "Boğaz Feneri",
+ "glossary": {
+  "settles": "çöker",
+  "water": "su",
+  "glide": "süzülmek",
+  "golden": "altın",
+  "light": "ışık",
+  "lanterns": "fenerler",
+  "trembling": "titreyen",
+  "quiet": "sessiz",
+  "face": "yüz",
+  "night": "gece",
+  "circle": "daire",
+  "stone": "taş",
+  "shorelines": "kıyılar",
+  "hold": "tutmak",
+  "patient": "sabırlı",
+  "lines": "satırlar",
+  "kanun": "kanun",
+  "rippling": "dalgalanan",
+  "moon": "ay",
+  "shines": "parlar",
+  "city": "şehir",
+  "breathe": "nefes almak",
+  "awhile": "bir süre",
+  "heart": "kalp",
+  "forget": "unutmak",
+  "mile": "mil",
+  "carry": "taşımak",
+  "lantern": "fener",
+  "years": "yıllar",
+  "country": "ülke",
+  "gentle": "nazik",
+  "share": "paylaşmak",
+  "stories": "hikâyeler",
+  "slow": "yavaş",
+  "wave": "dalga",
+  "small": "küçük",
+  "letter": "mektup",
+  "places": "yerler",
+  "know": "bilmek",
+  "continents": "kıtalar",
+  "beneath": "altında",
+  "bridges": "köprüler",
+  "single": "tek",
+  "above": "yukarıda",
+  "tongue": "dil",
+  "season": "mevsim",
+  "keep": "tutmak, sürdürmek",
+  "strait": "boğaz",
+  "forever": "sonsuza dek",
+  "blue": "mavi",
+  "join": "katılmak",
+  "hearts": "kalpler",
+  "many": "çok"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}

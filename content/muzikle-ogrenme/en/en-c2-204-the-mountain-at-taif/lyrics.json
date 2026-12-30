@@ -1,0 +1,2353 @@
+{
+ "id": "en-c2-204-the-mountain-at-taif",
+ "lang": "en",
+ "level": "C2",
+ "title": "The Mountain at Ta'if",
+ "theme": "prophet",
+ "audio": "audio.mp3",
+ "lines": [
+  {
+   "i": 0,
+   "text": "He went to Ta'if with hope, seeking help",
+   "section": "verse1",
+   "start": 16.0,
+   "end": 22.64,
+   "check": false,
+   "tr": "Umutla Taif'e gitti, yardım aradı",
+   "target_words": [
+    "went",
+    "ta'if",
+    "hope"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "went",
+     "distractors": [
+      "light",
+      "placed",
+      "forgave"
+     ],
+     "pause_at": 16.24,
+     "resume_from": 16.24,
+     "word_end": 16.44
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "But the doors were shut in his face, and children threw stones",
+   "section": "verse1",
+   "start": 22.64,
+   "end": 29.8,
+   "check": false,
+   "tr": "Ama kapılar yüzüne kapandı ve çocuklar taş attı",
+   "target_words": [
+    "doors",
+    "shut",
+    "face"
+   ],
+   "blanks": [
+    {
+     "word_index": 9,
+     "answer": "children",
+     "distractors": [
+      "grudge",
+      "forgiving",
+      "descendants"
+     ],
+     "pause_at": 27.04,
+     "resume_from": 27.04,
+     "word_end": 27.48
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "His feet bled, his face was weary",
+   "section": "verse1",
+   "start": 29.84,
+   "end": 33.8,
+   "check": false,
+   "tr": "Ayakları kanadı, yüzü yorgundu",
+   "target_words": [
+    "feet",
+    "bled",
+    "face"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "feet",
+     "distractors": [
+      "wish",
+      "pray",
+      "left"
+     ],
+     "pause_at": 30.08,
+     "resume_from": 30.08,
+     "word_end": 30.52
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "And he sat by the edge of a vineyard and prayed",
+   "section": "verse1",
+   "start": 35.28,
+   "end": 40.2,
+   "check": false,
+   "tr": "Ve bir bağın kenarına oturup dua etti",
+   "target_words": [
+    "edge",
+    "vineyard",
+    "prayed"
+   ],
+   "blanks": [
+    {
+     "word_index": 8,
+     "answer": "vineyard",
+     "distractors": [
+      "anger",
+      "cleanse",
+      "alone"
+     ],
+     "pause_at": 38.0,
+     "resume_from": 38.0,
+     "word_end": 39.0
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Then an angel came and placed the mountains at his command",
+   "section": "verse2",
+   "start": 42.96,
+   "end": 48.2,
+   "check": false,
+   "tr": "Sonra bir melek geldi ve dağları emrine verdi",
+   "target_words": [
+    "angel",
+    "came",
+    "placed"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "angel",
+     "distractors": [
+      "lesson",
+      "light",
+      "stones"
+     ],
+     "pause_at": 43.28,
+     "resume_from": 43.28,
+     "word_end": 44.08
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "He said he could answer the city in kind",
+   "section": "verse2",
+   "start": 48.24,
+   "end": 54.2,
+   "check": false,
+   "tr": "Şehre aynı şekilde karşılık verebileceğini söyledi",
+   "target_words": [
+    "said",
+    "answer",
+    "city"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "answer",
+     "distractors": [
+      "grows",
+      "hope",
+      "grudge"
+     ],
+     "pause_at": 49.84,
+     "resume_from": 49.84,
+     "word_end": 50.44
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "But our Prophet calmly refused",
+   "section": "verse2",
+   "start": 54.44,
+   "end": 56.88,
+   "check": true,
+   "tr": "Ama Peygamberimiz sakince reddetti",
+   "target_words": [
+    "prophet",
+    "calmly",
+    "refused"
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Perhaps, he hoped, believers would come from their descendants",
+   "section": "verse2",
+   "start": 57.12,
+   "end": 63.24,
+   "check": false,
+   "tr": "Belki, diye umdu, soyundan iman edenler gelir",
+   "target_words": [
+    "hoped",
+    "believers",
+    "come"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "believers",
+     "distractors": [
+      "placed",
+      "forgiveness",
+      "answer"
+     ],
+     "pause_at": 58.64,
+     "resume_from": 58.64,
+     "word_end": 59.32
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Not anger for anger",
+   "section": "pre",
+   "start": 63.53,
+   "end": 65.87,
+   "check": true,
+   "tr": "Öfkeye öfkeyle karşılık değil",
+   "target_words": [
+    "anger"
+   ]
+  },
+  {
+   "i": 9,
+   "text": "He answered with mercy",
+   "section": "pre",
+   "start": 66.16,
+   "end": 71.0,
+   "check": false,
+   "tr": "Merhametle cevap verdi",
+   "target_words": [
+    "answered"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "answered",
+     "distractors": [
+      "hoped",
+      "anger",
+      "sometimes"
+     ],
+     "pause_at": 66.4,
+     "resume_from": 66.4,
+     "word_end": 66.92
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "The mountain at Ta'if could have crushed, but it did not",
+   "section": "chorus",
+   "start": 71.12,
+   "end": 75.32,
+   "check": true,
+   "tr": "Taif'teki dağ ezebilirdi ama ezmedi",
+   "target_words": [
+    "mountain",
+    "ta'if",
+    "crushed"
+   ]
+  },
+  {
+   "i": 11,
+   "text": "The heart at Ta'if had been broken, but it forgave",
+   "section": "chorus",
+   "start": 76.16,
+   "end": 85.48,
+   "check": false,
+   "tr": "Taif'te kalp kırılmıştı ama affetti",
+   "target_words": [
+    "heart",
+    "ta'if",
+    "forgave"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "ta'if",
+     "distractors": [
+      "kind",
+      "answered",
+      "seeking"
+     ],
+     "pause_at": 77.41,
+     "resume_from": 77.41,
+     "word_end": 77.91
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "The mountain at Ta'if, a witness to mercy",
+   "section": "chorus",
+   "start": 85.48,
+   "end": 88.61,
+   "check": true,
+   "tr": "Taif'teki dağ, merhametin şahidi",
+   "target_words": [
+    "mountain",
+    "ta'if",
+    "witness"
+   ]
+  },
+  {
+   "i": 13,
+   "text": "And one day that city believed too",
+   "section": "chorus",
+   "start": 88.8,
+   "end": 91.72,
+   "check": false,
+   "tr": "Ve bir gün o şehir de inandı",
+   "target_words": [
+    "city",
+    "believed"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "believed",
+     "distractors": [
+      "believers",
+      "stones",
+      "answered"
+     ],
+     "pause_at": 90.96,
+     "resume_from": 90.96,
+     "word_end": 91.48
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "We too are sometimes stoned, with words, with attitudes",
+   "section": "verse3",
+   "start": 102.16,
+   "end": 106.17,
+   "check": true,
+   "tr": "Biz de bazen sözlerle, tavırlarla taşlanıyoruz",
+   "target_words": [
+    "sometimes",
+    "stoned",
+    "words"
+   ]
+  },
+  {
+   "i": 15,
+   "text": "We are left alone, we are misunderstood",
+   "section": "verse3",
+   "start": 106.4,
+   "end": 109.49,
+   "check": true,
+   "tr": "Yalnız bırakıldık, yanlış anlaşıldık",
+   "target_words": [
+    "left",
+    "alone",
+    "misunderstood"
+   ]
+  },
+  {
+   "i": 16,
+   "text": "And inside us a wish for revenge grows",
+   "section": "verse3",
+   "start": 109.76,
+   "end": 114.04,
+   "check": false,
+   "tr": "Ve içimizde intikam arzusu büyüyor",
+   "target_words": [
+    "inside",
+    "wish",
+    "revenge"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "inside",
+     "distractors": [
+      "calmly",
+      "walk",
+      "said"
+     ],
+     "pause_at": 110.16,
+     "resume_from": 110.16,
+     "word_end": 110.68
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "text": "But on that day we remember Ta'if",
+   "section": "verse3",
+   "start": 114.54,
+   "end": 121.5,
+   "check": true,
+   "tr": "Ama o gün Taif'i hatırlıyoruz",
+   "target_words": [
+    "remember",
+    "ta'if"
+   ]
+  },
+  {
+   "i": 18,
+   "text": "Letting go of anger is hard, forgiving is courage",
+   "section": "verse4",
+   "start": 122.0,
+   "end": 128.04,
+   "check": false,
+   "tr": "Öfkeyi bırakmak zor, affetmek cesarettir",
+   "target_words": [
+    "anger",
+    "hard",
+    "forgiving"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "anger",
+     "distractors": [
+      "light",
+      "face",
+      "victory"
+     ],
+     "pause_at": 123.28,
+     "resume_from": 123.28,
+     "word_end": 124.0
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "text": "The one who forgives is not the weak but the strong",
+   "section": "verse4",
+   "start": 128.16,
+   "end": 132.36,
+   "check": false,
+   "tr": "Affeden zayıf değil, güçlüdür",
+   "target_words": [
+    "forgives",
+    "weak",
+    "strong"
+   ],
+   "blanks": [
+    {
+     "word_index": 7,
+     "answer": "weak",
+     "distractors": [
+      "courage",
+      "given",
+      "hope"
+     ],
+     "pause_at": 130.72,
+     "resume_from": 130.72,
+     "word_end": 131.08
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "And an answer given with mercy",
+   "section": "verse4",
+   "start": 132.88,
+   "end": 136.36,
+   "check": false,
+   "tr": "Ve merhametle verilmiş bir cevap",
+   "target_words": [
+    "answer",
+    "given",
+    "mercy"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "answer",
+     "distractors": [
+      "stoned",
+      "face",
+      "letting"
+     ],
+     "pause_at": 133.2,
+     "resume_from": 133.2,
+     "word_end": 133.96
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "text": "Is stronger than a thousand swords",
+   "section": "verse4",
+   "start": 136.72,
+   "end": 142.79,
+   "check": false,
+   "tr": "Bin kılıçtan daha güçlüdür",
+   "target_words": [
+    "stronger",
+    "thousand"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "thousand",
+     "distractors": [
+      "forgives",
+      "command",
+      "teach"
+     ],
+     "pause_at": 138.48,
+     "resume_from": 138.48,
+     "word_end": 138.68
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "text": "My Lord, soften us when we are hurt",
+   "section": "bridge",
+   "start": 144.16,
+   "end": 149.64,
+   "check": false,
+   "tr": "Rabbim, kırıldığımızda bizi yumuşat",
+   "target_words": [
+    "lord",
+    "soften",
+    "hurt"
+   ],
+   "blanks": [
+    {
+     "word_index": 1,
+     "answer": "lord",
+     "distractors": [
+      "stands",
+      "alone",
+      "walk"
+     ],
+     "pause_at": 144.56,
+     "resume_from": 144.56,
+     "word_end": 144.92
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "text": "Teach us to pray when we are stoned",
+   "section": "bridge",
+   "start": 149.68,
+   "end": 154.52,
+   "check": false,
+   "tr": "Bize taşlandığımızda dua etmeyi öğret",
+   "target_words": [
+    "pray",
+    "stoned"
+   ],
+   "blanks": [
+    {
+     "word_index": 7,
+     "answer": "stoned",
+     "distractors": [
+      "crushed",
+      "said",
+      "harshness"
+     ],
+     "pause_at": 153.2,
+     "resume_from": 153.2,
+     "word_end": 154.52
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "Cleanse our hearts of grudge and our tongues of harshness",
+   "section": "bridge",
+   "start": 154.56,
+   "end": 159.08,
+   "check": false,
+   "tr": "Kalplerimizi kinden, dillerimizi sertlikten arındır",
+   "target_words": [
+    "hearts",
+    "grudge",
+    "tongues"
+   ],
+   "blanks": [
+    {
+     "word_index": 2,
+     "answer": "hearts",
+     "distractors": [
+      "crushed",
+      "mountains",
+      "said"
+     ],
+     "pause_at": 155.28,
+     "resume_from": 155.28,
+     "word_end": 155.68
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "text": "And give us the patience of our Prophet",
+   "section": "bridge",
+   "start": 159.44,
+   "end": 164.2,
+   "check": false,
+   "tr": "Ve bize Peygamberimizin sabrını ver",
+   "target_words": [
+    "give",
+    "patience",
+    "prophet"
+   ],
+   "blanks": [
+    {
+     "word_index": 4,
+     "answer": "patience",
+     "distractors": [
+      "teach",
+      "angel",
+      "grows"
+     ],
+     "pause_at": 161.04,
+     "resume_from": 161.04,
+     "word_end": 161.72
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "text": "The mountain at Ta'if still stands, teaching us",
+   "section": "finalchorus",
+   "start": 164.29,
+   "end": 169.07,
+   "check": true,
+   "tr": "Taif'teki dağ hâlâ duruyor, bize öğretiyor",
+   "target_words": [
+    "mountain",
+    "ta'if",
+    "stands"
+   ]
+  },
+  {
+   "i": 27,
+   "text": "That strength is in mercy and victory is in forgiveness",
+   "section": "finalchorus",
+   "start": 169.36,
+   "end": 175.4,
+   "check": false,
+   "tr": "Gücün merhamette, zaferin affetmekte olduğunu",
+   "target_words": [
+    "strength",
+    "mercy",
+    "victory"
+   ],
+   "blanks": [
+    {
+     "word_index": 6,
+     "answer": "victory",
+     "distractors": [
+      "hurt",
+      "stronger",
+      "placed"
+     ],
+     "pause_at": 172.24,
+     "resume_from": 172.24,
+     "word_end": 172.92
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "text": "The mountain at Ta'if, a lesson, a light",
+   "section": "finalchorus",
+   "start": 175.69,
+   "end": 182.34,
+   "check": true,
+   "tr": "Taif'teki dağ, bir ders, bir ışık",
+   "target_words": [
+    "mountain",
+    "ta'if",
+    "lesson"
+   ]
+  },
+  {
+   "i": 29,
+   "text": "And we too want to walk that road",
+   "section": "finalchorus",
+   "start": 182.34,
+   "end": 188.04,
+   "check": false,
+   "tr": "Ve biz de o yolda yürümek istiyoruz",
+   "target_words": [
+    "want",
+    "walk",
+    "road"
+   ],
+   "blanks": [
+    {
+     "word_index": 5,
+     "answer": "walk",
+     "distractors": [
+      "victory",
+      "grows",
+      "heart"
+     ],
+     "pause_at": 186.64,
+     "resume_from": 186.64,
+     "word_end": 187.08
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "The mountain at Ta'if",
+   "section": "outro",
+   "start": 189.15,
+   "end": 201.14,
+   "check": true,
+   "tr": "Taif'teki dağ",
+   "target_words": [
+    "mountain"
+   ]
+  },
+  {
+   "i": 31,
+   "text": "The mountain at Ta'if",
+   "section": "outro",
+   "start": 202.72,
+   "end": 210.44,
+   "check": false,
+   "tr": "Taif'teki dağ",
+   "target_words": [
+    "mountain",
+    "ta'if"
+   ],
+   "blanks": [
+    {
+     "word_index": 3,
+     "answer": "ta'if",
+     "distractors": [
+      "heart",
+      "kind",
+      "words"
+     ],
+     "pause_at": 208.68,
+     "resume_from": 208.68,
+     "word_end": 210.44
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "He",
+   "line": 0,
+   "start": 16.0,
+   "end": 16.2
+  },
+  {
+   "w": "went",
+   "line": 0,
+   "start": 16.24,
+   "end": 16.44
+  },
+  {
+   "w": "to",
+   "line": 0,
+   "start": 16.56,
+   "end": 16.76
+  },
+  {
+   "w": "Ta'if",
+   "line": 0,
+   "start": 16.97,
+   "end": 17.39
+  },
+  {
+   "w": "with",
+   "line": 0,
+   "start": 17.6,
+   "end": 17.8
+  },
+  {
+   "w": "hope",
+   "line": 0,
+   "start": 18.0,
+   "end": 18.44
+  },
+  {
+   "w": "seeking",
+   "line": 0,
+   "start": 18.64,
+   "end": 19.16
+  },
+  {
+   "w": "help",
+   "line": 0,
+   "start": 19.2,
+   "end": 22.64
+  },
+  {
+   "w": "But",
+   "line": 1,
+   "start": 22.64,
+   "end": 22.84
+  },
+  {
+   "w": "the",
+   "line": 1,
+   "start": 22.96,
+   "end": 23.16
+  },
+  {
+   "w": "doors",
+   "line": 1,
+   "start": 23.2,
+   "end": 23.8
+  },
+  {
+   "w": "were",
+   "line": 1,
+   "start": 24.0,
+   "end": 24.2
+  },
+  {
+   "w": "shut",
+   "line": 1,
+   "start": 24.32,
+   "end": 24.76
+  },
+  {
+   "w": "in",
+   "line": 1,
+   "start": 24.88,
+   "end": 25.08
+  },
+  {
+   "w": "his",
+   "line": 1,
+   "start": 25.2,
+   "end": 25.4
+  },
+  {
+   "w": "face",
+   "line": 1,
+   "start": 25.68,
+   "end": 26.04
+  },
+  {
+   "w": "and",
+   "line": 1,
+   "start": 26.56,
+   "end": 26.76
+  },
+  {
+   "w": "children",
+   "line": 1,
+   "start": 27.04,
+   "end": 27.48
+  },
+  {
+   "w": "threw",
+   "line": 1,
+   "start": 27.68,
+   "end": 28.12
+  },
+  {
+   "w": "stones",
+   "line": 1,
+   "start": 28.16,
+   "end": 29.8
+  },
+  {
+   "w": "His",
+   "line": 2,
+   "start": 29.84,
+   "end": 30.08
+  },
+  {
+   "w": "feet",
+   "line": 2,
+   "start": 30.08,
+   "end": 30.52
+  },
+  {
+   "w": "bled",
+   "line": 2,
+   "start": 30.64,
+   "end": 32.44
+  },
+  {
+   "w": "his",
+   "line": 2,
+   "start": 32.49,
+   "end": 32.58
+  },
+  {
+   "w": "face",
+   "line": 2,
+   "start": 32.58,
+   "end": 32.67
+  },
+  {
+   "w": "was",
+   "line": 2,
+   "start": 32.72,
+   "end": 32.92
+  },
+  {
+   "w": "weary",
+   "line": 2,
+   "start": 33.28,
+   "end": 33.8
+  },
+  {
+   "w": "And",
+   "line": 3,
+   "start": 35.28,
+   "end": 35.48
+  },
+  {
+   "w": "he",
+   "line": 3,
+   "start": 35.6,
+   "end": 35.8
+  },
+  {
+   "w": "sat",
+   "line": 3,
+   "start": 35.84,
+   "end": 36.2
+  },
+  {
+   "w": "by",
+   "line": 3,
+   "start": 36.32,
+   "end": 36.52
+  },
+  {
+   "w": "the",
+   "line": 3,
+   "start": 36.64,
+   "end": 36.84
+  },
+  {
+   "w": "edge",
+   "line": 3,
+   "start": 36.88,
+   "end": 37.32
+  },
+  {
+   "w": "of",
+   "line": 3,
+   "start": 37.52,
+   "end": 37.72
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 37.84,
+   "end": 38.0
+  },
+  {
+   "w": "vineyard",
+   "line": 3,
+   "start": 38.0,
+   "end": 39.0
+  },
+  {
+   "w": "and",
+   "line": 3,
+   "start": 39.2,
+   "end": 39.4
+  },
+  {
+   "w": "prayed",
+   "line": 3,
+   "start": 39.6,
+   "end": 40.2
+  },
+  {
+   "w": "Then",
+   "line": 4,
+   "start": 42.96,
+   "end": 43.24
+  },
+  {
+   "w": "an",
+   "line": 4,
+   "start": 43.25,
+   "end": 43.27
+  },
+  {
+   "w": "angel",
+   "line": 4,
+   "start": 43.28,
+   "end": 44.08
+  },
+  {
+   "w": "came",
+   "line": 4,
+   "start": 44.08,
+   "end": 44.28
+  },
+  {
+   "w": "and",
+   "line": 4,
+   "start": 44.4,
+   "end": 44.6
+  },
+  {
+   "w": "placed",
+   "line": 4,
+   "start": 44.64,
+   "end": 45.08
+  },
+  {
+   "w": "the",
+   "line": 4,
+   "start": 45.12,
+   "end": 45.32
+  },
+  {
+   "w": "mountains",
+   "line": 4,
+   "start": 45.36,
+   "end": 45.96
+  },
+  {
+   "w": "at",
+   "line": 4,
+   "start": 46.08,
+   "end": 46.28
+  },
+  {
+   "w": "his",
+   "line": 4,
+   "start": 46.4,
+   "end": 46.6
+  },
+  {
+   "w": "command",
+   "line": 4,
+   "start": 46.96,
+   "end": 48.2
+  },
+  {
+   "w": "He",
+   "line": 5,
+   "start": 48.24,
+   "end": 48.44
+  },
+  {
+   "w": "said",
+   "line": 5,
+   "start": 48.56,
+   "end": 48.76
+  },
+  {
+   "w": "he",
+   "line": 5,
+   "start": 49.04,
+   "end": 49.24
+  },
+  {
+   "w": "could",
+   "line": 5,
+   "start": 49.28,
+   "end": 49.48
+  },
+  {
+   "w": "answer",
+   "line": 5,
+   "start": 49.84,
+   "end": 50.44
+  },
+  {
+   "w": "the",
+   "line": 5,
+   "start": 50.72,
+   "end": 50.92
+  },
+  {
+   "w": "city",
+   "line": 5,
+   "start": 50.96,
+   "end": 51.4
+  },
+  {
+   "w": "in",
+   "line": 5,
+   "start": 51.84,
+   "end": 52.04
+  },
+  {
+   "w": "kind",
+   "line": 5,
+   "start": 52.24,
+   "end": 54.2
+  },
+  {
+   "w": "But",
+   "line": 6,
+   "start": 54.44,
+   "end": 54.93
+  },
+  {
+   "w": "our",
+   "line": 6,
+   "start": 54.93,
+   "end": 55.42
+  },
+  {
+   "w": "Prophet",
+   "line": 6,
+   "start": 55.42,
+   "end": 55.9
+  },
+  {
+   "w": "calmly",
+   "line": 6,
+   "start": 55.9,
+   "end": 56.39
+  },
+  {
+   "w": "refused",
+   "line": 6,
+   "start": 56.39,
+   "end": 56.88
+  },
+  {
+   "w": "Perhaps",
+   "line": 7,
+   "start": 57.12,
+   "end": 57.72
+  },
+  {
+   "w": "he",
+   "line": 7,
+   "start": 57.76,
+   "end": 57.92
+  },
+  {
+   "w": "hoped",
+   "line": 7,
+   "start": 57.92,
+   "end": 58.36
+  },
+  {
+   "w": "believers",
+   "line": 7,
+   "start": 58.64,
+   "end": 59.32
+  },
+  {
+   "w": "would",
+   "line": 7,
+   "start": 59.52,
+   "end": 59.72
+  },
+  {
+   "w": "come",
+   "line": 7,
+   "start": 59.92,
+   "end": 60.12
+  },
+  {
+   "w": "from",
+   "line": 7,
+   "start": 60.24,
+   "end": 60.44
+  },
+  {
+   "w": "their",
+   "line": 7,
+   "start": 60.64,
+   "end": 60.84
+  },
+  {
+   "w": "descendants",
+   "line": 7,
+   "start": 61.04,
+   "end": 63.24
+  },
+  {
+   "w": "Not",
+   "line": 8,
+   "start": 63.53,
+   "end": 64.12
+  },
+  {
+   "w": "anger",
+   "line": 8,
+   "start": 64.12,
+   "end": 64.7
+  },
+  {
+   "w": "for",
+   "line": 8,
+   "start": 64.7,
+   "end": 65.28
+  },
+  {
+   "w": "anger",
+   "line": 8,
+   "start": 65.28,
+   "end": 65.87
+  },
+  {
+   "w": "He",
+   "line": 9,
+   "start": 66.16,
+   "end": 66.36
+  },
+  {
+   "w": "answered",
+   "line": 9,
+   "start": 66.4,
+   "end": 66.92
+  },
+  {
+   "w": "with",
+   "line": 9,
+   "start": 67.12,
+   "end": 67.32
+  },
+  {
+   "w": "mercy",
+   "line": 9,
+   "start": 67.68,
+   "end": 71.0
+  },
+  {
+   "w": "The",
+   "line": 10,
+   "start": 71.12,
+   "end": 71.32
+  },
+  {
+   "w": "mountain",
+   "line": 10,
+   "start": 71.44,
+   "end": 71.88
+  },
+  {
+   "w": "at",
+   "line": 10,
+   "start": 72.16,
+   "end": 72.36
+  },
+  {
+   "w": "Ta'if",
+   "line": 10,
+   "start": 72.55,
+   "end": 72.92
+  },
+  {
+   "w": "could",
+   "line": 10,
+   "start": 72.92,
+   "end": 73.3
+  },
+  {
+   "w": "have",
+   "line": 10,
+   "start": 73.3,
+   "end": 73.68
+  },
+  {
+   "w": "crushed",
+   "line": 10,
+   "start": 73.68,
+   "end": 74.05
+  },
+  {
+   "w": "but",
+   "line": 10,
+   "start": 74.24,
+   "end": 74.44
+  },
+  {
+   "w": "it",
+   "line": 10,
+   "start": 74.53,
+   "end": 74.71
+  },
+  {
+   "w": "did",
+   "line": 10,
+   "start": 74.8,
+   "end": 75.0
+  },
+  {
+   "w": "not",
+   "line": 10,
+   "start": 75.12,
+   "end": 75.32
+  },
+  {
+   "w": "The",
+   "line": 11,
+   "start": 76.16,
+   "end": 76.32
+  },
+  {
+   "w": "heart",
+   "line": 11,
+   "start": 76.32,
+   "end": 76.76
+  },
+  {
+   "w": "at",
+   "line": 11,
+   "start": 76.96,
+   "end": 77.16
+  },
+  {
+   "w": "Ta'if",
+   "line": 11,
+   "start": 77.41,
+   "end": 77.91
+  },
+  {
+   "w": "had",
+   "line": 11,
+   "start": 78.16,
+   "end": 78.36
+  },
+  {
+   "w": "been",
+   "line": 11,
+   "start": 78.56,
+   "end": 78.76
+  },
+  {
+   "w": "broken",
+   "line": 11,
+   "start": 78.96,
+   "end": 84.12
+  },
+  {
+   "w": "but",
+   "line": 11,
+   "start": 84.31,
+   "end": 84.7
+  },
+  {
+   "w": "it",
+   "line": 11,
+   "start": 84.7,
+   "end": 85.09
+  },
+  {
+   "w": "forgave",
+   "line": 11,
+   "start": 85.09,
+   "end": 85.48
+  },
+  {
+   "w": "The",
+   "line": 12,
+   "start": 85.48,
+   "end": 85.87
+  },
+  {
+   "w": "mountain",
+   "line": 12,
+   "start": 85.87,
+   "end": 86.26
+  },
+  {
+   "w": "at",
+   "line": 12,
+   "start": 86.26,
+   "end": 86.65
+  },
+  {
+   "w": "Ta'if",
+   "line": 12,
+   "start": 86.65,
+   "end": 87.04
+  },
+  {
+   "w": "a",
+   "line": 12,
+   "start": 87.04,
+   "end": 87.43
+  },
+  {
+   "w": "witness",
+   "line": 12,
+   "start": 87.43,
+   "end": 87.82
+  },
+  {
+   "w": "to",
+   "line": 12,
+   "start": 87.82,
+   "end": 88.21
+  },
+  {
+   "w": "mercy",
+   "line": 12,
+   "start": 88.21,
+   "end": 88.61
+  },
+  {
+   "w": "And",
+   "line": 13,
+   "start": 88.8,
+   "end": 89.0
+  },
+  {
+   "w": "one",
+   "line": 13,
+   "start": 89.12,
+   "end": 89.32
+  },
+  {
+   "w": "day",
+   "line": 13,
+   "start": 89.44,
+   "end": 89.64
+  },
+  {
+   "w": "that",
+   "line": 13,
+   "start": 89.92,
+   "end": 90.12
+  },
+  {
+   "w": "city",
+   "line": 13,
+   "start": 90.24,
+   "end": 90.68
+  },
+  {
+   "w": "believed",
+   "line": 13,
+   "start": 90.96,
+   "end": 91.48
+  },
+  {
+   "w": "too",
+   "line": 13,
+   "start": 91.52,
+   "end": 91.72
+  },
+  {
+   "w": "We",
+   "line": 14,
+   "start": 102.16,
+   "end": 102.36
+  },
+  {
+   "w": "too",
+   "line": 14,
+   "start": 102.4,
+   "end": 102.6
+  },
+  {
+   "w": "are",
+   "line": 14,
+   "start": 102.64,
+   "end": 102.84
+  },
+  {
+   "w": "sometimes",
+   "line": 14,
+   "start": 103.04,
+   "end": 103.64
+  },
+  {
+   "w": "stoned",
+   "line": 14,
+   "start": 103.87,
+   "end": 104.33
+  },
+  {
+   "w": "with",
+   "line": 14,
+   "start": 104.33,
+   "end": 104.79
+  },
+  {
+   "w": "words",
+   "line": 14,
+   "start": 104.79,
+   "end": 105.25
+  },
+  {
+   "w": "with",
+   "line": 14,
+   "start": 105.25,
+   "end": 105.71
+  },
+  {
+   "w": "attitudes",
+   "line": 14,
+   "start": 105.71,
+   "end": 106.17
+  },
+  {
+   "w": "We",
+   "line": 15,
+   "start": 106.4,
+   "end": 106.56
+  },
+  {
+   "w": "are",
+   "line": 15,
+   "start": 106.56,
+   "end": 106.76
+  },
+  {
+   "w": "left",
+   "line": 15,
+   "start": 106.8,
+   "end": 107.0
+  },
+  {
+   "w": "alone",
+   "line": 15,
+   "start": 107.12,
+   "end": 107.56
+  },
+  {
+   "w": "we",
+   "line": 15,
+   "start": 107.83,
+   "end": 108.38
+  },
+  {
+   "w": "are",
+   "line": 15,
+   "start": 108.38,
+   "end": 108.93
+  },
+  {
+   "w": "misunderstood",
+   "line": 15,
+   "start": 108.93,
+   "end": 109.49
+  },
+  {
+   "w": "And",
+   "line": 16,
+   "start": 109.76,
+   "end": 109.96
+  },
+  {
+   "w": "inside",
+   "line": 16,
+   "start": 110.16,
+   "end": 110.68
+  },
+  {
+   "w": "us",
+   "line": 16,
+   "start": 110.79,
+   "end": 111.01
+  },
+  {
+   "w": "a",
+   "line": 16,
+   "start": 111.12,
+   "end": 111.32
+  },
+  {
+   "w": "wish",
+   "line": 16,
+   "start": 111.76,
+   "end": 112.12
+  },
+  {
+   "w": "for",
+   "line": 16,
+   "start": 112.32,
+   "end": 112.52
+  },
+  {
+   "w": "revenge",
+   "line": 16,
+   "start": 112.88,
+   "end": 113.4
+  },
+  {
+   "w": "grows",
+   "line": 16,
+   "start": 113.6,
+   "end": 114.04
+  },
+  {
+   "w": "But",
+   "line": 17,
+   "start": 114.54,
+   "end": 115.53
+  },
+  {
+   "w": "on",
+   "line": 17,
+   "start": 115.53,
+   "end": 116.53
+  },
+  {
+   "w": "that",
+   "line": 17,
+   "start": 116.53,
+   "end": 117.52
+  },
+  {
+   "w": "day",
+   "line": 17,
+   "start": 117.52,
+   "end": 118.52
+  },
+  {
+   "w": "we",
+   "line": 17,
+   "start": 118.52,
+   "end": 119.51
+  },
+  {
+   "w": "remember",
+   "line": 17,
+   "start": 119.51,
+   "end": 120.51
+  },
+  {
+   "w": "Ta'if",
+   "line": 17,
+   "start": 120.51,
+   "end": 121.5
+  },
+  {
+   "w": "Letting",
+   "line": 18,
+   "start": 122.0,
+   "end": 122.44
+  },
+  {
+   "w": "go",
+   "line": 18,
+   "start": 122.56,
+   "end": 122.76
+  },
+  {
+   "w": "of",
+   "line": 18,
+   "start": 123.04,
+   "end": 123.24
+  },
+  {
+   "w": "anger",
+   "line": 18,
+   "start": 123.28,
+   "end": 124.0
+  },
+  {
+   "w": "is",
+   "line": 18,
+   "start": 124.0,
+   "end": 124.2
+  },
+  {
+   "w": "hard",
+   "line": 18,
+   "start": 124.4,
+   "end": 125.4
+  },
+  {
+   "w": "forgiving",
+   "line": 18,
+   "start": 125.44,
+   "end": 126.2
+  },
+  {
+   "w": "is",
+   "line": 18,
+   "start": 126.48,
+   "end": 126.68
+  },
+  {
+   "w": "courage",
+   "line": 18,
+   "start": 126.88,
+   "end": 128.04
+  },
+  {
+   "w": "The",
+   "line": 19,
+   "start": 128.16,
+   "end": 128.32
+  },
+  {
+   "w": "one",
+   "line": 19,
+   "start": 128.32,
+   "end": 128.52
+  },
+  {
+   "w": "who",
+   "line": 19,
+   "start": 128.64,
+   "end": 128.84
+  },
+  {
+   "w": "forgives",
+   "line": 19,
+   "start": 129.2,
+   "end": 129.88
+  },
+  {
+   "w": "is",
+   "line": 19,
+   "start": 130.0,
+   "end": 130.2
+  },
+  {
+   "w": "not",
+   "line": 19,
+   "start": 130.24,
+   "end": 130.44
+  },
+  {
+   "w": "the",
+   "line": 19,
+   "start": 130.48,
+   "end": 130.68
+  },
+  {
+   "w": "weak",
+   "line": 19,
+   "start": 130.72,
+   "end": 131.08
+  },
+  {
+   "w": "but",
+   "line": 19,
+   "start": 131.12,
+   "end": 131.32
+  },
+  {
+   "w": "the",
+   "line": 19,
+   "start": 131.68,
+   "end": 131.88
+  },
+  {
+   "w": "strong",
+   "line": 19,
+   "start": 131.92,
+   "end": 132.36
+  },
+  {
+   "w": "And",
+   "line": 20,
+   "start": 132.88,
+   "end": 133.08
+  },
+  {
+   "w": "an",
+   "line": 20,
+   "start": 133.11,
+   "end": 133.17
+  },
+  {
+   "w": "answer",
+   "line": 20,
+   "start": 133.2,
+   "end": 133.96
+  },
+  {
+   "w": "given",
+   "line": 20,
+   "start": 134.56,
+   "end": 135.08
+  },
+  {
+   "w": "with",
+   "line": 20,
+   "start": 135.36,
+   "end": 135.56
+  },
+  {
+   "w": "mercy",
+   "line": 20,
+   "start": 135.76,
+   "end": 136.36
+  },
+  {
+   "w": "Is",
+   "line": 21,
+   "start": 136.72,
+   "end": 136.92
+  },
+  {
+   "w": "stronger",
+   "line": 21,
+   "start": 137.04,
+   "end": 137.64
+  },
+  {
+   "w": "than",
+   "line": 21,
+   "start": 137.76,
+   "end": 137.96
+  },
+  {
+   "w": "a",
+   "line": 21,
+   "start": 138.24,
+   "end": 138.44
+  },
+  {
+   "w": "thousand",
+   "line": 21,
+   "start": 138.48,
+   "end": 138.68
+  },
+  {
+   "w": "swords",
+   "line": 21,
+   "start": 140.05,
+   "end": 142.79
+  },
+  {
+   "w": "My",
+   "line": 22,
+   "start": 144.16,
+   "end": 144.36
+  },
+  {
+   "w": "Lord",
+   "line": 22,
+   "start": 144.56,
+   "end": 144.92
+  },
+  {
+   "w": "soften",
+   "line": 22,
+   "start": 145.28,
+   "end": 145.96
+  },
+  {
+   "w": "us",
+   "line": 22,
+   "start": 146.08,
+   "end": 146.28
+  },
+  {
+   "w": "when",
+   "line": 22,
+   "start": 147.2,
+   "end": 147.4
+  },
+  {
+   "w": "we",
+   "line": 22,
+   "start": 147.68,
+   "end": 147.88
+  },
+  {
+   "w": "are",
+   "line": 22,
+   "start": 147.92,
+   "end": 148.12
+  },
+  {
+   "w": "hurt",
+   "line": 22,
+   "start": 148.32,
+   "end": 149.64
+  },
+  {
+   "w": "Teach",
+   "line": 23,
+   "start": 149.68,
+   "end": 150.12
+  },
+  {
+   "w": "us",
+   "line": 23,
+   "start": 150.16,
+   "end": 150.36
+  },
+  {
+   "w": "to",
+   "line": 23,
+   "start": 150.56,
+   "end": 150.76
+  },
+  {
+   "w": "pray",
+   "line": 23,
+   "start": 150.88,
+   "end": 151.32
+  },
+  {
+   "w": "when",
+   "line": 23,
+   "start": 151.68,
+   "end": 151.88
+  },
+  {
+   "w": "we",
+   "line": 23,
+   "start": 152.32,
+   "end": 152.52
+  },
+  {
+   "w": "are",
+   "line": 23,
+   "start": 152.8,
+   "end": 153.0
+  },
+  {
+   "w": "stoned",
+   "line": 23,
+   "start": 153.2,
+   "end": 154.52
+  },
+  {
+   "w": "Cleanse",
+   "line": 24,
+   "start": 154.56,
+   "end": 155.08
+  },
+  {
+   "w": "our",
+   "line": 24,
+   "start": 155.12,
+   "end": 155.28
+  },
+  {
+   "w": "hearts",
+   "line": 24,
+   "start": 155.28,
+   "end": 155.68
+  },
+  {
+   "w": "of",
+   "line": 24,
+   "start": 155.68,
+   "end": 155.84
+  },
+  {
+   "w": "grudge",
+   "line": 24,
+   "start": 155.84,
+   "end": 156.36
+  },
+  {
+   "w": "and",
+   "line": 24,
+   "start": 156.72,
+   "end": 156.92
+  },
+  {
+   "w": "our",
+   "line": 24,
+   "start": 157.04,
+   "end": 157.2
+  },
+  {
+   "w": "tongues",
+   "line": 24,
+   "start": 157.2,
+   "end": 157.8
+  },
+  {
+   "w": "of",
+   "line": 24,
+   "start": 158.0,
+   "end": 158.2
+  },
+  {
+   "w": "harshness",
+   "line": 24,
+   "start": 158.32,
+   "end": 159.08
+  },
+  {
+   "w": "And",
+   "line": 25,
+   "start": 159.44,
+   "end": 159.64
+  },
+  {
+   "w": "give",
+   "line": 25,
+   "start": 159.76,
+   "end": 159.96
+  },
+  {
+   "w": "us",
+   "line": 25,
+   "start": 160.08,
+   "end": 160.28
+  },
+  {
+   "w": "the",
+   "line": 25,
+   "start": 160.88,
+   "end": 161.04
+  },
+  {
+   "w": "patience",
+   "line": 25,
+   "start": 161.04,
+   "end": 161.72
+  },
+  {
+   "w": "of",
+   "line": 25,
+   "start": 162.32,
+   "end": 162.52
+  },
+  {
+   "w": "our",
+   "line": 25,
+   "start": 162.88,
+   "end": 163.08
+  },
+  {
+   "w": "Prophet",
+   "line": 25,
+   "start": 163.28,
+   "end": 164.2
+  },
+  {
+   "w": "The",
+   "line": 26,
+   "start": 164.29,
+   "end": 164.47
+  },
+  {
+   "w": "mountain",
+   "line": 26,
+   "start": 164.56,
+   "end": 165.32
+  },
+  {
+   "w": "at",
+   "line": 26,
+   "start": 165.53,
+   "end": 165.94
+  },
+  {
+   "w": "Ta'if",
+   "line": 26,
+   "start": 165.94,
+   "end": 166.35
+  },
+  {
+   "w": "still",
+   "line": 26,
+   "start": 166.56,
+   "end": 166.76
+  },
+  {
+   "w": "stands",
+   "line": 26,
+   "start": 167.12,
+   "end": 167.64
+  },
+  {
+   "w": "teaching",
+   "line": 26,
+   "start": 167.93,
+   "end": 168.5
+  },
+  {
+   "w": "us",
+   "line": 26,
+   "start": 168.5,
+   "end": 169.07
+  },
+  {
+   "w": "That",
+   "line": 27,
+   "start": 169.36,
+   "end": 169.56
+  },
+  {
+   "w": "strength",
+   "line": 27,
+   "start": 169.6,
+   "end": 170.12
+  },
+  {
+   "w": "is",
+   "line": 27,
+   "start": 170.24,
+   "end": 170.44
+  },
+  {
+   "w": "in",
+   "line": 27,
+   "start": 170.48,
+   "end": 170.68
+  },
+  {
+   "w": "mercy",
+   "line": 27,
+   "start": 170.96,
+   "end": 171.56
+  },
+  {
+   "w": "and",
+   "line": 27,
+   "start": 171.84,
+   "end": 172.04
+  },
+  {
+   "w": "victory",
+   "line": 27,
+   "start": 172.24,
+   "end": 172.92
+  },
+  {
+   "w": "is",
+   "line": 27,
+   "start": 173.76,
+   "end": 173.96
+  },
+  {
+   "w": "in",
+   "line": 27,
+   "start": 174.0,
+   "end": 174.2
+  },
+  {
+   "w": "forgiveness",
+   "line": 27,
+   "start": 174.56,
+   "end": 175.4
+  },
+  {
+   "w": "The",
+   "line": 28,
+   "start": 175.69,
+   "end": 176.28
+  },
+  {
+   "w": "mountain",
+   "line": 28,
+   "start": 176.28,
+   "end": 176.87
+  },
+  {
+   "w": "at",
+   "line": 28,
+   "start": 176.87,
+   "end": 177.46
+  },
+  {
+   "w": "Ta'if",
+   "line": 28,
+   "start": 177.46,
+   "end": 178.05
+  },
+  {
+   "w": "a",
+   "line": 28,
+   "start": 178.05,
+   "end": 178.64
+  },
+  {
+   "w": "lesson",
+   "line": 28,
+   "start": 178.64,
+   "end": 179.23
+  },
+  {
+   "w": "a",
+   "line": 28,
+   "start": 179.52,
+   "end": 179.72
+  },
+  {
+   "w": "light",
+   "line": 28,
+   "start": 180.59,
+   "end": 182.34
+  },
+  {
+   "w": "And",
+   "line": 29,
+   "start": 182.34,
+   "end": 184.09
+  },
+  {
+   "w": "we",
+   "line": 29,
+   "start": 184.96,
+   "end": 185.16
+  },
+  {
+   "w": "too",
+   "line": 29,
+   "start": 185.39,
+   "end": 185.85
+  },
+  {
+   "w": "want",
+   "line": 29,
+   "start": 186.08,
+   "end": 186.28
+  },
+  {
+   "w": "to",
+   "line": 29,
+   "start": 186.4,
+   "end": 186.6
+  },
+  {
+   "w": "walk",
+   "line": 29,
+   "start": 186.64,
+   "end": 187.08
+  },
+  {
+   "w": "that",
+   "line": 29,
+   "start": 187.2,
+   "end": 187.4
+  },
+  {
+   "w": "road",
+   "line": 29,
+   "start": 187.6,
+   "end": 188.04
+  },
+  {
+   "w": "The",
+   "line": 30,
+   "start": 189.15,
+   "end": 191.37
+  },
+  {
+   "w": "mountain",
+   "line": 30,
+   "start": 192.48,
+   "end": 193.24
+  },
+  {
+   "w": "at",
+   "line": 30,
+   "start": 194.82,
+   "end": 197.98
+  },
+  {
+   "w": "Ta'if",
+   "line": 30,
+   "start": 197.98,
+   "end": 201.14
+  },
+  {
+   "w": "The",
+   "line": 31,
+   "start": 202.72,
+   "end": 202.92
+  },
+  {
+   "w": "mountain",
+   "line": 31,
+   "start": 202.96,
+   "end": 204.12
+  },
+  {
+   "w": "at",
+   "line": 31,
+   "start": 207.6,
+   "end": 207.8
+  },
+  {
+   "w": "Ta'if",
+   "line": 31,
+   "start": 208.68,
+   "end": 210.44
+  }
+ ],
+ "align_tool": "sherpa-onnx nemo parakeet ctc 110m (offline)",
+ "title_tr": "Taif'teki Dağ",
+ "glossary": {
+  "went": "gitti",
+  "ta'if": "Taif",
+  "hope": "umut",
+  "doors": "kapılar",
+  "shut": "kapalı",
+  "face": "yüz",
+  "children": "çocuklar",
+  "feet": "ayaklar",
+  "bled": "kanadı",
+  "edge": "kenar",
+  "vineyard": "bağ",
+  "prayed": "dua etti",
+  "angel": "melek",
+  "came": "geldi",
+  "placed": "koydu",
+  "said": "dedi",
+  "answer": "cevap",
+  "city": "şehir",
+  "hoped": "umdu",
+  "believers": "müminler",
+  "come": "gelmek",
+  "answered": "cevap verdi",
+  "heart": "kalp",
+  "forgave": "affetti",
+  "believed": "inandı",
+  "inside": "içinde",
+  "wish": "dilek",
+  "revenge": "intikam",
+  "anger": "öfke",
+  "hard": "zor",
+  "forgiving": "affedici",
+  "forgives": "affeder",
+  "weak": "zayıf",
+  "strong": "güçlü",
+  "given": "verilmiş",
+  "mercy": "merhamet",
+  "stronger": "daha güçlü",
+  "thousand": "bin",
+  "lord": "Rab",
+  "soften": "yumuşatmak",
+  "hurt": "incinmiş",
+  "pray": "dua etmek",
+  "stoned": "taşlandı",
+  "hearts": "kalpler",
+  "grudge": "kin",
+  "tongues": "diller",
+  "give": "vermek",
+  "patience": "sabır",
+  "prophet": "peygamber",
+  "strength": "güç",
+  "victory": "zafer",
+  "want": "istemek",
+  "walk": "yürümek",
+  "road": "yol",
+  "mountain": "dağ"
+ },
+ "game": {
+  "type": "pause_and_choose",
+  "pause_before_word": true
+ },
+ "ui_translations": [
+  "tr"
+ ]
+}
