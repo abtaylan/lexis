@@ -100,6 +100,88 @@ async def delete_template(template_id: str, current_user=Depends(get_current_use
         "user_id", current_user.id
     ).execute()
 
+# ── Sistem program şablonları (31 Aralık 2026) ───────────────
+# program_templates: tarihli (gün gün konulu) hazır programlar. Sınav tarihleri
+# sabit olduğundan herkes aynı takvimi alır; uygularken geçmiş günler atlanır.
+# Kullanıcının diğer programlarına ve haftalık şablonlarına dokunmaz.
+
+@router.get("/program-templates")
+async def list_program_templates(current_user=Depends(get_current_user)):
+    rows = (
+        supabase_admin.table("program_templates")
+        .select("key,name,color,description,exam_date,weeks")
+        .eq("is_active", True)
+        .order("sort_order")
+        .execute()
+        .data
+        or []
+    )
+    mine = (
+        supabase_admin.table("study_roadmap_weeks")
+        .select("program_key")
+        .eq("user_id", current_user.id)
+        .execute()
+        .data
+        or []
+    )
+    active_keys = {m["program_key"] for m in mine}
+    out = []
+    for r in rows:
+        weeks = r.pop("weeks") or []
+        r["item_count"] = sum(len(w.get("schedule_items") or []) for w in weeks)
+        r["start_date"] = weeks[0]["start_date"] if weeks else None
+        r["is_applied"] = r["key"] in active_keys
+        out.append(r)
+    return {"programs": out}
+
+@router.post("/program-templates/{key}/apply")
+async def apply_program_template(key: str, current_user=Depends(get_current_user)):
+    rows = (
+        supabase_admin.table("program_templates")
+        .select("*")
+        .eq("key", key)
+        .eq("is_active", True)
+        .limit(1)
+        .execute()
+        .data
+        or []
+    )
+    if not rows:
+        raise HTTPException(status_code=404, detail="Program bulunamadı.")
+    tpl = rows[0]
+    today_iso = datetime.now(ZoneInfo("Europe/Istanbul")).date().isoformat()
+    payload = []
+    for w in tpl["weeks"] or []:
+        items = [i for i in (w.get("schedule_items") or []) if (i.get("date") or "") >= today_iso]
+        if not items or w.get("end_date", "") < today_iso:
+            continue
+        payload.append(
+            {
+                "user_id": current_user.id,
+                "week_number": w["week_number"],
+                "start_date": w["start_date"],
+                "end_date": w["end_date"],
+                "phase_label": w.get("phase_label"),
+                "topic_slug": w.get("topic_slug"),
+                "topic_title_tr": w.get("topic_title_tr"),
+                "topic_slugs": w.get("topic_slugs") or [],
+                "schedule_items": items,
+                "program_key": tpl["key"],
+                "program_name": tpl["name"],
+                "program_color": tpl["color"],
+            }
+        )
+    if not payload:
+        raise HTTPException(status_code=400, detail="Bu programın tarihi geçmiş.")
+    try:
+        supabase_admin.table("study_roadmap_weeks").upsert(
+            payload, on_conflict="user_id,program_key,week_number"
+        ).execute()
+    except Exception as e:
+        print(f"APPLY_PROGRAM_TEMPLATE ERROR: {e}")
+        raise HTTPException(status_code=500, detail="Program uygulanamadı.")
+    return {"applied": tpl["key"], "weeks": len(payload)}
+
 # ── Çok dilli program kaynakları ─────────────────────────────
 
 def _get_learning_lang(user_id: str) -> str:

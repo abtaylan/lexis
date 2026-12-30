@@ -234,7 +234,24 @@ function TemplateModal({ templates, hasExisting, onApply, onClose }: {
   const { t } = useLocale();
   const [applying, setApplying] = useState<string | null>(null);
   const [replace, setReplace] = useState(true);
-  const [tab, setTab] = useState<'ready' | 'mine'>('ready');
+  const [tab, setTab] = useState<'ready' | 'mine' | 'programs'>('programs');
+  const [programTpls, setProgramTpls] = useState<Awaited<ReturnType<typeof scheduleApi.listProgramTemplates>>>([]);
+  const [applyingProg, setApplyingProg] = useState<string | null>(null);
+  const [progError, setProgError] = useState('');
+  useEffect(() => {
+    scheduleApi.listProgramTemplates().then(setProgramTpls).catch(() => {});
+  }, []);
+  const applyProgram = async (key: string) => {
+    setApplyingProg(key);
+    setProgError('');
+    try {
+      await scheduleApi.applyProgramTemplate(key);
+      window.location.reload();
+    } catch (e) {
+      setProgError('Program uygulanamadı (tarihi geçmiş olabilir).');
+      setApplyingProg(null);
+    }
+  };
   const [customTemplates, setCustomTemplates] = useState<ScheduleTemplate[]>([]);
   const [loadingCustom, setLoadingCustom] = useState(true);
   const [deletingId, setDeletingId] = useState<string | null>(null);
@@ -285,12 +302,41 @@ function TemplateModal({ templates, hasExisting, onApply, onClose }: {
           )}
 
           <div className="flex gap-1 bg-gray-100 dark:bg-slate-800 rounded-full p-1 w-fit">
-            {(['ready', 'mine'] as const).map((k) => (
+            {(['programs', 'ready', 'mine'] as const).map((k) => (
               <button key={k} onClick={() => setTab(k)} className={`px-4 py-1.5 rounded-full text-xs font-medium transition-colors ${tab === k ? 'bg-white dark:bg-slate-700 text-gray-900 dark:text-slate-100 shadow-sm' : 'text-gray-500 dark:text-slate-400'}`}>
-                {k === 'ready' ? `Hazır (${templates.length})` : `Benim (${customTemplates.length})`}
+                {k === 'programs' ? `Sınav Programları (${programTpls.length})` : k === 'ready' ? `Hazır (${templates.length})` : `Benim (${customTemplates.length})`}
               </button>
             ))}
           </div>
+
+          {tab === 'programs' && (
+            <div className="space-y-3">
+              <p className="text-xs text-gray-500 dark:text-slate-400">
+                Gün gün konulu, tarihli hazır sınav programları. Diğer programlarına dokunmaz; takvimde kendi renginde görünür, birden fazlasını aynı anda kullanabilirsin.
+              </p>
+              {progError && <p className="text-xs text-red-600">{progError}</p>}
+              {programTpls.map((p) => (
+                <div key={p.key} className="border border-gray-100 dark:border-slate-800 rounded-2xl p-4" style={{ borderLeft: `4px solid ${p.color}` }}>
+                  <div className="flex items-start justify-between gap-3">
+                    <div>
+                      <p className="font-semibold text-gray-900 dark:text-slate-100">{p.name}</p>
+                      <p className="text-xs text-gray-500 dark:text-slate-400 mt-0.5">{p.description}</p>
+                      <p className="text-xs text-gray-400 dark:text-slate-500 mt-1">{p.item_count} madde{p.exam_date ? ` · sınav ${p.exam_date}` : ''}</p>
+                    </div>
+                    <button
+                      onClick={() => applyProgram(p.key)}
+                      disabled={applyingProg !== null}
+                      className="flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-medium text-white shrink-0 disabled:opacity-50"
+                      style={{ backgroundColor: p.color }}
+                    >
+                      {applyingProg === p.key ? <Loader2 className="w-4 h-4 animate-spin" /> : <Check className="w-4 h-4" />}
+                      {p.is_applied ? 'Güncelle' : 'Ekle'}
+                    </button>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
 
           {tab === 'ready' && templates.map((tpl) => (
             <div key={tpl.id} className="border border-gray-100 dark:border-slate-800 rounded-2xl p-4 hover:border-gray-200 hover:dark:border-slate-700 transition-colors">

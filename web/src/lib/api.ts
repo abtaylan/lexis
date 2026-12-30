@@ -740,6 +740,15 @@ export const scheduleApi = {
     await api.delete(`/schedule/${id}`);
   },
 
+  // Sistem program şablonları (tarihli, gün gün konulu)
+  listProgramTemplates: async (): Promise<{ key: string; name: string; color: string; description: string | null; exam_date: string | null; start_date: string | null; item_count: number; is_applied: boolean }[]> => {
+    const res = await api.get('/schedule/program-templates');
+    return res.data.programs;
+  },
+  applyProgramTemplate: async (key: string): Promise<void> => {
+    await api.post(`/schedule/program-templates/${key}/apply`);
+  },
+
   // Kişiye özel şablonlar
   getTemplates: async (): Promise<ScheduleTemplate[]> => {
     const res = await api.get('/schedule/templates');
