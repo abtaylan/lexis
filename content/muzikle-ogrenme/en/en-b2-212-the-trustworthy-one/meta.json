@@ -1,28 +1,29 @@
 {
-  "id": "en-b2-212-the-trustworthy-one",
-  "lang": "en",
-  "level": "B2",
-  "title": "The Trustworthy One",
-  "theme": "prophet",
-  "lyrics_author": "Lexis (original, Claude-assisted draft)",
-  "music": {
-    "tool": "Suno",
-    "plan": "paid (Platinum hesap)",
-    "generated_at": "2026-12-30",
-    "prompt": "Custom mode: own original lyrics (Suno song ids: 75fbd770-4808-4a76-a4a0-2ed5f9e90364, bacedb98-e674-40b6-9952-ff7156a16933)",
-    "download_proof": "Suno indirme dugmesiyle indirildi (2026-12-30), dosya: suno-56-en-mp3/The Trustworthy One (EN).mp3"
-  },
-  "status": "commercial_ok",
-  "series": "suno56",
-  "hold_publish": true,
-  "native_review": {
-    "done": false,
-    "reviewer": null,
-    "date": null
-  },
-  "din_bilgini_review": {
-    "required": true,
-    "done": false
-  },
-  "ai_disclosure": true
+ "id": "en-b2-212-the-trustworthy-one",
+ "lang": "en",
+ "level": "B2",
+ "title": "The Trustworthy One",
+ "theme": "prophet",
+ "lyrics_author": "Lexis (original, Claude-assisted draft)",
+ "music": {
+  "tool": "Suno",
+  "plan": "paid (Platinum hesap)",
+  "generated_at": "2026-12-30",
+  "prompt": "Custom mode: own original lyrics (Suno song ids: 75fbd770-4808-4a76-a4a0-2ed5f9e90364, bacedb98-e674-40b6-9952-ff7156a16933)",
+  "download_proof": "Suno indirme dugmesiyle indirildi (2026-12-30), dosya: suno-56-en-mp3/The Trustworthy One (EN).mp3"
+ },
+ "status": "commercial_ok",
+ "series": "suno56",
+ "hold_publish": false,
+ "native_review": {
+  "done": false,
+  "reviewer": null,
+  "date": null
+ },
+ "din_bilgini_review": {
+  "required": true,
+  "done": false,
+  "status": "approved_by_owner_2026-12-30"
+ },
+ "ai_disclosure": true
 }

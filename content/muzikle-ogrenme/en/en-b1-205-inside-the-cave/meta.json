@@ -1,28 +1,29 @@
 {
-  "id": "en-b1-205-inside-the-cave",
-  "lang": "en",
-  "level": "B1",
-  "title": "Inside the Cave",
-  "theme": "prophet",
-  "lyrics_author": "Lexis (original, Claude-assisted draft)",
-  "music": {
-    "tool": "Suno",
-    "plan": "paid (Platinum hesap)",
-    "generated_at": "2026-12-30",
-    "prompt": "Custom mode: own original lyrics (Suno song ids: fdf97496-52f3-47c8-b9c6-a423da74d5af, f9e349f5-ca8e-4af9-b598-24511b2b638a)",
-    "download_proof": "Suno indirme dugmesiyle indirildi (2026-12-30), dosya: suno-56-en-mp3/Inside the Cave (EN).mp3"
-  },
-  "status": "commercial_ok",
-  "series": "suno56",
-  "hold_publish": true,
-  "native_review": {
-    "done": false,
-    "reviewer": null,
-    "date": null
-  },
-  "din_bilgini_review": {
-    "required": true,
-    "done": false
-  },
-  "ai_disclosure": true
+ "id": "en-b1-205-inside-the-cave",
+ "lang": "en",
+ "level": "B1",
+ "title": "Inside the Cave",
+ "theme": "prophet",
+ "lyrics_author": "Lexis (original, Claude-assisted draft)",
+ "music": {
+  "tool": "Suno",
+  "plan": "paid (Platinum hesap)",
+  "generated_at": "2026-12-30",
+  "prompt": "Custom mode: own original lyrics (Suno song ids: fdf97496-52f3-47c8-b9c6-a423da74d5af, f9e349f5-ca8e-4af9-b598-24511b2b638a)",
+  "download_proof": "Suno indirme dugmesiyle indirildi (2026-12-30), dosya: suno-56-en-mp3/Inside the Cave (EN).mp3"
+ },
+ "status": "commercial_ok",
+ "series": "suno56",
+ "hold_publish": false,
+ "native_review": {
+  "done": false,
+  "reviewer": null,
+  "date": null
+ },
+ "din_bilgini_review": {
+  "required": true,
+  "done": false,
+  "status": "approved_by_owner_2026-12-30"
+ },
+ "ai_disclosure": true
 }

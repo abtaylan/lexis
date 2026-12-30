@@ -1,28 +1,29 @@
 {
-  "id": "en-a1-202-ney-in-the-plain-of-konya",
-  "lang": "en",
-  "level": "A1",
-  "title": "Ney in the Plain of Konya",
-  "theme": "sufi",
-  "lyrics_author": "Lexis (original, Claude-assisted draft)",
-  "music": {
-    "tool": "Suno",
-    "plan": "paid (Platinum hesap)",
-    "generated_at": "2026-12-30",
-    "prompt": "Custom mode: own original lyrics (Suno song ids: 9e40670f-98b2-467f-aedd-88bbc5691065, acf37d49-ab96-48b2-b841-7910da6307e9)",
-    "download_proof": "Suno indirme dugmesiyle indirildi (2026-12-30), dosya: suno-56-en-mp3/Ney in the Plain of Konya (EN).mp3"
-  },
-  "status": "commercial_ok",
-  "series": "suno56",
-  "hold_publish": true,
-  "native_review": {
-    "done": false,
-    "reviewer": null,
-    "date": null
-  },
-  "din_bilgini_review": {
-    "required": true,
-    "done": false
-  },
-  "ai_disclosure": true
+ "id": "en-a1-202-ney-in-the-plain-of-konya",
+ "lang": "en",
+ "level": "A1",
+ "title": "Ney in the Plain of Konya",
+ "theme": "sufi",
+ "lyrics_author": "Lexis (original, Claude-assisted draft)",
+ "music": {
+  "tool": "Suno",
+  "plan": "paid (Platinum hesap)",
+  "generated_at": "2026-12-30",
+  "prompt": "Custom mode: own original lyrics (Suno song ids: 9e40670f-98b2-467f-aedd-88bbc5691065, acf37d49-ab96-48b2-b841-7910da6307e9)",
+  "download_proof": "Suno indirme dugmesiyle indirildi (2026-12-30), dosya: suno-56-en-mp3/Ney in the Plain of Konya (EN).mp3"
+ },
+ "status": "commercial_ok",
+ "series": "suno56",
+ "hold_publish": false,
+ "native_review": {
+  "done": false,
+  "reviewer": null,
+  "date": null
+ },
+ "din_bilgini_review": {
+  "required": true,
+  "done": false,
+  "status": "approved_by_owner_2026-12-30"
+ },
+ "ai_disclosure": true
 }

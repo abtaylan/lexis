@@ -1,28 +1,29 @@
 {
-  "id": "en-a2-204-our-prophet-our-light",
-  "lang": "en",
-  "level": "A2",
-  "title": "Our Prophet, Our Light",
-  "theme": "prophet",
-  "lyrics_author": "Lexis (original, Claude-assisted draft)",
-  "music": {
-    "tool": "Suno",
-    "plan": "paid (Platinum hesap)",
-    "generated_at": "2026-12-30",
-    "prompt": "Custom mode: own original lyrics (Suno song ids: b48de653-7759-4ade-a1a9-ca01bc9deb23, fd1ceca0-a33e-4168-b529-56339785224c)",
-    "download_proof": "Suno indirme dugmesiyle indirildi (2026-12-30), dosya: suno-56-en-mp3/Our Prophet, Our Light (EN).mp3"
-  },
-  "status": "commercial_ok",
-  "series": "suno56",
-  "hold_publish": true,
-  "native_review": {
-    "done": false,
-    "reviewer": null,
-    "date": null
-  },
-  "din_bilgini_review": {
-    "required": true,
-    "done": false
-  },
-  "ai_disclosure": true
+ "id": "en-a2-204-our-prophet-our-light",
+ "lang": "en",
+ "level": "A2",
+ "title": "Our Prophet, Our Light",
+ "theme": "prophet",
+ "lyrics_author": "Lexis (original, Claude-assisted draft)",
+ "music": {
+  "tool": "Suno",
+  "plan": "paid (Platinum hesap)",
+  "generated_at": "2026-12-30",
+  "prompt": "Custom mode: own original lyrics (Suno song ids: b48de653-7759-4ade-a1a9-ca01bc9deb23, fd1ceca0-a33e-4168-b529-56339785224c)",
+  "download_proof": "Suno indirme dugmesiyle indirildi (2026-12-30), dosya: suno-56-en-mp3/Our Prophet, Our Light (EN).mp3"
+ },
+ "status": "commercial_ok",
+ "series": "suno56",
+ "hold_publish": false,
+ "native_review": {
+  "done": false,
+  "reviewer": null,
+  "date": null
+ },
+ "din_bilgini_review": {
+  "required": true,
+  "done": false,
+  "status": "approved_by_owner_2026-12-30"
+ },
+ "ai_disclosure": true
 }

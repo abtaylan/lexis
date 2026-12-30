@@ -1,28 +1,29 @@
 {
-  "id": "en-c2-204-the-mountain-at-taif",
-  "lang": "en",
-  "level": "C2",
-  "title": "The Mountain at Ta'if",
-  "theme": "prophet",
-  "lyrics_author": "Lexis (original, Claude-assisted draft)",
-  "music": {
-    "tool": "Suno",
-    "plan": "paid (Platinum hesap)",
-    "generated_at": "2026-12-30",
-    "prompt": "Custom mode: own original lyrics (Suno song ids: 16beca88-7d6d-4037-b2da-0c02725fd3c6, 04914599-c9c2-4527-8c9d-d64af706fab1)",
-    "download_proof": "Suno indirme dugmesiyle indirildi (2026-12-30), dosya: suno-56-en-mp3/The Mountain at Ta'if (EN).mp3"
-  },
-  "status": "commercial_ok",
-  "series": "suno56",
-  "hold_publish": true,
-  "native_review": {
-    "done": false,
-    "reviewer": null,
-    "date": null
-  },
-  "din_bilgini_review": {
-    "required": true,
-    "done": false
-  },
-  "ai_disclosure": true
+ "id": "en-c2-204-the-mountain-at-taif",
+ "lang": "en",
+ "level": "C2",
+ "title": "The Mountain at Ta'if",
+ "theme": "prophet",
+ "lyrics_author": "Lexis (original, Claude-assisted draft)",
+ "music": {
+  "tool": "Suno",
+  "plan": "paid (Platinum hesap)",
+  "generated_at": "2026-12-30",
+  "prompt": "Custom mode: own original lyrics (Suno song ids: 16beca88-7d6d-4037-b2da-0c02725fd3c6, 04914599-c9c2-4527-8c9d-d64af706fab1)",
+  "download_proof": "Suno indirme dugmesiyle indirildi (2026-12-30), dosya: suno-56-en-mp3/The Mountain at Ta'if (EN).mp3"
+ },
+ "status": "commercial_ok",
+ "series": "suno56",
+ "hold_publish": false,
+ "native_review": {
+  "done": false,
+  "reviewer": null,
+  "date": null
+ },
+ "din_bilgini_review": {
+  "required": true,
+  "done": false,
+  "status": "approved_by_owner_2026-12-30"
+ },
+ "ai_disclosure": true
 }

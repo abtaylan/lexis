@@ -1,28 +1,29 @@
 {
-  "id": "en-b1-203-gathering-of-remembrance",
-  "lang": "en",
-  "level": "B1",
-  "title": "Gathering of Remembrance",
-  "theme": "sufi",
-  "lyrics_author": "Lexis (original, Claude-assisted draft)",
-  "music": {
-    "tool": "Suno",
-    "plan": "paid (Platinum hesap)",
-    "generated_at": "2026-12-30",
-    "prompt": "Custom mode: own original lyrics (Suno song ids: 0cf9ef52-945a-4b75-9e17-86ee5e76c7cc, b83e5375-8f07-40b3-a95b-b97b7dfaf66f)",
-    "download_proof": "Suno indirme dugmesiyle indirildi (2026-12-30), dosya: suno-56-en-mp3/Gathering of Remembrance (EN).mp3"
-  },
-  "status": "commercial_ok",
-  "series": "suno56",
-  "hold_publish": true,
-  "native_review": {
-    "done": false,
-    "reviewer": null,
-    "date": null
-  },
-  "din_bilgini_review": {
-    "required": true,
-    "done": false
-  },
-  "ai_disclosure": true
+ "id": "en-b1-203-gathering-of-remembrance",
+ "lang": "en",
+ "level": "B1",
+ "title": "Gathering of Remembrance",
+ "theme": "sufi",
+ "lyrics_author": "Lexis (original, Claude-assisted draft)",
+ "music": {
+  "tool": "Suno",
+  "plan": "paid (Platinum hesap)",
+  "generated_at": "2026-12-30",
+  "prompt": "Custom mode: own original lyrics (Suno song ids: 0cf9ef52-945a-4b75-9e17-86ee5e76c7cc, b83e5375-8f07-40b3-a95b-b97b7dfaf66f)",
+  "download_proof": "Suno indirme dugmesiyle indirildi (2026-12-30), dosya: suno-56-en-mp3/Gathering of Remembrance (EN).mp3"
+ },
+ "status": "commercial_ok",
+ "series": "suno56",
+ "hold_publish": false,
+ "native_review": {
+  "done": false,
+  "reviewer": null,
+  "date": null
+ },
+ "din_bilgini_review": {
+  "required": true,
+  "done": false,
+  "status": "approved_by_owner_2026-12-30"
+ },
+ "ai_disclosure": true
 }
