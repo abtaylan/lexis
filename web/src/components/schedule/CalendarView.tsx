@@ -25,7 +25,7 @@ import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ChevronLeft, ChevronRight, Clock, X, Check, ExternalLink, NotebookPen } from 'lucide-react';
 import { scheduleApi } from '@/lib/api';
-import type { ScheduleItem, ScheduleTemplateItem, RoadmapWeek } from '@/types';
+import type { ScheduleItem, ScheduleTemplateItem, RoadmapWeek, RoadmapProgramMeta } from '@/types';
 
 type CalendarMode = 'week' | 'month' | 'year';
 type DayStatus = 'done' | 'scheduled' | 'missed' | 'none';
@@ -61,6 +61,9 @@ type DisplayItem = {
   link_url?: string;
   related_topics?: ScheduleTemplateItem['related_topics'];
   topic_number?: number | null;
+  program_key?: string;
+  program_name?: string;
+  program_color?: string;
 };
 
 function isoOf(d: Date): string {
@@ -90,6 +93,8 @@ export function CalendarView({ items }: { items: ScheduleItem[] }) {
   const [anchor, setAnchor] = useState<Date>(() => new Date());
   const [selectedDate, setSelectedDate] = useState<Date | null>(null);
   const [roadmapWeeks, setRoadmapWeeks] = useState<RoadmapWeek[]>([]);
+  const [programs, setProgramsMeta] = useState<RoadmapProgramMeta[]>([]);
+  const [activeProgram, setActiveProgram] = useState<string>('all');
   const [completions, setCompletions] = useState<Record<string, boolean>>({});
   const [savingCompletion, setSavingCompletion] = useState(false);
 
@@ -97,11 +102,14 @@ export function CalendarView({ items }: { items: ScheduleItem[] }) {
     let alive = true;
     (async () => {
       const [roadmap, comps] = await Promise.all([
-        scheduleApi.getRoadmap().catch(() => null),
+        scheduleApi.getRoadmap('all').catch(() => null),
         scheduleApi.getDayCompletions().catch(() => []),
       ]);
       if (!alive) return;
-      if (roadmap) setRoadmapWeeks(roadmap.weeks);
+      if (roadmap) {
+        setRoadmapWeeks(roadmap.weeks);
+        setProgramsMeta(roadmap.programs ?? []);
+      }
       setCompletions(Object.fromEntries((comps ?? []).map((c) => [c.date, c.is_done])));
     })();
     return () => {
@@ -123,6 +131,9 @@ export function CalendarView({ items }: { items: ScheduleItem[] }) {
           link_url: it.link_url,
           related_topics: it.related_topics,
           topic_number: it.topic_number,
+          program_key: it.program_key,
+          program_name: it.program_name,
+          program_color: it.program_color,
         });
       }
     }
@@ -132,7 +143,10 @@ export function CalendarView({ items }: { items: ScheduleItem[] }) {
 
   const roadmapRange = useMemo(() => {
     if (roadmapWeeks.length === 0) return null;
-    return { start: roadmapWeeks[0].start_date, end: roadmapWeeks[roadmapWeeks.length - 1].end_date };
+    return {
+      start: roadmapWeeks.reduce((a, w) => (w.start_date < a ? w.start_date : a), roadmapWeeks[0].start_date),
+      end: roadmapWeeks.reduce((a, w) => (w.end_date > a ? w.end_date : a), roadmapWeeks[0].end_date),
+    };
   }, [roadmapWeeks]);
 
   // Geriye dönük uyumluluk: roadmap tarih aralığının DIŞINDaki günler için
@@ -163,9 +177,19 @@ export function CalendarView({ items }: { items: ScheduleItem[] }) {
     const startDate = items.find((it) => it.program_start_date)?.program_start_date;
     if (startDate && iso < startDate) return [];
     if (roadmapRange && iso >= roadmapRange.start && iso <= roadmapRange.end) {
-      return itemsByDate[iso] ?? [];
+      const all = itemsByDate[iso] ?? [];
+      const filtered = activeProgram === 'all' ? all : all.filter((x) => x.program_key === activeProgram);
+      return [...filtered].sort((a, b) => (a.program_key ?? '').localeCompare(b.program_key ?? '') || a.time_slot.localeCompare(b.time_slot));
     }
     return itemsByDow[d.getDay()] ?? [];
+  }
+
+  function colorsForDate(d: Date): string[] {
+    const cols: string[] = [];
+    for (const it of itemsForDate(d)) {
+      if (it.program_color && !cols.includes(it.program_color)) cols.push(it.program_color);
+    }
+    return cols;
   }
 
   const todayIso = isoOf(new Date());
@@ -260,6 +284,33 @@ export function CalendarView({ items }: { items: ScheduleItem[] }) {
         </div>
       </div>
 
+      {/* Program seçici: ortak takvim, her programın kendi rengi (31 Aralık 2026) */}
+      {programs.length > 1 && (
+        <div className="flex items-center gap-2 flex-wrap mb-3">
+          <button
+            onClick={() => setActiveProgram('all')}
+            className={`px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors ${
+              activeProgram === 'all' ? 'bg-gray-900 text-white border-gray-900 dark:bg-slate-100 dark:text-slate-900' : 'border-gray-200 dark:border-slate-700 text-gray-600 dark:text-slate-300'
+            }`}
+          >
+            Tüm programlar
+          </button>
+          {programs.map((p) => (
+            <button
+              key={p.key}
+              onClick={() => setActiveProgram(p.key)}
+              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors ${
+                activeProgram === p.key ? 'text-white' : 'border-gray-200 dark:border-slate-700 text-gray-600 dark:text-slate-300'
+              }`}
+              style={activeProgram === p.key ? { backgroundColor: p.color, borderColor: p.color } : undefined}
+            >
+              <span className="w-2 h-2 rounded-full" style={{ backgroundColor: activeProgram === p.key ? '#fff' : p.color }} />
+              {p.name}
+            </button>
+          ))}
+        </div>
+      )}
+
       {/* Renk lejandı */}
       <div className="flex items-center gap-3 flex-wrap mb-3">
         {(['done', 'scheduled', 'missed', 'none'] as DayStatus[]).map((s) => (
@@ -270,8 +321,8 @@ export function CalendarView({ items }: { items: ScheduleItem[] }) {
         ))}
       </div>
 
-      {mode === 'week' && <WeekGrid anchor={anchor} statusForDate={statusForDate} itemCountForDate={(d) => itemsForDate(d).length} today={today} onPickDate={setSelectedDate} />}
-      {mode === 'month' && <MonthGrid anchor={anchor} statusForDate={statusForDate} today={today} onPickDate={setSelectedDate} />}
+      {mode === 'week' && <WeekGrid colorsForDate={colorsForDate} anchor={anchor} statusForDate={statusForDate} itemCountForDate={(d) => itemsForDate(d).length} today={today} onPickDate={setSelectedDate} />}
+      {mode === 'month' && <MonthGrid colorsForDate={colorsForDate} anchor={anchor} statusForDate={statusForDate} today={today} onPickDate={setSelectedDate} />}
       {mode === 'year' && <YearGrid anchor={anchor} statusForDate={statusForDate} today={today} onPickMonth={(d) => { setAnchor(d); setMode('month'); }} />}
 
       {selectedDate && (
@@ -319,8 +370,11 @@ function DayDetailPanel({
       ) : (
         <>
           <div className="flex flex-col gap-1.5">
-            {items.map((it) => (
-              <div key={it.key} className="rounded-lg py-1.5 px-2 hover:bg-gray-50 dark:hover:bg-slate-800">
+            {items.map((it, idx) => (
+              <div key={it.key} className="rounded-lg py-1.5 px-2 hover:bg-gray-50 dark:hover:bg-slate-800" style={it.program_color ? { borderLeft: `3px solid ${it.program_color}` } : undefined}>
+                {it.program_name && (idx === 0 || items[idx - 1].program_key !== it.program_key) && (
+                  <p className="text-[10px] font-bold mb-1" style={{ color: it.program_color }}>{it.program_name}</p>
+                )}
                 <a
                   href={it.link_url || undefined}
                   target={it.link_url ? '_blank' : undefined}
@@ -415,8 +469,9 @@ function StatusCell({
 }
 
 function WeekGrid({
-  anchor, statusForDate, itemCountForDate, today, onPickDate,
+  anchor, statusForDate, itemCountForDate, today, onPickDate, colorsForDate,
 }: {
+  colorsForDate: (d: Date) => string[];
   anchor: Date;
   statusForDate: (d: Date) => DayStatus;
   itemCountForDate: (d: Date) => number;
@@ -446,6 +501,7 @@ function WeekGrid({
               <span className={`text-[10px] font-semibold ${s.text}`}>{WEEKDAY_SHORT_TR[dow]}</span>
               <span className="text-sm font-bold text-gray-900 dark:text-slate-100">{d.getDate()}</span>
               <span className={`text-[10px] ${s.text}`}>{count > 0 ? `${count} madde` : ''}</span>
+              <span className="flex gap-1">{colorsForDate(d).map((c) => <span key={c} className="w-2 h-2 rounded-full" style={{ backgroundColor: c }} />)}</span>
             </StatusCell>
           );
         })}
@@ -455,8 +511,9 @@ function WeekGrid({
 }
 
 function MonthGrid({
-  anchor, statusForDate, today, onPickDate,
+  anchor, statusForDate, today, onPickDate, colorsForDate,
 }: {
+  colorsForDate: (d: Date) => string[];
   anchor: Date;
   statusForDate: (d: Date) => DayStatus;
   today: Date;
@@ -496,7 +553,10 @@ function MonthGrid({
               className={`flex items-center justify-center ${inMonth ? '' : 'opacity-30'}`}
               style={{ minHeight: 44 }}
             >
-              <span className={`text-xs font-semibold ${STATUS_STYLES[status].text}`}>{d.getDate()}</span>
+              <span className="flex flex-col items-center gap-0.5">
+                <span className={`text-xs font-semibold ${STATUS_STYLES[status].text}`}>{d.getDate()}</span>
+                <span className="flex gap-0.5">{colorsForDate(d).map((c) => <span key={c} className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: c }} />)}</span>
+              </span>
             </StatusCell>
           );
         })}

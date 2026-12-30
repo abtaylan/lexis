@@ -284,6 +284,10 @@ export interface ScheduleTemplateItem {
   related_topics?: RelatedTopic[];
   topic_number?: number | null;
   week_topic_count?: number;
+  // 31 Aralık 2026 — çoklu aktif program (YDS + YÖKDİL), bkz. backend GET /schedule/roadmap.
+  program_key?: string;
+  program_name?: string;
+  program_color?: string;
 }
 
 export interface ScheduleTemplate {
@@ -368,7 +372,15 @@ export interface RoadmapResponse {
   today: string; // YYYY-MM-DD
   current_week_number: number | null;
   weeks: RoadmapWeek[];
+  programs?: RoadmapProgramMeta[];
   progress: RoadmapProgress;
+}
+
+export interface RoadmapProgramMeta {
+  key: string;
+  name: string;
+  color: string;
+  end_date: string;
 }
 
 // 15 Ekim 2026 -- "Çalışma Notlarım" sayfası: bir gün Takvimde Yapıldı
@@ -400,6 +412,7 @@ export interface StudyDaySummary {
   topic_number?: number | null;
   related_topics?: RelatedTopic[];
   week_topic_count?: number;
+  programs?: { key: string; name: string; color: string; topic_count: number }[];
 }
 
 // 16 Ekim 2026, İKİNCİ kullanıcı isteği (aynı gün): "ayrı ayrı her biri için

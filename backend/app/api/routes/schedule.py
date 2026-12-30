@@ -472,7 +472,7 @@ async def create_schedule_item(item: ScheduleItem, current_user=Depends(get_curr
 # bugünün tarihine göre "şu an hangi haftadayım" bilgisini hesaplar, böylece
 # web/mobil ekranı otomatik olarak güncel haftayı vurgulayıp açabilir.
 @router.get("/roadmap")
-async def get_roadmap(current_user=Depends(get_current_user)):
+async def get_roadmap(program: str | None = None, current_user=Depends(get_current_user)):
     from datetime import date as _date
 
     result = (
@@ -482,7 +482,34 @@ async def get_roadmap(current_user=Depends(get_current_user)):
         .order("week_number")
         .execute()
     )
-    weeks = result.data or []
+    all_weeks = result.data or []
+
+    # 31 Aralık 2026 -- birden fazla AKTİF program (YDS + YÖKDİL): her satırın
+    # program_key/program_name/program_color alanı var. program=all -> hepsi
+    # (Takvim); program=<key> -> sadece o program; verilmezse "birincil"
+    # program (sınav tarihi en yakın olan) -- eski tek-programlı ekranlar
+    # (Program Haritası, mobil) aynen çalışmaya devam eder.
+    programs_meta: dict[str, dict] = {}
+    for w in all_weeks:
+        k = w.get("program_key") or "default"
+        m = programs_meta.setdefault(
+            k,
+            {"key": k, "name": w.get("program_name") or k, "color": w.get("program_color") or "#378ADD", "end_date": w["end_date"]},
+        )
+        if w["end_date"] > m["end_date"]:
+            m["end_date"] = w["end_date"]
+    programs = sorted(programs_meta.values(), key=lambda m: m["end_date"])
+    if program == "all":
+        weeks = all_weeks
+    else:
+        chosen = program if program in programs_meta else (programs[0]["key"] if programs else None)
+        weeks = [w for w in all_weeks if (w.get("program_key") or "default") == chosen]
+    for w in weeks:
+        for item in w.get("schedule_items") or []:
+            k = w.get("program_key") or "default"
+            item["program_key"] = k
+            item["program_name"] = programs_meta[k]["name"]
+            item["program_color"] = programs_meta[k]["color"]
 
     # 15 Ekim 2026 kullanıcı geri bildirimi -- "+4 konu daha" yer tutucusu
     # Program Haritası'nda ve Takvim'de de kullanıcıya aynen gösteriliyordu
@@ -563,6 +590,7 @@ async def get_roadmap(current_user=Depends(get_current_user)):
         "today": today,
         "current_week_number": current_week_number,
         "weeks": weeks,
+        "programs": programs,
         "progress": {
             "total_days": total_days,
             "completed_days": completed_days,

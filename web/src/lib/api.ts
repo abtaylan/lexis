@@ -776,8 +776,8 @@ export const scheduleApi = {
   },
 
   // ── Canlı "Program Haritası" (15 Ekim 2026 kullanıcı isteği) ───────────
-  getRoadmap: async (): Promise<RoadmapResponse> => {
-    const res = await api.get<RoadmapResponse>('/schedule/roadmap');
+  getRoadmap: async (program?: string): Promise<RoadmapResponse> => {
+    const res = await api.get<RoadmapResponse>('/schedule/roadmap', { params: program ? { program } : undefined });
     return res.data;
   },
 

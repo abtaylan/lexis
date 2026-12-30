@@ -194,6 +194,61 @@ def _topics_for_date(date_iso: str, weeks: list[dict], number_map: dict[str, int
     return ctx, topics
 
 
+def _program_topics_for_date(date_iso: str, weeks: list[dict], notes: list[dict]) -> list[dict]:
+    """31 Aralik 2026 -- cok programli (YDS + YOKDIL) gun detayi: her
+    programin o gune ait maddelerinden (link_url=/exam-grammar/<slug>) o
+    gunun GERCEK konularini cikarir; programlar ayri "klasor" olarak doner.
+    Eski activity_key tabanli haftalar icin bu fonksiyon bos doner ve
+    _topics_for_date eski mantiga duser."""
+    notes_by_slug: dict[str, list[dict]] = {}
+    for n in notes:
+        notes_by_slug.setdefault(n.get("topic_slug") or GENERAL_TOPIC_SLUG, []).append(n)
+    programs: dict[str, dict] = {}
+    for w in weeks:
+        key = w.get("program_key") or "default"
+        for item in w.get("schedule_items") or []:
+            if item.get("date") != date_iso or item.get("activity_key"):
+                continue
+            prog = programs.setdefault(
+                key,
+                {"key": key, "name": w.get("program_name") or key, "color": w.get("program_color") or "#378ADD", "topics": []},
+            )
+            link = item.get("link_url") or ""
+            if link.startswith("/exam-grammar/"):
+                slug = link.split("/exam-grammar/", 1)[1]
+                if any(t["slug"] == slug for t in prog["topics"]):
+                    continue
+                title = (item.get("activity") or "").split(": ", 1)[-1]
+                prog["topics"].append(
+                    {
+                        "slug": slug,
+                        "title": title,
+                        "topic_number": None,
+                        "link_url": link,
+                        "is_main": not prog["topics"],
+                        "program_key": key,
+                        "program_name": prog["name"],
+                        "notes": notes_by_slug.get(slug, []),
+                    }
+                )
+    # Konusu olmayan ama programi olan gunler (okuma/deneme vb.) icin genel not alani.
+    for prog in programs.values():
+        if not prog["topics"]:
+            prog["topics"].append(
+                {
+                    "slug": GENERAL_TOPIC_SLUG if prog["key"] == next(iter(programs)) else f"genel-{prog['key']}",
+                    "title": None,
+                    "topic_number": None,
+                    "link_url": None,
+                    "is_main": True,
+                    "program_key": prog["key"],
+                    "program_name": prog["name"],
+                    "notes": notes_by_slug.get(GENERAL_TOPIC_SLUG if prog["key"] == next(iter(programs)) else f"genel-{prog['key']}", []),
+                }
+            )
+    return list(programs.values())
+
+
 def _load_weeks(user_id: str) -> list[dict]:
     result = (
         supabase_admin.table("study_roadmap_weeks")
@@ -262,6 +317,10 @@ async def list_study_days(current_user=Depends(get_current_user)):
                 "topic_number": ctx["topic_number"],
                 "related_topics": ctx["related_topics"],
                 "week_topic_count": ctx["week_topic_count"],
+                "programs": [
+                    {"key": p["key"], "name": p["name"], "color": p["color"], "topic_count": len(p["topics"])}
+                    for p in _program_topics_for_date(d, weeks, [])
+                ],
             }
         )
     return {"days": days}
@@ -279,6 +338,9 @@ async def get_study_day(date: str, current_user=Depends(get_current_user)):
         .execute()
     ).data or []
     ctx, topics = _topics_for_date(date, weeks, number_map, notes)
+    program_folders = _program_topics_for_date(date, weeks, notes)
+    if program_folders:
+        topics = [t for p in program_folders for t in p["topics"]]
     # 21 Ekim 2026 kullanici istegi -- gunun TUM konularini tek bir videoda
     # ozetleyen "Bugunun Ozet Videosu" karti, KONU degil GUN basina tek satir
     # (bkz. study_day_videos / migration 091_study_day_videos.sql).
@@ -294,6 +356,7 @@ async def get_study_day(date: str, current_user=Depends(get_current_user)):
         "activities": ctx["activities"],
         "week_topic_count": ctx["week_topic_count"],
         "topics": topics,
+        "programs": [{"key": p["key"], "name": p["name"], "color": p["color"]} for p in program_folders],
         "day_video": video_rows[0] if video_rows else None,
     }
 
