@@ -2722,4 +2722,19 @@ export const readingLabApi = {
   create: async (body: ReadingLabInput) => (await api.post('/reading-lab/sessions', body)).data as ReadingLabSession,
   update: async (id: string, body: ReadingLabInput) => (await api.put(`/reading-lab/sessions/${id}`, body)).data as ReadingLabSession,
   remove: async (id: string) => { await api.delete(`/reading-lab/sessions/${id}`); },
+  library: async () => (await api.get('/reading-lab/library')).data.sessions as ReadingLabLibItem[],
+  exportSession: async (id: string) => (await api.post(`/reading-lab/sessions/${id}/export`)).data as ReadingLabExport,
+};
+export type ReadingLabLibItem = {
+  id: string; session_date: string; title: string; source_kind: 'own' | 'lexis'; source_url: string | null;
+  completed: boolean; steps_done: number[]; missing: number[];
+  set_ids: { vocab: string | null; colls: string | null; grammar: string | null };
+  vocab: { term: string; meaning: string }[];
+  colls: { term: string; meaning: string; example: string | null }[];
+  grammar: { term: string; meaning: string }[];
+  summary: string;
+};
+export type ReadingLabExport = {
+  plan_id: string | null; empty: boolean; words_added: number;
+  sets: { kind: 'vocab' | 'colls' | 'grammar'; id: string; name: string; count: number; added: number }[];
 };

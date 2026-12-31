@@ -5,9 +5,10 @@
 // İlerleme ve notlar reading_lab_sessions tablosuna otomatik kaydedilir.
 // Alt Geri / Ana Menü çubuğu (app)/layout.tsx'ten gelir; sayfaya ayrıca geri linki konmaz.
 import { useCallback, useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 import { BookOpen, Check, ChevronLeft, ChevronRight, ExternalLink, FileText, Loader2, Pause, Play, Plus, RotateCcw, Trash2 } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
-import { articlesApi, readingLabApi, type ReadingLabSession } from '@/lib/api';
+import { articlesApi, readingLabApi, type ReadingLabExport, type ReadingLabSession } from '@/lib/api';
 import type { ArticleData } from '@/lib/weeklyArticle';
 
 type Row = Record<string, string>;
@@ -182,6 +183,7 @@ export default function ReadingLabPage() {
   const [err, setErr] = useState('');
   const [catKey, setCatKey] = useState(NEWS_CATS[0].key);
   const carRef = useRef<HTMLDivElement>(null);
+  const [summary, setSummary] = useState<{ busy: boolean; exp?: ReadingLabExport; err?: string } | null>(null);
   const chipRef = useRef<HTMLDivElement>(null);
   const slideChips = (dir: 1 | -1) => chipRef.current?.scrollBy({ left: dir * 300, behavior: 'smooth' });
   const slide = (dir: 1 | -1) => carRef.current?.scrollBy({ left: dir * 520, behavior: 'smooth' });
@@ -191,7 +193,8 @@ export default function ReadingLabPage() {
   const refreshList = useCallback(() => readingLabApi.list().then(setPast).catch(() => {}), []);
   useEffect(() => {
     if (locale !== 'tr') { setLoading(false); return; }
-    Promise.all([refreshList(), articlesApi.current().then(setWeekly).catch(() => {})]).finally(() => setLoading(false));
+    const openId = typeof window !== 'undefined' ? new URLSearchParams(window.location.search).get('open') : null;
+    Promise.all([refreshList(), articlesApi.current().then(setWeekly).catch(() => {}), openId ? openSession(openId).catch(() => {}) : Promise.resolve()]).finally(() => setLoading(false));
   }, [locale, refreshList]);
 
   const save = useCallback(async (nextData: LabData, nextDone: number[], completed = false) => {
@@ -248,9 +251,19 @@ export default function ReadingLabPage() {
   const markDone = (n: number) => setStepsDone((d) => (d.includes(n) ? d : [...d, n].sort()));
   const finish = async () => {
     const all = [0, 1, 2, 3, 4, 5];
+    const cur = sessRef.current;
+    if (!cur) return;
     setStepsDone(all);
     await save(data, all, true);
     refreshList();
+    setSummary({ busy: true });
+    try {
+      const exp = await readingLabApi.exportSession(cur.id);
+      setSummary({ busy: false, exp });
+    } catch (e: any) {
+      const d = e?.response?.data?.detail;
+      setSummary({ busy: false, err: d?.code === 'quota_exceeded' ? 'Kelime Setlerim sınırına ulaştın, bu yüzden setler oluşturulamadı. Premium ile sınır kalkar ya da eski bir seti silebilirsin.' : 'Setlere aktarılamadı. Daha sonra Öğrendiklerim sayfasından tekrar deneyebilirsin.' });
+    }
   };
 
   if (locale !== 'tr') {
@@ -262,9 +275,10 @@ export default function ReadingLabPage() {
   if (!sess) {
     return (
       <div className="mx-auto max-w-4xl p-4 sm:p-6">
-        <div className="overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B1330] via-[#16214d] to-[#2a2370] p-6 text-white shadow-lg">
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B1330] via-[#16214d] to-[#2a2370] p-6 text-white shadow-lg">
           <p className="text-xs font-semibold uppercase tracking-widest text-white/50">Lexis · Okuma Laboratuvarı</p>
           <h1 className="mt-1 text-2xl font-extrabold sm:text-3xl">Makale Çalışması</h1>
+          <Link href="/reading-lab/library" className="absolute right-5 top-5 rounded-xl bg-white/10 px-3 py-2 text-xs font-bold hover:bg-white/20">Öğrendiklerim →</Link>
           <p className="mt-2 max-w-2xl text-sm text-white/70">Tek bir 4-5 dakikalık metinden 30-45 dakikalık kapsamlı bir çalışma çıkar: kesintisiz okuma, kelime avı, kalıplar, gramer avı, özet ve konuşma.</p>
           <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
             {[['6', 'Adım'], ['30 dk', 'Süre'], ['10', 'Kelime'], ['5', 'Kalıp']].map(([v, l]) => (
@@ -402,6 +416,70 @@ export default function ReadingLabPage() {
     setData((d) => ({ ...d, [key]: d[key].map((r, idx) => (idx === i ? { ...r, [f]: v } : r)) }));
   const pct = Math.round((100 * stepsDone.length) / 6);
 
+  if (summary) {
+    const t = (v?: string) => (v ?? '').trim();
+    const fc = {
+      vocab: data.vocab.filter((r) => t(r.word) && (t(r.meaning) || t(r.guess))).length,
+      colls: data.colls.filter((r) => t(r.phrase) && t(r.meaning)).length,
+      grammar: data.grammar.filter((r) => t(r.structure) && t(r.example)).length,
+    };
+    const gaps: string[] = [];
+    if (fc.vocab < 10) gaps.push(`Kelime Avı: ${fc.vocab}/10 kelime dolu`);
+    if (fc.colls < 5) gaps.push(`Kalıplar: ${fc.colls}/5 kalıp dolu`);
+    if (fc.grammar < 3) gaps.push(`Gramer Avı: ${fc.grammar}/3 yapı dolu`);
+    if (t(data.summary).length < 40) gaps.push('Özet: henüz yazılmadı veya çok kısa');
+    if (!t(data.opinion) && !t(data.personal)) gaps.push('Fikir ve kişisel bağ: boş');
+    const studyBtn = 'rounded-xl bg-blue-50 px-3 py-2 text-xs font-bold text-[#378ADD] hover:bg-blue-100 dark:bg-blue-500/10';
+    return (
+      <div className="mx-auto max-w-3xl p-4 sm:p-6">
+        <div className="overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B1330] via-[#16214d] to-[#2a2370] p-6 text-white shadow-lg">
+          <p className="text-xs font-semibold uppercase tracking-widest text-white/50">Makale Çalışması · tamamlandı</p>
+          <h1 className="mt-1 text-2xl font-extrabold">{sess.title}</h1>
+          <div className="mt-4 grid grid-cols-3 gap-2">
+            {[[fc.vocab, 'Kelime'], [fc.colls, 'Kalıp'], [fc.grammar, 'Gramer yapısı']].map(([v, l]) => (
+              <div key={String(l)} className="rounded-xl bg-white/10 px-3 py-2.5 text-center"><p className="text-xl font-extrabold">{v}</p><p className="text-[10px] uppercase tracking-wide text-white/60">{l}</p></div>
+            ))}
+          </div>
+        </div>
+
+        <div className={`${card} mt-4`}>
+          <h2 className="text-sm font-bold text-slate-900 dark:text-white">Setlerine aktarma</h2>
+          {summary.busy && <p className="mt-2 flex items-center gap-2 text-sm text-gray-500"><Loader2 className="h-4 w-4 animate-spin" /> Kelime ve kalıpların setlere ekleniyor...</p>}
+          {summary.err && <p className="mt-2 rounded-xl bg-amber-50 p-3 text-sm text-amber-800 dark:bg-amber-500/10">{summary.err}</p>}
+          {summary.exp?.empty && <p className="mt-2 text-sm text-gray-500">Kelime, kalıp ya da gramer satırı doldurmadığın için aktarılacak bir şey yok. Aşağıdan çalışmaya dönüp doldurabilirsin.</p>}
+          {summary.exp && !summary.exp.empty && (
+            <div className="mt-3 space-y-3">
+              <p className="text-xs text-gray-500">"Kelime Setlerim" içinde <b>Makale Çalışması</b> klasörüne eklendi. Kelime ve kalıplar ayrıca kelime listene girdi, yani oyunlarda ve testlerde soru olarak çıkacak ({summary.exp.words_added} yeni kayıt).</p>
+              {summary.exp.sets.map((st) => (
+                <div key={st.id} className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-gray-100 p-3 dark:border-slate-800">
+                  <div className="min-w-0"><p className="truncate text-sm font-bold text-slate-900 dark:text-white">{st.name}</p><p className="text-[11px] text-gray-400">{st.count} kart</p></div>
+                  <div className="flex gap-1.5">
+                    <Link href={`/word-lab/sets/${st.id}/study/cards`} className={studyBtn}>Kartlar</Link>
+                    <Link href={`/word-lab/sets/${st.id}/study/test`} className={studyBtn}>Test</Link>
+                    <Link href={`/word-lab/sets/${st.id}/study/type`} className={studyBtn}>Yazma</Link>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+
+        <div className={`${card} mt-4`}>
+          <h2 className="text-sm font-bold text-slate-900 dark:text-white">Eksiklerin</h2>
+          {gaps.length === 0 ? <p className="mt-2 text-sm text-emerald-700">Tüm adımları doldurmuşsun, eksik yok.</p> : (
+            <ul className="mt-2 space-y-1.5 text-sm text-slate-700 dark:text-slate-300">{gaps.map((g) => <li key={g} className="flex gap-2"><span className="text-amber-500">●</span>{g}</li>)}</ul>
+          )}
+        </div>
+
+        <div className="mt-4 flex flex-wrap gap-2">
+          <Link href="/reading-lab/library" className="rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] px-4 py-2.5 text-sm font-bold text-white">Öğrendiklerim</Link>
+          <button type="button" onClick={() => setSummary(null)} className="rounded-xl bg-gray-100 px-4 py-2.5 text-sm font-medium dark:bg-slate-800">Çalışmaya dön</button>
+          <button type="button" onClick={() => { setSummary(null); setSess(null); refreshList(); }} className="rounded-xl bg-gray-100 px-4 py-2.5 text-sm font-medium dark:bg-slate-800">Yeni makale</button>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="mx-auto max-w-5xl p-4 sm:p-6">
       <div className="overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B1330] via-[#16214d] to-[#2a2370] p-5 text-white shadow-lg">
@@ -510,7 +588,7 @@ export default function ReadingLabPage() {
             {step < 5 ? (
               <button type="button" onClick={() => { markDone(step); setStep(step + 1); setTimerKey((k) => k + 1); }} className="flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] px-4 py-2.5 text-sm font-bold text-white"><Check className="h-4 w-4" /> Adımı bitir, sonrakine geç</button>
             ) : (
-              <button type="button" onClick={finish} disabled={sess.completed} className="flex items-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-bold text-white disabled:opacity-60"><Check className="h-4 w-4" /> {sess.completed ? 'Çalışma tamamlandı' : 'Çalışmayı bitir'}</button>
+              <button type="button" onClick={finish} className="flex items-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-bold text-white"><Check className="h-4 w-4" /> {sess.completed ? 'Özeti gör' : 'Çalışmayı bitir'}</button>
             )}
           </div>
         </div>

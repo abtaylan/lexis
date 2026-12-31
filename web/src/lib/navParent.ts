@@ -26,6 +26,7 @@ const RULES: Rule[] = [
 
   // Makaleler
   [/^\/articles\/archive\/?$/, '/articles'],
+  [/^\/reading-lab\/library\/?$/, '/reading-lab'],
 
   // Birlikte Çalış (Pekiştir grubu)
   [/^\/focus\/?$/, '/word-lab'],
