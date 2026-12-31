@@ -5,7 +5,7 @@
 // İlerleme ve notlar reading_lab_sessions tablosuna otomatik kaydedilir.
 // Alt Geri / Ana Menü çubuğu (app)/layout.tsx'ten gelir; sayfaya ayrıca geri linki konmaz.
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { BookOpen, Check, ExternalLink, FileText, Loader2, Pause, Play, Plus, RotateCcw, Trash2 } from 'lucide-react';
+import { BookOpen, Check, ChevronLeft, ChevronRight, ExternalLink, FileText, Loader2, Pause, Play, Plus, RotateCcw, Trash2 } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { articlesApi, readingLabApi, type ReadingLabSession } from '@/lib/api';
 import type { ArticleData } from '@/lib/weeklyArticle';
@@ -181,6 +181,8 @@ export default function ReadingLabPage() {
   const [weekly, setWeekly] = useState<ArticleData | null>(null);
   const [err, setErr] = useState('');
   const [catKey, setCatKey] = useState(NEWS_CATS[0].key);
+  const carRef = useRef<HTMLDivElement>(null);
+  const slide = (dir: 1 | -1) => carRef.current?.scrollBy({ left: dir * 520, behavior: 'smooth' });
   const sessRef = useRef<ReadingLabSession | null>(null);
   sessRef.current = sess;
 
@@ -293,7 +295,7 @@ export default function ReadingLabPage() {
           <p className="text-xs text-gray-400">İlgi alanını seç, o konudaki sitelerden birini aç, bir makale seç, metni kopyala ve aşağıya yapıştır.</p>
           <div className="mt-3 flex gap-2 overflow-x-auto pb-1">
             {NEWS_CATS.map((c) => (
-              <button key={c.key} type="button" onClick={() => setCatKey(c.key)}
+              <button key={c.key} type="button" onClick={() => { setCatKey(c.key); carRef.current?.scrollTo({ left: 0 }); }}
                 className={`shrink-0 rounded-full px-4 py-2 text-xs font-bold transition-colors ${catKey === c.key ? 'bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] text-white shadow-sm' : 'border border-gray-200 bg-white text-slate-600 hover:bg-gray-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'}`}>
                 {c.label} <span className="opacity-60">· {c.sites.length}</span>
               </button>
@@ -304,19 +306,29 @@ export default function ReadingLabPage() {
             return (
               <>
                 <p className="mt-3 text-xs text-gray-500">{cat.hint}</p>
-                <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-                  {cat.sites.map((n) => (
-                    <a key={n.name} href={n.url} target="_blank" rel="noopener noreferrer"
-                      className="group relative overflow-hidden rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
-                      <div className="flex items-start justify-between">
-                        <SiteLogo site={n} />
-                        <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[10px] font-bold text-[#378ADD] dark:bg-blue-500/10">{n.level}</span>
-                      </div>
-                      <p className="mt-3 font-bold text-slate-900 dark:text-white">{n.name}</p>
-                      <p className="mt-0.5 text-xs text-gray-400">{n.desc}</p>
-                      <span className="mt-3 flex items-center justify-center gap-1 rounded-xl bg-blue-50 py-2 text-xs font-bold text-[#378ADD] group-hover:bg-blue-100 dark:bg-blue-500/10">Siteyi aç <ExternalLink className="h-3 w-3" /></span>
-                    </a>
-                  ))}
+                <div className="relative mt-3">
+                  <button type="button" onClick={() => slide(-1)} aria-label="Önceki siteler"
+                    className="absolute -left-2 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-gray-200 bg-white text-slate-700 shadow-md hover:bg-gray-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
+                    <ChevronLeft className="h-5 w-5" />
+                  </button>
+                  <button type="button" onClick={() => slide(1)} aria-label="Sonraki siteler"
+                    className="absolute -right-2 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-gray-200 bg-white text-slate-700 shadow-md hover:bg-gray-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
+                    <ChevronRight className="h-5 w-5" />
+                  </button>
+                  <div ref={carRef} className="flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-smooth px-1 py-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                    {cat.sites.map((n) => (
+                      <a key={n.name} href={n.url} target="_blank" rel="noopener noreferrer"
+                        className="group relative w-[220px] shrink-0 snap-start overflow-hidden rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
+                        <div className="flex items-start justify-between">
+                          <SiteLogo site={n} />
+                          <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[10px] font-bold text-[#378ADD] dark:bg-blue-500/10">{n.level}</span>
+                        </div>
+                        <p className="mt-3 font-bold text-slate-900 dark:text-white">{n.name}</p>
+                        <p className="mt-0.5 min-h-[32px] text-xs text-gray-400">{n.desc}</p>
+                        <span className="mt-3 flex items-center justify-center gap-1 rounded-xl bg-blue-50 py-2 text-xs font-bold text-[#378ADD] group-hover:bg-blue-100 dark:bg-blue-500/10">Siteyi aç <ExternalLink className="h-3 w-3" /></span>
+                      </a>
+                    ))}
+                  </div>
                 </div>
               </>
             );
