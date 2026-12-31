@@ -69,19 +69,31 @@ export default function WordSetDetail() {
         <div className="space-y-2">
           <WSProgress value={d.known} total={d.items.length} />
           <WSLabel>{s.study}</WSLabel>
-          <div className="flex flex-wrap gap-2">
-            {d.items.length >= 1 ? <Link href={`/word-lab/sets/${id}/study/cards`} className={WS_BTN}>🗂 {s.modeCards}</Link> : null}
-            {d.items.length >= 4 ? <Link href={`/word-lab/sets/${id}/study/test`} className={WS_BTN}>✅ {s.modeTest}</Link> : null}
-            {d.items.length >= 1 ? <Link href={`/word-lab/sets/${id}/study/type`} className={WS_BTN}>⌨️ {s.modeType}</Link> : null}
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {[
+              { href: `/word-lab/sets/${id}/study/cards`, ico: '🗂', label: s.modeCards, ok: d.items.length >= 1 },
+              { href: `/word-lab/sets/${id}/study/test`, ico: '✅', label: s.modeTest, ok: d.items.length >= 4 },
+              { href: `/word-lab/sets/${id}/study/type`, ico: '⌨️', label: s.modeType, ok: d.items.length >= 1 },
+            ].map((m) => m.ok ? (
+              <Link key={m.href} href={m.href} className={`${WS_CARD} flex flex-col items-center justify-center gap-1 p-4 text-center transition-shadow hover:border-[#378ADD] hover:shadow-md`}>
+                <span className="text-2xl">{m.ico}</span><span className="text-sm font-extrabold text-gray-900 dark:text-white">{m.label}</span>
+              </Link>
+            ) : (
+              <div key={m.href} className={`${WS_CARD} flex flex-col items-center justify-center gap-1 p-4 text-center opacity-50`}>
+                <span className="text-2xl">{m.ico}</span><span className="text-sm font-extrabold text-gray-900 dark:text-white">{m.label}</span>
+              </div>
+            ))}
+            <button type="button" disabled={d.items.length < 4} onClick={() => { setGameSource({ kind: 'set', id: d.id, name: d.name }); router.push('/lexo-games'); }}
+              className={`${WS_CARD} flex flex-col items-center justify-center gap-1 p-4 text-center transition-shadow hover:border-[#378ADD] hover:shadow-md disabled:opacity-50`}>
+              <span className="text-2xl">🎮</span><span className="text-sm font-extrabold text-gray-900 dark:text-white">{gameSourceT(locale).playWith.replace(/^🎮\s*/, '')}</span>
+            </button>
           </div>
-          {d.items.length > 0 && d.items.length < 4 ? <p className="text-xs text-gray-500 dark:text-slate-400">{s.testNeed}</p> : null}
-          <button type="button" className={WS_BTN} disabled={d.items.length < 4} onClick={() => { setGameSource({ kind: 'set', id: d.id, name: d.name }); router.push('/lexo-games'); }}>🎮 {gameSourceT(locale).playWith}</button>
-          {d.items.length < 4 ? <p className="text-xs text-gray-500 dark:text-slate-400">{gameSourceT(locale).needMore}</p> : null}
+          {d.items.length > 0 && d.items.length < 4 ? <p className="text-xs text-gray-500 dark:text-slate-400">{s.testNeed} · {gameSourceT(locale).needMore}</p> : null}
 
           <WSLabel>{s.addWord}</WSLabel>
-          <div className="flex flex-wrap gap-2">
-            <button className={WS_BTN_GHOST} onClick={() => toggle('add')}>+ {s.addWord}</button>
-            <button className={WS_BTN_GHOST} onClick={() => toggle('paste')}>{s.pasteBtn}</button>
+          <div className="grid grid-cols-2 gap-3">
+            <button className={`${WS_BTN_GHOST} w-full`} onClick={() => toggle('add')}>+ {s.addWord}</button>
+            <button className={`${WS_BTN_GHOST} w-full`} onClick={() => toggle('paste')}>{s.pasteBtn}</button>
           </div>
           {panel === 'add' ? (
             <div className={`${WS_CARD} space-y-2 p-4`}>
@@ -122,16 +134,20 @@ export default function WordSetDetail() {
           </div>
 
           <WSLabel>{s.setName}</WSLabel>
-          <div className="flex flex-wrap gap-2">
-            <button className={WS_BTN_GHOST} disabled={d.items.length === 0 || autofill.isPending} onClick={() => autofill.mutate()}>{s.autofill}</button>
-            <button className={WS_BTN_GHOST} disabled={d.items.length === 0 || toWords.isPending} onClick={() => toWords.mutate()}>{s.toWords}</button>
-            <button className={WS_BTN_GHOST} disabled={d.items.length < 4} onClick={() => toggle('split')}>{s.split}</button>
-            <button className={WS_BTN_GHOST} onClick={() => toggle('plan')}>{s.moveToPlan}</button>
-            <button className={WS_BTN_GHOST} onClick={() => { setName(d.name); toggle('rename'); }}>{s.rename}</button>
-            {!kidMode ? (d.share_code
-              ? <button className={WS_BTN_GHOST} onClick={() => unshare.mutate()}>{s.shareStop}</button>
-              : <button className={WS_BTN_GHOST} disabled={share.isPending} onClick={() => share.mutate()}>{s.share}</button>) : null}
-            <button className={WS_BTN_DANGER} onClick={() => { if (window.confirm(`${s.delConfirm}\n${d.name}`)) remove.mutate(); }}>{s.del}</button>
+          <div className={`${WS_CARD} p-4`}>
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+              <button className={`${WS_BTN_GHOST} w-full`} disabled={d.items.length === 0 || autofill.isPending} onClick={() => autofill.mutate()}>{s.autofill}</button>
+              <button className={`${WS_BTN_GHOST} w-full`} disabled={d.items.length === 0 || toWords.isPending} onClick={() => toWords.mutate()}>{s.toWords}</button>
+              <button className={`${WS_BTN_GHOST} w-full`} disabled={d.items.length < 4} onClick={() => toggle('split')}>{s.split}</button>
+              <button className={`${WS_BTN_GHOST} w-full`} onClick={() => toggle('plan')}>{s.moveToPlan}</button>
+              <button className={`${WS_BTN_GHOST} w-full`} onClick={() => { setName(d.name); toggle('rename'); }}>{s.rename}</button>
+              {!kidMode ? (d.share_code
+                ? <button className={`${WS_BTN_GHOST} w-full`} onClick={() => unshare.mutate()}>{s.shareStop}</button>
+                : <button className={`${WS_BTN_GHOST} w-full`} disabled={share.isPending} onClick={() => share.mutate()}>{s.share}</button>) : <span />}
+            </div>
+            <div className="mt-3 border-t border-gray-100 pt-3 dark:border-slate-800">
+              <button className={`${WS_BTN_DANGER} w-full`} onClick={() => { if (window.confirm(`${s.delConfirm}\n${d.name}`)) remove.mutate(); }}>{s.del}</button>
+            </div>
           </div>
           {note ? <p className="text-sm font-bold text-emerald-600">{note}</p> : null}
           {!kidMode && d.share_code ? (

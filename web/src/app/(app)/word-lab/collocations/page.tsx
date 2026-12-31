@@ -12,6 +12,7 @@ import { useLocale } from '@/lib/i18n';
 import { readingLabApi, type ReadingLabLibItem } from '@/lib/api';
 import { setGameSource } from '@/store/gameSource';
 import { WSPage, WS_BTN, WS_BTN_GHOST, WS_CARD } from '@/components/wordsets/WSUI';
+import { FilterBar, MoreButton } from '@/components/wordsets/FilterBar';
 
 const fmtDate = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
 type Coll = { term: string; meaning: string; example: string | null };
@@ -46,6 +47,13 @@ export default function CollocationsPage() {
   const [open, setOpen] = useState<Record<string, boolean>>({});
   const [q, setQ] = useState('');
   const [busy, setBusy] = useState<string | null>(null);
+  const PAGE = 10;
+  const [src, setSrc] = useState('all');
+  const [when, setWhen] = useState('all');
+  const [sort, setSort] = useState('new');
+  const [setF, setSetF] = useState('all');
+  const [limit, setLimit] = useState(PAGE);
+  const resetF = () => { setQ(''); setSrc('all'); setWhen('all'); setSort('new'); setSetF('all'); setLimit(PAGE); };
 
   const load = useCallback(() => readingLabApi.library().then(setItems).catch(() => setErr(true)).finally(() => setLoading(false)), []);
   useEffect(() => { if (locale === 'tr') load(); else setLoading(false); }, [locale, load]);
@@ -54,6 +62,22 @@ export default function CollocationsPage() {
   const total = folders.reduce((n, s) => n + s.colls.length, 0);
   const needle = q.trim().toLowerCase();
   const match = (c: Coll) => !needle || c.term.toLowerCase().includes(needle) || c.meaning.toLowerCase().includes(needle);
+
+  const visibleFolders = useMemo(() => {
+    const now = Date.now();
+    let r = folders.filter((x) => {
+      if (src !== 'all' && x.source_kind !== src) return false;
+      if (setF === 'ready' && !x.set_ids.colls) return false;
+      if (setF === 'notyet' && x.set_ids.colls) return false;
+      if (when !== 'all' && now - new Date(x.session_date + 'T12:00:00').getTime() > Number(when) * 86400000) return false;
+      if (needle && !(x.title.toLowerCase().includes(needle) || x.colls.some(match))) return false;
+      return true;
+    });
+    r = [...r].sort((a, b) => sort === 'old' ? a.session_date.localeCompare(b.session_date) : sort === 'count' ? b.colls.length - a.colls.length : sort === 'az' ? a.title.localeCompare(b.title, 'tr') : b.session_date.localeCompare(a.session_date));
+    return r;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [folders, src, setF, when, sort, needle]);
+  const shownFolders = visibleFolders.slice(0, limit);
 
   const doExport = async (id: string) => {
     setBusy(id);
@@ -68,11 +92,25 @@ export default function CollocationsPage() {
     <WSPage title={collocLabel(locale)} sub="Makale çalışmalarında topladığın kalıplar; hangi haberden ve ne zaman aldığınla klasörlenir, kart, test, yazma ve oyunlarla çalışılır."
       stats={[[total, 'Kalıp'], [folders.length, 'Klasör'], [folders.filter((s) => s.set_ids.colls).length, 'Çalışılabilir set']]}
       loading={loading} error={err} onRetry={() => { setErr(false); setLoading(true); load(); }}>
-      <div className="flex flex-wrap items-center gap-2">
-        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Kalıp ara..." className="min-w-[180px] flex-1 rounded-xl border border-gray-200 bg-white px-3 py-2 text-sm dark:border-slate-700 dark:bg-slate-900 dark:text-white" />
+      <div className="flex flex-wrap items-center justify-end gap-2">
         <Link href="/reading-lab" className={WS_BTN}>+ Makale ekle</Link>
         <Link href="/reading-lab/library" className={WS_BTN_GHOST}>Öğrendiklerim</Link>
       </div>
+      {folders.length > 0 ? (
+        <div className="mt-3">
+          <FilterBar q={q} onQ={(v) => { setQ(v); setLimit(PAGE); }} placeholder="Kalıp, anlam veya makale ara..." shown={shownFolders.length} total={visibleFolders.length} unit="klasör" onReset={resetF}
+            chips={{ value: setF, onChange: (v) => { setSetF(v); setLimit(PAGE); }, options: [
+              { key: 'all', label: 'Tümü', count: folders.length },
+              { key: 'ready', label: 'Çalışılabilir', count: folders.filter((x) => x.set_ids.colls).length },
+              { key: 'notyet', label: 'Henüz aktarılmamış', count: folders.filter((x) => !x.set_ids.colls).length }] }}
+            selects={[
+              { label: 'Kaynak', value: src, onChange: (v) => { setSrc(v); setLimit(PAGE); }, options: [{ key: 'all', label: 'Hepsi' }, { key: 'lexis', label: 'Lexis haftalık' }, { key: 'own', label: 'Kendi metnim' }] },
+              { label: 'Tarih', value: when, onChange: (v) => { setWhen(v); setLimit(PAGE); }, options: [{ key: 'all', label: 'Hepsi' }, { key: '7', label: 'Son 7 gün' }, { key: '30', label: 'Son 30 gün' }, { key: '90', label: 'Son 3 ay' }] },
+              { label: 'Sırala', value: sort, onChange: setSort, options: [{ key: 'new', label: 'Yeniden eskiye' }, { key: 'old', label: 'Eskiden yeniye' }, { key: 'count', label: 'En çok kalıp' }, { key: 'az', label: 'A → Z' }] },
+            ]} />
+          <p className="mt-2 text-xs text-gray-500 dark:text-slate-400">Toplam <b>{total}</b> kalıp · <b>{folders.length}</b> makale klasörü. Her seferinde {PAGE} klasör listelenir, kalanı &quot;Daha fazla göster&quot; ile açılır.</p>
+        </div>
+      ) : null}
 
       {folders.length === 0 ? (
         <div className={`${WS_CARD} mt-4 p-6 text-center`}>
@@ -81,9 +119,8 @@ export default function CollocationsPage() {
       ) : null}
 
       <div className="mt-4 space-y-3">
-        {folders.map((s) => {
-          const rows = s.colls.filter(match);
-          if (needle && rows.length === 0) return null;
+        {shownFolders.map((s) => {
+          const rows = needle && !s.title.toLowerCase().includes(needle) ? s.colls.filter(match) : (needle ? s.colls.filter(match).length ? s.colls.filter(match) : s.colls : s.colls);
           const isOpen = open[s.id] ?? (needle ? true : false);
           const setId = s.set_ids.colls;
           return (
@@ -122,6 +159,8 @@ export default function CollocationsPage() {
           );
         })}
       </div>
+      {folders.length > 0 && visibleFolders.length === 0 ? <p className="py-8 text-center text-sm text-gray-500 dark:text-slate-400">Filtreye uyan klasör yok.</p> : null}
+      <MoreButton shown={shownFolders.length} total={visibleFolders.length} step={PAGE} onMore={() => setLimit((l) => l + PAGE)} unit="klasör" />
     </WSPage>
   );
 }

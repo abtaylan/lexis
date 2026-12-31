@@ -4,7 +4,8 @@
 // Kaynak: kendi yapıştırdığın metin (Guardian vb.) veya bu haftanın Lexis makalesi.
 // İlerleme ve notlar reading_lab_sessions tablosuna otomatik kaydedilir.
 // Alt Geri / Ana Menü çubuğu (app)/layout.tsx'ten gelir; sayfaya ayrıca geri linki konmaz.
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { FilterBar, MoreButton } from '@/components/wordsets/FilterBar';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { BookOpen, Check, ChevronLeft, ChevronRight, ExternalLink, FileText, Loader2, Pause, Play, Plus, RotateCcw, Trash2 } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
@@ -182,6 +183,12 @@ export default function ReadingLabPage() {
   const [weekly, setWeekly] = useState<ArticleData | null>(null);
   const [err, setErr] = useState('');
   const [catKey, setCatKey] = useState(NEWS_CATS[0].key);
+  const PAST_PAGE = 6;
+  const [pq, setPq] = useState('');
+  const [pStatus, setPStatus] = useState('all');
+  const [pSrc, setPSrc] = useState('all');
+  const [pSort, setPSort] = useState('new');
+  const [pLimit, setPLimit] = useState(PAST_PAGE);
   const carRef = useRef<HTMLDivElement>(null);
   const [summary, setSummary] = useState<{ busy: boolean; exp?: ReadingLabExport; err?: string } | null>(null);
   const chipRef = useRef<HTMLDivElement>(null);
@@ -190,6 +197,12 @@ export default function ReadingLabPage() {
   const sessRef = useRef<ReadingLabSession | null>(null);
   sessRef.current = sess;
 
+  const pastFiltered = useMemo(() => {
+    const n = pq.trim().toLowerCase();
+    const r = past.filter((p) => (pStatus === 'all' || (pStatus === 'done' ? p.completed : !p.completed)) && (pSrc === 'all' || p.source_kind === pSrc) && (!n || (p.title || '').toLowerCase().includes(n)));
+    return [...r].sort((a, b) => pSort === 'old' ? a.session_date.localeCompare(b.session_date) : pSort === 'az' ? (a.title || '').localeCompare(b.title || '', 'tr') : b.session_date.localeCompare(a.session_date));
+  }, [past, pq, pStatus, pSrc, pSort]);
+  const pastShown = pastFiltered.slice(0, pLimit);
   const refreshList = useCallback(() => readingLabApi.list().then(setPast).catch(() => {}), []);
   useEffect(() => {
     if (locale !== 'tr') { setLoading(false); return; }
@@ -387,9 +400,22 @@ export default function ReadingLabPage() {
 
         {past.length > 0 && (
           <div className="mt-6">
-            <h2 className="text-sm font-bold text-slate-900 dark:text-white">Önceki çalışmalarım</h2>
+            <h2 className="text-sm font-bold text-slate-900 dark:text-white">Önceki çalışmalarım <span className="font-normal text-gray-400">· toplam {past.length}</span></h2>
+            <div className="mt-3">
+              <FilterBar q={pq} onQ={(v) => { setPq(v); setPLimit(PAST_PAGE); }} placeholder="Çalışma ara..." shown={pastShown.length} total={pastFiltered.length} unit="çalışma"
+                onReset={() => { setPq(''); setPStatus('all'); setPSrc('all'); setPSort('new'); setPLimit(PAST_PAGE); }}
+                chips={{ value: pStatus, onChange: (v) => { setPStatus(v); setPLimit(PAST_PAGE); }, options: [
+                  { key: 'all', label: 'Tümü', count: past.length },
+                  { key: 'doing', label: 'Devam eden', count: past.filter((p) => !p.completed).length },
+                  { key: 'done', label: 'Tamamlanan', count: past.filter((p) => p.completed).length }] }}
+                selects={[
+                  { label: 'Kaynak', value: pSrc, onChange: (v) => { setPSrc(v); setPLimit(PAST_PAGE); }, options: [{ key: 'all', label: 'Hepsi' }, { key: 'lexis', label: 'Lexis haftalık' }, { key: 'own', label: 'Kendi metnim' }] },
+                  { label: 'Sırala', value: pSort, onChange: setPSort, options: [{ key: 'new', label: 'Yeniden eskiye' }, { key: 'old', label: 'Eskiden yeniye' }, { key: 'az', label: 'A → Z' }] },
+                ]} />
+            </div>
+            {pastFiltered.length === 0 ? <p className="py-6 text-center text-sm text-gray-500">Filtreye uyan çalışma yok.</p> : null}
             <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {past.map((p, idx) => (
+              {pastShown.map((p, idx) => (
                 <div key={p.id} className="rounded-2xl border border-gray-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
                   <div className="flex items-start justify-between">
                     <span className="flex h-10 w-10 items-center justify-center rounded-2xl text-white" style={{ background: HUES[idx % HUES.length] }}><FileText className="h-4 w-4" /></span>
@@ -404,6 +430,7 @@ export default function ReadingLabPage() {
                 </div>
               ))}
             </div>
+            <MoreButton shown={pastShown.length} total={pastFiltered.length} step={PAST_PAGE} onMore={() => setPLimit((l) => l + PAST_PAGE)} unit="çalışma" />
           </div>
         )}
       </div>
