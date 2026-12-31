@@ -62,6 +62,7 @@ export default function WordSetDetail() {
     <WSPage
       title={d?.name ?? ''}
       sub={d ? `${langLabel(d.source_lang)} → ${langLabel(d.target_lang)} · ${fmtWS(s.cardsN, { n: d.items.length })} · ${fmtWS(s.known, { k: d.known, n: d.items.length })}` : undefined}
+      stats={d ? [[d.items.length, 'Kart'], [d.known, 'Biliyorum'], [d.items.length - d.known, 'Kalan'], [d.items.length ? `%${Math.round((d.known / d.items.length) * 100)}` : '%0', 'İlerleme']] : undefined}
       loading={q.isLoading} error={q.isError} onRetry={() => q.refetch()}
     >
       {d ? (
@@ -69,9 +70,9 @@ export default function WordSetDetail() {
           <WSProgress value={d.known} total={d.items.length} />
           <WSLabel>{s.study}</WSLabel>
           <div className="flex flex-wrap gap-2">
-            {d.items.length >= 1 ? <Link href={`/word-lab/sets/${id}/study/cards`} className={WS_BTN}>{s.modeCards}</Link> : null}
-            {d.items.length >= 4 ? <Link href={`/word-lab/sets/${id}/study/test`} className={WS_BTN}>{s.modeTest}</Link> : null}
-            {d.items.length >= 1 ? <Link href={`/word-lab/sets/${id}/study/type`} className={WS_BTN}>{s.modeType}</Link> : null}
+            {d.items.length >= 1 ? <Link href={`/word-lab/sets/${id}/study/cards`} className={WS_BTN}>🗂 {s.modeCards}</Link> : null}
+            {d.items.length >= 4 ? <Link href={`/word-lab/sets/${id}/study/test`} className={WS_BTN}>✅ {s.modeTest}</Link> : null}
+            {d.items.length >= 1 ? <Link href={`/word-lab/sets/${id}/study/type`} className={WS_BTN}>⌨️ {s.modeType}</Link> : null}
           </div>
           {d.items.length > 0 && d.items.length < 4 ? <p className="text-xs text-gray-500 dark:text-slate-400">{s.testNeed}</p> : null}
           <button type="button" className={WS_BTN} disabled={d.items.length < 4} onClick={() => { setGameSource({ kind: 'set', id: d.id, name: d.name }); router.push('/lexo-games'); }}>🎮 {gameSourceT(locale).playWith}</button>
@@ -104,8 +105,9 @@ export default function WordSetDetail() {
 
           <WSLabel>{fmtWS(s.cardsN, { n: d.items.length })}</WSLabel>
           {d.items.length === 0 ? <p className="text-sm text-gray-500 dark:text-slate-400">{s.emptySet}</p> : null}
+          <div className="grid gap-2 sm:grid-cols-2">
           {d.items.map((it) => (
-            <div key={it.id} className={`${WS_CARD} flex items-center gap-3 p-3`}>
+            <div key={it.id} className={`${WS_CARD} flex items-center gap-3 p-4`}>
               <div className="min-w-0 flex-1">
                 <p className="font-extrabold text-gray-900 dark:text-white">
                   {it.term}{it.word_type ? <span className="ml-2 text-xs font-semibold text-gray-500 dark:text-slate-400">{typeLabel[it.word_type] ?? it.word_type}</span> : null}
@@ -117,6 +119,7 @@ export default function WordSetDetail() {
               <button aria-label={s.del} className="text-lg font-extrabold text-red-500" onClick={() => delItem.mutate(it.id)}>✕</button>
             </div>
           ))}
+          </div>
 
           <WSLabel>{s.setName}</WSLabel>
           <div className="flex flex-wrap gap-2">

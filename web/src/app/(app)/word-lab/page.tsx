@@ -4,7 +4,7 @@
 // Mobilde karşılığı: dashboard'daki "Kelime Atölyesi" yatay kayar menü grubu.
 import Link from 'next/link';
 import { useLocale } from '@/lib/i18n';
-import { BookMarked } from 'lucide-react';
+import { BookMarked, Link2 } from 'lucide-react';
 import { wordLabT } from '@/lib/wordLabStrings';
 import { wordSetT } from '@/lib/wordSetStrings';
 import { WL_CARD } from '@/components/wordlab/WLPage';
@@ -16,6 +16,7 @@ export default function WordLabHub() {
   const ws = wordSetT(locale);
   const items = [
     { href: '/word-lab/sets', icon: BookMarked, title: ws.title, sub: ws.sub },
+    { href: '/word-lab/collocations', icon: Link2, title: locale === 'tr' ? 'Kalıplar (Collocations)' : 'Collocations', sub: locale === 'tr' ? 'Makalelerden topladığın kalıplar, klasörlü kartlar ve testler.' : 'Phrases collected from your articles.' },
     { href: '/word-lab/teach', icon: WLTeachIcon, title: s.teachTitle, sub: s.teachSub },
     { href: '/word-lab/map', icon: WLMapIcon, title: s.mapTitle, sub: s.mapSub },
     { href: '/word-lab/ghost', icon: WLGhostIcon, title: s.ghostTitle, sub: s.ghostSub },

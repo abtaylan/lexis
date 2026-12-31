@@ -10,6 +10,7 @@ import { Globe,
   Menu, X, Users, GraduationCap, ClipboardCheck, ClipboardList,
   Radio, FileText, Swords, Trophy, Map, Award, FileBarChart2,
   MessagesSquare, Route, NotebookPen, ScanText, ChevronDown, Printer, Clapperboard, BookMarked, Sparkles, Newspaper, Share2, Timer, UserRound, Wrench, PenLine,
+  Link2,
 } from 'lucide-react';
 import { FOCUS_STRINGS } from '@/lib/focusStrings';
 import { CHARACTER_STRINGS } from '@/lib/characterStrings';
@@ -372,6 +373,7 @@ export function useNavGroups() {
       icon: WLGroupIcon,
       items: [
         { href: '/word-lab/sets', label: wordSetT(locale).title, icon: BookMarked },
+        { href: '/word-lab/collocations', label: locale === 'tr' ? 'Kalıplar (Collocations)' : 'Collocations', icon: Link2 },
         { href: '/word-lab/teach', label: wordLabT(locale).teachTitle, icon: WLTeachIcon },
         { href: '/word-lab/map', label: wordLabT(locale).mapTitle, icon: WLMapIcon },
         { href: '/word-lab/ghost', label: wordLabT(locale).ghostTitle, icon: WLGhostIcon },

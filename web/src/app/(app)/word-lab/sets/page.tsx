@@ -36,13 +36,13 @@ export default function WordSetsHome() {
   const loose = (d?.sets ?? []).filter((x) => !x.plan_id);
 
   return (
-    <WSPage title={kidMode ? s.kidTitle : s.title} sub={s.sub} loading={q.isLoading} error={q.isError} onRetry={() => q.refetch()}>
+    <WSPage title={kidMode ? s.kidTitle : s.title} sub={s.sub} stats={d ? [[d.used.sets, 'Set'], [d.used.cards, 'Kart'], [d.plans.length, 'Plan'], [d.sets.reduce((n, x) => n + x.known, 0), 'Bildiğim']] : undefined} loading={q.isLoading} error={q.isError} onRetry={() => q.refetch()}>
       {d ? (
         <div className="space-y-3">
-          <p className="text-xs text-gray-500 dark:text-slate-400">{fmtWS(s.usage, { s: d.used.sets, c: d.used.cards })}</p>
-          <div className="flex flex-wrap gap-2">
+                    <div className="flex flex-wrap gap-2">
             <Link href="/word-lab/sets/new" className={WS_BTN}>+ {s.newSet}</Link>
             <button className={WS_BTN_GHOST} onClick={() => setShowPlan((v) => !v)}>+ {s.newPlan}</button>
+            {!kidMode ? <Link href="/word-lab/collocations" className={WS_BTN_GHOST}>🔗 {locale === 'tr' ? 'Kalıplar (Collocations)' : 'Collocations'}</Link> : null}
             {!kidMode ? <button className={WS_BTN_GHOST} onClick={() => setShowJoin((v) => !v)}>{s.join}</button> : null}
           </div>
           {showPlan ? (
@@ -67,10 +67,10 @@ export default function WordSetsHome() {
           ) : null}
 
           {d.plans.length > 0 ? (
-            <div className="space-y-2">
-              <WSLabel>{kidMode ? s.kidPlans : s.plans}</WSLabel>
+            <div className="grid gap-3 sm:grid-cols-2">
+              <div className="sm:col-span-2"><WSLabel>{kidMode ? s.kidPlans : s.plans}</WSLabel></div>
               {d.plans.map((p) => (
-                <Link key={p.id} href={`/word-lab/plans/${p.id}`} className={`${WS_CARD} block border-[#378ADD] p-4`}>
+                <Link key={p.id} href={`/word-lab/plans/${p.id}`} className={`${WS_CARD} block border-[#378ADD] p-5 transition-shadow hover:shadow-md`}>
                   <span className="block text-base font-extrabold text-gray-900 dark:text-white">{p.name}</span>
                   <span className="block text-xs text-gray-500 dark:text-slate-400">{fmtWS(s.usage, { s: p.set_count, c: p.count })} · {fmtWS(s.known, { k: p.known, n: p.count })}</span>
                   <WSProgress value={p.known} total={p.count} />
@@ -80,10 +80,10 @@ export default function WordSetsHome() {
           ) : null}
 
           {loose.length > 0 ? (
-            <div className="space-y-2">
-              <WSLabel>{s.sets}</WSLabel>
+            <div className="grid gap-3 sm:grid-cols-2">
+              <div className="sm:col-span-2"><WSLabel>{s.sets}</WSLabel></div>
               {loose.map((x) => (
-                <Link key={x.id} href={`/word-lab/sets/${x.id}`} className={`${WS_CARD} block p-4 hover:border-[#378ADD]`}>
+                <Link key={x.id} href={`/word-lab/sets/${x.id}`} className={`${WS_CARD} block p-5 transition-shadow hover:border-[#378ADD] hover:shadow-md`}>
                   <span className="block text-base font-extrabold text-gray-900 dark:text-white">{x.name}</span>
                   <span className="block text-xs text-gray-500 dark:text-slate-400">{langLabel(x.source_lang)} → {langLabel(x.target_lang)} · {fmtWS(s.cardsN, { n: x.count })} · {fmtWS(s.known, { k: x.known, n: x.count })}</span>
                   <WSProgress value={x.known} total={x.count} />

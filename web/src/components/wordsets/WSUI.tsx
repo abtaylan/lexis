@@ -9,7 +9,7 @@ import { wordLabT } from '@/lib/wordLabStrings';
 import { wordSetT } from '@/lib/wordSetStrings';
 
 export const WS_CARD = 'rounded-2xl bg-white dark:bg-slate-900 border border-gray-100 dark:border-slate-800 shadow-sm';
-export const WS_BTN = 'rounded-2xl px-5 py-2.5 text-sm font-extrabold bg-[#378ADD] text-white hover:bg-[#2b74be] disabled:opacity-50 transition-colors';
+export const WS_BTN = 'rounded-2xl px-5 py-2.5 text-sm font-extrabold bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] text-white shadow-sm hover:opacity-90 disabled:opacity-50 transition-opacity';
 export const WS_BTN_GHOST = 'rounded-2xl px-4 py-2 text-sm font-extrabold border-2 border-gray-200 dark:border-slate-700 text-gray-800 dark:text-white hover:border-[#378ADD] disabled:opacity-50';
 export const WS_BTN_DANGER = 'rounded-2xl px-4 py-2 text-sm font-extrabold border-2 border-red-300 text-red-600 dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-500/10';
 export const WS_INPUT = 'w-full rounded-xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-gray-900 dark:text-white placeholder:text-gray-400 focus:border-[#378ADD] focus:outline-none';
@@ -21,16 +21,25 @@ export const WS_LANGS: { code: string; label: string }[] = [
 ];
 export const langLabel = (code: string) => WS_LANGS.find((l) => l.code === code)?.label ?? code;
 
-export function WSPage({ title, sub, loading, error, onRetry, children }: {
-  title: string; sub?: string; loading?: boolean; error?: boolean; onRetry?: () => void; children?: React.ReactNode;
+export function WSPage({ title, sub, loading, error, onRetry, stats, children }: {
+  title: string; sub?: string; loading?: boolean; error?: boolean; onRetry?: () => void; stats?: [string | number, string][]; children?: React.ReactNode;
 }) {
   const { locale } = useLocale();
   const s = wordSetT(locale);
   return (
-    <div className="mx-auto max-w-2xl p-4 sm:p-6">
-      <p className="text-[11px] font-extrabold uppercase tracking-wide text-[#378ADD]">{wordLabT(locale).group}</p>
-      <h1 className="mt-0.5 text-2xl font-extrabold text-gray-900 dark:text-white">{title}</h1>
-      {sub ? <p className="mb-5 mt-1 text-sm text-gray-500 dark:text-slate-400">{sub}</p> : <div className="mb-5" />}
+    <div className="mx-auto max-w-4xl p-4 sm:p-6">
+      <div className="relative mb-5 overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B1330] via-[#16214d] to-[#2a2370] p-6 text-white shadow-lg">
+        <p className="text-xs font-semibold uppercase tracking-widest text-white/50">Lexis · {wordLabT(locale).group}</p>
+        <h1 className="mt-1 text-2xl font-extrabold sm:text-3xl">{title}</h1>
+        {sub ? <p className="mt-2 max-w-2xl text-sm text-white/70">{sub}</p> : null}
+        {stats && stats.length > 0 ? (
+          <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
+            {stats.map(([v, l]) => (
+              <div key={l} className="rounded-xl bg-white/10 px-3 py-2.5 text-center"><p className="text-xl font-extrabold">{v}</p><p className="text-[10px] uppercase tracking-wide text-white/60">{l}</p></div>
+            ))}
+          </div>
+        ) : null}
+      </div>
       {loading ? (
         <div className="flex justify-center py-16"><Loader2 className="animate-spin text-[#378ADD]" /></div>
       ) : error ? (
@@ -50,7 +59,7 @@ export function WSLabel({ children }: { children: React.ReactNode }) {
 export function WSChip({ label, on, onClick }: { label: string; on?: boolean; onClick?: () => void }) {
   return (
     <button type="button" onClick={onClick}
-      className={`mb-1.5 mr-1.5 rounded-full border px-3 py-1.5 text-[13px] font-bold ${on ? 'border-[#378ADD] bg-[#378ADD] text-white' : 'border-gray-200 bg-white text-gray-800 dark:border-slate-700 dark:bg-slate-900 dark:text-white'}`}>
+      className={`mb-1.5 mr-1.5 rounded-full border px-3 py-1.5 text-[13px] font-bold ${on ? 'border-transparent bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] text-white shadow-sm' : 'border-gray-200 bg-white text-gray-800 dark:border-slate-700 dark:bg-slate-900 dark:text-white'}`}>
       {label}
     </button>
   );
