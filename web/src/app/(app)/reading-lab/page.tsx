@@ -5,7 +5,7 @@
 // İlerleme ve notlar reading_lab_sessions tablosuna otomatik kaydedilir.
 // Alt Geri / Ana Menü çubuğu (app)/layout.tsx'ten gelir; sayfaya ayrıca geri linki konmaz.
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Check, Loader2, Pause, Play, Plus, RotateCcw, Trash2 } from 'lucide-react';
+import { BookOpen, Check, ExternalLink, FileText, Loader2, Pause, Play, Plus, RotateCcw, Trash2 } from 'lucide-react';
 import { useLocale } from '@/lib/i18n';
 import { articlesApi, readingLabApi, type ReadingLabSession } from '@/lib/api';
 import type { ArticleData } from '@/lib/weeklyArticle';
@@ -91,7 +91,19 @@ function StepTimer({ minutes, resetKey }: { minutes: number; resetKey: number })
 }
 
 const inp = 'w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-900 dark:text-slate-100';
-const card = 'rounded-2xl border border-gray-100 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm';
+const card = 'rounded-2xl border border-gray-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900';
+const HUES = ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4'];
+// Önerilen haber/makale siteleri — tıklayınca yeni sekmede açılır.
+const NEWS_SITES: { name: string; url: string; desc: string; level: string; color: string }[] = [
+  { name: 'News in Lexis', url: 'https://www.lexiswords.com/news', desc: 'Seviyeli haberler, uygulama içi çalışmayla uyumlu', level: 'A1–C2', color: '#378ADD' },
+  { name: 'News in Levels', url: 'https://www.newsinlevels.com/', desc: 'Aynı haber 3 seviyede, sesli okuma', level: 'A1–B1', color: '#10B981' },
+  { name: 'The Guardian', url: 'https://www.theguardian.com/international', desc: 'Uzun okuma ve Experience köşesi', level: 'B2–C1', color: '#1D4ED8' },
+  { name: 'BBC News', url: 'https://www.bbc.com/news', desc: 'Kısa ve net haber dili', level: 'B1–C1', color: '#EF4444' },
+  { name: 'BBC Learning English', url: 'https://www.bbc.co.uk/learningenglish', desc: 'Öğrenenler için hazırlanmış kısa metinler', level: 'A2–B2', color: '#F59E0B' },
+  { name: 'VOA Learning English', url: 'https://learningenglish.voanews.com/', desc: 'Yavaş okunan sade haberler', level: 'A2–B1', color: '#06B6D4' },
+  { name: 'The Conversation', url: 'https://theconversation.com/global', desc: 'Akademik konular, YDS/YÖKDİL okuma dili', level: 'B2–C2', color: '#7B5CFA' },
+  { name: 'Scientific American', url: 'https://www.scientificamerican.com/', desc: 'Fen alanı YÖKDİL için bilim yazıları', level: 'C1', color: '#EC4899' },
+];
 
 export default function ReadingLabPage() {
   const { locale } = useLocale();
@@ -185,43 +197,80 @@ export default function ReadingLabPage() {
   // ── Başlangıç ekranı ──
   if (!sess) {
     return (
-      <div className="max-w-3xl mx-auto p-4 md:p-6 space-y-5">
-        <div>
-          <h1 className="text-xl font-bold text-slate-900 dark:text-white">Makale Çalışması</h1>
-          <p className="text-sm text-slate-500 dark:text-slate-400">Tek bir 4-5 dakikalık metinden 30-45 dakikalık kapsamlı bir çalışma çıkar: okuma, kelime avı, kalıplar, gramer avı, özet ve konuşma.</p>
+      <div className="mx-auto max-w-4xl p-4 sm:p-6">
+        <div className="overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B1330] via-[#16214d] to-[#2a2370] p-6 text-white shadow-lg">
+          <p className="text-xs font-semibold uppercase tracking-widest text-white/50">Lexis · Okuma Laboratuvarı</p>
+          <h1 className="mt-1 text-2xl font-extrabold sm:text-3xl">Makale Çalışması</h1>
+          <p className="mt-2 max-w-2xl text-sm text-white/70">Tek bir 4-5 dakikalık metinden 30-45 dakikalık kapsamlı bir çalışma çıkar: kesintisiz okuma, kelime avı, kalıplar, gramer avı, özet ve konuşma.</p>
+          <div className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
+            {[['6', 'Adım'], ['30 dk', 'Süre'], ['10', 'Kelime'], ['5', 'Kalıp']].map(([v, l]) => (
+              <div key={l} className="rounded-xl bg-white/10 px-3 py-2.5 text-center"><p className="text-xl font-extrabold">{v}</p><p className="text-[10px] uppercase tracking-wide text-white/60">{l}</p></div>
+            ))}
+          </div>
         </div>
 
-        <div className={`${card} p-5 space-y-3`}>
-          <p className="text-xs font-extrabold tracking-wider text-blue-600">KENDİ MAKALENLE BAŞLA (GUARDIAN, BBC, NEWS IN LEXIS VB.)</p>
-          <input className={inp} placeholder="Makale başlığı" value={title} onChange={(e) => setTitle(e.target.value)} />
-          <input className={inp} placeholder="Bağlantı (isteğe bağlı)" value={url} onChange={(e) => setUrl(e.target.value)} />
-          <textarea className={`${inp} min-h-[160px]`} placeholder="Makale metnini buraya yapıştır. Metin sadece sana özel kaydedilir." value={text} onChange={(e) => setText(e.target.value)} />
-          {err && <p className="text-sm text-red-600">{err}</p>}
-          <button type="button" onClick={() => startSession('own')} className="rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-extrabold text-white">Çalışmayı başlat</button>
+        <div className="mt-5">
+          <h2 className="text-sm font-bold text-slate-900 dark:text-white">1 · Okunacak makaleyi bul</h2>
+          <p className="text-xs text-gray-400">Sitelerden birini aç, ilgini çeken bir makale seç, metni kopyala ve aşağıya yapıştır.</p>
+          <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {NEWS_SITES.map((n) => (
+              <a key={n.name} href={n.url} target="_blank" rel="noopener noreferrer"
+                className="group relative overflow-hidden rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
+                <div className="flex items-start justify-between">
+                  <span className="flex h-11 w-11 items-center justify-center rounded-2xl text-sm font-extrabold text-white" style={{ background: n.color }}>{n.name.slice(0, 2)}</span>
+                  <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[10px] font-bold text-[#378ADD] dark:bg-blue-500/10">{n.level}</span>
+                </div>
+                <p className="mt-3 font-bold text-slate-900 dark:text-white">{n.name}</p>
+                <p className="mt-0.5 text-xs text-gray-400">{n.desc}</p>
+                <span className="mt-3 flex items-center justify-center gap-1 rounded-xl bg-blue-50 py-2 text-xs font-bold text-[#378ADD] group-hover:bg-blue-100 dark:bg-blue-500/10">Siteyi aç <ExternalLink className="h-3 w-3" /></span>
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-6">
+          <h2 className="text-sm font-bold text-slate-900 dark:text-white">2 · Metni yapıştır ve başla</h2>
+          <div className={`${card} mt-3 space-y-3`}>
+            <input className={inp} placeholder="Makale başlığı" value={title} onChange={(e) => setTitle(e.target.value)} />
+            <input className={inp} placeholder="Bağlantı (isteğe bağlı)" value={url} onChange={(e) => setUrl(e.target.value)} />
+            <textarea className={`${inp} min-h-[160px]`} placeholder="Makale metnini buraya yapıştır. Metin sadece sana özel kaydedilir." value={text} onChange={(e) => setText(e.target.value)} />
+            {err && <p className="rounded-xl bg-red-50 p-3 text-sm text-red-700 dark:bg-red-500/10">{err}</p>}
+            <button type="button" onClick={() => startSession('own')} className="w-full rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] py-3 text-sm font-bold text-white">Çalışmayı başlat</button>
+          </div>
         </div>
 
         {weekly?.available && (
-          <div className={`${card} p-5 flex items-center justify-between gap-3`}>
-            <div>
-              <p className="text-xs font-extrabold tracking-wider text-blue-600">BU HAFTANIN LEXİS MAKALESİ</p>
-              <p className="font-semibold text-slate-900 dark:text-white">{weekly.title}</p>
+          <div className={`${card} mt-4 flex items-center justify-between gap-3`}>
+            <div className="flex items-center gap-3 min-w-0">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-emerald-500 text-white"><BookOpen className="h-5 w-5" /></span>
+              <div className="min-w-0">
+                <p className="text-[11px] font-bold uppercase tracking-wide text-emerald-600">Bu haftanın Lexis makalesi</p>
+                <p className="truncate font-bold text-slate-900 dark:text-white">{weekly.title}</p>
+              </div>
             </div>
-            <button type="button" onClick={() => startSession('lexis')} className="rounded-xl bg-emerald-600 px-4 py-2 text-sm font-extrabold text-white shrink-0">Bununla çalış</button>
+            <button type="button" onClick={() => startSession('lexis')} className="shrink-0 rounded-xl bg-emerald-50 px-4 py-2.5 text-xs font-bold text-emerald-700 hover:bg-emerald-100 dark:bg-emerald-500/10">Bununla çalış</button>
           </div>
         )}
 
         {past.length > 0 && (
-          <div className={`${card} p-5`}>
-            <p className="text-xs font-extrabold tracking-wider text-blue-600 mb-2">ÖNCEKİ ÇALIŞMALARIM</p>
-            {past.map((p) => (
-              <div key={p.id} className="flex items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 py-2 last:border-0">
-                <button type="button" onClick={() => openSession(p.id)} className="text-left min-w-0">
-                  <div className="font-semibold text-slate-900 dark:text-white truncate">{p.title || 'Adsız makale'}</div>
-                  <div className="text-xs text-slate-500">{p.session_date} · {p.completed ? 'tamamlandı' : `${p.steps_done?.length ?? 0}/6 adım`}</div>
-                </button>
-                <button type="button" onClick={() => removeSession(p.id)} className="text-slate-400 hover:text-red-600" aria-label="Sil"><Trash2 className="h-4 w-4" /></button>
-              </div>
-            ))}
+          <div className="mt-6">
+            <h2 className="text-sm font-bold text-slate-900 dark:text-white">Önceki çalışmalarım</h2>
+            <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {past.map((p, idx) => (
+                <div key={p.id} className="rounded-2xl border border-gray-100 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+                  <div className="flex items-start justify-between">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-2xl text-white" style={{ background: HUES[idx % HUES.length] }}><FileText className="h-4 w-4" /></span>
+                    <span className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${p.completed ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10' : 'bg-blue-50 text-[#378ADD] dark:bg-blue-500/10'}`}>{p.completed ? 'Tamamlandı' : `${p.steps_done?.length ?? 0}/6 adım`}</span>
+                  </div>
+                  <p className="mt-3 line-clamp-2 font-bold text-slate-900 dark:text-white">{p.title || 'Adsız makale'}</p>
+                  <p className="text-xs text-gray-400">{p.session_date}</p>
+                  <div className="mt-3 flex gap-2">
+                    <button type="button" onClick={() => openSession(p.id)} className="flex-1 rounded-xl bg-blue-50 py-2 text-xs font-bold text-[#378ADD] hover:bg-blue-100 dark:bg-blue-500/10">Devam et</button>
+                    <button type="button" onClick={() => removeSession(p.id)} className="rounded-xl bg-gray-100 px-3 text-gray-500 hover:text-red-600 dark:bg-slate-800" aria-label="Sil"><Trash2 className="h-4 w-4" /></button>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         )}
       </div>
@@ -232,41 +281,50 @@ export default function ReadingLabPage() {
   const cur = STEPS[step];
   const setRow = (key: 'vocab' | 'colls' | 'grammar', i: number, f: string, v: string) =>
     setData((d) => ({ ...d, [key]: d[key].map((r, idx) => (idx === i ? { ...r, [f]: v } : r)) }));
+  const pct = Math.round((100 * stepsDone.length) / 6);
 
   return (
-    <div className="max-w-5xl mx-auto p-4 md:p-6 space-y-4">
-      <div className="flex items-start justify-between gap-3">
-        <div className="min-w-0">
-          <h1 className="text-xl font-bold text-slate-900 dark:text-white truncate">{sess.title}</h1>
-          <p className="text-xs text-slate-500">{saving === 'saving' ? 'Kaydediliyor...' : saving === 'saved' ? 'Kaydedildi ✓' : 'Notların otomatik kaydedilir'}</p>
+    <div className="mx-auto max-w-5xl p-4 sm:p-6">
+      <div className="overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B1330] via-[#16214d] to-[#2a2370] p-5 text-white shadow-lg">
+        <div className="flex items-start justify-between gap-3">
+          <div className="min-w-0">
+            <p className="text-xs font-semibold uppercase tracking-widest text-white/50">Makale Çalışması · {saving === 'saving' ? 'kaydediliyor...' : saving === 'saved' ? 'kaydedildi ✓' : 'otomatik kayıt'}</p>
+            <h1 className="mt-1 truncate text-xl font-extrabold sm:text-2xl">{sess.title}</h1>
+          </div>
+          <button type="button" onClick={() => { save(data, stepsDone, sess.completed); setSess(null); refreshList(); }} className="shrink-0 rounded-xl bg-white/10 px-3 py-2 text-xs font-bold hover:bg-white/20">Çalışma listesi</button>
         </div>
-        <button type="button" onClick={() => { save(data, stepsDone, sess.completed); setSess(null); refreshList(); }} className="rounded-xl border border-slate-300 dark:border-slate-700 px-3 py-2 text-xs font-bold text-slate-700 dark:text-slate-200 shrink-0">Çalışma listesi</button>
+        <div className="mt-4 h-2 overflow-hidden rounded-full bg-white/15"><div className="h-2 rounded-full bg-emerald-400 transition-all" style={{ width: `${pct}%` }} /></div>
+        <p className="mt-1 text-[11px] text-white/60">{stepsDone.length}/6 adım tamamlandı</p>
       </div>
 
-      <div className="grid grid-cols-6 gap-1.5">
+      <div className="mt-4 grid grid-cols-6 gap-2">
         {STEPS.map((s, i) => (
           <button key={s.n} type="button" onClick={() => { setStep(i); setTimerKey((k) => k + 1); }}
-            className={`rounded-xl border px-1 py-2 text-center text-xs font-extrabold ${i === step ? 'bg-blue-600 border-blue-600 text-white' : stepsDone.includes(i) ? 'bg-emerald-50 border-emerald-300 text-emerald-700' : 'border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300'}`}>
-            {stepsDone.includes(i) ? '✓' : s.n}
+            className={`flex flex-col items-center gap-1 rounded-2xl border p-2 text-[10px] font-bold transition-all ${i === step ? 'border-[#378ADD] bg-blue-50 text-[#378ADD] shadow-sm dark:bg-blue-500/10' : 'border-gray-100 bg-white text-gray-500 dark:border-slate-800 dark:bg-slate-900'}`}>
+            <span className="flex h-8 w-8 items-center justify-center rounded-xl text-sm font-extrabold text-white" style={{ background: stepsDone.includes(i) ? '#10B981' : HUES[i % HUES.length] }}>{stepsDone.includes(i) ? '✓' : s.n}</span>
+            <span className="hidden sm:block text-center leading-tight">{s.title.split(' (')[0]}</span>
           </button>
         ))}
       </div>
 
-      <div className="grid gap-4 lg:grid-cols-[1fr_1fr] items-start">
-        <div className={`${card} p-5 max-h-[75vh] overflow-y-auto`}>
-          <p className="text-xs font-extrabold tracking-wider text-blue-600 mb-2">METİN{sess.source_url ? ' · ' : ''}{sess.source_url && <a href={sess.source_url} target="_blank" rel="noreferrer" className="underline">kaynak</a>}</p>
+      <div className="mt-4 grid items-start gap-4 lg:grid-cols-2">
+        <div className={`${card} max-h-[75vh] overflow-y-auto`}>
+          <p className="mb-2 text-xs font-bold uppercase tracking-wide text-[#378ADD]">Metin{sess.source_url ? ' · ' : ''}{sess.source_url && <a href={sess.source_url} target="_blank" rel="noopener noreferrer" className="underline">kaynak</a>}</p>
           <div className="whitespace-pre-wrap text-base leading-relaxed text-slate-800 dark:text-slate-100">{sess.article_text}</div>
         </div>
 
-        <div className={`${card} p-5 space-y-4`}>
+        <div className={`${card} space-y-4`}>
           <div className="flex items-start justify-between gap-3">
-            <div>
-              <p className="text-xs font-extrabold tracking-wider text-blue-600">ADIM {cur.n} / 6 · {cur.min} DK</p>
-              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">{cur.title}</h2>
+            <div className="flex items-center gap-3">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-xl font-extrabold text-white" style={{ background: HUES[step % HUES.length] }}>{cur.n}</span>
+              <div>
+                <p className="text-[11px] font-bold uppercase tracking-wide text-gray-400">Adım {cur.n} / 6 · {cur.min} dk</p>
+                <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">{cur.title}</h2>
+              </div>
             </div>
             <StepTimer minutes={cur.min} resetKey={timerKey} />
           </div>
-          <p className="text-sm text-slate-600 dark:text-slate-300">{cur.desc}</p>
+          <p className="rounded-xl bg-gray-50 p-3 text-sm text-gray-600 dark:bg-slate-800 dark:text-slate-300">{cur.desc}</p>
 
           {step === 1 && (
             <div className="space-y-2">
@@ -283,7 +341,7 @@ export default function ReadingLabPage() {
           {step === 2 && (
             <div className="space-y-3">
               {data.colls.map((r, i) => (
-                <div key={i} className="space-y-1.5 border-b border-slate-100 dark:border-slate-800 pb-3 last:border-0">
+                <div key={i} className="space-y-1.5 rounded-xl border border-gray-100 p-3 dark:border-slate-800">
                   <input className={inp} placeholder={`Kalıp ${i + 1} (örn. run a school)`} value={r.phrase} onChange={(e) => setRow('colls', i, 'phrase', e.target.value)} />
                   <input className={inp} placeholder="Anlamı" value={r.meaning} onChange={(e) => setRow('colls', i, 'meaning', e.target.value)} />
                   <input className={inp} placeholder="Kendi cümlen" value={r.sentence} onChange={(e) => setRow('colls', i, 'sentence', e.target.value)} />
@@ -294,50 +352,46 @@ export default function ReadingLabPage() {
 
           {step === 3 && (
             <div className="space-y-3">
-              <p className="text-xs text-slate-500">Örnek yapılar: {GRAMMAR_HINTS.join(' · ')}</p>
+              <div className="flex flex-wrap gap-1.5">{GRAMMAR_HINTS.map((g) => <span key={g} className="rounded-full bg-blue-50 px-2.5 py-1 text-[11px] font-semibold text-[#378ADD] dark:bg-blue-500/10">{g}</span>)}</div>
               {data.grammar.map((r, i) => (
-                <div key={i} className="space-y-1.5">
+                <div key={i} className="space-y-1.5 rounded-xl border border-gray-100 p-3 dark:border-slate-800">
                   <input className={inp} placeholder={`Yapı ${i + 1} (örn. Past Simple)`} value={r.structure} onChange={(e) => setRow('grammar', i, 'structure', e.target.value)} />
                   <input className={inp} placeholder="Metinden örnek cümle" value={r.example} onChange={(e) => setRow('grammar', i, 'example', e.target.value)} />
                 </div>
               ))}
-              <button type="button" onClick={() => setData((d) => ({ ...d, grammar: [...d.grammar, { structure: '', example: '' }] }))} className="flex items-center gap-1 text-xs font-bold text-blue-600"><Plus className="h-3.5 w-3.5" /> Yapı ekle</button>
+              <button type="button" onClick={() => setData((d) => ({ ...d, grammar: [...d.grammar, { structure: '', example: '' }] }))} className="flex items-center gap-1 text-xs font-bold text-[#378ADD]"><Plus className="h-3.5 w-3.5" /> Yapı ekle</button>
             </div>
           )}
 
           {step === 4 && (
             <div className="space-y-2">
-              <p className="text-xs text-slate-500">Rehber sorular: Who/what is it about? What happened? Why is it important? How does it end?</p>
+              <p className="text-xs text-gray-400">Rehber sorular: Who/what is it about? What happened? Why is it important? How does it end?</p>
               <textarea className={`${inp} min-h-[180px]`} placeholder="Write your 5-sentence summary here..." value={data.summary} onChange={(e) => setData((d) => ({ ...d, summary: e.target.value }))} />
-              <p className="text-xs text-slate-500">{data.summary.split(/[.!?]+/).filter((x) => x.trim()).length} cümle</p>
+              <p className="text-xs text-gray-400">{data.summary.split(/[.!?]+/).filter((x) => x.trim()).length} cümle</p>
             </div>
           )}
 
           {step === 5 && (
             <div className="space-y-3">
               <div>
-                <select className={inp} value={data.opinionQ} onChange={(e) => setData((d) => ({ ...d, opinionQ: e.target.value }))}>
-                  {OPINION_QS.map((q) => <option key={q}>{q}</option>)}
-                </select>
+                <select className={inp} value={data.opinionQ} onChange={(e) => setData((d) => ({ ...d, opinionQ: e.target.value }))}>{OPINION_QS.map((q) => <option key={q}>{q}</option>)}</select>
                 <textarea className={`${inp} mt-1.5 min-h-[90px]`} placeholder="My opinion..." value={data.opinion} onChange={(e) => setData((d) => ({ ...d, opinion: e.target.value }))} />
               </div>
               <div>
-                <select className={inp} value={data.personalQ} onChange={(e) => setData((d) => ({ ...d, personalQ: e.target.value }))}>
-                  {PERSONAL_QS.map((q) => <option key={q}>{q}</option>)}
-                </select>
+                <select className={inp} value={data.personalQ} onChange={(e) => setData((d) => ({ ...d, personalQ: e.target.value }))}>{PERSONAL_QS.map((q) => <option key={q}>{q}</option>)}</select>
                 <textarea className={`${inp} mt-1.5 min-h-[90px]`} placeholder="My personal connection..." value={data.personal} onChange={(e) => setData((d) => ({ ...d, personal: e.target.value }))} />
               </div>
-              <p className="text-xs text-slate-500">Şimdi zamanlayıcıyı başlat ve cevabını 1 dakika boyunca sesli anlat. Duraksadığın yerleri not et:</p>
+              <p className="text-xs text-gray-400">Zamanlayıcıyı başlat ve cevabını 1 dakika boyunca sesli anlat. Duraksadığın yerleri not et:</p>
               <textarea className={`${inp} min-h-[60px]`} placeholder="Konuşurken takıldığım yerler / eksik kelimeler" value={data.speakNote} onChange={(e) => setData((d) => ({ ...d, speakNote: e.target.value }))} />
             </div>
           )}
 
-          <div className="flex items-center justify-between gap-2 pt-2">
-            <button type="button" disabled={step === 0} onClick={() => { setStep(step - 1); setTimerKey((k) => k + 1); }} className="rounded-xl border border-slate-300 dark:border-slate-700 px-4 py-2 text-sm font-bold disabled:opacity-40">Önceki</button>
+          <div className="flex items-center justify-between gap-2 pt-1">
+            <button type="button" disabled={step === 0} onClick={() => { setStep(step - 1); setTimerKey((k) => k + 1); }} className="rounded-xl bg-gray-100 px-4 py-2.5 text-sm font-medium disabled:opacity-40 dark:bg-slate-800">Önceki</button>
             {step < 5 ? (
-              <button type="button" onClick={() => { markDone(step); setStep(step + 1); setTimerKey((k) => k + 1); }} className="flex items-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2 text-sm font-extrabold text-white"><Check className="h-4 w-4" /> Adımı bitir, sonrakine geç</button>
+              <button type="button" onClick={() => { markDone(step); setStep(step + 1); setTimerKey((k) => k + 1); }} className="flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] px-4 py-2.5 text-sm font-bold text-white"><Check className="h-4 w-4" /> Adımı bitir, sonrakine geç</button>
             ) : (
-              <button type="button" onClick={finish} disabled={sess.completed} className="flex items-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2 text-sm font-extrabold text-white disabled:opacity-60"><Check className="h-4 w-4" /> {sess.completed ? 'Çalışma tamamlandı' : 'Çalışmayı bitir'}</button>
+              <button type="button" onClick={finish} disabled={sess.completed} className="flex items-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-bold text-white disabled:opacity-60"><Check className="h-4 w-4" /> {sess.completed ? 'Çalışma tamamlandı' : 'Çalışmayı bitir'}</button>
             )}
           </div>
         </div>
