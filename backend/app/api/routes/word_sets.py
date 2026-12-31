@@ -457,10 +457,9 @@ async def to_words(set_id: str, current_user=Depends(get_current_user)):
             "user_id": uid, "word": it["term"][:200], "meaning": it["meaning"], "example": it["example"],
             "word_type": it["word_type"], "source_lang": s["source_lang"], "target_lang": s["target_lang"],
         }
-        if s["target_lang"] == "tr":
-            row["meaning_tr"] = it["meaning"]
-        elif s["target_lang"] == "en":
-            row["meaning_en"] = it["meaning"]
+        # words tablosunda meaning_tr/meaning_en kolonu yok (500 hatası veriyordu);
+        # oyunlar meaning_native'i okuyor, anlam dili hedef dil olduğu için oraya da yaz.
+        row["meaning_native"] = it["meaning"]
         rows.append(row)
     for i in range(0, len(rows), 200):
         supabase_admin.table("words").insert(rows[i:i + 200]).execute()
