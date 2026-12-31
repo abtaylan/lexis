@@ -93,20 +93,76 @@ function StepTimer({ minutes, resetKey }: { minutes: number; resetKey: number })
 const inp = 'w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-900 dark:text-slate-100';
 const card = 'rounded-2xl border border-gray-100 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900';
 const HUES = ['#378ADD', '#7B5CFA', '#10B981', '#F59E0B', '#EF4444', '#06B6D4'];
-// Önerilen haber/makale siteleri — tıklayınca yeni sekmede açılır.
-const NEWS_SITES: { name: string; url: string; desc: string; level: string; color: string }[] = [
-  { name: 'News in Lexis', url: 'https://www.lexiswords.com/news', desc: 'Seviyeli haberler, uygulama içi çalışmayla uyumlu', level: 'A1–C2', color: '#378ADD' },
-  { name: 'News in Levels', url: 'https://www.newsinlevels.com/', desc: 'Aynı haber 3 seviyede, sesli okuma', level: 'A1–B1', color: '#10B981' },
-  { name: 'The Guardian', url: 'https://www.theguardian.com/international', desc: 'Uzun okuma ve Experience köşesi', level: 'B2–C1', color: '#1D4ED8' },
-  { name: 'BBC News', url: 'https://www.bbc.com/news', desc: 'Kısa ve net haber dili', level: 'B1–C1', color: '#EF4444' },
-  { name: 'BBC Learning English', url: 'https://www.bbc.co.uk/learningenglish', desc: 'Öğrenenler için hazırlanmış kısa metinler', level: 'A2–B2', color: '#F59E0B' },
-  { name: 'VOA Learning English', url: 'https://learningenglish.voanews.com/', desc: 'Yavaş okunan sade haberler', level: 'A2–B1', color: '#06B6D4' },
-  { name: 'The Conversation', url: 'https://theconversation.com/global', desc: 'Akademik konular, YDS/YÖKDİL okuma dili', level: 'B2–C2', color: '#7B5CFA' },
-  { name: 'Scientific American', url: 'https://www.scientificamerican.com/', desc: 'Fen alanı YÖKDİL için bilim yazıları', level: 'C1', color: '#EC4899' },
-  { name: 'TRT World', url: 'https://www.trtworld.com/', desc: 'Türkiye ve dünya gündeminden İngilizce haberler', level: 'B2–C1', color: '#DC2626' },
-  { name: 'Anadolu Agency', url: 'https://anadoluajansi.gov.tr/en', desc: 'Anadolu Ajansı İngilizce, güncel haber dili', level: 'B2–C1', color: '#0F766E' },
-  { name: 'Al Jazeera', url: 'https://www.aljazeera.com/', desc: 'Uluslararası haber ve analiz yazıları', level: 'B2–C1', color: '#D97706' },
+// Konuya göre haber/makale siteleri — tıklayınca yeni sekmede açılır.
+// Logo: sitenin kendi favicon'u (tarayıcıdan yüklenir); yüklenmezse renkli baş harfler gösterilir.
+type Site = { name: string; url: string; domain: string; desc: string; level: string; color: string };
+const NEWS_CATS: { key: string; label: string; hint: string; sites: Site[] }[] = [
+  { key: 'levels', label: 'Seviyeli Haber', hint: 'Yeni başlayanlar ve orta seviye için sadeleştirilmiş metinler.', sites: [
+    { name: 'News in Lexis', url: 'https://www.lexiswords.com/news', domain: 'lexiswords.com', desc: 'Seviyeli haberler, uygulama içi çalışmayla uyumlu', level: 'A1–C2', color: '#378ADD' },
+    { name: 'News in Levels', url: 'https://www.newsinlevels.com/', domain: 'newsinlevels.com', desc: 'Aynı haber 3 seviyede, sesli okuma', level: 'A1–B1', color: '#10B981' },
+    { name: 'BBC Learning English', url: 'https://www.bbc.co.uk/learningenglish', domain: 'bbc.co.uk', desc: 'Öğrenenler için hazırlanmış kısa metinler', level: 'A2–B2', color: '#F59E0B' },
+    { name: 'VOA Learning English', url: 'https://learningenglish.voanews.com/', domain: 'voanews.com', desc: 'Yavaş okunan sade haberler', level: 'A2–B1', color: '#06B6D4' },
+  ] },
+  { key: 'world', label: 'Dünya Gündemi', hint: 'Güncel siyaset, toplum ve uluslararası haberler.', sites: [
+    { name: 'The Guardian', url: 'https://www.theguardian.com/international', domain: 'theguardian.com', desc: 'Uzun okuma ve Experience köşesi', level: 'B2–C1', color: '#1D4ED8' },
+    { name: 'BBC News', url: 'https://www.bbc.com/news', domain: 'bbc.com', desc: 'Kısa ve net haber dili', level: 'B1–C1', color: '#EF4444' },
+    { name: 'TRT World', url: 'https://www.trtworld.com/', domain: 'trtworld.com', desc: 'Türkiye ve dünya gündeminden İngilizce haberler', level: 'B2–C1', color: '#DC2626' },
+    { name: 'Anadolu Agency', url: 'https://anadoluajansi.gov.tr/en', domain: 'anadoluajansi.gov.tr', desc: 'Anadolu Ajansı İngilizce, güncel haber dili', level: 'B2–C1', color: '#0F766E' },
+    { name: 'Al Jazeera', url: 'https://www.aljazeera.com/', domain: 'aljazeera.com', desc: 'Uluslararası haber ve analiz yazıları', level: 'B2–C1', color: '#D97706' },
+    { name: 'Reuters', url: 'https://www.reuters.com/', domain: 'reuters.com', desc: 'Kısa, tarafsız ajans dili', level: 'B2–C1', color: '#F97316' },
+    { name: 'NPR', url: 'https://www.npr.org/', domain: 'npr.org', desc: 'Amerikan kamu radyosu, akıcı anlatım', level: 'B2–C1', color: '#DC2626' },
+    { name: 'DW English', url: 'https://www.dw.com/en/top-stories/s-9097', domain: 'dw.com', desc: 'Alman yayın kuruluşu, Avrupa gündemi', level: 'B1–C1', color: '#0284C7' },
+  ] },
+  { key: 'science', label: 'Bilim & Teknoloji', hint: 'Fen alanı YÖKDİL için bilim ve teknoloji dili.', sites: [
+    { name: 'Scientific American', url: 'https://www.scientificamerican.com/', domain: 'scientificamerican.com', desc: 'Fen alanı YÖKDİL için bilim yazıları', level: 'C1', color: '#EC4899' },
+    { name: 'New Scientist', url: 'https://www.newscientist.com/', domain: 'newscientist.com', desc: 'Güncel bilimsel keşifler', level: 'B2–C1', color: '#0EA5E9' },
+    { name: 'Phys.org', url: 'https://phys.org/', domain: 'phys.org', desc: 'Araştırma haberleri, kısa özetler', level: 'B2–C1', color: '#2563EB' },
+    { name: 'ScienceDaily', url: 'https://www.sciencedaily.com/', domain: 'sciencedaily.com', desc: 'Makale özeti tarzında sade bilim haberi', level: 'B2–C1', color: '#16A34A' },
+    { name: 'Wired', url: 'https://www.wired.com/', domain: 'wired.com', desc: 'Teknoloji ve toplum yazıları', level: 'C1', color: '#111827' },
+    { name: 'MIT Technology Review', url: 'https://www.technologyreview.com/', domain: 'technologyreview.com', desc: 'Yapay zekâ ve ileri teknoloji', level: 'C1', color: '#B91C1C' },
+  ] },
+  { key: 'health', label: 'Sağlık & Tıp', hint: 'Sağlık alanı YÖKDİL için tıp ve halk sağlığı metinleri.', sites: [
+    { name: 'Medical News Today', url: 'https://www.medicalnewstoday.com/', domain: 'medicalnewstoday.com', desc: 'Hastalık ve tedavi haberleri', level: 'B2–C1', color: '#0891B2' },
+    { name: 'Harvard Health', url: 'https://www.health.harvard.edu/', domain: 'health.harvard.edu', desc: 'Akademik ama anlaşılır sağlık yazıları', level: 'B2–C1', color: '#A41034' },
+    { name: 'WHO News', url: 'https://www.who.int/news', domain: 'who.int', desc: 'Dünya Sağlık Örgütü duyuruları', level: 'C1', color: '#0072BC' },
+    { name: 'Nature News', url: 'https://www.nature.com/news', domain: 'nature.com', desc: 'Bilimsel dergi haberleri', level: 'C1–C2', color: '#059669' },
+  ] },
+  { key: 'econ', label: 'Ekonomi & İş', hint: 'Sosyal alan YÖKDİL ve iş İngilizcesi için.', sites: [
+    { name: 'The Economist', url: 'https://www.economist.com/', domain: 'economist.com', desc: 'Yoğun ve zengin kelime hazinesi', level: 'C1–C2', color: '#E11D48' },
+    { name: 'Investopedia', url: 'https://www.investopedia.com/', domain: 'investopedia.com', desc: 'Finans terimleri ve açıklamalar', level: 'B2–C1', color: '#0D9488' },
+    { name: 'Reuters Business', url: 'https://www.reuters.com/business/', domain: 'reuters.com', desc: 'Piyasa ve şirket haberleri', level: 'B2–C1', color: '#F97316' },
+    { name: 'BBC Business', url: 'https://www.bbc.com/business', domain: 'bbc.com', desc: 'Sade dille ekonomi haberleri', level: 'B1–C1', color: '#EF4444' },
+  ] },
+  { key: 'edu', label: 'Eğitim & Akademik', hint: 'Akademik okuma dili, YDS ve YÖKDİL paragrafları.', sites: [
+    { name: 'The Conversation', url: 'https://theconversation.com/global', domain: 'theconversation.com', desc: 'Akademisyenlerden herkese yazılar', level: 'B2–C2', color: '#7B5CFA' },
+    { name: 'Times Higher Education', url: 'https://www.timeshighereducation.com/', domain: 'timeshighereducation.com', desc: 'Üniversite ve araştırma gündemi', level: 'C1', color: '#1E40AF' },
+    { name: 'Edutopia', url: 'https://www.edutopia.org/', domain: 'edutopia.org', desc: 'Eğitim ve öğrenme üzerine yazılar', level: 'B2–C1', color: '#16A34A' },
+    { name: 'Aeon', url: 'https://aeon.co/', domain: 'aeon.co', desc: 'Felsefe ve fikir denemeleri', level: 'C1–C2', color: '#1F2937' },
+  ] },
+  { key: 'env', label: 'Çevre & Doğa', hint: 'İklim, canlılar ve doğa yazıları.', sites: [
+    { name: 'National Geographic', url: 'https://www.nationalgeographic.com/', domain: 'nationalgeographic.com', desc: 'Doğa, bilim ve keşif hikâyeleri', level: 'B2–C1', color: '#EAB308' },
+    { name: 'Mongabay', url: 'https://news.mongabay.com/', domain: 'mongabay.com', desc: 'Çevre ve biyoçeşitlilik haberleri', level: 'B2–C1', color: '#15803D' },
+    { name: 'Guardian Environment', url: 'https://www.theguardian.com/environment', domain: 'theguardian.com', desc: 'İklim krizi haberleri ve analizler', level: 'B2–C1', color: '#1D4ED8' },
+  ] },
+  { key: 'culture', label: 'Tarih & Kültür', hint: 'Tarih, kültür ve toplum yazıları.', sites: [
+    { name: 'Smithsonian Magazine', url: 'https://www.smithsonianmag.com/', domain: 'smithsonianmag.com', desc: 'Tarih, sanat ve bilim yazıları', level: 'B2–C1', color: '#B45309' },
+    { name: 'History.com', url: 'https://www.history.com/', domain: 'history.com', desc: 'Tarihî olaylar, anlaşılır anlatım', level: 'B1–C1', color: '#9A3412' },
+    { name: 'Psychology Today', url: 'https://www.psychologytoday.com/', domain: 'psychologytoday.com', desc: 'Psikoloji ve davranış yazıları', level: 'B2–C1', color: '#0E7490' },
+  ] },
 ];
+
+function SiteLogo({ site }: { site: Site }) {
+  const [failed, setFailed] = useState(false);
+  if (failed) {
+    return <span className="flex h-11 w-11 items-center justify-center rounded-2xl text-sm font-extrabold text-white" style={{ background: site.color }}>{site.name.slice(0, 2)}</span>;
+  }
+  return (
+    <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-gray-100 bg-white p-1.5 dark:border-slate-700 dark:bg-slate-800">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={`https://www.google.com/s2/favicons?domain=${site.domain}&sz=64`} alt={`${site.name} logosu`} className="h-full w-full object-contain" loading="lazy" onError={() => setFailed(true)} />
+    </span>
+  );
+}
 
 export default function ReadingLabPage() {
   const { locale } = useLocale();
@@ -124,6 +180,7 @@ export default function ReadingLabPage() {
   const [text, setText] = useState('');
   const [weekly, setWeekly] = useState<ArticleData | null>(null);
   const [err, setErr] = useState('');
+  const [catKey, setCatKey] = useState(NEWS_CATS[0].key);
   const sessRef = useRef<ReadingLabSession | null>(null);
   sessRef.current = sess;
 
@@ -213,22 +270,57 @@ export default function ReadingLabPage() {
         </div>
 
         <div className="mt-5">
-          <h2 className="text-sm font-bold text-slate-900 dark:text-white">1 · Okunacak makaleyi bul</h2>
-          <p className="text-xs text-gray-400">Sitelerden birini aç, ilgini çeken bir makale seç, metni kopyala ve aşağıya yapıştır.</p>
-          <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {NEWS_SITES.map((n) => (
-              <a key={n.name} href={n.url} target="_blank" rel="noopener noreferrer"
-                className="group relative overflow-hidden rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
-                <div className="flex items-start justify-between">
-                  <span className="flex h-11 w-11 items-center justify-center rounded-2xl text-sm font-extrabold text-white" style={{ background: n.color }}>{n.name.slice(0, 2)}</span>
-                  <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[10px] font-bold text-[#378ADD] dark:bg-blue-500/10">{n.level}</span>
+          <h2 className="text-sm font-bold text-slate-900 dark:text-white">6 adım nasıl işler?</h2>
+          <p className="text-xs text-gray-400">Her adım 5 dakika. Makaleyi yapıştırınca bu sırayla ilerlersin, adım başına bir sayaç çalışır ve notların otomatik kaydedilir.</p>
+          <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {STEPS.map((st, i) => (
+              <div key={st.n} className={`${card} !p-4`}>
+                <div className="flex items-center gap-3">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-sm font-extrabold text-white" style={{ background: HUES[i % HUES.length] }}>{st.n}</span>
+                  <div className="min-w-0">
+                    <p className="text-sm font-bold leading-tight text-slate-900 dark:text-white">{st.title}</p>
+                    <p className="text-[11px] font-semibold text-gray-400">{st.min} dakika</p>
+                  </div>
                 </div>
-                <p className="mt-3 font-bold text-slate-900 dark:text-white">{n.name}</p>
-                <p className="mt-0.5 text-xs text-gray-400">{n.desc}</p>
-                <span className="mt-3 flex items-center justify-center gap-1 rounded-xl bg-blue-50 py-2 text-xs font-bold text-[#378ADD] group-hover:bg-blue-100 dark:bg-blue-500/10">Siteyi aç <ExternalLink className="h-3 w-3" /></span>
-              </a>
+                <p className="mt-2 text-xs leading-relaxed text-gray-500 dark:text-slate-400">{st.desc}</p>
+              </div>
             ))}
           </div>
+        </div>
+
+        <div className="mt-6">
+          <h2 className="text-sm font-bold text-slate-900 dark:text-white">1 · Okunacak makaleyi bul</h2>
+          <p className="text-xs text-gray-400">İlgi alanını seç, o konudaki sitelerden birini aç, bir makale seç, metni kopyala ve aşağıya yapıştır.</p>
+          <div className="mt-3 flex gap-2 overflow-x-auto pb-1">
+            {NEWS_CATS.map((c) => (
+              <button key={c.key} type="button" onClick={() => setCatKey(c.key)}
+                className={`shrink-0 rounded-full px-4 py-2 text-xs font-bold transition-colors ${catKey === c.key ? 'bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] text-white shadow-sm' : 'border border-gray-200 bg-white text-slate-600 hover:bg-gray-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'}`}>
+                {c.label} <span className="opacity-60">· {c.sites.length}</span>
+              </button>
+            ))}
+          </div>
+          {(() => {
+            const cat = NEWS_CATS.find((c) => c.key === catKey) ?? NEWS_CATS[0];
+            return (
+              <>
+                <p className="mt-3 text-xs text-gray-500">{cat.hint}</p>
+                <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                  {cat.sites.map((n) => (
+                    <a key={n.name} href={n.url} target="_blank" rel="noopener noreferrer"
+                      className="group relative overflow-hidden rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
+                      <div className="flex items-start justify-between">
+                        <SiteLogo site={n} />
+                        <span className="rounded-full bg-blue-50 px-2 py-0.5 text-[10px] font-bold text-[#378ADD] dark:bg-blue-500/10">{n.level}</span>
+                      </div>
+                      <p className="mt-3 font-bold text-slate-900 dark:text-white">{n.name}</p>
+                      <p className="mt-0.5 text-xs text-gray-400">{n.desc}</p>
+                      <span className="mt-3 flex items-center justify-center gap-1 rounded-xl bg-blue-50 py-2 text-xs font-bold text-[#378ADD] group-hover:bg-blue-100 dark:bg-blue-500/10">Siteyi aç <ExternalLink className="h-3 w-3" /></span>
+                    </a>
+                  ))}
+                </div>
+              </>
+            );
+          })()}
         </div>
 
         <div className="mt-6">
