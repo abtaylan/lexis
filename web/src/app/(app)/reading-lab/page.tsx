@@ -182,6 +182,8 @@ export default function ReadingLabPage() {
   const [err, setErr] = useState('');
   const [catKey, setCatKey] = useState(NEWS_CATS[0].key);
   const carRef = useRef<HTMLDivElement>(null);
+  const chipRef = useRef<HTMLDivElement>(null);
+  const slideChips = (dir: 1 | -1) => chipRef.current?.scrollBy({ left: dir * 300, behavior: 'smooth' });
   const slide = (dir: 1 | -1) => carRef.current?.scrollBy({ left: dir * 520, behavior: 'smooth' });
   const sessRef = useRef<ReadingLabSession | null>(null);
   sessRef.current = sess;
@@ -293,29 +295,39 @@ export default function ReadingLabPage() {
         <div className="mt-6">
           <h2 className="text-sm font-bold text-slate-900 dark:text-white">1 · Okunacak makaleyi bul</h2>
           <p className="text-xs text-gray-400">İlgi alanını seç, o konudaki sitelerden birini aç, bir makale seç, metni kopyala ve aşağıya yapıştır.</p>
-          <div className="mt-3 flex gap-2 overflow-x-auto pb-1">
-            {NEWS_CATS.map((c) => (
-              <button key={c.key} type="button" onClick={() => { setCatKey(c.key); carRef.current?.scrollTo({ left: 0 }); }}
-                className={`shrink-0 rounded-full px-4 py-2 text-xs font-bold transition-colors ${catKey === c.key ? 'bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] text-white shadow-sm' : 'border border-gray-200 bg-white text-slate-600 hover:bg-gray-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'}`}>
-                {c.label} <span className="opacity-60">· {c.sites.length}</span>
-              </button>
-            ))}
+          <div className="mt-3 flex items-center gap-2">
+            <button type="button" onClick={() => slideChips(-1)} aria-label="Önceki kategoriler"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-gray-200 bg-white text-slate-700 shadow-md hover:bg-gray-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
+              <ChevronLeft className="h-5 w-5" />
+            </button>
+            <button type="button" onClick={() => slideChips(1)} aria-label="Sonraki kategoriler"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-gray-200 bg-white text-slate-700 shadow-md hover:bg-gray-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
+              <ChevronRight className="h-5 w-5" />
+            </button>
+            <div ref={chipRef} className="flex min-w-0 flex-1 gap-2 overflow-x-auto scroll-smooth py-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+              {NEWS_CATS.map((c) => (
+                <button key={c.key} type="button" onClick={() => { setCatKey(c.key); carRef.current?.scrollTo({ left: 0 }); }}
+                  className={`shrink-0 rounded-full px-4 py-2 text-xs font-bold transition-colors ${catKey === c.key ? 'bg-gradient-to-r from-[#4C6FFF] to-[#7B5CFA] text-white shadow-sm' : 'border border-gray-200 bg-white text-slate-600 hover:bg-gray-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'}`}>
+                  {c.label} <span className="opacity-60">· {c.sites.length}</span>
+                </button>
+              ))}
+            </div>
           </div>
           {(() => {
             const cat = NEWS_CATS.find((c) => c.key === catKey) ?? NEWS_CATS[0];
             return (
               <>
                 <p className="mt-3 text-xs text-gray-500">{cat.hint}</p>
-                <div className="relative mt-3">
+                <div className="mt-3 flex items-center gap-2">
                   <button type="button" onClick={() => slide(-1)} aria-label="Önceki siteler"
-                    className="absolute -left-2 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-gray-200 bg-white text-slate-700 shadow-md hover:bg-gray-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
+                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-gray-200 bg-white text-slate-700 shadow-md hover:bg-gray-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
                     <ChevronLeft className="h-5 w-5" />
                   </button>
                   <button type="button" onClick={() => slide(1)} aria-label="Sonraki siteler"
-                    className="absolute -right-2 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-gray-200 bg-white text-slate-700 shadow-md hover:bg-gray-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
+                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-gray-200 bg-white text-slate-700 shadow-md hover:bg-gray-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
                     <ChevronRight className="h-5 w-5" />
                   </button>
-                  <div ref={carRef} className="flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-smooth px-1 py-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                  <div ref={carRef} className="flex min-w-0 flex-1 snap-x snap-mandatory gap-3 overflow-x-auto scroll-smooth py-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
                     {cat.sites.map((n) => (
                       <a key={n.name} href={n.url} target="_blank" rel="noopener noreferrer"
                         className="group relative w-[220px] shrink-0 snap-start overflow-hidden rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
