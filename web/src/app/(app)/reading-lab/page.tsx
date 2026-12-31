@@ -103,6 +103,9 @@ const NEWS_SITES: { name: string; url: string; desc: string; level: string; colo
   { name: 'VOA Learning English', url: 'https://learningenglish.voanews.com/', desc: 'Yavaş okunan sade haberler', level: 'A2–B1', color: '#06B6D4' },
   { name: 'The Conversation', url: 'https://theconversation.com/global', desc: 'Akademik konular, YDS/YÖKDİL okuma dili', level: 'B2–C2', color: '#7B5CFA' },
   { name: 'Scientific American', url: 'https://www.scientificamerican.com/', desc: 'Fen alanı YÖKDİL için bilim yazıları', level: 'C1', color: '#EC4899' },
+  { name: 'TRT World', url: 'https://www.trtworld.com/', desc: 'Türkiye ve dünya gündeminden İngilizce haberler', level: 'B2–C1', color: '#DC2626' },
+  { name: 'Anadolu Agency', url: 'https://anadoluajansi.gov.tr/en', desc: 'Anadolu Ajansı İngilizce, güncel haber dili', level: 'B2–C1', color: '#0F766E' },
+  { name: 'Al Jazeera', url: 'https://www.aljazeera.com/', desc: 'Uluslararası haber ve analiz yazıları', level: 'B2–C1', color: '#D97706' },
 ];
 
 export default function ReadingLabPage() {
