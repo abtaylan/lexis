@@ -2696,3 +2696,30 @@ export const examCalendarApi = {
     await api.delete(`/exam-calendar/plans/${id}`);
   },
 };
+
+// Makale Çalışması (31 Aralık 2026) — 6 adımlı 30 dk makale çalışma yöntemi
+export interface ReadingLabSession {
+  id: string;
+  session_date: string;
+  title: string;
+  source_kind: 'own' | 'lexis';
+  source_slug?: string | null;
+  source_url?: string | null;
+  article_text: string;
+  data: Record<string, any>;
+  steps_done: number[];
+  completed: boolean;
+  updated_at: string;
+}
+export type ReadingLabInput = Pick<ReadingLabSession, 'title' | 'source_kind' | 'article_text' | 'data' | 'steps_done' | 'completed'> & {
+  source_slug?: string | null;
+  source_url?: string | null;
+};
+export const readingLabApi = {
+  list: async () =>
+    (await api.get('/reading-lab/sessions')).data.sessions as Pick<ReadingLabSession, 'id' | 'session_date' | 'title' | 'source_kind' | 'steps_done' | 'completed' | 'updated_at'>[],
+  get: async (id: string) => (await api.get(`/reading-lab/sessions/${id}`)).data as ReadingLabSession,
+  create: async (body: ReadingLabInput) => (await api.post('/reading-lab/sessions', body)).data as ReadingLabSession,
+  update: async (id: string, body: ReadingLabInput) => (await api.put(`/reading-lab/sessions/${id}`, body)).data as ReadingLabSession,
+  remove: async (id: string) => { await api.delete(`/reading-lab/sessions/${id}`); },
+};

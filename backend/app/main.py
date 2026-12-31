@@ -10,6 +10,7 @@ from app.api.routes import (
     ads,
     arena,
     articles,
+    reading_lab,
     auth,
     babel,
     bluff,
@@ -153,6 +154,7 @@ app.include_router(leagues.router, prefix="/api/v1/leagues", tags=["Leagues"])
 app.include_router(quests.router, prefix="/api/v1/quests", tags=["Quests"])
 # Lexo & Lexa çizgi film entegrasyonu (3 Aralık 2026)
 app.include_router(articles.router, prefix="/api/v1/articles", tags=["Articles"])
+app.include_router(reading_lab.router, prefix="/api/v1/reading-lab", tags=["ReadingLab"])
 # News in Lexis — herkese açık seviyeli haberler (28 Aralık 2026)
 app.include_router(news.router, prefix="/api/v1/news", tags=["News"])
 app.include_router(premium_program.router, prefix="/api/v1/premium-program", tags=["PremiumProgram"])

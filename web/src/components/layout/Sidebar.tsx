@@ -316,7 +316,7 @@ const ACCOUNT_GROUP_LABEL: Record<Locale, string> = {
 // seviyesinde tutulup pathname değişince hangi grubun otomatik açılacağını
 // bulmak için kullanılıyor (bkz. aşağıdaki openGroup state'i).
 const NAV_GROUP_HREFS: Record<string, string[]> = {
-  learn: ['/hub/learn', '/words', '/word-cards', '/flashcards', '/quiz', '/game', '/harf', '/image-scan', '/roleplay', '/articles'],
+  learn: ['/hub/learn', '/words', '/word-cards', '/flashcards', '/quiz', '/game', '/harf', '/image-scan', '/roleplay', '/articles', '/reading-lab'],
   wordlab: ['/word-lab', '/focus', '/character'],
   exam: ['/hub/exam', '/exam-prep', '/exam-grammar', '/exam-tactics', '/exam-suggest', '/essay', '/roadmap', '/study-notes', '/schedule'],
   exams: ['/hub/exams', '/exams', '/mock', '/exam-results', '/live-exams'],
@@ -356,6 +356,8 @@ export function useNavGroups() {
         { href: '/roleplay', label: ROLEPLAY_LABEL[locale], icon: MessagesSquare },
         // Haftalık Makale (Aralık 2026) — şimdilik TR + EN etiket; diğer dillerde sayfa "yakında" gösterir.
         { href: '/articles', label: locale === 'tr' ? 'Makaleler' : 'Articles', icon: Newspaper },
+        // Makale Çalışması (31 Aralık 2026) — 30 dk, 6 adımlı makale çalışma yöntemi.
+        { href: '/reading-lab', label: locale === 'tr' ? 'Makale Çalışması' : 'Article Lab', icon: PenLine },
         // News in Lexis (28 Aralık 2026) — herkese açık site sayfası, yeni sekmede açılır.
         { href: 'https://www.lexiswords.com/news', label: 'News in Lexis', icon: Globe },
         { href: '/image-scan', label: IMAGE_SCAN_LABEL[locale], icon: ScanText },
