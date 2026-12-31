@@ -7,6 +7,7 @@ import { WordLab } from '@/components/WordLab';
 import { LexoLexa } from '@/components/LexoLexa';
 import { ExamPrep } from '@/components/ExamPrep';
 import { EssayWorkshop } from '@/components/EssayWorkshop';
+import { ReadingLab } from '@/components/ReadingLab';
 import { MoreFeatures } from '@/components/MoreFeatures';
 import { MoreApp } from '@/components/MoreApp';
 import { Showcase } from '@/components/Showcase';
@@ -47,6 +48,7 @@ export default async function HomePage() {
         <LexoLexa />
         <ExamPrep />
         <EssayWorkshop />
+        <ReadingLab />
         <MoreFeatures />
         <MoreApp />
         <Showcase />
