@@ -1,6 +1,7 @@
 'use client';
 
 // app/(app)/word-lab/sets/page.tsx — "Kelime Setlerim" ana sayfası (Pekiştir > Kelime Setlerim, 24 Aralık 2026). Mobil: mobile/src/app/(app)/word-sets.tsx
+import { collocLabel } from '@/lib/collocLabel';
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
@@ -42,7 +43,7 @@ export default function WordSetsHome() {
                     <div className="flex flex-wrap gap-2">
             <Link href="/word-lab/sets/new" className={WS_BTN}>+ {s.newSet}</Link>
             <button className={WS_BTN_GHOST} onClick={() => setShowPlan((v) => !v)}>+ {s.newPlan}</button>
-            {!kidMode ? <Link href="/word-lab/collocations" className={WS_BTN_GHOST}>🔗 {locale === 'tr' ? 'Kalıplar (Collocations)' : 'Collocations'}</Link> : null}
+            {!kidMode ? <Link href="/word-lab/collocations" className={WS_BTN_GHOST}>🔗 {collocLabel(locale)}</Link> : null}
             {!kidMode ? <button className={WS_BTN_GHOST} onClick={() => setShowJoin((v) => !v)}>{s.join}</button> : null}
           </div>
           {showPlan ? (

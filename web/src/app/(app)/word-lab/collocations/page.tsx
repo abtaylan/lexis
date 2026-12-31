@@ -3,6 +3,7 @@
 // app/(app)/word-lab/collocations/page.tsx — "Kalıplar (Collocations)" bölümü (31 Aralık 2026).
 // Makale Çalışması'nda toplanan kalıplar makale klasörleri halinde (tarih + kaynak) görünür; flip kartlarla çalışılır;
 // Kartlar/Test/Yazma ve "Bu setle oyna" Kelime Setlerim'deki "… · Kalıplar" setine bağlanır. Geri çubuğu (app)/layout.tsx'ten gelir.
+import { collocLabel } from '@/lib/collocLabel';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
@@ -60,11 +61,11 @@ export default function CollocationsPage() {
   };
 
   if (locale !== 'tr') {
-    return <div className="mx-auto max-w-xl p-8 text-center"><h1 className="text-xl font-bold text-slate-900 dark:text-white">Collocations</h1><p className="mt-1 text-sm text-slate-500">Coming soon.</p></div>;
+    return <div className="mx-auto max-w-xl p-8 text-center"><h1 className="text-xl font-bold text-slate-900 dark:text-white">{collocLabel(locale)}</h1><p className="mt-1 text-sm text-slate-500">Coming soon.</p></div>;
   }
 
   return (
-    <WSPage title="Kalıplar (Collocations)" sub="Makale çalışmalarında topladığın kalıplar; hangi haberden ve ne zaman aldığınla klasörlenir, kart, test, yazma ve oyunlarla çalışılır."
+    <WSPage title={collocLabel(locale)} sub="Makale çalışmalarında topladığın kalıplar; hangi haberden ve ne zaman aldığınla klasörlenir, kart, test, yazma ve oyunlarla çalışılır."
       stats={[[total, 'Kalıp'], [folders.length, 'Klasör'], [folders.filter((s) => s.set_ids.colls).length, 'Çalışılabilir set']]}
       loading={loading} error={err} onRetry={() => { setErr(false); setLoading(true); load(); }}>
       <div className="flex flex-wrap items-center gap-2">

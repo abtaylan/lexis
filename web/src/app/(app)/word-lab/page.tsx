@@ -2,6 +2,7 @@
 
 // app/(app)/word-lab/page.tsx — "Kelime Atölyesi" ana başlık sayfası: 5 alt başlığın giriş kartları (9 Aralık 2026).
 // Mobilde karşılığı: dashboard'daki "Kelime Atölyesi" yatay kayar menü grubu.
+import { collocLabel } from '@/lib/collocLabel';
 import Link from 'next/link';
 import { useLocale } from '@/lib/i18n';
 import { BookMarked, Link2 } from 'lucide-react';
@@ -16,7 +17,7 @@ export default function WordLabHub() {
   const ws = wordSetT(locale);
   const items = [
     { href: '/word-lab/sets', icon: BookMarked, title: ws.title, sub: ws.sub },
-    { href: '/word-lab/collocations', icon: Link2, title: locale === 'tr' ? 'Kalıplar (Collocations)' : 'Collocations', sub: locale === 'tr' ? 'Makalelerden topladığın kalıplar, klasörlü kartlar ve testler.' : 'Phrases collected from your articles.' },
+    { href: '/word-lab/collocations', icon: Link2, title: collocLabel(locale), sub: locale === 'tr' ? 'Makalelerden topladığın kalıplar, klasörlü kartlar ve testler.' : 'Phrases collected from your articles.' },
     { href: '/word-lab/teach', icon: WLTeachIcon, title: s.teachTitle, sub: s.teachSub },
     { href: '/word-lab/map', icon: WLMapIcon, title: s.mapTitle, sub: s.mapSub },
     { href: '/word-lab/ghost', icon: WLGhostIcon, title: s.ghostTitle, sub: s.ghostSub },

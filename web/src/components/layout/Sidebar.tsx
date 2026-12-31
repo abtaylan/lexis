@@ -1,5 +1,6 @@
 'use client';
 
+import { collocLabel } from '@/lib/collocLabel';
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -373,7 +374,7 @@ export function useNavGroups() {
       icon: WLGroupIcon,
       items: [
         { href: '/word-lab/sets', label: wordSetT(locale).title, icon: BookMarked },
-        { href: '/word-lab/collocations', label: locale === 'tr' ? 'Kalıplar (Collocations)' : 'Collocations', icon: Link2 },
+        { href: '/word-lab/collocations', label: collocLabel(locale), icon: Link2 },
         { href: '/word-lab/teach', label: wordLabT(locale).teachTitle, icon: WLTeachIcon },
         { href: '/word-lab/map', label: wordLabT(locale).mapTitle, icon: WLMapIcon },
         { href: '/word-lab/ghost', label: wordLabT(locale).ghostTitle, icon: WLGhostIcon },
