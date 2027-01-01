@@ -87,6 +87,10 @@ const PARENT: Record<string, string> = {
   'word-set': 'word-sets',
   'word-set-plan': 'word-sets',
   'word-set-study': 'word-set',
+  // Makale Çalışması + Kalıplar (1 Ocak 2027)
+  'reading-lab': 'dashboard',
+  'reading-lab-library': 'reading-lab',
+  'word-collocations': 'dashboard',
   // Lexis Teach (27 Aralık 2026)
   homework: 'dashboard',
   'homework-detail': 'homework',

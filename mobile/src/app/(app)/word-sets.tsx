@@ -1,14 +1,15 @@
 // src/app/(app)/word-sets.tsx — "Kelime Setlerim" ana ekranı (Pekiştir > Kelime Setlerim, 24 Aralık 2026). Web: web/src/app/(app)/word-lab/sets/page.tsx
 // Çalışma Planları (set grupları) + planı olmayan setler. Çocuk modunda "Kelime Kutum" adıyla, paylaşım/kod özellikleri olmadan açılır.
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { Alert, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useLocale } from '@/i18n';
 import { fmtWS, wordSetT } from '@/i18n/wordSetStrings';
-import { wordSetsApi } from '@/api/wordSets';
+import { wordSetsApi, type WSSet } from '@/api/wordSets';
 import { spacing } from '@/constants/theme';
 import { Btn, Card, Input, Label, ProgressBar, WSShell, langLabel, useWS } from '@/components/wordsets/ws';
+import { FilterBar, MoreButton } from '@/components/wordsets/FilterBar';
 
 export default function WordSetsHome() {
   const { locale } = useLocale();
@@ -32,7 +33,33 @@ export default function WordSetsHome() {
   });
 
   const d = q.data;
-  const loose = (d?.sets ?? []).filter((x) => !x.plan_id);
+  const PAGE = 12;
+  const [fq, setFq] = useState('');
+  const [status, setStatus] = useState('all');
+  const [planF, setPlanF] = useState('all');
+  const [sort, setSort] = useState('list');
+  const [limit, setLimit] = useState(PAGE);
+  const resetF = () => { setFq(''); setStatus('all'); setPlanF('all'); setSort('list'); setLimit(PAGE); };
+  const done = (x: WSSet) => x.count > 0 && x.known >= x.count;
+  const flat = planF !== 'all' || !!fq.trim() || status !== 'all' || sort !== 'list';
+  const listed = useMemo(() => {
+    const n = fq.trim().toLowerCase();
+    let r = (d?.sets ?? []).filter((x) => {
+      if (!flat && x.plan_id) return false; // varsayılan görünümde planlı setler plan kartının içinde
+      if (n && !x.name.toLowerCase().includes(n)) return false;
+      if (planF === 'none' && x.plan_id) return false;
+      if (planF !== 'all' && planF !== 'none' && x.plan_id !== planF) return false;
+      if (status === 'new' && x.known > 0) return false;
+      if (status === 'todo' && done(x)) return false;
+      if (status === 'done' && !done(x)) return false;
+      return true;
+    });
+    if (sort === 'az') r = [...r].sort((a, b) => a.name.localeCompare(b.name, 'tr'));
+    else if (sort === 'cards') r = [...r].sort((a, b) => b.count - a.count);
+    else if (sort === 'progress') r = [...r].sort((a, b) => (a.count ? a.known / a.count : 0) - (b.count ? b.known / b.count : 0));
+    return r;
+  }, [d, fq, status, planF, sort, flat]);
+  const loose = listed.slice(0, limit);
   const title = th.kid ? s.kidTitle : s.title;
   const open = (id: string) => router.push({ pathname: '/(app)/word-set', params: { id } } as never);
 
@@ -69,7 +96,18 @@ export default function WordSetsHome() {
             </View>
           ) : null}
 
-          {d.plans.length > 0 ? (
+          {d.sets.length > 0 ? (
+            <FilterBar q={fq} onQ={(v) => { setFq(v); setLimit(PAGE); }} placeholder="🔎" shown={loose.length} total={listed.length} unit={s.sets.toLowerCase()} onReset={resetF}
+              groups={[
+                { title: '', value: status, onChange: (v) => { setStatus(v); setLimit(PAGE); }, options: [
+                  { key: 'all', label: '•', count: d.sets.length }, { key: 'new', label: '🆕', count: d.sets.filter((x) => x.known === 0).length },
+                  { key: 'todo', label: '⏳', count: d.sets.filter((x) => !done(x)).length }, { key: 'done', label: '✅', count: d.sets.filter(done).length }] },
+                { title: s.plans, value: planF, onChange: (v) => { setPlanF(v); setLimit(PAGE); }, options: [{ key: 'all', label: '•' }, { key: 'none', label: '∅' }, ...d.plans.map((p) => ({ key: p.id, label: p.name }))] },
+                { title: '↕', value: sort, onChange: setSort, options: [{ key: 'list', label: '•' }, { key: 'az', label: 'A→Z' }, { key: 'cards', label: '#' }, { key: 'progress', label: '%' }] },
+              ]} />
+          ) : null}
+
+          {!flat && d.plans.length > 0 ? (
             <View style={{ gap: spacing.sm }}>
               <Label>{th.kid ? s.kidPlans : s.plans}</Label>
               {d.plans.map((p) => (
@@ -92,6 +130,7 @@ export default function WordSetsHome() {
                   <ProgressBar value={x.known} total={x.count} />
                 </Card>
               ))}
+              <MoreButton shown={loose.length} total={listed.length} step={PAGE} onMore={() => setLimit((l) => l + PAGE)} unit={s.sets.toLowerCase()} />
             </View>
           ) : null}
         </View>

@@ -3,7 +3,7 @@ import type { ScrollView } from 'react-native';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { router, useFocusEffect } from 'expo-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
-import { Globe, BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, Timer, UserRound, GraduationCap as GradCap, Radio, Wrench, ClipboardList } from 'lucide-react-native';
+import { Globe, BookOpen, Plus, Clock, Play, Zap, Layers, BarChart3, Users, GraduationCap, ChevronRight, CalendarDays, Swords, Trophy, Map, FileBarChart2, MessagesSquare, NotebookPen, ScanText, Lightbulb, Printer, Newspaper, Share2, Music, Award, BookMarked, Gamepad2, Sticker, Timer, UserRound, GraduationCap as GradCap, Radio, Wrench, ClipboardList, Link2, FileText } from 'lucide-react-native';
 import { TeachEntry } from '@/components/teacher/TeachEntry';
 import { teachApi } from '@/api/teach';
 import { teachT } from '@/i18n/teachStrings';
@@ -12,6 +12,7 @@ import { DashboardMenu, type MenuGroup } from '@/components/DashboardMenu';
 import { clipT } from '@/i18n/clipStrings';
 import { wordLabT } from '@/i18n/wordLabStrings';
 import { wordSetT } from '@/i18n/wordSetStrings';
+import { collocLabel } from '@/lib/collocLabel';
 import { WLCardIcon, WLGhostIcon, WLGroupIcon, WLMapIcon, WLRadioIcon, WLTeachIcon } from '@/components/wordlab/WLIcons';
 import { REWARDS_STRINGS } from '@/i18n/rewardsStrings';
 import { examSoon } from '@/i18n/examSoon';
@@ -595,6 +596,7 @@ export default function DashboardScreen() {
     { key: 'learn', title: L('Öğren', 'Learn'), mascots: [{ who: 'lexa', pose: 'dusunuyor' }], items: [
       mk('roleplay', MessagesSquare, L('Diyalog', 'Roleplay'), '/(app)/roleplay', 'primarySoft', 'primary', 'crown'),
       mk('articles', Newspaper, L('Makaleler', 'Articles'), '/(app)/articles', 'primarySoft', 'primary', 'crown'),
+      mk('readingLab', FileText, L('Makale Çalışması', 'Article Study'), '/(app)/reading-lab', 'accentSoft', 'accent'),
       mk('news', Globe, 'News in Lexis', 'https://www.lexiswords.com/news', 'primarySoft', 'primary'),
       mk('clip', Music, clipT(locale).title, '/(app)/clip', 'accentSoft', 'accent', 'gauge'),
       mk('scan', ScanText, L('Görsel Tara', 'Scan Image'), '/(app)/image-scan', 'warningSoft', 'warning', 'crown'),
@@ -604,6 +606,7 @@ export default function DashboardScreen() {
     ] },
     { key: 'wordlab', title: wordLabT(locale).group, mascots: [], icon: WLGroupIcon, iconBg: c.primarySoft as string, iconFg: c.primary as string, items: [
       mk('wordSets', BookMarked, wordSetT(locale).title, '/(app)/word-sets', 'warningSoft', 'warning'),
+      mk('collocations', Link2, collocLabel(locale), '/(app)/word-collocations', 'primarySoft', 'primary'),
       mk('wlTeach', WLTeachIcon, wordLabT(locale).teachTitle, '/(app)/word-lab-teach', 'primarySoft', 'primary'),
       mk('wlMap', WLMapIcon, wordLabT(locale).mapTitle, '/(app)/word-lab-map', 'accentSoft', 'accent'),
       mk('wlGhost', WLGhostIcon, wordLabT(locale).ghostTitle, '/(app)/word-lab-ghost', 'warningSoft', 'warning'),
